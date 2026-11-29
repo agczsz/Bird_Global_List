@@ -201,6 +201,7 @@
 :do { add list=BS address=206.138.17.0/24 } on-error={}
 :do { add list=BS address=206.138.18.0/23 } on-error={}
 :do { add list=BS address=206.138.20.0/25 } on-error={}
+:do { add list=BS address=206.138.20.192/26 } on-error={}
 :do { add list=BS address=206.138.21.0/24 } on-error={}
 :do { add list=BS address=206.138.22.0/23 } on-error={}
 :do { add list=BS address=206.138.26.0/23 } on-error={}

@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=LU address=2001:470:0:3a7::2/128 } on-error={}
 :do { add list=LU address=2001:470:0:4e8::1/128 } on-error={}
+:do { add list=LU address=2001:470:1:2b5::1/128 } on-error={}
 :do { add list=LU address=2001:470:1:2b5::2/128 } on-error={}
 :do { add list=LU address=2001:470:24:3ee::/64 } on-error={}
 :do { add list=LU address=2001:470:451::/64 } on-error={}
@@ -393,7 +394,7 @@
 :do { add list=LU address=2a02:70c0:8000::/33 } on-error={}
 :do { add list=LU address=2a03:180::/32 } on-error={}
 :do { add list=LU address=2a03:1580::/32 } on-error={}
-:do { add list=LU address=2a03:2887:ff4a::/64 } on-error={}
+:do { add list=LU address=2a03:2887:ff4a::/48 } on-error={}
 :do { add list=LU address=2a03:2ba0::/32 } on-error={}
 :do { add list=LU address=2a03:2f00::/32 } on-error={}
 :do { add list=LU address=2a03:38e0::/32 } on-error={}
@@ -632,6 +633,7 @@
 :do { add list=LU address=2a09:8840::/29 } on-error={}
 :do { add list=LU address=2a09:a140::/29 } on-error={}
 :do { add list=LU address=2a09:a702:b4::/48 } on-error={}
+:do { add list=LU address=2a09:b280:ffbe::/48 } on-error={}
 :do { add list=LU address=2a09:bac0:169::/48 } on-error={}
 :do { add list=LU address=2a09:bac0:1000:653::/64 } on-error={}
 :do { add list=LU address=2a09:bac0:1000:8dd::/64 } on-error={}

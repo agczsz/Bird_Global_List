@@ -30,7 +30,6 @@
 :do { add list=RW address=41.175.53.32/27 } on-error={}
 :do { add list=RW address=41.175.53.64/26 } on-error={}
 :do { add list=RW address=41.175.53.128/25 } on-error={}
-:do { add list=RW address=41.180.245.0/24 } on-error={}
 :do { add list=RW address=41.186.0.0/18 } on-error={}
 :do { add list=RW address=41.186.64.0/19 } on-error={}
 :do { add list=RW address=41.186.96.0/21 } on-error={}

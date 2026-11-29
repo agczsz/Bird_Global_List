@@ -2113,7 +2113,8 @@
 :do { add list=EC address=2803:7260::/32 } on-error={}
 :do { add list=EC address=2803:7890::/40 } on-error={}
 :do { add list=EC address=2803:7890:100::/40 } on-error={}
-:do { add list=EC address=2803:7890:200::/39 } on-error={}
+:do { add list=EC address=2803:7890:200::/40 } on-error={}
+:do { add list=EC address=2803:7890:300::/40 } on-error={}
 :do { add list=EC address=2803:7890:400::/38 } on-error={}
 :do { add list=EC address=2803:7890:800::/37 } on-error={}
 :do { add list=EC address=2803:7890:1000::/36 } on-error={}

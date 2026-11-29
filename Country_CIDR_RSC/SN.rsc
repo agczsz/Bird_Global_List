@@ -2,7 +2,6 @@
 /ip firewall address-list
 :do { add list=SN address=5.62.63.108/30 } on-error={}
 :do { add list=SN address=41.82.0.0/15 } on-error={}
-:do { add list=SN address=41.180.246.0/24 } on-error={}
 :do { add list=SN address=41.194.26.128/25 } on-error={}
 :do { add list=SN address=41.208.128.0/18 } on-error={}
 :do { add list=SN address=41.214.0.0/17 } on-error={}

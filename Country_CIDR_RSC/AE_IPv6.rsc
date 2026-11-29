@@ -138,13 +138,13 @@
 :do { add list=AE address=2001:470:1f28:376::/63 } on-error={}
 :do { add list=AE address=2001:470:1f28:37c::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:37e::/64 } on-error={}
-:do { add list=AE address=2001:470:1f28:386::/63 } on-error={}
+:do { add list=AE address=2001:470:1f28:386::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:38a::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:392::/63 } on-error={}
 :do { add list=AE address=2001:470:1f28:396::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:399::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:39c::/64 } on-error={}
-:do { add list=AE address=2001:470:1f28:39e::/63 } on-error={}
+:do { add list=AE address=2001:470:1f28:39e::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:3a0::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:3a3::/64 } on-error={}
 :do { add list=AE address=2001:470:1f28:3a4::/64 } on-error={}

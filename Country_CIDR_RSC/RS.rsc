@@ -412,6 +412,7 @@
 :do { add list=RS address=89.39.145.254/31 } on-error={}
 :do { add list=RS address=89.42.8.0/24 } on-error={}
 :do { add list=RS address=89.42.12.0/26 } on-error={}
+:do { add list=RS address=89.42.12.64/30 } on-error={}
 :do { add list=RS address=89.42.12.76/30 } on-error={}
 :do { add list=RS address=89.42.12.80/28 } on-error={}
 :do { add list=RS address=89.42.12.96/27 } on-error={}

@@ -19,7 +19,7 @@
 :do { add list=AL address=2001:470:24:1eb::/64 } on-error={}
 :do { add list=AL address=2001:470:24:5ba::/64 } on-error={}
 :do { add list=AL address=2001:470:24:cc2::/64 } on-error={}
-:do { add list=AL address=2001:470:44e:1::/64 } on-error={}
+:do { add list=AL address=2001:470:44e::/48 } on-error={}
 :do { add list=AL address=2001:470:545::/64 } on-error={}
 :do { add list=AL address=2001:470:190c::/48 } on-error={}
 :do { add list=AL address=2001:470:1f05:200::/64 } on-error={}

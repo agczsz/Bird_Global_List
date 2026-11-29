@@ -1566,6 +1566,7 @@
 :do { add list=LV address=193.164.210.0/23 } on-error={}
 :do { add list=LV address=193.169.12.0/23 } on-error={}
 :do { add list=LV address=193.169.166.0/23 } on-error={}
+:do { add list=LV address=193.169.194.0/23 } on-error={}
 :do { add list=LV address=193.176.158.0/24 } on-error={}
 :do { add list=LV address=193.178.150.0/23 } on-error={}
 :do { add list=LV address=193.178.176.0/21 } on-error={}

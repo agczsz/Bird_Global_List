@@ -150,6 +150,8 @@
 :do { add list=UY address=140.248.63.233/32 } on-error={}
 :do { add list=UY address=144.125.41.224/27 } on-error={}
 :do { add list=UY address=144.125.133.192/27 } on-error={}
+:do { add list=UY address=145.225.36.2/32 } on-error={}
+:do { add list=UY address=145.225.36.13/32 } on-error={}
 :do { add list=UY address=146.75.179.22/31 } on-error={}
 :do { add list=UY address=146.75.179.24/31 } on-error={}
 :do { add list=UY address=146.75.191.22/31 } on-error={}

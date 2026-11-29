@@ -3429,7 +3429,15 @@
 :do { add list=TW address=116.118.128.0/18 } on-error={}
 :do { add list=TW address=116.212.80.0/20 } on-error={}
 :do { add list=TW address=116.214.0.0/20 } on-error={}
-:do { add list=TW address=116.241.0.0/16 } on-error={}
+:do { add list=TW address=116.241.0.0/19 } on-error={}
+:do { add list=TW address=116.241.32.0/20 } on-error={}
+:do { add list=TW address=116.241.48.0/23 } on-error={}
+:do { add list=TW address=116.241.50.0/24 } on-error={}
+:do { add list=TW address=116.241.51.0/24 } on-error={}
+:do { add list=TW address=116.241.52.0/22 } on-error={}
+:do { add list=TW address=116.241.56.0/21 } on-error={}
+:do { add list=TW address=116.241.64.0/18 } on-error={}
+:do { add list=TW address=116.241.128.0/17 } on-error={}
 :do { add list=TW address=116.251.232.0/22 } on-error={}
 :do { add list=TW address=117.19.0.0/16 } on-error={}
 :do { add list=TW address=117.56.0.0/16 } on-error={}
@@ -5188,6 +5196,7 @@
 :do { add list=TW address=172.253.178.19/32 } on-error={}
 :do { add list=TW address=172.253.239.128/26 } on-error={}
 :do { add list=TW address=173.82.97.0/24 } on-error={}
+:do { add list=TW address=173.82.107.0/24 } on-error={}
 :do { add list=TW address=173.82.108.0/24 } on-error={}
 :do { add list=TW address=173.82.227.0/24 } on-error={}
 :do { add list=TW address=173.194.93.0/24 } on-error={}
@@ -6933,7 +6942,7 @@
 :do { add list=TW address=210.80.79.144/29 } on-error={}
 :do { add list=TW address=210.80.79.152/30 } on-error={}
 :do { add list=TW address=210.80.79.156/32 } on-error={}
-:do { add list=TW address=210.80.79.158/31 } on-error={}
+:do { add list=TW address=210.80.79.159/32 } on-error={}
 :do { add list=TW address=210.80.79.160/29 } on-error={}
 :do { add list=TW address=210.80.79.168/32 } on-error={}
 :do { add list=TW address=210.80.79.171/32 } on-error={}

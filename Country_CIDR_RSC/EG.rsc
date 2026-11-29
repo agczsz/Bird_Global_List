@@ -982,7 +982,7 @@
 :do { add list=EG address=129.134.89.86/32 } on-error={}
 :do { add list=EG address=129.134.89.103/32 } on-error={}
 :do { add list=EG address=129.134.89.114/32 } on-error={}
-:do { add list=EG address=129.134.92.76/32 } on-error={}
+:do { add list=EG address=129.134.92.76/31 } on-error={}
 :do { add list=EG address=129.134.92.78/32 } on-error={}
 :do { add list=EG address=129.134.106.63/32 } on-error={}
 :do { add list=EG address=130.41.20.0/25 } on-error={}

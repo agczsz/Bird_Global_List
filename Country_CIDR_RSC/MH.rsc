@@ -59,6 +59,7 @@
 :do { add list=MH address=172.225.230.160/28 } on-error={}
 :do { add list=MH address=172.226.77.224/27 } on-error={}
 :do { add list=MH address=177.1.199.40/29 } on-error={}
+:do { add list=MH address=185.230.12.0/24 } on-error={}
 :do { add list=MH address=196.48.131.0/24 } on-error={}
 :do { add list=MH address=196.56.131.0/24 } on-error={}
 :do { add list=MH address=196.197.131.0/24 } on-error={}

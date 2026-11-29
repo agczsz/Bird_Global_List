@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=BE address=2001:470:0:4b2::2/128 } on-error={}
 :do { add list=BE address=2001:470:0:4e8::2/128 } on-error={}
+:do { add list=BE address=2001:470:0:7f5::1/128 } on-error={}
 :do { add list=BE address=2001:470:1:be3::1/128 } on-error={}
 :do { add list=BE address=2001:470:1d:12a::/64 } on-error={}
 :do { add list=BE address=2001:470:1d:394::/64 } on-error={}
@@ -185,10 +186,6 @@
 :do { add list=BE address=2001:678:e8c:2::/63 } on-error={}
 :do { add list=BE address=2001:678:e8c:4::/62 } on-error={}
 :do { add list=BE address=2001:678:e8c:8::/61 } on-error={}
-:do { add list=BE address=2001:678:e8c:11::/64 } on-error={}
-:do { add list=BE address=2001:678:e8c:12::/63 } on-error={}
-:do { add list=BE address=2001:678:e8c:14::/62 } on-error={}
-:do { add list=BE address=2001:678:e8c:18::/61 } on-error={}
 :do { add list=BE address=2001:678:e8c:20::/59 } on-error={}
 :do { add list=BE address=2001:678:e8c:40::/58 } on-error={}
 :do { add list=BE address=2001:678:e8c:80::/57 } on-error={}
@@ -2962,22 +2959,6 @@
 :do { add list=BE address=2a0c:b641:224:2000::/51 } on-error={}
 :do { add list=BE address=2a0c:b641:224:4000::/50 } on-error={}
 :do { add list=BE address=2a0c:b641:224:8000::/49 } on-error={}
-:do { add list=BE address=2a0c:b641:225:1::/64 } on-error={}
-:do { add list=BE address=2a0c:b641:225:2::/63 } on-error={}
-:do { add list=BE address=2a0c:b641:225:4::/62 } on-error={}
-:do { add list=BE address=2a0c:b641:225:8::/61 } on-error={}
-:do { add list=BE address=2a0c:b641:225:10::/60 } on-error={}
-:do { add list=BE address=2a0c:b641:225:20::/59 } on-error={}
-:do { add list=BE address=2a0c:b641:225:40::/58 } on-error={}
-:do { add list=BE address=2a0c:b641:225:80::/57 } on-error={}
-:do { add list=BE address=2a0c:b641:225:100::/56 } on-error={}
-:do { add list=BE address=2a0c:b641:225:200::/55 } on-error={}
-:do { add list=BE address=2a0c:b641:225:400::/54 } on-error={}
-:do { add list=BE address=2a0c:b641:225:800::/53 } on-error={}
-:do { add list=BE address=2a0c:b641:225:1000::/52 } on-error={}
-:do { add list=BE address=2a0c:b641:225:2000::/51 } on-error={}
-:do { add list=BE address=2a0c:b641:225:4000::/50 } on-error={}
-:do { add list=BE address=2a0c:b641:225:8000::/49 } on-error={}
 :do { add list=BE address=2a0c:b641:226:1::/64 } on-error={}
 :do { add list=BE address=2a0c:b641:226:2::/63 } on-error={}
 :do { add list=BE address=2a0c:b641:226:4::/62 } on-error={}
@@ -3070,8 +3051,8 @@
 :do { add list=BE address=2a0c:b641:cb0::/44 } on-error={}
 :do { add list=BE address=2a0c:b641:d00::/44 } on-error={}
 :do { add list=BE address=2a0c:b641:ff0::/44 } on-error={}
-:do { add list=BE address=2a0c:b641:1070::/44 } on-error={}
-:do { add list=BE address=2a0c:b641:1080::/41 } on-error={}
+:do { add list=BE address=2a0c:b641:10a0::/43 } on-error={}
+:do { add list=BE address=2a0c:b641:10c0::/42 } on-error={}
 :do { add list=BE address=2a0c:b641:1100::/40 } on-error={}
 :do { add list=BE address=2a0c:b641:1200::/39 } on-error={}
 :do { add list=BE address=2a0c:b641:1400::/38 } on-error={}

@@ -141,7 +141,6 @@
 :do { add list=KY address=208.169.64.0/23 } on-error={}
 :do { add list=KY address=208.169.86.0/23 } on-error={}
 :do { add list=KY address=208.169.88.0/23 } on-error={}
-:do { add list=KY address=208.169.90.128/25 } on-error={}
 :do { add list=KY address=208.169.91.0/24 } on-error={}
 :do { add list=KY address=208.169.94.0/23 } on-error={}
 :do { add list=KY address=209.27.52.0/22 } on-error={}

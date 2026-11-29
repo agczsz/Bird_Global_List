@@ -43,7 +43,6 @@
 :do { add list=IQ address=23.206.0.0/22 } on-error={}
 :do { add list=IQ address=31.7.80.0/23 } on-error={}
 :do { add list=IQ address=31.7.82.0/24 } on-error={}
-:do { add list=IQ address=31.7.83.0/25 } on-error={}
 :do { add list=IQ address=31.7.84.0/22 } on-error={}
 :do { add list=IQ address=31.14.228.0/24 } on-error={}
 :do { add list=IQ address=31.14.229.0/24 } on-error={}
@@ -260,7 +259,8 @@
 :do { add list=IQ address=46.18.109.0/24 } on-error={}
 :do { add list=IQ address=46.21.251.0/24 } on-error={}
 :do { add list=IQ address=46.30.224.0/21 } on-error={}
-:do { add list=IQ address=46.149.96.32/27 } on-error={}
+:do { add list=IQ address=46.149.96.32/28 } on-error={}
+:do { add list=IQ address=46.149.96.56/29 } on-error={}
 :do { add list=IQ address=46.149.96.64/27 } on-error={}
 :do { add list=IQ address=46.149.96.128/25 } on-error={}
 :do { add list=IQ address=46.161.200.0/23 } on-error={}

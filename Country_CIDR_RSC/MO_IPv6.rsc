@@ -108,6 +108,7 @@
 :do { add list=MO address=2001:470:19:6e1::/64 } on-error={}
 :do { add list=MO address=2001:470:19:6e8::/64 } on-error={}
 :do { add list=MO address=2001:470:19:704::/64 } on-error={}
+:do { add list=MO address=2001:470:19:71a::/64 } on-error={}
 :do { add list=MO address=2001:470:19:7a5::/64 } on-error={}
 :do { add list=MO address=2001:470:19:7fd::/64 } on-error={}
 :do { add list=MO address=2001:470:19:84a::/64 } on-error={}

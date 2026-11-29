@@ -1,5 +1,6 @@
 /log info "Loading PT IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=PT address=2001:470:0:2ad::1/128 } on-error={}
 :do { add list=PT address=2001:470:0:2ad::2/128 } on-error={}
 :do { add list=PT address=2001:470:0:2fe::1/128 } on-error={}
 :do { add list=PT address=2001:470:0:4b1::2/128 } on-error={}

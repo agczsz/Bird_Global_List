@@ -127,6 +127,7 @@
 :do { add list=AG address=104.255.176.110/31 } on-error={}
 :do { add list=AG address=104.255.176.112/30 } on-error={}
 :do { add list=AG address=104.255.176.116/32 } on-error={}
+:do { add list=AG address=104.255.176.118/31 } on-error={}
 :do { add list=AG address=104.255.176.120/30 } on-error={}
 :do { add list=AG address=104.255.176.124/31 } on-error={}
 :do { add list=AG address=104.255.176.126/32 } on-error={}

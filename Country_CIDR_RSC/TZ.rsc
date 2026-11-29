@@ -377,8 +377,7 @@
 :do { add list=TZ address=105.27.106.56/30 } on-error={}
 :do { add list=TZ address=105.27.106.60/31 } on-error={}
 :do { add list=TZ address=105.27.106.64/26 } on-error={}
-:do { add list=TZ address=105.27.106.128/31 } on-error={}
-:do { add list=TZ address=105.27.106.132/30 } on-error={}
+:do { add list=TZ address=105.27.106.128/29 } on-error={}
 :do { add list=TZ address=105.27.106.136/30 } on-error={}
 :do { add list=TZ address=105.27.106.140/31 } on-error={}
 :do { add list=TZ address=105.27.106.144/28 } on-error={}

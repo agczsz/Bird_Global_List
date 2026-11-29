@@ -114,6 +114,10 @@
 :do { add list=ZW address=41.173.229.0/24 } on-error={}
 :do { add list=ZW address=41.173.230.0/23 } on-error={}
 :do { add list=ZW address=41.173.236.0/22 } on-error={}
+:do { add list=ZW address=41.174.8.0/24 } on-error={}
+:do { add list=ZW address=41.174.10.0/23 } on-error={}
+:do { add list=ZW address=41.174.12.0/24 } on-error={}
+:do { add list=ZW address=41.174.14.0/23 } on-error={}
 :do { add list=ZW address=41.174.16.0/20 } on-error={}
 :do { add list=ZW address=41.174.32.0/19 } on-error={}
 :do { add list=ZW address=41.174.64.0/18 } on-error={}

@@ -5318,7 +5318,7 @@
 :do { add list=AR address=2a03:2880:f367::/48 } on-error={}
 :do { add list=AR address=2a03:2887:ff53::/48 } on-error={}
 :do { add list=AR address=2a03:2887:ff56::/64 } on-error={}
-:do { add list=AR address=2a03:2887:ff62::/48 } on-error={}
+:do { add list=AR address=2a03:2887:ff62::/64 } on-error={}
 :do { add list=AR address=2a03:90c0:4f0::/44 } on-error={}
 :do { add list=AR address=2a03:b8c0:15::/48 } on-error={}
 :do { add list=AR address=2a04:4e40:a200::/48 } on-error={}

@@ -21,6 +21,7 @@
 :do { add list=PK address=2001:470:1f29:f2::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:126::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:1a2::/64 } on-error={}
+:do { add list=PK address=2001:470:1f29:205::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:25c::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:28a::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:2a0::/64 } on-error={}
@@ -848,7 +849,8 @@
 :do { add list=PK address=2400:adc0:c104::/46 } on-error={}
 :do { add list=PK address=2400:adc0:c108::/45 } on-error={}
 :do { add list=PK address=2400:adc0:c110::/47 } on-error={}
-:do { add list=PK address=2400:adc0:c112::/47 } on-error={}
+:do { add list=PK address=2400:adc0:c112::/48 } on-error={}
+:do { add list=PK address=2400:adc0:c113::/48 } on-error={}
 :do { add list=PK address=2400:adc0:c114::/46 } on-error={}
 :do { add list=PK address=2400:adc0:c118::/45 } on-error={}
 :do { add list=PK address=2400:adc0:c120::/44 } on-error={}
@@ -2146,6 +2148,7 @@
 :do { add list=PK address=2600:70ff:a7dc::/48 } on-error={}
 :do { add list=PK address=2600:70ff:ac4d::/48 } on-error={}
 :do { add list=PK address=2600:70ff:d014::/48 } on-error={}
+:do { add list=PK address=2600:70ff:d09b::/48 } on-error={}
 :do { add list=PK address=2602:814:fec4::/46 } on-error={}
 :do { add list=PK address=2602:f331:1::/48 } on-error={}
 :do { add list=PK address=2602:f331:2::/48 } on-error={}

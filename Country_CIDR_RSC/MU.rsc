@@ -81,7 +81,6 @@
 :do { add list=MU address=41.138.0.0/19 } on-error={}
 :do { add list=MU address=41.154.0.0/16 } on-error={}
 :do { add list=MU address=41.175.159.40/32 } on-error={}
-:do { add list=MU address=41.180.241.0/24 } on-error={}
 :do { add list=MU address=41.190.64.0/22 } on-error={}
 :do { add list=MU address=41.190.72.0/21 } on-error={}
 :do { add list=MU address=41.190.228.0/22 } on-error={}
@@ -377,12 +376,10 @@
 :do { add list=MU address=102.183.0.0/16 } on-error={}
 :do { add list=MU address=102.192.0.0/13 } on-error={}
 :do { add list=MU address=102.200.4.0/22 } on-error={}
-:do { add list=MU address=102.200.8.0/22 } on-error={}
 :do { add list=MU address=102.200.12.0/23 } on-error={}
 :do { add list=MU address=102.200.24.0/21 } on-error={}
 :do { add list=MU address=102.200.32.0/19 } on-error={}
 :do { add list=MU address=102.200.64.0/18 } on-error={}
-:do { add list=MU address=102.200.128.0/22 } on-error={}
 :do { add list=MU address=102.200.170.0/24 } on-error={}
 :do { add list=MU address=102.200.212.0/22 } on-error={}
 :do { add list=MU address=102.201.224.0/22 } on-error={}
@@ -845,7 +842,6 @@
 :do { add list=MU address=105.27.106.14/31 } on-error={}
 :do { add list=MU address=105.27.106.50/31 } on-error={}
 :do { add list=MU address=105.27.106.62/31 } on-error={}
-:do { add list=MU address=105.27.106.130/31 } on-error={}
 :do { add list=MU address=105.27.106.142/31 } on-error={}
 :do { add list=MU address=105.27.107.0/24 } on-error={}
 :do { add list=MU address=105.27.108.0/22 } on-error={}
@@ -880,7 +876,12 @@
 :do { add list=MU address=105.30.160.0/19 } on-error={}
 :do { add list=MU address=105.30.193.58/31 } on-error={}
 :do { add list=MU address=105.30.193.224/31 } on-error={}
-:do { add list=MU address=105.30.198.0/23 } on-error={}
+:do { add list=MU address=105.30.198.0/26 } on-error={}
+:do { add list=MU address=105.30.198.96/28 } on-error={}
+:do { add list=MU address=105.30.198.128/28 } on-error={}
+:do { add list=MU address=105.30.198.160/27 } on-error={}
+:do { add list=MU address=105.30.198.192/26 } on-error={}
+:do { add list=MU address=105.30.199.0/24 } on-error={}
 :do { add list=MU address=105.30.200.0/21 } on-error={}
 :do { add list=MU address=105.30.208.0/20 } on-error={}
 :do { add list=MU address=105.31.0.0/18 } on-error={}
@@ -982,7 +983,11 @@
 :do { add list=MU address=154.71.31.128/25 } on-error={}
 :do { add list=MU address=154.72.244.0/23 } on-error={}
 :do { add list=MU address=154.72.248.0/23 } on-error={}
-:do { add list=MU address=154.72.251.0/24 } on-error={}
+:do { add list=MU address=154.72.251.52/31 } on-error={}
+:do { add list=MU address=154.72.251.80/29 } on-error={}
+:do { add list=MU address=154.72.251.110/31 } on-error={}
+:do { add list=MU address=154.72.251.160/28 } on-error={}
+:do { add list=MU address=154.72.251.240/28 } on-error={}
 :do { add list=MU address=154.72.252.0/22 } on-error={}
 :do { add list=MU address=155.2.163.32/29 } on-error={}
 :do { add list=MU address=155.2.167.32/29 } on-error={}

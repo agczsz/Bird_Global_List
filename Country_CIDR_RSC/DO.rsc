@@ -227,7 +227,6 @@
 :do { add list=DO address=38.247.88.0/22 } on-error={}
 :do { add list=DO address=38.247.92.0/24 } on-error={}
 :do { add list=DO address=38.248.18.0/24 } on-error={}
-:do { add list=DO address=38.248.20.0/23 } on-error={}
 :do { add list=DO address=38.248.80.0/23 } on-error={}
 :do { add list=DO address=38.248.82.0/24 } on-error={}
 :do { add list=DO address=38.248.83.0/24 } on-error={}
