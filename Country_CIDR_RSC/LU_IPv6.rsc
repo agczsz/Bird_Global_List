@@ -97,7 +97,6 @@
 :do { add list=LU address=2603:1060:1:12::f646/128 } on-error={}
 :do { add list=LU address=2603:1060:1:12::f64e/128 } on-error={}
 :do { add list=LU address=2603:1060:1:12::f666/128 } on-error={}
-:do { add list=LU address=2603:1060:1:12::f669/128 } on-error={}
 :do { add list=LU address=2603:1060:1:12::f66a/128 } on-error={}
 :do { add list=LU address=2605:59c7:a000:340::/64 } on-error={}
 :do { add list=LU address=2605:59c7:a000:bc7::/64 } on-error={}
@@ -195,8 +194,8 @@
 :do { add list=LU address=2a01:3e0:3500::/64 } on-error={}
 :do { add list=LU address=2a01:3e0:3500:100::/60 } on-error={}
 :do { add list=LU address=2a01:3e0:3501::/48 } on-error={}
-:do { add list=LU address=2a01:3e2:3500::/127 } on-error={}
-:do { add list=LU address=2a01:3e4:3500::/126 } on-error={}
+:do { add list=LU address=2a01:3e2:3500::/64 } on-error={}
+:do { add list=LU address=2a01:3e4:3500::/64 } on-error={}
 :do { add list=LU address=2a01:608::/32 } on-error={}
 :do { add list=LU address=2a01:60b:1::/48 } on-error={}
 :do { add list=LU address=2a01:60b:2::/47 } on-error={}

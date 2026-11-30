@@ -367,12 +367,8 @@
 :do { add list=TZ address=105.25.163.190/32 } on-error={}
 :do { add list=TZ address=105.25.164.1/32 } on-error={}
 :do { add list=TZ address=105.25.164.2/32 } on-error={}
-:do { add list=TZ address=105.27.106.0/29 } on-error={}
-:do { add list=TZ address=105.27.106.8/30 } on-error={}
-:do { add list=TZ address=105.27.106.12/31 } on-error={}
 :do { add list=TZ address=105.27.106.16/28 } on-error={}
 :do { add list=TZ address=105.27.106.32/28 } on-error={}
-:do { add list=TZ address=105.27.106.48/31 } on-error={}
 :do { add list=TZ address=105.27.106.52/30 } on-error={}
 :do { add list=TZ address=105.27.106.56/30 } on-error={}
 :do { add list=TZ address=105.27.106.60/31 } on-error={}
@@ -655,5 +651,7 @@
 :do { add list=TZ address=212.165.145.0/25 } on-error={}
 :do { add list=TZ address=213.144.166.133/32 } on-error={}
 :do { add list=TZ address=213.156.254.16/32 } on-error={}
+:do { add list=TZ address=213.206.136.220/32 } on-error={}
+:do { add list=TZ address=213.206.138.19/32 } on-error={}
 :do { add list=TZ address=216.66.89.9/32 } on-error={}
 :do { add list=TZ address=217.29.128.0/20 } on-error={}

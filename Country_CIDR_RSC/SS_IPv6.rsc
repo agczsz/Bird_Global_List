@@ -1,9 +1,6 @@
 /log info "Loading SS IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=SS address=2001:43f8:13b1::52/128 } on-error={}
-:do { add list=SS address=2001:43f8:13b1::5e/128 } on-error={}
-:do { add list=SS address=2001:43f8:13b1::dd/128 } on-error={}
-:do { add list=SS address=2001:43f8:1660::/47 } on-error={}
 :do { add list=SS address=2001:43f8:1a40::/47 } on-error={}
 :do { add list=SS address=2401:b60:1d60::/44 } on-error={}
 :do { add list=SS address=2602:814:ff3c::/46 } on-error={}

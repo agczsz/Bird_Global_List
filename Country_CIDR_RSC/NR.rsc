@@ -21,6 +21,7 @@
 :do { add list=NR address=104.28.246.236/31 } on-error={}
 :do { add list=NR address=104.29.203.149/32 } on-error={}
 :do { add list=NR address=116.91.214.0/23 } on-error={}
+:do { add list=NR address=129.224.222.0/24 } on-error={}
 :do { add list=NR address=136.22.12.135/32 } on-error={}
 :do { add list=NR address=136.23.34.132/32 } on-error={}
 :do { add list=NR address=140.248.40.170/31 } on-error={}

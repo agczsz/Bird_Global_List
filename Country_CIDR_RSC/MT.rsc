@@ -54,7 +54,6 @@
 :do { add list=MT address=46.202.30.216/29 } on-error={}
 :do { add list=MT address=46.202.30.226/31 } on-error={}
 :do { add list=MT address=46.202.30.228/30 } on-error={}
-:do { add list=MT address=46.202.30.232/29 } on-error={}
 :do { add list=MT address=46.202.30.240/29 } on-error={}
 :do { add list=MT address=62.115.12.55/32 } on-error={}
 :do { add list=MT address=62.115.35.13/32 } on-error={}

@@ -101,10 +101,6 @@
 :do { add list=SH address=2a0e:4001:9ff:2000::/51 } on-error={}
 :do { add list=SH address=2a0e:4001:9ff:4000::/50 } on-error={}
 :do { add list=SH address=2a0e:4001:9ff:8000::/49 } on-error={}
-:do { add list=SH address=2a0e:4007:220::/48 } on-error={}
-:do { add list=SH address=2a0e:4007:228::/48 } on-error={}
-:do { add list=SH address=2a0e:4007:22c::/48 } on-error={}
-:do { add list=SH address=2a0e:4007:22e::/47 } on-error={}
 :do { add list=SH address=2a0f:1cc1:d2d0::/44 } on-error={}
 :do { add list=SH address=2a10:24c0:59b9::/48 } on-error={}
 :do { add list=SH address=2a10:24c0:7aed::/48 } on-error={}

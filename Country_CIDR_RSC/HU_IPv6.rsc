@@ -882,8 +882,8 @@
 :do { add list=HU address=2a01:3e0:3400::/56 } on-error={}
 :do { add list=HU address=2a01:3e0:3400:100::/60 } on-error={}
 :do { add list=HU address=2a01:3e0:3401::/48 } on-error={}
-:do { add list=HU address=2a01:3e2:3400::/127 } on-error={}
-:do { add list=HU address=2a01:3e4:3400::/127 } on-error={}
+:do { add list=HU address=2a01:3e2:3400::/64 } on-error={}
+:do { add list=HU address=2a01:3e4:3400::/64 } on-error={}
 :do { add list=HU address=2a01:4a0:0:2113::23/128 } on-error={}
 :do { add list=HU address=2a01:4a0:1338:93::/64 } on-error={}
 :do { add list=HU address=2a01:4a0:1338:ae::/64 } on-error={}

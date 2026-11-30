@@ -341,7 +341,6 @@
 :do { add list=OM address=2620:0:1c00:36:4::135/128 } on-error={}
 :do { add list=OM address=2620:0:1c00:36:4::137/128 } on-error={}
 :do { add list=OM address=2620:0:1c00:36:4::139/128 } on-error={}
-:do { add list=OM address=2620:0:1c00:36:4::13b/128 } on-error={}
 :do { add list=OM address=2620:0:1c00:36:4::13d/128 } on-error={}
 :do { add list=OM address=2620:0:1c00:36:4::13f/128 } on-error={}
 :do { add list=OM address=2620:0:1c00:36:4::141/128 } on-error={}

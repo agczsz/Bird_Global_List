@@ -105,6 +105,7 @@
 :do { add list=BH address=80.241.156.0/22 } on-error={}
 :do { add list=BH address=81.22.16.0/20 } on-error={}
 :do { add list=BH address=82.194.32.0/19 } on-error={}
+:do { add list=BH address=82.195.187.18/32 } on-error={}
 :do { add list=BH address=83.136.56.0/21 } on-error={}
 :do { add list=BH address=84.235.102.0/24 } on-error={}
 :do { add list=BH address=84.255.128.0/18 } on-error={}

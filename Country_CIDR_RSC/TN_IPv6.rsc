@@ -37,7 +37,6 @@
 :do { add list=TN address=2606:54c1:1:805::/64 } on-error={}
 :do { add list=TN address=2606:54c3:0:a9c::/64 } on-error={}
 :do { add list=TN address=2606:54c3:0:1614::/64 } on-error={}
-:do { add list=TN address=2620:0:876:930::2/128 } on-error={}
 :do { add list=TN address=2620:0:876:3000::/55 } on-error={}
 :do { add list=TN address=2a02:26f7:c280:4000::/64 } on-error={}
 :do { add list=TN address=2a02:26f7:c280:4d00::/64 } on-error={}

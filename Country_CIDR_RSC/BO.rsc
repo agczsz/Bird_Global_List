@@ -573,7 +573,7 @@
 :do { add list=BO address=213.140.51.8/31 } on-error={}
 :do { add list=BO address=213.156.255.3/32 } on-error={}
 :do { add list=BO address=216.184.112.168/31 } on-error={}
-:do { add list=BO address=216.184.113.82/31 } on-error={}
+:do { add list=BO address=216.184.113.80/30 } on-error={}
 :do { add list=BO address=216.226.64.48/29 } on-error={}
 :do { add list=BO address=216.226.64.192/28 } on-error={}
 :do { add list=BO address=216.226.65.112/28 } on-error={}

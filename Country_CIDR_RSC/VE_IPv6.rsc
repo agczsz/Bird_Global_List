@@ -3,7 +3,6 @@
 :do { add list=VE address=2001:1338::/32 } on-error={}
 :do { add list=VE address=2001:13b1:4000::/34 } on-error={}
 :do { add list=VE address=2001:13b3:c000::/34 } on-error={}
-:do { add list=VE address=2001:2035:0:2fb0::2/128 } on-error={}
 :do { add list=VE address=2001:4030:c000::/42 } on-error={}
 :do { add list=VE address=2001:41a8:4020:2::20a/128 } on-error={}
 :do { add list=VE address=2001:4860:7:30f::/64 } on-error={}

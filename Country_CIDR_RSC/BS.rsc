@@ -178,6 +178,7 @@
 :do { add list=BS address=172.226.142.240/28 } on-error={}
 :do { add list=BS address=172.226.143.0/27 } on-error={}
 :do { add list=BS address=179.61.79.56/30 } on-error={}
+:do { add list=BS address=184.62.108.238/31 } on-error={}
 :do { add list=BS address=190.15.68.0/22 } on-error={}
 :do { add list=BS address=196.48.43.0/24 } on-error={}
 :do { add list=BS address=196.56.43.0/24 } on-error={}

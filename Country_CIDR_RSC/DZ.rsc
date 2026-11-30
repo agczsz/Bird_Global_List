@@ -30,6 +30,7 @@
 :do { add list=DZ address=80.249.72.0/22 } on-error={}
 :do { add list=DZ address=80.249.76.0/23 } on-error={}
 :do { add list=DZ address=80.249.78.0/23 } on-error={}
+:do { add list=DZ address=82.195.187.21/32 } on-error={}
 :do { add list=DZ address=85.237.118.7/32 } on-error={}
 :do { add list=DZ address=85.255.21.48/28 } on-error={}
 :do { add list=DZ address=90.96.187.4/32 } on-error={}

@@ -38,7 +38,6 @@
 :do { add list=JO address=2001:67c:2124:6800::/53 } on-error={}
 :do { add list=JO address=2001:67c:2124:7000::/52 } on-error={}
 :do { add list=JO address=2001:67c:2124:8000::/49 } on-error={}
-:do { add list=JO address=2001:2035:0:2a26::2/128 } on-error={}
 :do { add list=JO address=2001:32c0::/29 } on-error={}
 :do { add list=JO address=2001:3786:6886:500::/56 } on-error={}
 :do { add list=JO address=2400:cb00:187::/48 } on-error={}

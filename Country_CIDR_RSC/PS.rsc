@@ -92,7 +92,7 @@
 :do { add list=PS address=77.91.152.0/21 } on-error={}
 :do { add list=PS address=77.91.160.0/19 } on-error={}
 :do { add list=PS address=77.95.223.0/24 } on-error={}
-:do { add list=PS address=79.176.0.128/26 } on-error={}
+:do { add list=PS address=79.176.0.128/28 } on-error={}
 :do { add list=PS address=81.168.63.0/24 } on-error={}
 :do { add list=PS address=82.26.88.92/30 } on-error={}
 :do { add list=PS address=82.26.88.104/30 } on-error={}

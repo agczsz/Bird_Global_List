@@ -163,7 +163,7 @@
 :do { add list=PA address=2803:58a0::/32 } on-error={}
 :do { add list=PA address=2803:60d0:9000::/48 } on-error={}
 :do { add list=PA address=2803:60d0:9100::/48 } on-error={}
-:do { add list=PA address=2803:60d0:9200::/47 } on-error={}
+:do { add list=PA address=2803:60d0:9200::/44 } on-error={}
 :do { add list=PA address=2803:60d0:9300::/48 } on-error={}
 :do { add list=PA address=2803:6e20::/32 } on-error={}
 :do { add list=PA address=2803:7280::/32 } on-error={}

@@ -102,6 +102,7 @@
 :do { add list=SV address=69.195.180.102/31 } on-error={}
 :do { add list=SV address=69.195.183.124/30 } on-error={}
 :do { add list=SV address=69.195.209.208/28 } on-error={}
+:do { add list=SV address=82.195.165.194/32 } on-error={}
 :do { add list=SV address=90.96.186.51/32 } on-error={}
 :do { add list=SV address=90.96.187.190/31 } on-error={}
 :do { add list=SV address=103.158.32.0/24 } on-error={}

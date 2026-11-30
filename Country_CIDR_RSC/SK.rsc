@@ -1623,6 +1623,7 @@
 :do { add list=SK address=213.181.128.0/19 } on-error={}
 :do { add list=SK address=213.188.152.0/22 } on-error={}
 :do { add list=SK address=213.198.107.24/29 } on-error={}
+:do { add list=SK address=213.206.136.217/32 } on-error={}
 :do { add list=SK address=213.215.64.0/24 } on-error={}
 :do { add list=SK address=213.215.65.0/24 } on-error={}
 :do { add list=SK address=213.215.66.0/23 } on-error={}

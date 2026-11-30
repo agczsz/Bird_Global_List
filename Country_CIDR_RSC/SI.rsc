@@ -1046,6 +1046,7 @@
 :do { add list=SI address=184.104.196.42/32 } on-error={}
 :do { add list=SI address=184.104.196.253/32 } on-error={}
 :do { add list=SI address=184.104.196.254/32 } on-error={}
+:do { add list=SI address=184.104.199.234/32 } on-error={}
 :do { add list=SI address=184.104.205.18/31 } on-error={}
 :do { add list=SI address=184.104.226.81/32 } on-error={}
 :do { add list=SI address=184.104.226.83/32 } on-error={}
@@ -1628,7 +1629,13 @@
 :do { add list=SI address=213.143.64.0/19 } on-error={}
 :do { add list=SI address=213.157.224.0/19 } on-error={}
 :do { add list=SI address=213.161.0.0/24 } on-error={}
-:do { add list=SI address=213.161.1.0/25 } on-error={}
+:do { add list=SI address=213.161.1.0/28 } on-error={}
+:do { add list=SI address=213.161.1.16/30 } on-error={}
+:do { add list=SI address=213.161.1.20/31 } on-error={}
+:do { add list=SI address=213.161.1.23/32 } on-error={}
+:do { add list=SI address=213.161.1.24/29 } on-error={}
+:do { add list=SI address=213.161.1.32/27 } on-error={}
+:do { add list=SI address=213.161.1.64/26 } on-error={}
 :do { add list=SI address=213.161.1.128/27 } on-error={}
 :do { add list=SI address=213.161.1.160/29 } on-error={}
 :do { add list=SI address=213.161.1.168/30 } on-error={}
@@ -1649,6 +1656,7 @@
 :do { add list=SI address=213.161.12.0/22 } on-error={}
 :do { add list=SI address=213.161.16.0/20 } on-error={}
 :do { add list=SI address=213.172.224.0/19 } on-error={}
+:do { add list=SI address=213.206.136.216/32 } on-error={}
 :do { add list=SI address=213.228.219.168/29 } on-error={}
 :do { add list=SI address=213.228.249.168/29 } on-error={}
 :do { add list=SI address=213.229.192.0/19 } on-error={}
@@ -1662,9 +1670,9 @@
 :do { add list=SI address=213.253.96.0/21 } on-error={}
 :do { add list=SI address=213.253.104.0/22 } on-error={}
 :do { add list=SI address=213.253.113.81/32 } on-error={}
-:do { add list=SI address=213.253.116.32/30 } on-error={}
+:do { add list=SI address=213.253.116.34/31 } on-error={}
 :do { add list=SI address=213.253.116.104/29 } on-error={}
-:do { add list=SI address=213.253.116.116/30 } on-error={}
+:do { add list=SI address=213.253.116.112/28 } on-error={}
 :do { add list=SI address=213.253.117.4/31 } on-error={}
 :do { add list=SI address=213.253.117.33/32 } on-error={}
 :do { add list=SI address=213.253.117.34/31 } on-error={}

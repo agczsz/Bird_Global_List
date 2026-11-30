@@ -363,7 +363,6 @@
 :do { add list=IS address=2a07:54c4:175d::/48 } on-error={}
 :do { add list=IS address=2a07:54c4:73d1::/48 } on-error={}
 :do { add list=IS address=2a07:54c5::/32 } on-error={}
-:do { add list=IS address=2a07:54c6:20::/44 } on-error={}
 :do { add list=IS address=2a07:54c7::/36 } on-error={}
 :do { add list=IS address=2a07:54c7:100a::/47 } on-error={}
 :do { add list=IS address=2a07:54c7:100c::/46 } on-error={}

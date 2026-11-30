@@ -100,6 +100,7 @@
 :do { add list=PE address=2001:13b4:1800::d/128 } on-error={}
 :do { add list=PE address=2001:13b4:1800::e/128 } on-error={}
 :do { add list=PE address=2001:13b4:1800::16/128 } on-error={}
+:do { add list=PE address=2001:13b4:1800::1d/128 } on-error={}
 :do { add list=PE address=2001:13b4:1800::22/127 } on-error={}
 :do { add list=PE address=2001:13b4:1800::25/128 } on-error={}
 :do { add list=PE address=2001:13b4:1800::26/128 } on-error={}
@@ -507,6 +508,7 @@
 :do { add list=PE address=2803:3050::/32 } on-error={}
 :do { add list=PE address=2803:3140::/32 } on-error={}
 :do { add list=PE address=2803:3230::/32 } on-error={}
+:do { add list=PE address=2803:34b0::/32 } on-error={}
 :do { add list=PE address=2803:34e0::/32 } on-error={}
 :do { add list=PE address=2803:3530::/32 } on-error={}
 :do { add list=PE address=2803:3580::/32 } on-error={}
@@ -1344,6 +1346,7 @@
 :do { add list=PE address=2a09:bac6:d7b8::/45 } on-error={}
 :do { add list=PE address=2a0a:3980:6::/47 } on-error={}
 :do { add list=PE address=2a0a:6040:f86::/48 } on-error={}
+:do { add list=PE address=2a0b:21c0:1000:4::7e/128 } on-error={}
 :do { add list=PE address=2a0b:21c0:1000:4::82/128 } on-error={}
 :do { add list=PE address=2a0d:2684:ae::/48 } on-error={}
 :do { add list=PE address=2a0e:8f01:1000:65::/64 } on-error={}
@@ -1377,5 +1380,6 @@
 :do { add list=PE address=2a13:a5c7:3177::/48 } on-error={}
 :do { add list=PE address=2a13:a5c7:31bd::/48 } on-error={}
 :do { add list=PE address=2a13:c8c3:e804::/48 } on-error={}
+:do { add list=PE address=2a14:1580:2000::/36 } on-error={}
 :do { add list=PE address=2a14:2d45:ac00::/40 } on-error={}
 :do { add list=PE address=2a14:67c2:8f1::/48 } on-error={}

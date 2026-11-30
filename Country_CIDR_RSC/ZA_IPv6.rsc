@@ -286,6 +286,7 @@
 :do { add list=ZA address=2001:42c8:102::/47 } on-error={}
 :do { add list=ZA address=2001:42c8:104::/46 } on-error={}
 :do { add list=ZA address=2001:42c8:108::/45 } on-error={}
+:do { add list=ZA address=2001:42c8:110::/128 } on-error={}
 :do { add list=ZA address=2001:42c8:110:1::/64 } on-error={}
 :do { add list=ZA address=2001:42c8:110:2::/63 } on-error={}
 :do { add list=ZA address=2001:42c8:110:4::/62 } on-error={}
@@ -365,7 +366,7 @@
 :do { add list=ZA address=2001:42d0:0:420::/59 } on-error={}
 :do { add list=ZA address=2001:42d0:1:51::/64 } on-error={}
 :do { add list=ZA address=2001:42d0:1:52::/63 } on-error={}
-:do { add list=ZA address=2001:42d0:1:100::/62 } on-error={}
+:do { add list=ZA address=2001:42d0:1:100::/56 } on-error={}
 :do { add list=ZA address=2001:42d0:1:200::/55 } on-error={}
 :do { add list=ZA address=2001:42d0:1:400::/54 } on-error={}
 :do { add list=ZA address=2001:42d0:2::/48 } on-error={}
@@ -631,7 +632,7 @@
 :do { add list=ZA address=2600:1416:e001:603::/64 } on-error={}
 :do { add list=ZA address=2600:1416:e001:605::/64 } on-error={}
 :do { add list=ZA address=2600:1416:e001:703::/64 } on-error={}
-:do { add list=ZA address=2600:1416:e001:704::/62 } on-error={}
+:do { add list=ZA address=2600:1416:e001:705::/64 } on-error={}
 :do { add list=ZA address=2600:1900:0:4700::/56 } on-error={}
 :do { add list=ZA address=2600:1900:8000::/44 } on-error={}
 :do { add list=ZA address=2600:1902:10::/44 } on-error={}
@@ -999,6 +1000,7 @@
 :do { add list=ZA address=2620:0:1c00:3a::a5/128 } on-error={}
 :do { add list=ZA address=2620:0:1c00:3a::a7/128 } on-error={}
 :do { add list=ZA address=2620:0:1c00:3a::a9/128 } on-error={}
+:do { add list=ZA address=2620:0:1c00:3a::ab/128 } on-error={}
 :do { add list=ZA address=2620:0:1c00:3a::ad/128 } on-error={}
 :do { add list=ZA address=2620:0:1c00:3a::af/128 } on-error={}
 :do { add list=ZA address=2620:0:1c00:3a::b1/128 } on-error={}
@@ -1585,6 +1587,8 @@
 :do { add list=ZA address=2a01:bc80:b:100::/63 } on-error={}
 :do { add list=ZA address=2a01:bc80:b:8000::/49 } on-error={}
 :do { add list=ZA address=2a01:ce82::/36 } on-error={}
+:do { add list=ZA address=2a02:bf8:2000:10::/60 } on-error={}
+:do { add list=ZA address=2a02:bf8:2100::/40 } on-error={}
 :do { add list=ZA address=2a02:26f0:e000::/48 } on-error={}
 :do { add list=ZA address=2a02:26f7:ac::/48 } on-error={}
 :do { add list=ZA address=2a02:26f7:ae::/48 } on-error={}
@@ -2813,22 +2817,6 @@
 :do { add list=ZA address=2c0f:4ea0::/32 } on-error={}
 :do { add list=ZA address=2c0f:4f00::/32 } on-error={}
 :do { add list=ZA address=2c0f:4f20::/32 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:1::/64 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:2::/63 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:4::/62 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:8::/61 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:10::/60 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:20::/59 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:40::/58 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:80::/57 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:100::/56 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:200::/55 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:400::/54 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:800::/53 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:1000::/52 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:2000::/51 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:4000::/50 } on-error={}
-:do { add list=ZA address=2c0f:4f40:0:8000::/49 } on-error={}
 :do { add list=ZA address=2c0f:4f40:1::/48 } on-error={}
 :do { add list=ZA address=2c0f:4f40:2::/47 } on-error={}
 :do { add list=ZA address=2c0f:4f40:4::/46 } on-error={}
@@ -2870,7 +2858,6 @@
 :do { add list=ZA address=2c0f:5b00::/32 } on-error={}
 :do { add list=ZA address=2c0f:5ca0::/32 } on-error={}
 :do { add list=ZA address=2c0f:5d00::/32 } on-error={}
-:do { add list=ZA address=2c0f:5e00::/32 } on-error={}
 :do { add list=ZA address=2c0f:5f00::/32 } on-error={}
 :do { add list=ZA address=2c0f:5f80::/32 } on-error={}
 :do { add list=ZA address=2c0f:6000::/32 } on-error={}

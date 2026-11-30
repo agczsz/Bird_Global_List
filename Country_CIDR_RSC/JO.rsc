@@ -111,6 +111,7 @@
 :do { add list=JO address=89.23.80.0/24 } on-error={}
 :do { add list=JO address=89.28.216.0/21 } on-error={}
 :do { add list=JO address=89.38.152.0/23 } on-error={}
+:do { add list=JO address=89.191.217.12/32 } on-error={}
 :do { add list=JO address=90.96.176.154/32 } on-error={}
 :do { add list=JO address=90.96.179.246/32 } on-error={}
 :do { add list=JO address=90.96.188.41/32 } on-error={}

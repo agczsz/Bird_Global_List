@@ -395,6 +395,7 @@
 :do { add list=SY address=213.177.185.0/24 } on-error={}
 :do { add list=SY address=213.178.224.0/19 } on-error={}
 :do { add list=SY address=213.217.32.0/19 } on-error={}
+:do { add list=SY address=213.247.48.0/25 } on-error={}
 :do { add list=SY address=216.6.0.0/23 } on-error={}
 :do { add list=SY address=216.173.90.0/24 } on-error={}
 :do { add list=SY address=217.20.208.0/20 } on-error={}

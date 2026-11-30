@@ -18,6 +18,7 @@
 :do { add list=GN address=90.96.180.246/32 } on-error={}
 :do { add list=GN address=92.122.186.0/24 } on-error={}
 :do { add list=GN address=102.176.160.0/20 } on-error={}
+:do { add list=GN address=102.200.120.0/22 } on-error={}
 :do { add list=GN address=102.205.74.0/24 } on-error={}
 :do { add list=GN address=102.206.72.0/22 } on-error={}
 :do { add list=GN address=102.208.222.0/24 } on-error={}

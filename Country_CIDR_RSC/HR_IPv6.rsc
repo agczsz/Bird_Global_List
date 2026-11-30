@@ -1,7 +1,6 @@
 /log info "Loading HR IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=HR address=2001:470:0:2ea::2/128 } on-error={}
-:do { add list=HR address=2001:470:0:6ea::2/128 } on-error={}
 :do { add list=HR address=2001:470:1:882::2/128 } on-error={}
 :do { add list=HR address=2001:470:1:b17::2/128 } on-error={}
 :do { add list=HR address=2001:470:1:b18::2/128 } on-error={}
@@ -161,6 +160,7 @@
 :do { add list=HR address=2001:2035:0:99b::/64 } on-error={}
 :do { add list=HR address=2001:2035:0:145d::/64 } on-error={}
 :do { add list=HR address=2001:2035:0:14bc::/64 } on-error={}
+:do { add list=HR address=2001:2035:0:1874::2/128 } on-error={}
 :do { add list=HR address=2001:2035:0:1917::/64 } on-error={}
 :do { add list=HR address=2001:2035:0:1a7c::/64 } on-error={}
 :do { add list=HR address=2001:2035:0:1e98::/64 } on-error={}

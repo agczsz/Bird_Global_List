@@ -63,6 +63,7 @@
 :do { add list=GN address=2a12:f382:7e00::/40 } on-error={}
 :do { add list=GN address=2a14:2d45:5500::/40 } on-error={}
 :do { add list=GN address=2a14:67c2:853::/48 } on-error={}
+:do { add list=GN address=2c0f:1e20::/32 } on-error={}
 :do { add list=GN address=2c0f:2dc0::/32 } on-error={}
 :do { add list=GN address=2c0f:3e00::/32 } on-error={}
 :do { add list=GN address=2c0f:5300::/32 } on-error={}

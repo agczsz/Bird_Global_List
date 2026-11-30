@@ -6,7 +6,9 @@
 :do { add list=MN address=27.123.212.0/30 } on-error={}
 :do { add list=MN address=27.123.212.4/32 } on-error={}
 :do { add list=MN address=27.123.212.6/31 } on-error={}
-:do { add list=MN address=27.123.212.8/29 } on-error={}
+:do { add list=MN address=27.123.212.8/32 } on-error={}
+:do { add list=MN address=27.123.212.10/31 } on-error={}
+:do { add list=MN address=27.123.212.12/30 } on-error={}
 :do { add list=MN address=27.123.212.16/28 } on-error={}
 :do { add list=MN address=27.123.212.32/27 } on-error={}
 :do { add list=MN address=27.123.212.64/27 } on-error={}

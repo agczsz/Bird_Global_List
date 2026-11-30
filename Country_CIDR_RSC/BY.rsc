@@ -454,6 +454,7 @@
 :do { add list=BY address=140.248.61.35/32 } on-error={}
 :do { add list=BY address=140.248.62.35/32 } on-error={}
 :do { add list=BY address=140.248.63.35/32 } on-error={}
+:do { add list=BY address=141.133.158.0/23 } on-error={}
 :do { add list=BY address=144.125.131.160/27 } on-error={}
 :do { add list=BY address=145.14.94.0/24 } on-error={}
 :do { add list=BY address=146.75.132.16/31 } on-error={}

@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=NG address=2.18.12.0/22 } on-error={}
 :do { add list=NG address=2.27.252.0/24 } on-error={}
+:do { add list=NG address=2.216.72.0/23 } on-error={}
 :do { add list=NG address=3.175.217.0/24 } on-error={}
 :do { add list=NG address=5.62.63.52/30 } on-error={}
 :do { add list=NG address=8.29.109.114/32 } on-error={}
@@ -610,6 +611,7 @@
 :do { add list=NG address=74.125.50.116/31 } on-error={}
 :do { add list=NG address=74.125.119.16/31 } on-error={}
 :do { add list=NG address=74.125.252.116/32 } on-error={}
+:do { add list=NG address=74.245.160.0/24 } on-error={}
 :do { add list=NG address=74.245.206.0/24 } on-error={}
 :do { add list=NG address=75.125.69.0/24 } on-error={}
 :do { add list=NG address=77.90.139.152/30 } on-error={}
@@ -2587,6 +2589,7 @@
 :do { add list=NG address=213.156.254.13/32 } on-error={}
 :do { add list=NG address=213.185.114.0/24 } on-error={}
 :do { add list=NG address=213.185.118.192/26 } on-error={}
+:do { add list=NG address=213.206.136.209/32 } on-error={}
 :do { add list=NG address=213.235.10.232/29 } on-error={}
 :do { add list=NG address=213.235.10.240/29 } on-error={}
 :do { add list=NG address=213.255.128.0/19 } on-error={}

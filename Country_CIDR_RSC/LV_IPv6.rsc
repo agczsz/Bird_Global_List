@@ -900,7 +900,8 @@
 :do { add list=LV address=2a13:240:5::/48 } on-error={}
 :do { add list=LV address=2a13:240:3500::/40 } on-error={}
 :do { add list=LV address=2a13:240:4800::/40 } on-error={}
-:do { add list=LV address=2a13:4ac0:3c::/46 } on-error={}
+:do { add list=LV address=2a13:4ac0:3d::/48 } on-error={}
+:do { add list=LV address=2a13:4ac0:3e::/47 } on-error={}
 :do { add list=LV address=2a13:4ac0:40::/42 } on-error={}
 :do { add list=LV address=2a13:4ac0:80::/41 } on-error={}
 :do { add list=LV address=2a13:4ac0:100::/40 } on-error={}

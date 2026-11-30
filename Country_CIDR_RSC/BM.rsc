@@ -261,10 +261,7 @@
 :do { add list=BM address=207.2.102.99/32 } on-error={}
 :do { add list=BM address=207.2.102.100/30 } on-error={}
 :do { add list=BM address=207.2.102.104/29 } on-error={}
-:do { add list=BM address=207.2.102.112/29 } on-error={}
-:do { add list=BM address=207.2.102.120/31 } on-error={}
-:do { add list=BM address=207.2.102.123/32 } on-error={}
-:do { add list=BM address=207.2.102.124/30 } on-error={}
+:do { add list=BM address=207.2.102.112/28 } on-error={}
 :do { add list=BM address=207.2.102.128/30 } on-error={}
 :do { add list=BM address=207.2.102.132/31 } on-error={}
 :do { add list=BM address=207.2.102.135/32 } on-error={}

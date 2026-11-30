@@ -213,6 +213,7 @@
 :do { add list=PA address=82.26.153.0/24 } on-error={}
 :do { add list=PA address=82.180.148.0/24 } on-error={}
 :do { add list=PA address=82.180.150.0/23 } on-error={}
+:do { add list=PA address=82.195.180.241/32 } on-error={}
 :do { add list=PA address=83.136.180.0/24 } on-error={}
 :do { add list=PA address=83.136.182.0/24 } on-error={}
 :do { add list=PA address=83.136.183.0/24 } on-error={}
@@ -233,9 +234,6 @@
 :do { add list=PA address=84.21.170.0/24 } on-error={}
 :do { add list=PA address=84.54.20.0/23 } on-error={}
 :do { add list=PA address=84.54.22.0/24 } on-error={}
-:do { add list=PA address=85.190.233.0/24 } on-error={}
-:do { add list=PA address=85.190.235.0/24 } on-error={}
-:do { add list=PA address=85.190.236.0/23 } on-error={}
 :do { add list=PA address=85.190.247.0/24 } on-error={}
 :do { add list=PA address=85.202.81.0/24 } on-error={}
 :do { add list=PA address=86.48.4.0/24 } on-error={}
@@ -559,6 +557,7 @@
 :do { add list=PA address=172.225.239.192/29 } on-error={}
 :do { add list=PA address=172.226.4.48/28 } on-error={}
 :do { add list=PA address=172.226.4.64/27 } on-error={}
+:do { add list=PA address=172.252.89.0/24 } on-error={}
 :do { add list=PA address=176.52.249.140/30 } on-error={}
 :do { add list=PA address=176.52.252.192/30 } on-error={}
 :do { add list=PA address=176.126.67.0/24 } on-error={}
@@ -632,7 +631,6 @@
 :do { add list=PA address=185.182.11.0/24 } on-error={}
 :do { add list=PA address=185.182.12.0/23 } on-error={}
 :do { add list=PA address=185.182.14.0/24 } on-error={}
-:do { add list=PA address=185.183.85.0/24 } on-error={}
 :do { add list=PA address=185.183.87.0/24 } on-error={}
 :do { add list=PA address=185.184.189.0/24 } on-error={}
 :do { add list=PA address=185.188.251.0/24 } on-error={}
@@ -741,9 +739,8 @@
 :do { add list=PA address=190.98.134.241/32 } on-error={}
 :do { add list=PA address=190.98.134.242/31 } on-error={}
 :do { add list=PA address=190.98.141.28/32 } on-error={}
-:do { add list=PA address=190.98.147.16/29 } on-error={}
-:do { add list=PA address=190.98.147.24/31 } on-error={}
-:do { add list=PA address=190.98.147.44/30 } on-error={}
+:do { add list=PA address=190.98.147.16/28 } on-error={}
+:do { add list=PA address=190.98.147.44/31 } on-error={}
 :do { add list=PA address=190.98.148.0/28 } on-error={}
 :do { add list=PA address=190.98.148.16/29 } on-error={}
 :do { add list=PA address=190.98.148.24/30 } on-error={}
@@ -1116,9 +1113,5 @@
 :do { add list=PA address=216.244.134.12/30 } on-error={}
 :do { add list=PA address=217.216.61.0/24 } on-error={}
 :do { add list=PA address=217.216.68.0/23 } on-error={}
-:do { add list=PA address=217.216.97.0/24 } on-error={}
-:do { add list=PA address=217.216.99.0/24 } on-error={}
-:do { add list=PA address=217.216.100.0/24 } on-error={}
 :do { add list=PA address=217.216.104.0/24 } on-error={}
-:do { add list=PA address=217.216.126.0/24 } on-error={}
 :do { add list=PA address=217.217.72.0/24 } on-error={}

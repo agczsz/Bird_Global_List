@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=KE address=2001:470:0:338::1/128 } on-error={}
 :do { add list=KE address=2001:470:0:338::2/128 } on-error={}
+:do { add list=KE address=2001:470:0:444::2/128 } on-error={}
 :do { add list=KE address=2001:470:0:764::1/128 } on-error={}
 :do { add list=KE address=2001:470:0:7b0::2/128 } on-error={}
 :do { add list=KE address=2001:470:1:ebe::2/128 } on-error={}
@@ -435,17 +436,9 @@
 :do { add list=KE address=2001:43f8:13b1::50/127 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::53/128 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::54/126 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::58/126 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::5c/127 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::5f/128 } on-error={}
+:do { add list=KE address=2001:43f8:13b1::58/125 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::60/123 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::80/122 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::c0/124 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::d0/125 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::d8/126 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::dc/128 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::de/127 } on-error={}
-:do { add list=KE address=2001:43f8:13b1::e0/123 } on-error={}
+:do { add list=KE address=2001:43f8:13b1::80/121 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::100/120 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::200/119 } on-error={}
 :do { add list=KE address=2001:43f8:13b1::400/118 } on-error={}
@@ -1485,8 +1478,10 @@
 :do { add list=KE address=2c0f:ff18:c::/48 } on-error={}
 :do { add list=KE address=2c0f:ff90::/32 } on-error={}
 :do { add list=KE address=2c0f:ffa0::/47 } on-error={}
-:do { add list=KE address=2c0f:ffa0:2::/48 } on-error={}
-:do { add list=KE address=2c0f:ffa0:4::/46 } on-error={}
+:do { add list=KE address=2c0f:ffa0:2::6/128 } on-error={}
+:do { add list=KE address=2c0f:ffa0:2::9/128 } on-error={}
+:do { add list=KE address=2c0f:ffa0:5::/48 } on-error={}
+:do { add list=KE address=2c0f:ffa0:6::/47 } on-error={}
 :do { add list=KE address=2c0f:ffa0:8::/45 } on-error={}
 :do { add list=KE address=2c0f:ffa0:11::/48 } on-error={}
 :do { add list=KE address=2c0f:ffa0:21::/48 } on-error={}
