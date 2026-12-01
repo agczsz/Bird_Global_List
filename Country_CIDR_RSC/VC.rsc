@@ -79,13 +79,6 @@
 :do { add list=VC address=196.1.161.0/24 } on-error={}
 :do { add list=VC address=196.1.169.0/24 } on-error={}
 :do { add list=VC address=196.1.170.0/24 } on-error={}
-:do { add list=VC address=196.48.167.0/24 } on-error={}
-:do { add list=VC address=196.56.167.0/24 } on-error={}
-:do { add list=VC address=196.57.167.0/24 } on-error={}
-:do { add list=VC address=196.58.167.0/24 } on-error={}
-:do { add list=VC address=196.197.167.0/24 } on-error={}
-:do { add list=VC address=196.198.167.0/24 } on-error={}
-:do { add list=VC address=196.199.167.0/24 } on-error={}
 :do { add list=VC address=199.127.199.0/26 } on-error={}
 :do { add list=VC address=199.127.199.80/29 } on-error={}
 :do { add list=VC address=199.127.199.93/32 } on-error={}

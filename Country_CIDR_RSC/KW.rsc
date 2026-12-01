@@ -94,7 +94,10 @@
 :do { add list=KW address=62.150.241.0/24 } on-error={}
 :do { add list=KW address=62.150.242.0/23 } on-error={}
 :do { add list=KW address=62.150.244.0/22 } on-error={}
-:do { add list=KW address=62.150.248.0/21 } on-error={}
+:do { add list=KW address=62.150.248.0/22 } on-error={}
+:do { add list=KW address=62.150.252.0/24 } on-error={}
+:do { add list=KW address=62.150.253.0/24 } on-error={}
+:do { add list=KW address=62.150.254.0/23 } on-error={}
 :do { add list=KW address=62.215.0.0/19 } on-error={}
 :do { add list=KW address=62.215.32.0/20 } on-error={}
 :do { add list=KW address=62.215.48.0/24 } on-error={}
@@ -159,7 +162,8 @@
 :do { add list=KW address=80.184.166.0/23 } on-error={}
 :do { add list=KW address=80.184.168.0/21 } on-error={}
 :do { add list=KW address=80.184.176.0/23 } on-error={}
-:do { add list=KW address=80.184.178.0/23 } on-error={}
+:do { add list=KW address=80.184.178.0/24 } on-error={}
+:do { add list=KW address=80.184.179.0/24 } on-error={}
 :do { add list=KW address=80.184.180.0/22 } on-error={}
 :do { add list=KW address=80.184.184.0/21 } on-error={}
 :do { add list=KW address=80.184.192.0/22 } on-error={}
@@ -1061,13 +1065,6 @@
 :do { add list=KW address=195.254.170.0/23 } on-error={}
 :do { add list=KW address=196.1.69.0/24 } on-error={}
 :do { add list=KW address=196.1.70.0/24 } on-error={}
-:do { add list=KW address=196.48.116.0/24 } on-error={}
-:do { add list=KW address=196.56.116.0/24 } on-error={}
-:do { add list=KW address=196.57.116.0/24 } on-error={}
-:do { add list=KW address=196.58.116.0/24 } on-error={}
-:do { add list=KW address=196.197.116.0/24 } on-error={}
-:do { add list=KW address=196.198.116.0/24 } on-error={}
-:do { add list=KW address=196.199.116.0/24 } on-error={}
 :do { add list=KW address=198.54.100.78/31 } on-error={}
 :do { add list=KW address=199.173.153.0/24 } on-error={}
 :do { add list=KW address=202.181.128.60/30 } on-error={}

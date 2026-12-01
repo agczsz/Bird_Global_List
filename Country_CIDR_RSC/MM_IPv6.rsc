@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=MM address=2001:470:19:25d::/64 } on-error={}
 :do { add list=MM address=2001:470:19:56d::/64 } on-error={}
+:do { add list=MM address=2001:470:19:720::/64 } on-error={}
 :do { add list=MM address=2001:470:19:c26::/64 } on-error={}
 :do { add list=MM address=2001:470:19:d7a::/64 } on-error={}
 :do { add list=MM address=2001:470:19:1253::/64 } on-error={}

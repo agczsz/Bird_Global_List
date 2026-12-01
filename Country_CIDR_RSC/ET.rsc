@@ -99,17 +99,10 @@
 :do { add list=ET address=192.240.107.56/29 } on-error={}
 :do { add list=ET address=192.240.107.80/29 } on-error={}
 :do { add list=ET address=193.186.4.77/32 } on-error={}
-:do { add list=ET address=196.48.86.0/24 } on-error={}
 :do { add list=ET address=196.49.98.0/24 } on-error={}
-:do { add list=ET address=196.56.86.0/24 } on-error={}
-:do { add list=ET address=196.57.86.0/24 } on-error={}
-:do { add list=ET address=196.58.86.0/24 } on-error={}
 :do { add list=ET address=196.60.116.0/24 } on-error={}
 :do { add list=ET address=196.97.16.0/22 } on-error={}
 :do { add list=ET address=196.188.0.0/14 } on-error={}
-:do { add list=ET address=196.197.86.0/24 } on-error={}
-:do { add list=ET address=196.198.86.0/24 } on-error={}
-:do { add list=ET address=196.199.86.0/24 } on-error={}
 :do { add list=ET address=197.154.0.0/16 } on-error={}
 :do { add list=ET address=197.156.64.0/18 } on-error={}
 :do { add list=ET address=197.234.95.0/24 } on-error={}

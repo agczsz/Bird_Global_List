@@ -843,6 +843,7 @@
 :do { add list=LV address=2a0f:5b80::/29 } on-error={}
 :do { add list=LV address=2a0f:85c1:8b0::/48 } on-error={}
 :do { add list=LV address=2a0f:85c1:e37::/48 } on-error={}
+:do { add list=LV address=2a0f:a8c1::/32 } on-error={}
 :do { add list=LV address=2a0f:cdc0::/31 } on-error={}
 :do { add list=LV address=2a0f:cdc2::/32 } on-error={}
 :do { add list=LV address=2a0f:cdc3::/32 } on-error={}

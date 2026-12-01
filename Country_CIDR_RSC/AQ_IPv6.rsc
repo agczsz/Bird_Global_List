@@ -177,7 +177,6 @@
 :do { add list=AQ address=2a0b:4e07:af::/48 } on-error={}
 :do { add list=AQ address=2a0c:9a40:868a::/48 } on-error={}
 :do { add list=AQ address=2a0c:9a40:95d0::/44 } on-error={}
-:do { add list=AQ address=2a0c:b641:a73::/48 } on-error={}
 :do { add list=AQ address=2a0d:6c2:c00::/40 } on-error={}
 :do { add list=AQ address=2a0d:6c2:1300::/40 } on-error={}
 :do { add list=AQ address=2a0d:1a45::1/128 } on-error={}

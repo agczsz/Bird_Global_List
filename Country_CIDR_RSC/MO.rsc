@@ -190,13 +190,7 @@
 :do { add list=MO address=202.175.90.59/32 } on-error={}
 :do { add list=MO address=202.175.90.60/30 } on-error={}
 :do { add list=MO address=202.175.90.64/26 } on-error={}
-:do { add list=MO address=202.175.90.128/26 } on-error={}
-:do { add list=MO address=202.175.90.192/32 } on-error={}
-:do { add list=MO address=202.175.90.194/31 } on-error={}
-:do { add list=MO address=202.175.90.196/30 } on-error={}
-:do { add list=MO address=202.175.90.200/29 } on-error={}
-:do { add list=MO address=202.175.90.208/28 } on-error={}
-:do { add list=MO address=202.175.90.224/27 } on-error={}
+:do { add list=MO address=202.175.90.128/25 } on-error={}
 :do { add list=MO address=202.175.91.0/24 } on-error={}
 :do { add list=MO address=202.175.92.0/22 } on-error={}
 :do { add list=MO address=202.175.96.0/19 } on-error={}

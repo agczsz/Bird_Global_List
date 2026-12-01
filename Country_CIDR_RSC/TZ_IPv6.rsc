@@ -217,10 +217,11 @@
 :do { add list=TZ address=2c0f:feb1:c:2000::/51 } on-error={}
 :do { add list=TZ address=2c0f:feb1:c:4000::/50 } on-error={}
 :do { add list=TZ address=2c0f:feb1:c:8000::/49 } on-error={}
+:do { add list=TZ address=2c0f:feb1:f::/48 } on-error={}
 :do { add list=TZ address=2c0f:feb1:13::/48 } on-error={}
 :do { add list=TZ address=2c0f:feb1:14::/47 } on-error={}
-:do { add list=TZ address=2c0f:feb1:1a::/47 } on-error={}
-:do { add list=TZ address=2c0f:feb1:1c::/48 } on-error={}
+:do { add list=TZ address=2c0f:feb1:1b::/48 } on-error={}
+:do { add list=TZ address=2c0f:feb1:1c::/47 } on-error={}
 :do { add list=TZ address=2c0f:feb1:2b::/48 } on-error={}
 :do { add list=TZ address=2c0f:feb1:3b::/48 } on-error={}
 :do { add list=TZ address=2c0f:feb1:4b::/48 } on-error={}

@@ -45,7 +45,10 @@
 :do { add list=FM address=104.29.200.245/32 } on-error={}
 :do { add list=FM address=104.29.200.246/31 } on-error={}
 :do { add list=FM address=104.29.201.234/31 } on-error={}
-:do { add list=FM address=119.252.112.0/28 } on-error={}
+:do { add list=FM address=119.252.112.0/32 } on-error={}
+:do { add list=FM address=119.252.112.3/32 } on-error={}
+:do { add list=FM address=119.252.112.4/30 } on-error={}
+:do { add list=FM address=119.252.112.8/29 } on-error={}
 :do { add list=FM address=119.252.112.16/29 } on-error={}
 :do { add list=FM address=119.252.112.25/32 } on-error={}
 :do { add list=FM address=119.252.112.26/32 } on-error={}
@@ -57,7 +60,9 @@
 :do { add list=FM address=119.252.112.140/31 } on-error={}
 :do { add list=FM address=119.252.112.143/32 } on-error={}
 :do { add list=FM address=119.252.112.144/28 } on-error={}
-:do { add list=FM address=119.252.112.160/28 } on-error={}
+:do { add list=FM address=119.252.112.160/29 } on-error={}
+:do { add list=FM address=119.252.112.170/31 } on-error={}
+:do { add list=FM address=119.252.112.172/30 } on-error={}
 :do { add list=FM address=119.252.112.178/31 } on-error={}
 :do { add list=FM address=119.252.112.180/32 } on-error={}
 :do { add list=FM address=119.252.112.182/31 } on-error={}
@@ -99,12 +104,5 @@
 :do { add list=FM address=172.225.58.128/27 } on-error={}
 :do { add list=FM address=172.225.126.64/26 } on-error={}
 :do { add list=FM address=172.225.230.96/28 } on-error={}
-:do { add list=FM address=196.48.135.0/24 } on-error={}
-:do { add list=FM address=196.56.135.0/24 } on-error={}
-:do { add list=FM address=196.57.135.0/24 } on-error={}
-:do { add list=FM address=196.58.135.0/24 } on-error={}
-:do { add list=FM address=196.197.135.0/24 } on-error={}
-:do { add list=FM address=196.198.135.0/24 } on-error={}
-:do { add list=FM address=196.199.135.0/24 } on-error={}
 :do { add list=FM address=203.21.143.0/24 } on-error={}
 :do { add list=FM address=203.24.106.0/24 } on-error={}

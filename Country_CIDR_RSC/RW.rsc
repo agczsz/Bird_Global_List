@@ -30,6 +30,7 @@
 :do { add list=RW address=41.175.53.32/27 } on-error={}
 :do { add list=RW address=41.175.53.64/26 } on-error={}
 :do { add list=RW address=41.175.53.128/25 } on-error={}
+:do { add list=RW address=41.180.245.0/24 } on-error={}
 :do { add list=RW address=41.186.0.0/18 } on-error={}
 :do { add list=RW address=41.186.64.0/19 } on-error={}
 :do { add list=RW address=41.186.96.0/21 } on-error={}
@@ -63,7 +64,6 @@
 :do { add list=RW address=41.216.108.0/22 } on-error={}
 :do { add list=RW address=41.216.112.0/21 } on-error={}
 :do { add list=RW address=41.216.120.0/22 } on-error={}
-:do { add list=RW address=41.218.105.12/32 } on-error={}
 :do { add list=RW address=41.222.244.0/22 } on-error={}
 :do { add list=RW address=41.223.224.0/23 } on-error={}
 :do { add list=RW address=41.223.226.0/25 } on-error={}
@@ -194,7 +194,7 @@
 :do { add list=RW address=172.225.96.32/27 } on-error={}
 :do { add list=RW address=172.225.137.32/28 } on-error={}
 :do { add list=RW address=172.225.227.208/28 } on-error={}
-:do { add list=RW address=188.164.32.112/28 } on-error={}
+:do { add list=RW address=188.164.32.96/27 } on-error={}
 :do { add list=RW address=196.12.128.0/22 } on-error={}
 :do { add list=RW address=196.12.132.0/24 } on-error={}
 :do { add list=RW address=196.12.133.0/24 } on-error={}
@@ -213,14 +213,7 @@
 :do { add list=RW address=196.32.210.47/32 } on-error={}
 :do { add list=RW address=196.32.210.50/32 } on-error={}
 :do { add list=RW address=196.44.240.0/20 } on-error={}
-:do { add list=RW address=196.48.164.0/24 } on-error={}
 :do { add list=RW address=196.49.7.0/24 } on-error={}
-:do { add list=RW address=196.56.164.0/24 } on-error={}
-:do { add list=RW address=196.57.164.0/24 } on-error={}
-:do { add list=RW address=196.58.164.0/24 } on-error={}
-:do { add list=RW address=196.197.164.0/24 } on-error={}
-:do { add list=RW address=196.198.164.0/24 } on-error={}
-:do { add list=RW address=196.199.164.0/24 } on-error={}
 :do { add list=RW address=196.216.80.0/23 } on-error={}
 :do { add list=RW address=196.223.12.0/24 } on-error={}
 :do { add list=RW address=196.223.240.0/22 } on-error={}

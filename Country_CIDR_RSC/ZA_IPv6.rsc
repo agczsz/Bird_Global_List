@@ -4407,13 +4407,13 @@
 :do { add list=ZA address=2c0f:feb0:1e::/47 } on-error={}
 :do { add list=ZA address=2c0f:feb0:20::/48 } on-error={}
 :do { add list=ZA address=2c0f:feb0:2c::/48 } on-error={}
+:do { add list=ZA address=2c0f:feb0:2d::/56 } on-error={}
 :do { add list=ZA address=2c0f:feb0:2f::/48 } on-error={}
 :do { add list=ZA address=2c0f:feb0:30::/46 } on-error={}
 :do { add list=ZA address=2c0f:feb0:34::/48 } on-error={}
 :do { add list=ZA address=2c0f:feb1:3::/48 } on-error={}
 :do { add list=ZA address=2c0f:feb1:8::/48 } on-error={}
-:do { add list=ZA address=2c0f:feb1:f::/48 } on-error={}
-:do { add list=ZA address=2c0f:feb1:1d::/48 } on-error={}
+:do { add list=ZA address=2c0f:feb1:1a::/48 } on-error={}
 :do { add list=ZA address=2c0f:fed8::/32 } on-error={}
 :do { add list=ZA address=2c0f:ff08::/32 } on-error={}
 :do { add list=ZA address=2c0f:ff30::/32 } on-error={}

@@ -9,8 +9,5 @@
 :do { add list=KP address=104.28.25.238/32 } on-error={}
 :do { add list=KP address=104.29.195.20/30 } on-error={}
 :do { add list=KP address=175.45.176.0/22 } on-error={}
-:do { add list=KP address=196.48.114.0/24 } on-error={}
-:do { add list=KP address=196.56.114.0/24 } on-error={}
-:do { add list=KP address=196.199.114.0/24 } on-error={}
 :do { add list=KP address=202.72.96.4/32 } on-error={}
 :do { add list=KP address=202.72.96.6/31 } on-error={}

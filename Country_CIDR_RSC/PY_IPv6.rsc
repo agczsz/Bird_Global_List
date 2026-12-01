@@ -182,14 +182,7 @@
 :do { add list=PY address=2803:58e0::/32 } on-error={}
 :do { add list=PY address=2803:5a40::/32 } on-error={}
 :do { add list=PY address=2803:5a60::/32 } on-error={}
-:do { add list=PY address=2803:5ce0:b00::/45 } on-error={}
-:do { add list=PY address=2803:5ce0:b08::/46 } on-error={}
-:do { add list=PY address=2803:5ce0:b0c::/47 } on-error={}
-:do { add list=PY address=2803:5ce0:b0f::/48 } on-error={}
-:do { add list=PY address=2803:5ce0:b10::/44 } on-error={}
-:do { add list=PY address=2803:5ce0:b20::/43 } on-error={}
-:do { add list=PY address=2803:5ce0:b40::/42 } on-error={}
-:do { add list=PY address=2803:5ce0:b80::/41 } on-error={}
+:do { add list=PY address=2803:5ce0:b00::/40 } on-error={}
 :do { add list=PY address=2803:6050::/32 } on-error={}
 :do { add list=PY address=2803:6510::/32 } on-error={}
 :do { add list=PY address=2803:6940::/32 } on-error={}

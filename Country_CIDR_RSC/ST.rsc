@@ -61,13 +61,6 @@
 :do { add list=ST address=185.35.140.67/32 } on-error={}
 :do { add list=ST address=185.35.140.83/32 } on-error={}
 :do { add list=ST address=195.8.8.28/32 } on-error={}
-:do { add list=ST address=196.48.170.0/24 } on-error={}
-:do { add list=ST address=196.56.170.0/24 } on-error={}
-:do { add list=ST address=196.57.170.0/24 } on-error={}
-:do { add list=ST address=196.58.170.0/24 } on-error={}
-:do { add list=ST address=196.197.170.0/24 } on-error={}
-:do { add list=ST address=196.198.170.0/24 } on-error={}
-:do { add list=ST address=196.199.170.0/24 } on-error={}
 :do { add list=ST address=197.159.160.0/19 } on-error={}
 :do { add list=ST address=216.66.84.56/32 } on-error={}
 :do { add list=ST address=216.66.84.58/31 } on-error={}

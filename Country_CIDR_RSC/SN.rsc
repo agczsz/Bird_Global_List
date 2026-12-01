@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=SN address=5.62.63.108/30 } on-error={}
 :do { add list=SN address=41.82.0.0/15 } on-error={}
+:do { add list=SN address=41.180.246.0/24 } on-error={}
 :do { add list=SN address=41.194.26.128/25 } on-error={}
 :do { add list=SN address=41.208.128.0/18 } on-error={}
 :do { add list=SN address=41.214.0.0/17 } on-error={}
@@ -150,21 +151,14 @@
 :do { add list=SN address=196.1.97.0/24 } on-error={}
 :do { add list=SN address=196.1.98.0/23 } on-error={}
 :do { add list=SN address=196.1.100.0/24 } on-error={}
-:do { add list=SN address=196.48.172.0/24 } on-error={}
 :do { add list=SN address=196.49.42.0/24 } on-error={}
 :do { add list=SN address=196.49.108.0/24 } on-error={}
 :do { add list=SN address=196.50.8.0/22 } on-error={}
 :do { add list=SN address=196.50.12.0/23 } on-error={}
 :do { add list=SN address=196.50.14.0/24 } on-error={}
 :do { add list=SN address=196.50.15.0/24 } on-error={}
-:do { add list=SN address=196.56.172.0/24 } on-error={}
-:do { add list=SN address=196.57.172.0/24 } on-error={}
-:do { add list=SN address=196.58.172.0/24 } on-error={}
 :do { add list=SN address=196.60.40.0/24 } on-error={}
 :do { add list=SN address=196.60.252.0/24 } on-error={}
-:do { add list=SN address=196.197.172.0/24 } on-error={}
-:do { add list=SN address=196.198.172.0/24 } on-error={}
-:do { add list=SN address=196.199.172.0/24 } on-error={}
 :do { add list=SN address=196.207.192.0/18 } on-error={}
 :do { add list=SN address=196.216.188.6/32 } on-error={}
 :do { add list=SN address=196.223.252.0/24 } on-error={}

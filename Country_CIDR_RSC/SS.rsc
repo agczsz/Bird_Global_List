@@ -191,16 +191,9 @@
 :do { add list=SS address=172.225.227.240/28 } on-error={}
 :do { add list=SS address=192.145.180.0/22 } on-error={}
 :do { add list=SS address=193.220.103.0/24 } on-error={}
-:do { add list=SS address=196.48.180.0/24 } on-error={}
 :do { add list=SS address=196.49.128.0/24 } on-error={}
-:do { add list=SS address=196.56.180.0/24 } on-error={}
-:do { add list=SS address=196.57.180.0/24 } on-error={}
-:do { add list=SS address=196.58.180.0/24 } on-error={}
 :do { add list=SS address=196.60.170.0/24 } on-error={}
 :do { add list=SS address=196.192.116.0/22 } on-error={}
-:do { add list=SS address=196.197.180.0/24 } on-error={}
-:do { add list=SS address=196.198.180.0/24 } on-error={}
-:do { add list=SS address=196.199.180.0/24 } on-error={}
 :do { add list=SS address=196.201.9.0/30 } on-error={}
 :do { add list=SS address=196.201.9.8/30 } on-error={}
 :do { add list=SS address=196.201.9.12/31 } on-error={}

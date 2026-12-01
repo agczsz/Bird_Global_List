@@ -21,7 +21,6 @@
 :do { add list=MF address=2a01:cde0:108:2700::/56 } on-error={}
 :do { add list=MF address=2a01:cde0:108:5f00::/56 } on-error={}
 :do { add list=MF address=2a01:cde0:109:1500::/56 } on-error={}
-:do { add list=MF address=2a01:cde0:109:c600::/56 } on-error={}
 :do { add list=MF address=2a01:cde0:109:cc00::/56 } on-error={}
 :do { add list=MF address=2a01:cde0:10a:4000::/56 } on-error={}
 :do { add list=MF address=2a02:26f7:bd80:4000::/64 } on-error={}

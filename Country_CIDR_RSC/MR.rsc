@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=MR address=5.62.63.4/30 } on-error={}
 :do { add list=MR address=41.138.128.0/19 } on-error={}
+:do { add list=MR address=41.180.240.0/24 } on-error={}
 :do { add list=MR address=41.188.64.0/18 } on-error={}
 :do { add list=MR address=41.194.19.16/30 } on-error={}
 :do { add list=MR address=41.221.221.0/24 } on-error={}
@@ -78,14 +79,7 @@
 :do { add list=MR address=172.225.243.16/28 } on-error={}
 :do { add list=MR address=179.64.102.0/23 } on-error={}
 :do { add list=MR address=185.112.135.22/32 } on-error={}
-:do { add list=MR address=196.48.132.0/24 } on-error={}
 :do { add list=MR address=196.49.18.0/24 } on-error={}
-:do { add list=MR address=196.56.132.0/24 } on-error={}
-:do { add list=MR address=196.57.132.0/24 } on-error={}
-:do { add list=MR address=196.58.132.0/24 } on-error={}
-:do { add list=MR address=196.197.132.0/24 } on-error={}
-:do { add list=MR address=196.198.132.0/24 } on-error={}
-:do { add list=MR address=196.199.132.0/24 } on-error={}
 :do { add list=MR address=196.223.45.0/24 } on-error={}
 :do { add list=MR address=197.231.0.0/19 } on-error={}
 :do { add list=MR address=208.122.248.0/27 } on-error={}

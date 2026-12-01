@@ -123,7 +123,6 @@
 :do { add list=XK address=185.182.158.0/24 } on-error={}
 :do { add list=XK address=185.184.217.0/24 } on-error={}
 :do { add list=XK address=185.186.80.0/23 } on-error={}
-:do { add list=XK address=185.186.82.0/26 } on-error={}
 :do { add list=XK address=185.186.82.64/27 } on-error={}
 :do { add list=XK address=185.186.82.128/25 } on-error={}
 :do { add list=XK address=185.186.83.0/24 } on-error={}
@@ -151,9 +150,7 @@
 :do { add list=XK address=194.117.55.64/26 } on-error={}
 :do { add list=XK address=194.150.78.30/32 } on-error={}
 :do { add list=XK address=194.150.78.32/28 } on-error={}
-:do { add list=XK address=194.150.78.49/32 } on-error={}
-:do { add list=XK address=194.150.78.50/31 } on-error={}
-:do { add list=XK address=194.150.78.52/30 } on-error={}
+:do { add list=XK address=194.150.78.48/29 } on-error={}
 :do { add list=XK address=194.150.78.56/32 } on-error={}
 :do { add list=XK address=194.150.78.101/32 } on-error={}
 :do { add list=XK address=194.150.78.103/32 } on-error={}

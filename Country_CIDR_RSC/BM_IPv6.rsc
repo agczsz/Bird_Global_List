@@ -21,7 +21,14 @@
 :do { add list=BM address=2401:b60:1180::/44 } on-error={}
 :do { add list=BM address=2602:814:fc68::/46 } on-error={}
 :do { add list=BM address=2604:140::/32 } on-error={}
-:do { add list=BM address=2605:e80::/32 } on-error={}
+:do { add list=BM address=2605:e80::/33 } on-error={}
+:do { add list=BM address=2605:e80:8000::/34 } on-error={}
+:do { add list=BM address=2605:e80:c000::/35 } on-error={}
+:do { add list=BM address=2605:e80:e000::/36 } on-error={}
+:do { add list=BM address=2605:e80:f000::/37 } on-error={}
+:do { add list=BM address=2605:e80:f800::/38 } on-error={}
+:do { add list=BM address=2605:e80:fc00::/39 } on-error={}
+:do { add list=BM address=2605:e80:fe00::/40 } on-error={}
 :do { add list=BM address=2605:59c0:6d00::/40 } on-error={}
 :do { add list=BM address=2605:59c7:a000:2dc::/64 } on-error={}
 :do { add list=BM address=2605:5b80::/32 } on-error={}

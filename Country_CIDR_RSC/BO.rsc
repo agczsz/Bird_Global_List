@@ -46,6 +46,8 @@
 :do { add list=BO address=45.236.192.0/23 } on-error={}
 :do { add list=BO address=45.236.194.0/24 } on-error={}
 :do { add list=BO address=45.236.195.0/24 } on-error={}
+:do { add list=BO address=45.237.241.240/32 } on-error={}
+:do { add list=BO address=45.237.241.248/32 } on-error={}
 :do { add list=BO address=49.0.184.0/21 } on-error={}
 :do { add list=BO address=57.74.240.0/22 } on-error={}
 :do { add list=BO address=57.75.48.0/20 } on-error={}
@@ -458,13 +460,6 @@
 :do { add list=BO address=192.223.126.0/23 } on-error={}
 :do { add list=BO address=192.245.121.0/24 } on-error={}
 :do { add list=BO address=193.186.4.214/32 } on-error={}
-:do { add list=BO address=196.48.52.0/24 } on-error={}
-:do { add list=BO address=196.56.52.0/24 } on-error={}
-:do { add list=BO address=196.57.52.0/24 } on-error={}
-:do { add list=BO address=196.58.52.0/24 } on-error={}
-:do { add list=BO address=196.197.52.0/24 } on-error={}
-:do { add list=BO address=196.198.52.0/24 } on-error={}
-:do { add list=BO address=196.199.52.0/24 } on-error={}
 :do { add list=BO address=200.7.160.0/20 } on-error={}
 :do { add list=BO address=200.9.165.0/24 } on-error={}
 :do { add list=BO address=200.9.166.0/23 } on-error={}

@@ -72,6 +72,7 @@
 :do { add list=TJ address=2a0a:f2c0::/29 } on-error={}
 :do { add list=TJ address=2a0b:6bc0::/29 } on-error={}
 :do { add list=TJ address=2a0b:ae80::/32 } on-error={}
+:do { add list=TJ address=2a0c:b641:10c0::/44 } on-error={}
 :do { add list=TJ address=2a0c:d5c0::/29 } on-error={}
 :do { add list=TJ address=2a0d:2684:db::/48 } on-error={}
 :do { add list=TJ address=2a0d:5600:163::/48 } on-error={}

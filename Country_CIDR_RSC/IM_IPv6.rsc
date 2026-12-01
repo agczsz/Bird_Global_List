@@ -384,6 +384,7 @@
 :do { add list=IM address=2a09:bac4:1338::/45 } on-error={}
 :do { add list=IM address=2a09:bac5:3ad0::/45 } on-error={}
 :do { add list=IM address=2a09:bac6:3ad0::/45 } on-error={}
+:do { add list=IM address=2a0a:6045:2120::/44 } on-error={}
 :do { add list=IM address=2a0a:aa81::/32 } on-error={}
 :do { add list=IM address=2a0a:aa82::/31 } on-error={}
 :do { add list=IM address=2a0a:aa84::/30 } on-error={}

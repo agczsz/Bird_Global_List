@@ -110,6 +110,7 @@
 :do { add list=VG address=2620:d1:e004::/46 } on-error={}
 :do { add list=VG address=2620:d1:e008::/46 } on-error={}
 :do { add list=VG address=2620:d1:e00c::/47 } on-error={}
+:do { add list=VG address=2620:d1:e00f::/48 } on-error={}
 :do { add list=VG address=2620:e1:c000::/48 } on-error={}
 :do { add list=VG address=2620:171:b9::/48 } on-error={}
 :do { add list=VG address=2a02:26f7:e6c0:4000::/64 } on-error={}

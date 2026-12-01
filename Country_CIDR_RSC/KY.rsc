@@ -32,6 +32,7 @@
 :do { add list=KY address=67.213.159.0/24 } on-error={}
 :do { add list=KY address=69.195.169.150/31 } on-error={}
 :do { add list=KY address=69.195.251.160/27 } on-error={}
+:do { add list=KY address=74.117.216.0/21 } on-error={}
 :do { add list=KY address=74.222.64.0/19 } on-error={}
 :do { add list=KY address=74.244.186.0/23 } on-error={}
 :do { add list=KY address=83.97.96.0/21 } on-error={}

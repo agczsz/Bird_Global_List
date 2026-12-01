@@ -4,6 +4,7 @@
 :do { add list=ME address=31.204.192.0/18 } on-error={}
 :do { add list=ME address=37.0.64.0/21 } on-error={}
 :do { add list=ME address=37.122.160.0/19 } on-error={}
+:do { add list=ME address=37.202.195.0/24 } on-error={}
 :do { add list=ME address=37.221.176.0/22 } on-error={}
 :do { add list=ME address=37.221.180.0/24 } on-error={}
 :do { add list=ME address=37.221.181.0/24 } on-error={}
@@ -20,6 +21,8 @@
 :do { add list=ME address=79.140.144.0/20 } on-error={}
 :do { add list=ME address=79.143.96.0/20 } on-error={}
 :do { add list=ME address=79.175.85.0/24 } on-error={}
+:do { add list=ME address=79.176.183.0/24 } on-error={}
+:do { add list=ME address=79.182.75.0/24 } on-error={}
 :do { add list=ME address=81.28.248.0/24 } on-error={}
 :do { add list=ME address=81.28.249.152/32 } on-error={}
 :do { add list=ME address=81.28.250.0/23 } on-error={}

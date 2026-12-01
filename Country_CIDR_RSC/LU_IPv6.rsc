@@ -375,7 +375,7 @@
 :do { add list=LU address=2a02:70c0:100::/40 } on-error={}
 :do { add list=LU address=2a02:70c0:200::/40 } on-error={}
 :do { add list=LU address=2a02:70c0:301::/55 } on-error={}
-:do { add list=LU address=2a02:70c0:301:300::/64 } on-error={}
+:do { add list=LU address=2a02:70c0:301:300::/56 } on-error={}
 :do { add list=LU address=2a02:70c0:301:500::/56 } on-error={}
 :do { add list=LU address=2a02:70c0:301:800::/56 } on-error={}
 :do { add list=LU address=2a02:70c0:301:d00::/56 } on-error={}

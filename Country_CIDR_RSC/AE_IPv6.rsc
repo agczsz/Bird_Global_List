@@ -4180,7 +4180,6 @@
 :do { add list=AE address=2a0d:4540::/29 } on-error={}
 :do { add list=AE address=2a0d:45c0::/29 } on-error={}
 :do { add list=AE address=2a0d:4840::/29 } on-error={}
-:do { add list=AE address=2a0d:4ac0::/40 } on-error={}
 :do { add list=AE address=2a0d:4ac0:100::/40 } on-error={}
 :do { add list=AE address=2a0d:4ac0:200::/39 } on-error={}
 :do { add list=AE address=2a0d:4ac0:400::/38 } on-error={}

@@ -693,7 +693,6 @@
 :do { add list=MD address=2a11:7e02::/32 } on-error={}
 :do { add list=MD address=2a11:7e04::/30 } on-error={}
 :do { add list=MD address=2a12:bec4:13d0::/44 } on-error={}
-:do { add list=MD address=2a12:dec0:414::/48 } on-error={}
 :do { add list=MD address=2a12:e040::/48 } on-error={}
 :do { add list=MD address=2a12:e040:1::/48 } on-error={}
 :do { add list=MD address=2a12:e040:2::/47 } on-error={}

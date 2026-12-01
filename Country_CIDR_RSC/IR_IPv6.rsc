@@ -1229,6 +1229,7 @@
 :do { add list=IR address=2a0d:2880::/29 } on-error={}
 :do { add list=IR address=2a0d:3ec0::/29 } on-error={}
 :do { add list=IR address=2a0d:4680::/29 } on-error={}
+:do { add list=IR address=2a0d:4ac0::/40 } on-error={}
 :do { add list=IR address=2a0d:6600::/29 } on-error={}
 :do { add list=IR address=2a0d:7180::/29 } on-error={}
 :do { add list=IR address=2a0d:7780::/29 } on-error={}

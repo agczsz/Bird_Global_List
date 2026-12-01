@@ -31,7 +31,7 @@
 :do { add list=SD address=41.202.160.0/19 } on-error={}
 :do { add list=SD address=41.209.64.0/18 } on-error={}
 :do { add list=SD address=41.218.0.0/23 } on-error={}
-:do { add list=SD address=41.218.3.0/27 } on-error={}
+:do { add list=SD address=41.218.3.0/24 } on-error={}
 :do { add list=SD address=41.218.4.0/28 } on-error={}
 :do { add list=SD address=41.218.5.0/24 } on-error={}
 :do { add list=SD address=41.218.8.0/21 } on-error={}
@@ -184,14 +184,7 @@
 :do { add list=SD address=196.29.181.0/24 } on-error={}
 :do { add list=SD address=196.29.182.0/23 } on-error={}
 :do { add list=SD address=196.29.184.0/21 } on-error={}
-:do { add list=SD address=196.48.183.0/24 } on-error={}
 :do { add list=SD address=196.49.66.0/24 } on-error={}
-:do { add list=SD address=196.56.183.0/24 } on-error={}
-:do { add list=SD address=196.57.183.0/24 } on-error={}
-:do { add list=SD address=196.58.183.0/24 } on-error={}
-:do { add list=SD address=196.197.183.0/24 } on-error={}
-:do { add list=SD address=196.198.183.0/24 } on-error={}
-:do { add list=SD address=196.199.183.0/24 } on-error={}
 :do { add list=SD address=196.202.128.0/19 } on-error={}
 :do { add list=SD address=196.223.20.0/24 } on-error={}
 :do { add list=SD address=196.223.152.0/21 } on-error={}

@@ -57,7 +57,6 @@
 :do { add list=AR address=2001:470:1f2b:18c::/64 } on-error={}
 :do { add list=AR address=2001:470:1f2b:190::/64 } on-error={}
 :do { add list=AR address=2001:470:1f2b:192::/64 } on-error={}
-:do { add list=AR address=2001:470:1f2b:19d::/64 } on-error={}
 :do { add list=AR address=2001:470:1f2b:1b6::/64 } on-error={}
 :do { add list=AR address=2001:470:1f2b:218::/64 } on-error={}
 :do { add list=AR address=2001:470:1f2b:22d::/64 } on-error={}
@@ -3819,11 +3818,7 @@
 :do { add list=AR address=2803:4f20:f958::/45 } on-error={}
 :do { add list=AR address=2803:4f20:f960::/43 } on-error={}
 :do { add list=AR address=2803:4f20:f980::/41 } on-error={}
-:do { add list=AR address=2803:4f20:fa00::/47 } on-error={}
-:do { add list=AR address=2803:4f20:fa03::/48 } on-error={}
-:do { add list=AR address=2803:4f20:fa04::/46 } on-error={}
-:do { add list=AR address=2803:4f20:fa08::/45 } on-error={}
-:do { add list=AR address=2803:4f20:fa10::/44 } on-error={}
+:do { add list=AR address=2803:4f20:fa00::/43 } on-error={}
 :do { add list=AR address=2803:4f20:fa20::/45 } on-error={}
 :do { add list=AR address=2803:4f20:fa28::/46 } on-error={}
 :do { add list=AR address=2803:4f20:fa2c::/47 } on-error={}
@@ -4139,7 +4134,6 @@
 :do { add list=AR address=2803:5ce0:800::/40 } on-error={}
 :do { add list=AR address=2803:5ce0:900::/40 } on-error={}
 :do { add list=AR address=2803:5ce0:a00::/40 } on-error={}
-:do { add list=AR address=2803:5ce0:b0e::/48 } on-error={}
 :do { add list=AR address=2803:5ce0:f00::/40 } on-error={}
 :do { add list=AR address=2803:5ce0:1000::/36 } on-error={}
 :do { add list=AR address=2803:5ce0:2000::/35 } on-error={}

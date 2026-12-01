@@ -3,6 +3,7 @@
 :do { add list=GE address=2.57.60.0/23 } on-error={}
 :do { add list=GE address=2.57.62.0/23 } on-error={}
 :do { add list=GE address=2.57.216.0/22 } on-error={}
+:do { add list=GE address=2.216.68.0/23 } on-error={}
 :do { add list=GE address=5.10.32.0/24 } on-error={}
 :do { add list=GE address=5.10.33.0/24 } on-error={}
 :do { add list=GE address=5.10.34.0/23 } on-error={}
@@ -172,6 +173,7 @@
 :do { add list=GE address=88.210.192.0/18 } on-error={}
 :do { add list=GE address=88.218.112.0/24 } on-error={}
 :do { add list=GE address=89.150.0.0/23 } on-error={}
+:do { add list=GE address=89.184.21.0/24 } on-error={}
 :do { add list=GE address=89.232.0.0/22 } on-error={}
 :do { add list=GE address=89.232.4.0/22 } on-error={}
 :do { add list=GE address=89.232.8.0/21 } on-error={}
@@ -222,7 +224,6 @@
 :do { add list=GE address=94.100.224.0/20 } on-error={}
 :do { add list=GE address=94.137.160.0/19 } on-error={}
 :do { add list=GE address=94.233.203.80/28 } on-error={}
-:do { add list=GE address=94.233.203.224/27 } on-error={}
 :do { add list=GE address=94.233.207.160/28 } on-error={}
 :do { add list=GE address=94.233.207.176/29 } on-error={}
 :do { add list=GE address=94.233.211.0/24 } on-error={}
@@ -363,6 +364,7 @@
 :do { add list=GE address=178.134.248.0/22 } on-error={}
 :do { add list=GE address=178.134.252.0/23 } on-error={}
 :do { add list=GE address=178.134.255.0/24 } on-error={}
+:do { add list=GE address=178.171.108.0/23 } on-error={}
 :do { add list=GE address=178.217.72.0/21 } on-error={}
 :do { add list=GE address=178.236.48.0/20 } on-error={}
 :do { add list=GE address=178.249.16.0/21 } on-error={}
@@ -378,7 +380,6 @@
 :do { add list=GE address=185.30.106.0/23 } on-error={}
 :do { add list=GE address=185.36.244.0/22 } on-error={}
 :do { add list=GE address=185.41.156.0/22 } on-error={}
-:do { add list=GE address=185.44.117.0/24 } on-error={}
 :do { add list=GE address=185.46.176.0/22 } on-error={}
 :do { add list=GE address=185.49.164.0/22 } on-error={}
 :do { add list=GE address=185.50.236.0/24 } on-error={}
@@ -418,7 +419,6 @@
 :do { add list=GE address=185.134.172.0/23 } on-error={}
 :do { add list=GE address=185.134.174.0/24 } on-error={}
 :do { add list=GE address=185.134.175.0/24 } on-error={}
-:do { add list=GE address=185.137.178.0/24 } on-error={}
 :do { add list=GE address=185.139.56.0/22 } on-error={}
 :do { add list=GE address=185.139.116.0/23 } on-error={}
 :do { add list=GE address=185.139.118.0/24 } on-error={}
@@ -520,7 +520,6 @@
 :do { add list=GE address=196.198.210.0/24 } on-error={}
 :do { add list=GE address=196.199.210.0/24 } on-error={}
 :do { add list=GE address=206.53.48.0/24 } on-error={}
-:do { add list=GE address=212.5.49.0/25 } on-error={}
 :do { add list=GE address=212.27.228.62/31 } on-error={}
 :do { add list=GE address=212.27.228.94/31 } on-error={}
 :do { add list=GE address=212.27.228.96/30 } on-error={}

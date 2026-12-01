@@ -163,13 +163,6 @@
 :do { add list=TJ address=195.68.177.249/32 } on-error={}
 :do { add list=TJ address=195.246.102.0/23 } on-error={}
 :do { add list=TJ address=195.246.192.0/24 } on-error={}
-:do { add list=TJ address=196.48.188.0/24 } on-error={}
-:do { add list=TJ address=196.56.188.0/24 } on-error={}
-:do { add list=TJ address=196.57.188.0/24 } on-error={}
-:do { add list=TJ address=196.58.188.0/24 } on-error={}
-:do { add list=TJ address=196.197.188.0/24 } on-error={}
-:do { add list=TJ address=196.198.188.0/24 } on-error={}
-:do { add list=TJ address=196.199.188.0/24 } on-error={}
 :do { add list=TJ address=202.70.158.169/32 } on-error={}
 :do { add list=TJ address=212.165.181.128/25 } on-error={}
 :do { add list=TJ address=213.156.252.9/32 } on-error={}

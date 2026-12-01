@@ -448,13 +448,6 @@
 :do { add list=MK address=195.189.206.0/24 } on-error={}
 :do { add list=MK address=195.200.246.0/24 } on-error={}
 :do { add list=MK address=195.200.247.0/24 } on-error={}
-:do { add list=MK address=196.48.150.0/24 } on-error={}
-:do { add list=MK address=196.56.150.0/24 } on-error={}
-:do { add list=MK address=196.57.150.0/24 } on-error={}
-:do { add list=MK address=196.58.150.0/24 } on-error={}
-:do { add list=MK address=196.197.150.0/24 } on-error={}
-:do { add list=MK address=196.198.150.0/24 } on-error={}
-:do { add list=MK address=196.199.150.0/24 } on-error={}
 :do { add list=MK address=198.54.100.56/31 } on-error={}
 :do { add list=MK address=198.133.206.0/24 } on-error={}
 :do { add list=MK address=202.27.83.0/24 } on-error={}

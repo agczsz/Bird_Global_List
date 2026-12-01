@@ -20,6 +20,7 @@
 :do { add list=BS address=2606:54c1:1:2ed::/64 } on-error={}
 :do { add list=BS address=2606:54c3:0:7fd::/64 } on-error={}
 :do { add list=BS address=2607:300::/32 } on-error={}
+:do { add list=BS address=2607:740:36::/48 } on-error={}
 :do { add list=BS address=2607:6b80:78::/48 } on-error={}
 :do { add list=BS address=2607:fe68::/36 } on-error={}
 :do { add list=BS address=2607:fe68:1000::/46 } on-error={}

@@ -215,9 +215,12 @@
 :do { add list=GU address=114.142.255.128/25 } on-error={}
 :do { add list=GU address=116.68.0.0/19 } on-error={}
 :do { add list=GU address=117.20.120.0/21 } on-error={}
+:do { add list=GU address=119.252.112.1/32 } on-error={}
+:do { add list=GU address=119.252.112.2/32 } on-error={}
 :do { add list=GU address=119.252.112.24/32 } on-error={}
 :do { add list=GU address=119.252.112.27/32 } on-error={}
 :do { add list=GU address=119.252.112.142/32 } on-error={}
+:do { add list=GU address=119.252.112.168/31 } on-error={}
 :do { add list=GU address=119.252.112.176/31 } on-error={}
 :do { add list=GU address=119.252.112.181/32 } on-error={}
 :do { add list=GU address=120.29.200.0/21 } on-error={}

@@ -247,9 +247,7 @@
 :do { add list=UG address=2c0f:ff18:4000::/34 } on-error={}
 :do { add list=UG address=2c0f:ff18:8000::/33 } on-error={}
 :do { add list=UG address=2c0f:ff98::/32 } on-error={}
-:do { add list=UG address=2c0f:ffa0:2::/126 } on-error={}
-:do { add list=UG address=2c0f:ffa0:2::4/127 } on-error={}
-:do { add list=UG address=2c0f:ffa0:2::7/128 } on-error={}
+:do { add list=UG address=2c0f:ffa0:2::/125 } on-error={}
 :do { add list=UG address=2c0f:ffa0:2::8/128 } on-error={}
 :do { add list=UG address=2c0f:ffa0:2::a/127 } on-error={}
 :do { add list=UG address=2c0f:ffa0:2::c/126 } on-error={}
@@ -330,7 +328,10 @@
 :do { add list=UG address=2c0f:ffa0:2:4000::/50 } on-error={}
 :do { add list=UG address=2c0f:ffa0:2:8000::/49 } on-error={}
 :do { add list=UG address=2c0f:ffa0:3::/48 } on-error={}
-:do { add list=UG address=2c0f:ffa0:4::/48 } on-error={}
+:do { add list=UG address=2c0f:ffa0:4::5/128 } on-error={}
+:do { add list=UG address=2c0f:ffa0:4::6/128 } on-error={}
+:do { add list=UG address=2c0f:ffa0:4::9/128 } on-error={}
+:do { add list=UG address=2c0f:ffa0:4::a/128 } on-error={}
 :do { add list=UG address=2c0f:ffa0:10::/48 } on-error={}
 :do { add list=UG address=2c0f:ffa0:12::/47 } on-error={}
 :do { add list=UG address=2c0f:ffa0:14::/46 } on-error={}

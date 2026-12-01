@@ -29,7 +29,6 @@
 :do { add list=SX address=65.208.123.186/32 } on-error={}
 :do { add list=SX address=65.208.123.188/31 } on-error={}
 :do { add list=SX address=65.208.123.191/32 } on-error={}
-:do { add list=SX address=65.208.123.195/32 } on-error={}
 :do { add list=SX address=65.208.123.196/32 } on-error={}
 :do { add list=SX address=65.208.123.198/31 } on-error={}
 :do { add list=SX address=65.208.123.200/32 } on-error={}
