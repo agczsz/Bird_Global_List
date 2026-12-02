@@ -4,7 +4,6 @@
 :do { add list=PS address=2001:678:dfc::/48 } on-error={}
 :do { add list=PS address=2001:7f8:72::/48 } on-error={}
 :do { add list=PS address=2001:7f8:12b::/48 } on-error={}
-:do { add list=PS address=2001:2035:0:25db::2/128 } on-error={}
 :do { add list=PS address=2001:4860:7:223::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:623::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:1423::/64 } on-error={}
@@ -240,6 +239,7 @@
 :do { add list=PS address=2a12:cf40::/32 } on-error={}
 :do { add list=PS address=2a13:9500:64::/48 } on-error={}
 :do { add list=PS address=2a13:9500:1e4:a4::/64 } on-error={}
+:do { add list=PS address=2a13:9500:1e4:b25::/64 } on-error={}
 :do { add list=PS address=2a13:a5c3:d64c::/46 } on-error={}
 :do { add list=PS address=2a13:a5c7:31cf::/48 } on-error={}
 :do { add list=PS address=2a13:b487:5036::/48 } on-error={}

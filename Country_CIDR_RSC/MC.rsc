@@ -18,18 +18,16 @@
 :do { add list=MC address=40.90.65.84/32 } on-error={}
 :do { add list=MC address=40.90.65.90/32 } on-error={}
 :do { add list=MC address=40.90.65.100/32 } on-error={}
-:do { add list=MC address=40.90.65.120/32 } on-error={}
 :do { add list=MC address=40.90.66.33/32 } on-error={}
 :do { add list=MC address=51.10.15.214/32 } on-error={}
+:do { add list=MC address=51.10.52.56/32 } on-error={}
 :do { add list=MC address=51.10.52.58/32 } on-error={}
 :do { add list=MC address=51.10.52.60/32 } on-error={}
-:do { add list=MC address=51.10.52.64/32 } on-error={}
 :do { add list=MC address=51.10.55.57/32 } on-error={}
 :do { add list=MC address=51.10.55.76/30 } on-error={}
 :do { add list=MC address=51.10.55.84/30 } on-error={}
 :do { add list=MC address=51.10.55.88/30 } on-error={}
 :do { add list=MC address=51.10.55.92/31 } on-error={}
-:do { add list=MC address=51.10.59.175/32 } on-error={}
 :do { add list=MC address=69.84.203.0/26 } on-error={}
 :do { add list=MC address=69.195.191.8/31 } on-error={}
 :do { add list=MC address=75.125.125.0/24 } on-error={}
@@ -64,9 +62,6 @@
 :do { add list=MC address=104.28.254.170/32 } on-error={}
 :do { add list=MC address=104.29.207.89/32 } on-error={}
 :do { add list=MC address=104.29.207.90/31 } on-error={}
-:do { add list=MC address=104.44.54.129/32 } on-error={}
-:do { add list=MC address=104.44.54.135/32 } on-error={}
-:do { add list=MC address=104.212.67.155/32 } on-error={}
 :do { add list=MC address=128.77.119.128/27 } on-error={}
 :do { add list=MC address=130.41.27.128/25 } on-error={}
 :do { add list=MC address=130.41.77.192/26 } on-error={}
@@ -168,8 +163,8 @@
 :do { add list=MC address=195.20.192.0/23 } on-error={}
 :do { add list=MC address=195.78.0.0/19 } on-error={}
 :do { add list=MC address=202.181.129.168/29 } on-error={}
-:do { add list=MC address=206.123.130.0/24 } on-error={}
 :do { add list=MC address=206.182.133.0/24 } on-error={}
+:do { add list=MC address=207.46.42.73/32 } on-error={}
 :do { add list=MC address=207.46.42.74/32 } on-error={}
 :do { add list=MC address=208.127.11.129/32 } on-error={}
 :do { add list=MC address=208.127.11.130/31 } on-error={}
@@ -245,3 +240,4 @@
 :do { add list=MC address=209.206.29.192/28 } on-error={}
 :do { add list=MC address=213.133.72.0/21 } on-error={}
 :do { add list=MC address=213.193.238.0/23 } on-error={}
+:do { add list=MC address=213.242.126.90/32 } on-error={}

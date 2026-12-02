@@ -49,6 +49,7 @@
 :do { add list=KY address=2a09:3f00:3c42::/48 } on-error={}
 :do { add list=KY address=2a09:3f00:3c6d::/48 } on-error={}
 :do { add list=KY address=2a09:3f00:3c6e::/48 } on-error={}
+:do { add list=KY address=2a09:3f00:3c7d::/48 } on-error={}
 :do { add list=KY address=2a09:3f00:3c88::/48 } on-error={}
 :do { add list=KY address=2a09:bac1:4000::/64 } on-error={}
 :do { add list=KY address=2a09:bac1:4020::/64 } on-error={}

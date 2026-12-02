@@ -198,6 +198,7 @@
 :do { add list=BH address=2a12:f382:9500::/40 } on-error={}
 :do { add list=BH address=2a13:240:ff00::/40 } on-error={}
 :do { add list=BH address=2a13:9500:1e4:1b1::/64 } on-error={}
+:do { add list=BH address=2a13:9500:1e4:338::/64 } on-error={}
 :do { add list=BH address=2a13:a5c3:d40c::/46 } on-error={}
 :do { add list=BH address=2a13:b487:5030::/48 } on-error={}
 :do { add list=BH address=2a14:2d45:1600::/40 } on-error={}

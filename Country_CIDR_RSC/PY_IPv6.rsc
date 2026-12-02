@@ -319,6 +319,7 @@
 :do { add list=PY address=2a0f:ca80:1339:bd::/64 } on-error={}
 :do { add list=PY address=2a0f:ca80:1339:182::/64 } on-error={}
 :do { add list=PY address=2a0f:ca80:b00b:36::/64 } on-error={}
+:do { add list=PY address=2a0f:ca81:b00b:105::/64 } on-error={}
 :do { add list=PY address=2a10:500:c600::/40 } on-error={}
 :do { add list=PY address=2a10:24c0:54e4::/47 } on-error={}
 :do { add list=PY address=2a10:24c0:54e6::/48 } on-error={}

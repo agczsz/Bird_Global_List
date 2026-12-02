@@ -83,7 +83,6 @@
 :do { add list=ET address=164.137.228.0/24 } on-error={}
 :do { add list=ET address=164.160.184.0/22 } on-error={}
 :do { add list=ET address=165.220.244.144/29 } on-error={}
-:do { add list=ET address=169.159.194.130/32 } on-error={}
 :do { add list=ET address=172.224.230.80/28 } on-error={}
 :do { add list=ET address=172.224.230.96/31 } on-error={}
 :do { add list=ET address=172.225.116.160/31 } on-error={}

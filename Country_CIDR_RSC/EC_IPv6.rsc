@@ -87,8 +87,8 @@
 :do { add list=EC address=2001:1498:1:b13::/64 } on-error={}
 :do { add list=EC address=2001:1498:1:b1e::/64 } on-error={}
 :do { add list=EC address=2001:1498:1:2802::/64 } on-error={}
-:do { add list=EC address=2001:1900:234f:e::/64 } on-error={}
 :do { add list=EC address=2001:2035:0:402::2/128 } on-error={}
+:do { add list=EC address=2001:2035:0:1051::2/128 } on-error={}
 :do { add list=EC address=2001:2035:0:1c57::2/128 } on-error={}
 :do { add list=EC address=2001:4860:7:308::/64 } on-error={}
 :do { add list=EC address=2001:4860:7:708::/64 } on-error={}
@@ -223,7 +223,6 @@
 :do { add list=EC address=2800:370:1::/48 } on-error={}
 :do { add list=EC address=2800:370:2::/48 } on-error={}
 :do { add list=EC address=2800:370:3::/48 } on-error={}
-:do { add list=EC address=2800:370:4::/48 } on-error={}
 :do { add list=EC address=2800:370:5::/48 } on-error={}
 :do { add list=EC address=2800:370:6::/47 } on-error={}
 :do { add list=EC address=2800:370:8::/47 } on-error={}
@@ -1476,9 +1475,7 @@
 :do { add list=EC address=2800:bf0:b4c8::/45 } on-error={}
 :do { add list=EC address=2800:bf0:b4d0::/44 } on-error={}
 :do { add list=EC address=2800:bf0:b4e0::/46 } on-error={}
-:do { add list=EC address=2800:bf0:b4e4::/48 } on-error={}
-:do { add list=EC address=2800:bf0:b4e5::/48 } on-error={}
-:do { add list=EC address=2800:bf0:b4e6::/47 } on-error={}
+:do { add list=EC address=2800:bf0:b4e4::/46 } on-error={}
 :do { add list=EC address=2800:bf0:b4e8::/45 } on-error={}
 :do { add list=EC address=2800:bf0:b4f0::/44 } on-error={}
 :do { add list=EC address=2800:bf0:b500::/48 } on-error={}
@@ -1507,7 +1504,9 @@
 :do { add list=EC address=2800:bf0:b552::/47 } on-error={}
 :do { add list=EC address=2800:bf0:b554::/46 } on-error={}
 :do { add list=EC address=2800:bf0:b558::/45 } on-error={}
-:do { add list=EC address=2800:bf0:b560::/46 } on-error={}
+:do { add list=EC address=2800:bf0:b560::/48 } on-error={}
+:do { add list=EC address=2800:bf0:b561::/48 } on-error={}
+:do { add list=EC address=2800:bf0:b562::/47 } on-error={}
 :do { add list=EC address=2800:bf0:b564::/47 } on-error={}
 :do { add list=EC address=2800:bf0:b566::/47 } on-error={}
 :do { add list=EC address=2800:bf0:b568::/45 } on-error={}
@@ -2110,8 +2109,7 @@
 :do { add list=EC address=2803:7260::/32 } on-error={}
 :do { add list=EC address=2803:7890::/40 } on-error={}
 :do { add list=EC address=2803:7890:100::/40 } on-error={}
-:do { add list=EC address=2803:7890:200::/40 } on-error={}
-:do { add list=EC address=2803:7890:300::/40 } on-error={}
+:do { add list=EC address=2803:7890:200::/39 } on-error={}
 :do { add list=EC address=2803:7890:400::/38 } on-error={}
 :do { add list=EC address=2803:7890:800::/37 } on-error={}
 :do { add list=EC address=2803:7890:1000::/36 } on-error={}

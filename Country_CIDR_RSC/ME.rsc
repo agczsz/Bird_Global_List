@@ -147,5 +147,5 @@
 :do { add list=ME address=213.133.0.0/19 } on-error={}
 :do { add list=ME address=213.149.96.0/19 } on-error={}
 :do { add list=ME address=213.196.64.0/19 } on-error={}
-:do { add list=ME address=213.253.116.232/29 } on-error={}
+:do { add list=ME address=213.253.116.232/30 } on-error={}
 :do { add list=ME address=213.253.116.240/29 } on-error={}

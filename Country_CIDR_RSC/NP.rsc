@@ -204,7 +204,6 @@
 :do { add list=NP address=103.167.187.0/24 } on-error={}
 :do { add list=NP address=103.167.228.0/23 } on-error={}
 :do { add list=NP address=103.167.232.0/23 } on-error={}
-:do { add list=NP address=103.170.75.0/24 } on-error={}
 :do { add list=NP address=103.170.223.0/24 } on-error={}
 :do { add list=NP address=103.171.242.0/24 } on-error={}
 :do { add list=NP address=103.171.243.0/24 } on-error={}
@@ -243,8 +242,6 @@
 :do { add list=NP address=103.214.0.0/23 } on-error={}
 :do { add list=NP address=103.224.106.0/24 } on-error={}
 :do { add list=NP address=103.225.212.14/32 } on-error={}
-:do { add list=NP address=103.225.212.146/32 } on-error={}
-:do { add list=NP address=103.225.213.33/32 } on-error={}
 :do { add list=NP address=103.225.244.0/22 } on-error={}
 :do { add list=NP address=103.232.152.0/22 } on-error={}
 :do { add list=NP address=103.232.228.0/22 } on-error={}
@@ -330,6 +327,7 @@
 :do { add list=NP address=111.119.52.0/22 } on-error={}
 :do { add list=NP address=111.119.56.0/21 } on-error={}
 :do { add list=NP address=113.199.128.0/17 } on-error={}
+:do { add list=NP address=116.0.84.131/32 } on-error={}
 :do { add list=NP address=116.66.192.0/21 } on-error={}
 :do { add list=NP address=116.68.208.0/24 } on-error={}
 :do { add list=NP address=116.68.209.0/25 } on-error={}

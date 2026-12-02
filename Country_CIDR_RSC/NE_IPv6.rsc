@@ -13,7 +13,6 @@
 :do { add list=NE address=2606:54c0:4cb8::/45 } on-error={}
 :do { add list=NE address=2606:54c1:1:176::/64 } on-error={}
 :do { add list=NE address=2606:54c3:0:1101::/64 } on-error={}
-:do { add list=NE address=2607:8940:2166:800::/56 } on-error={}
 :do { add list=NE address=2620:134:b054:100::94/127 } on-error={}
 :do { add list=NE address=2a02:26f7:ed80:4000::/64 } on-error={}
 :do { add list=NE address=2a02:26f7:ed80:c600::/64 } on-error={}

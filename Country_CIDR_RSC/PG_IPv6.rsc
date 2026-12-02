@@ -142,6 +142,5 @@
 :do { add list=PG address=2a12:f381:2e00::/40 } on-error={}
 :do { add list=PG address=2a12:f382:2e00::/40 } on-error={}
 :do { add list=PG address=2a13:241:4200::/40 } on-error={}
-:do { add list=PG address=2a13:9500:1e4:18d::/64 } on-error={}
 :do { add list=PG address=2a14:2d45:ae00::/40 } on-error={}
 :do { add list=PG address=2a14:67c2:8d8::/48 } on-error={}

@@ -15,6 +15,8 @@
 :do { add list=CW address=2607:f438:0:2202:190:242:166:56/128 } on-error={}
 :do { add list=CW address=2607:f438:0:2202:190:242:166:60/128 } on-error={}
 :do { add list=CW address=2607:f438:0:2203::/64 } on-error={}
+:do { add list=CW address=2607:f438:0:4007:190:242:173:36/128 } on-error={}
+:do { add list=CW address=2607:f438:0:4007:190:242:173:40/128 } on-error={}
 :do { add list=CW address=2800:2e0::/32 } on-error={}
 :do { add list=CW address=2800:530::/32 } on-error={}
 :do { add list=CW address=2800:9e0::/32 } on-error={}

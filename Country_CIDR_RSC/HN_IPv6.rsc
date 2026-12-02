@@ -38,7 +38,6 @@
 :do { add list=HN address=2606:54c3:0:434::/64 } on-error={}
 :do { add list=HN address=2607:7d40:5000::/48 } on-error={}
 :do { add list=HN address=2607:f438:0:3000::/56 } on-error={}
-:do { add list=HN address=2607:f438:0:3200::/56 } on-error={}
 :do { add list=HN address=2620:0:876:5600::/56 } on-error={}
 :do { add list=HN address=2620:171:3f::/48 } on-error={}
 :do { add list=HN address=2800:6a0::/32 } on-error={}
@@ -390,6 +389,5 @@
 :do { add list=HN address=2a12:f381:d600::/40 } on-error={}
 :do { add list=HN address=2a12:f382:d600::/40 } on-error={}
 :do { add list=HN address=2a13:241:2100::/40 } on-error={}
-:do { add list=HN address=2a13:9500:1e4:43d::/64 } on-error={}
 :do { add list=HN address=2a14:2d45:6000::/40 } on-error={}
 :do { add list=HN address=2a14:67c2:8db::/48 } on-error={}

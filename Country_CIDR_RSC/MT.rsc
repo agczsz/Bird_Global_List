@@ -126,10 +126,8 @@
 :do { add list=MT address=83.142.255.0/24 } on-error={}
 :do { add list=MT address=84.255.0.0/18 } on-error={}
 :do { add list=MT address=85.119.120.0/21 } on-error={}
-:do { add list=MT address=85.184.97.128/31 } on-error={}
-:do { add list=MT address=85.184.97.132/31 } on-error={}
-:do { add list=MT address=85.184.97.138/31 } on-error={}
-:do { add list=MT address=85.184.97.140/30 } on-error={}
+:do { add list=MT address=85.184.97.0/25 } on-error={}
+:do { add list=MT address=85.184.97.128/28 } on-error={}
 :do { add list=MT address=85.184.97.153/32 } on-error={}
 :do { add list=MT address=85.184.97.154/31 } on-error={}
 :do { add list=MT address=85.184.97.156/30 } on-error={}
@@ -304,7 +302,12 @@
 :do { add list=MT address=185.63.72.128/25 } on-error={}
 :do { add list=MT address=185.63.73.16/28 } on-error={}
 :do { add list=MT address=185.63.73.32/27 } on-error={}
-:do { add list=MT address=185.63.73.64/26 } on-error={}
+:do { add list=MT address=185.63.73.65/32 } on-error={}
+:do { add list=MT address=185.63.73.66/31 } on-error={}
+:do { add list=MT address=185.63.73.68/30 } on-error={}
+:do { add list=MT address=185.63.73.72/29 } on-error={}
+:do { add list=MT address=185.63.73.80/28 } on-error={}
+:do { add list=MT address=185.63.73.96/27 } on-error={}
 :do { add list=MT address=185.63.73.144/28 } on-error={}
 :do { add list=MT address=185.63.73.160/27 } on-error={}
 :do { add list=MT address=185.63.73.196/30 } on-error={}
@@ -406,6 +409,7 @@
 :do { add list=MT address=195.138.224.0/21 } on-error={}
 :do { add list=MT address=195.149.126.0/24 } on-error={}
 :do { add list=MT address=195.158.64.0/18 } on-error={}
+:do { add list=MT address=195.160.232.0/29 } on-error={}
 :do { add list=MT address=195.160.232.104/29 } on-error={}
 :do { add list=MT address=195.160.233.0/24 } on-error={}
 :do { add list=MT address=195.160.235.0/24 } on-error={}
@@ -460,7 +464,8 @@
 :do { add list=MT address=217.168.160.240/28 } on-error={}
 :do { add list=MT address=217.168.161.0/24 } on-error={}
 :do { add list=MT address=217.168.162.0/24 } on-error={}
-:do { add list=MT address=217.168.163.0/30 } on-error={}
+:do { add list=MT address=217.168.163.0/31 } on-error={}
+:do { add list=MT address=217.168.163.3/32 } on-error={}
 :do { add list=MT address=217.168.163.4/31 } on-error={}
 :do { add list=MT address=217.168.163.7/32 } on-error={}
 :do { add list=MT address=217.168.163.8/30 } on-error={}

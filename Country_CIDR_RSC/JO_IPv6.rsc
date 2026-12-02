@@ -239,7 +239,7 @@
 :do { add list=JO address=2a10:24c4:6660::/44 } on-error={}
 :do { add list=JO address=2a10:2f00:152::/48 } on-error={}
 :do { add list=JO address=2a10:9740:1::/48 } on-error={}
-:do { add list=JO address=2a10:9740:4::/47 } on-error={}
+:do { add list=JO address=2a10:9740:5::/48 } on-error={}
 :do { add list=JO address=2a10:9740:6::/47 } on-error={}
 :do { add list=JO address=2a10:9740:8::/45 } on-error={}
 :do { add list=JO address=2a10:9740:10::/44 } on-error={}

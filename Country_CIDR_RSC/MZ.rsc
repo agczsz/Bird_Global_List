@@ -1,6 +1,7 @@
 /log info "Loading MZ IPv4 Address List"
 /ip firewall address-list
 :do { add list=MZ address=5.62.63.32/30 } on-error={}
+:do { add list=MZ address=35.97.4.237/32 } on-error={}
 :do { add list=MZ address=41.60.216.0/24 } on-error={}
 :do { add list=MZ address=41.76.0.0/21 } on-error={}
 :do { add list=MZ address=41.76.144.0/21 } on-error={}
@@ -21,7 +22,8 @@
 :do { add list=MZ address=41.220.202.0/23 } on-error={}
 :do { add list=MZ address=41.220.204.0/22 } on-error={}
 :do { add list=MZ address=41.221.64.0/20 } on-error={}
-:do { add list=MZ address=41.221.208.0/24 } on-error={}
+:do { add list=MZ address=41.221.208.93/32 } on-error={}
+:do { add list=MZ address=41.221.208.94/31 } on-error={}
 :do { add list=MZ address=41.221.216.66/32 } on-error={}
 :do { add list=MZ address=41.223.124.0/22 } on-error={}
 :do { add list=MZ address=41.223.152.0/22 } on-error={}
@@ -114,7 +116,6 @@
 :do { add list=MZ address=105.16.4.102/32 } on-error={}
 :do { add list=MZ address=105.16.4.105/32 } on-error={}
 :do { add list=MZ address=105.16.4.106/32 } on-error={}
-:do { add list=MZ address=105.16.4.108/30 } on-error={}
 :do { add list=MZ address=105.16.4.253/32 } on-error={}
 :do { add list=MZ address=105.16.4.254/32 } on-error={}
 :do { add list=MZ address=105.16.8.190/32 } on-error={}
@@ -186,7 +187,14 @@
 :do { add list=MZ address=160.242.32.88/30 } on-error={}
 :do { add list=MZ address=160.242.32.92/31 } on-error={}
 :do { add list=MZ address=160.242.32.94/32 } on-error={}
-:do { add list=MZ address=160.242.32.96/27 } on-error={}
+:do { add list=MZ address=160.242.32.96/29 } on-error={}
+:do { add list=MZ address=160.242.32.104/32 } on-error={}
+:do { add list=MZ address=160.242.32.106/31 } on-error={}
+:do { add list=MZ address=160.242.32.108/30 } on-error={}
+:do { add list=MZ address=160.242.32.112/29 } on-error={}
+:do { add list=MZ address=160.242.32.120/32 } on-error={}
+:do { add list=MZ address=160.242.32.122/31 } on-error={}
+:do { add list=MZ address=160.242.32.124/30 } on-error={}
 :do { add list=MZ address=160.242.32.128/25 } on-error={}
 :do { add list=MZ address=160.242.33.0/24 } on-error={}
 :do { add list=MZ address=160.242.34.0/23 } on-error={}
@@ -248,7 +256,6 @@
 :do { add list=MZ address=197.211.127.64/26 } on-error={}
 :do { add list=MZ address=197.218.0.0/15 } on-error={}
 :do { add list=MZ address=197.231.216.0/22 } on-error={}
-:do { add list=MZ address=197.234.67.120/32 } on-error={}
 :do { add list=MZ address=197.235.0.0/16 } on-error={}
 :do { add list=MZ address=197.242.160.0/20 } on-error={}
 :do { add list=MZ address=197.249.0.0/16 } on-error={}

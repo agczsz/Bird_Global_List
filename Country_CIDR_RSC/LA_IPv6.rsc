@@ -12,9 +12,7 @@
 :do { add list=LA address=2001:470:b99a::/48 } on-error={}
 :do { add list=LA address=2001:470:b9c2::/48 } on-error={}
 :do { add list=LA address=2001:470:c935::/48 } on-error={}
-:do { add list=LA address=2001:470:f637::/48 } on-error={}
 :do { add list=LA address=2001:470:fb55::/48 } on-error={}
-:do { add list=LA address=2001:470:fe1b::/48 } on-error={}
 :do { add list=LA address=2001:d30:c::/48 } on-error={}
 :do { add list=LA address=2001:d30:10e::/48 } on-error={}
 :do { add list=LA address=2001:df0:bf::/48 } on-error={}
@@ -84,7 +82,7 @@
 :do { add list=LA address=2606:54c0:4778::/45 } on-error={}
 :do { add list=LA address=2606:54c1:1:2ea::/64 } on-error={}
 :do { add list=LA address=2606:54c3:0:80e::/64 } on-error={}
-:do { add list=LA address=2607:6b80:38:1001::/64 } on-error={}
+:do { add list=LA address=2607:6b80:38:1000::/63 } on-error={}
 :do { add list=LA address=2607:6b80:38:1010::/60 } on-error={}
 :do { add list=LA address=2607:6b80:38:1020::/59 } on-error={}
 :do { add list=LA address=2607:6b80:38:1040::/58 } on-error={}

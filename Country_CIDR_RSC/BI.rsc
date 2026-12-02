@@ -107,14 +107,10 @@
 :do { add list=BI address=197.231.250.240/31 } on-error={}
 :do { add list=BI address=197.231.250.244/30 } on-error={}
 :do { add list=BI address=197.231.250.248/29 } on-error={}
-:do { add list=BI address=197.231.251.0/28 } on-error={}
 :do { add list=BI address=197.231.251.16/30 } on-error={}
-:do { add list=BI address=197.231.251.24/29 } on-error={}
-:do { add list=BI address=197.231.251.32/27 } on-error={}
-:do { add list=BI address=197.231.251.64/26 } on-error={}
+:do { add list=BI address=197.231.251.28/30 } on-error={}
 :do { add list=BI address=197.231.251.128/26 } on-error={}
 :do { add list=BI address=197.231.251.192/31 } on-error={}
-:do { add list=BI address=197.231.251.195/32 } on-error={}
 :do { add list=BI address=197.231.251.196/30 } on-error={}
 :do { add list=BI address=197.231.251.200/29 } on-error={}
 :do { add list=BI address=197.231.251.208/28 } on-error={}

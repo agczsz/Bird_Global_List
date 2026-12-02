@@ -71,21 +71,6 @@
 :do { add list=AQ address=2a06:a005:2d12::/47 } on-error={}
 :do { add list=AQ address=2a06:a005:2d14::/46 } on-error={}
 :do { add list=AQ address=2a06:a005:2d18::/45 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:2::/63 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:4::/62 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:8::/61 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:10::/60 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:20::/59 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:40::/58 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:80::/57 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:100::/56 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:200::/55 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:400::/54 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:800::/53 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:1000::/52 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:2000::/51 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:4000::/50 } on-error={}
-:do { add list=AQ address=2a07:54c1:41ee:8000::/49 } on-error={}
 :do { add list=AQ address=2a07:d887:800::/40 } on-error={}
 :do { add list=AQ address=2a09:3f00:3c0a::/48 } on-error={}
 :do { add list=AQ address=2a09:3f00:3c74::/48 } on-error={}
@@ -172,6 +157,7 @@
 :do { add list=AQ address=2a0a:d685:1e0:2000::/51 } on-error={}
 :do { add list=AQ address=2a0a:d685:1e0:4000::/50 } on-error={}
 :do { add list=AQ address=2a0a:d685:1e0:8000::/49 } on-error={}
+:do { add list=AQ address=2a0a:d685:1e1::/48 } on-error={}
 :do { add list=AQ address=2a0a:d685:1fd::/48 } on-error={}
 :do { add list=AQ address=2a0b:4e07:a9::/48 } on-error={}
 :do { add list=AQ address=2a0b:4e07:af::/48 } on-error={}
@@ -195,7 +181,6 @@
 :do { add list=AQ address=2a0d:1a45:128:4000::/50 } on-error={}
 :do { add list=AQ address=2a0d:1a45:128:8000::/49 } on-error={}
 :do { add list=AQ address=2a0d:1a45:3213::/48 } on-error={}
-:do { add list=AQ address=2a0e:46c6:0:1::/64 } on-error={}
 :do { add list=AQ address=2a0e:46c6:0:2::/63 } on-error={}
 :do { add list=AQ address=2a0e:46c6:0:4::/62 } on-error={}
 :do { add list=AQ address=2a0e:46c6:0:8::/61 } on-error={}

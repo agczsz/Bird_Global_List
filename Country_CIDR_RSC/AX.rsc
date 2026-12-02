@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=AX address=5.62.63.244/30 } on-error={}
 :do { add list=AX address=69.195.167.214/31 } on-error={}
+:do { add list=AX address=72.14.233.133/32 } on-error={}
 :do { add list=AX address=79.133.0.0/19 } on-error={}
 :do { add list=AX address=82.199.160.0/20 } on-error={}
 :do { add list=AX address=82.199.176.0/24 } on-error={}
@@ -81,18 +82,23 @@
 :do { add list=AX address=194.112.2.64/27 } on-error={}
 :do { add list=AX address=194.112.2.96/30 } on-error={}
 :do { add list=AX address=194.112.2.102/31 } on-error={}
-:do { add list=AX address=194.112.2.104/29 } on-error={}
+:do { add list=AX address=194.112.2.104/31 } on-error={}
+:do { add list=AX address=194.112.2.106/32 } on-error={}
+:do { add list=AX address=194.112.2.108/30 } on-error={}
 :do { add list=AX address=194.112.2.112/28 } on-error={}
-:do { add list=AX address=194.112.2.128/25 } on-error={}
+:do { add list=AX address=194.112.2.128/29 } on-error={}
+:do { add list=AX address=194.112.2.137/32 } on-error={}
+:do { add list=AX address=194.112.2.138/31 } on-error={}
+:do { add list=AX address=194.112.2.140/30 } on-error={}
+:do { add list=AX address=194.112.2.144/28 } on-error={}
+:do { add list=AX address=194.112.2.160/27 } on-error={}
+:do { add list=AX address=194.112.2.192/26 } on-error={}
 :do { add list=AX address=194.112.3.0/24 } on-error={}
 :do { add list=AX address=194.112.4.0/23 } on-error={}
 :do { add list=AX address=194.112.6.0/24 } on-error={}
 :do { add list=AX address=194.112.7.0/25 } on-error={}
 :do { add list=AX address=194.112.7.128/27 } on-error={}
-:do { add list=AX address=194.112.7.160/29 } on-error={}
-:do { add list=AX address=194.112.7.168/31 } on-error={}
-:do { add list=AX address=194.112.7.171/32 } on-error={}
-:do { add list=AX address=194.112.7.172/30 } on-error={}
+:do { add list=AX address=194.112.7.160/28 } on-error={}
 :do { add list=AX address=194.112.7.176/29 } on-error={}
 :do { add list=AX address=194.112.7.185/32 } on-error={}
 :do { add list=AX address=194.112.7.186/31 } on-error={}
@@ -100,7 +106,7 @@
 :do { add list=AX address=194.112.7.192/26 } on-error={}
 :do { add list=AX address=194.112.8.0/23 } on-error={}
 :do { add list=AX address=194.112.10.0/24 } on-error={}
-:do { add list=AX address=194.112.14.0/23 } on-error={}
+:do { add list=AX address=194.112.12.0/22 } on-error={}
 :do { add list=AX address=194.132.144.0/23 } on-error={}
 :do { add list=AX address=212.17.160.0/22 } on-error={}
 :do { add list=AX address=212.17.164.0/24 } on-error={}

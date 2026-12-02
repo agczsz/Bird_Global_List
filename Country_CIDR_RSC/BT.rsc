@@ -67,7 +67,11 @@
 :do { add list=BT address=103.245.242.72/29 } on-error={}
 :do { add list=BT address=103.245.242.80/28 } on-error={}
 :do { add list=BT address=103.245.242.96/27 } on-error={}
-:do { add list=BT address=103.245.242.128/26 } on-error={}
+:do { add list=BT address=103.245.242.128/28 } on-error={}
+:do { add list=BT address=103.245.242.144/29 } on-error={}
+:do { add list=BT address=103.245.242.152/31 } on-error={}
+:do { add list=BT address=103.245.242.156/30 } on-error={}
+:do { add list=BT address=103.245.242.160/27 } on-error={}
 :do { add list=BT address=103.245.242.192/32 } on-error={}
 :do { add list=BT address=103.245.242.194/31 } on-error={}
 :do { add list=BT address=103.245.242.196/30 } on-error={}

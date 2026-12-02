@@ -64,6 +64,7 @@
 :do { add list=CG address=2a11:f141:6000::/36 } on-error={}
 :do { add list=CG address=2a12:f381:a800::/40 } on-error={}
 :do { add list=CG address=2a12:f382:a800::/40 } on-error={}
+:do { add list=CG address=2a13:9500:1e4:15b::/64 } on-error={}
 :do { add list=CG address=2a13:a5c3:d12c::/46 } on-error={}
 :do { add list=CG address=2a14:2d45:2900::/40 } on-error={}
 :do { add list=CG address=2a14:67c2:840::/48 } on-error={}

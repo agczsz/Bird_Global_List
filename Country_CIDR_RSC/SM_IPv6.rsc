@@ -58,12 +58,10 @@
 :do { add list=SM address=2a02:26f7:bc48:4040::/58 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:4080::/57 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:4100::/56 } on-error={}
-:do { add list=SM address=2a02:26f7:bc48:4400::/54 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:4800::/53 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:5000::/52 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:6000::/51 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:8000::/50 } on-error={}
-:do { add list=SM address=2a02:26f7:bc48:c000::/54 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:c780::/64 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:c800::/53 } on-error={}
 :do { add list=SM address=2a02:26f7:bc48:d000::/52 } on-error={}

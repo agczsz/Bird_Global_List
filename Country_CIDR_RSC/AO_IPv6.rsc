@@ -310,16 +310,7 @@
 :do { add list=AO address=2c0f:f828:2:240::/58 } on-error={}
 :do { add list=AO address=2c0f:f828:2:280::/57 } on-error={}
 :do { add list=AO address=2c0f:f828:2:300::/56 } on-error={}
-:do { add list=AO address=2c0f:f828:2:400::/57 } on-error={}
-:do { add list=AO address=2c0f:f828:2:480::/58 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4c0::/61 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4c8::/62 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4cc::/63 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4ce::/64 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4d0::/60 } on-error={}
-:do { add list=AO address=2c0f:f828:2:4e0::/59 } on-error={}
-:do { add list=AO address=2c0f:f828:2:500::/56 } on-error={}
-:do { add list=AO address=2c0f:f828:2:600::/55 } on-error={}
+:do { add list=AO address=2c0f:f828:2:400::/54 } on-error={}
 :do { add list=AO address=2c0f:f828:2:800::/53 } on-error={}
 :do { add list=AO address=2c0f:f828:2:1000::/52 } on-error={}
 :do { add list=AO address=2c0f:f828:2:2000::/51 } on-error={}

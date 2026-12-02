@@ -1,5 +1,7 @@
 /log info "Loading FO IPv4 Address List"
 /ip firewall address-list
+:do { add list=FO address=5.23.65.218/32 } on-error={}
+:do { add list=FO address=5.23.65.220/32 } on-error={}
 :do { add list=FO address=5.62.62.128/30 } on-error={}
 :do { add list=FO address=9.246.78.0/23 } on-error={}
 :do { add list=FO address=37.120.252.0/23 } on-error={}
@@ -69,6 +71,8 @@
 :do { add list=FO address=193.4.102.4/30 } on-error={}
 :do { add list=FO address=193.4.247.36/30 } on-error={}
 :do { add list=FO address=193.4.247.64/30 } on-error={}
+:do { add list=FO address=193.4.247.94/32 } on-error={}
+:do { add list=FO address=193.4.247.96/31 } on-error={}
 :do { add list=FO address=193.34.104.0/29 } on-error={}
 :do { add list=FO address=193.34.104.8/31 } on-error={}
 :do { add list=FO address=193.34.104.10/32 } on-error={}
@@ -92,6 +96,11 @@
 :do { add list=FO address=198.137.136.0/22 } on-error={}
 :do { add list=FO address=212.55.32.0/19 } on-error={}
 :do { add list=FO address=217.9.141.1/32 } on-error={}
+:do { add list=FO address=217.9.141.9/32 } on-error={}
+:do { add list=FO address=217.9.141.11/32 } on-error={}
+:do { add list=FO address=217.9.141.12/31 } on-error={}
+:do { add list=FO address=217.9.141.17/32 } on-error={}
+:do { add list=FO address=217.9.141.25/32 } on-error={}
 :do { add list=FO address=217.9.141.60/31 } on-error={}
 :do { add list=FO address=217.9.141.224/30 } on-error={}
 :do { add list=FO address=217.172.80.0/21 } on-error={}

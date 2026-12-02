@@ -149,8 +149,10 @@
 :do { add list=TN address=72.14.194.137/32 } on-error={}
 :do { add list=TN address=72.14.201.102/32 } on-error={}
 :do { add list=TN address=72.14.220.37/32 } on-error={}
-:do { add list=TN address=80.15.250.0/29 } on-error={}
-:do { add list=TN address=80.15.250.8/32 } on-error={}
+:do { add list=TN address=80.15.250.0/32 } on-error={}
+:do { add list=TN address=80.15.250.2/31 } on-error={}
+:do { add list=TN address=80.15.250.4/30 } on-error={}
+:do { add list=TN address=80.15.250.9/32 } on-error={}
 :do { add list=TN address=80.15.250.10/31 } on-error={}
 :do { add list=TN address=80.15.250.12/30 } on-error={}
 :do { add list=TN address=80.15.250.16/28 } on-error={}
@@ -355,6 +357,7 @@
 :do { add list=TN address=185.112.132.83/32 } on-error={}
 :do { add list=TN address=185.138.17.122/32 } on-error={}
 :do { add list=TN address=187.15.147.0/24 } on-error={}
+:do { add list=TN address=192.2.56.66/32 } on-error={}
 :do { add list=TN address=192.56.190.0/24 } on-error={}
 :do { add list=TN address=192.68.138.0/24 } on-error={}
 :do { add list=TN address=192.109.41.168/29 } on-error={}

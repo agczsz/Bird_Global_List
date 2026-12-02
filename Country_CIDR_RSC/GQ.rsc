@@ -102,7 +102,8 @@
 :do { add list=GQ address=197.214.66.48/30 } on-error={}
 :do { add list=GQ address=197.214.66.53/32 } on-error={}
 :do { add list=GQ address=197.214.66.54/31 } on-error={}
-:do { add list=GQ address=197.214.66.56/30 } on-error={}
+:do { add list=GQ address=197.214.66.56/32 } on-error={}
+:do { add list=GQ address=197.214.66.58/31 } on-error={}
 :do { add list=GQ address=197.214.66.60/31 } on-error={}
 :do { add list=GQ address=197.214.66.66/31 } on-error={}
 :do { add list=GQ address=197.214.66.68/30 } on-error={}

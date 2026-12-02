@@ -41,6 +41,7 @@
 :do { add list=MP address=202.88.84.200/29 } on-error={}
 :do { add list=MP address=202.88.84.208/28 } on-error={}
 :do { add list=MP address=202.88.84.224/27 } on-error={}
+:do { add list=MP address=202.123.138.211/32 } on-error={}
 :do { add list=MP address=210.23.87.0/30 } on-error={}
 :do { add list=MP address=210.23.87.4/31 } on-error={}
 :do { add list=MP address=210.23.87.7/32 } on-error={}

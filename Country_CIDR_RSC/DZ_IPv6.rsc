@@ -1,5 +1,6 @@
 /log info "Loading DZ IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=DZ address=2001:1b10:1003::/48 } on-error={}
 :do { add list=DZ address=2001:4340::/32 } on-error={}
 :do { add list=DZ address=2001:4860:7:201::/64 } on-error={}
 :do { add list=DZ address=2001:4860:7:601::/64 } on-error={}
@@ -61,12 +62,10 @@
 :do { add list=DZ address=2a02:26f7:ef83:4000::/64 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84::/50 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:4000::/64 } on-error={}
-:do { add list=DZ address=2a02:26f7:ef84:d200::/56 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d300::/58 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d360::/60 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d370::/62 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d374::/64 } on-error={}
-:do { add list=DZ address=2a02:26f7:ef84:d378::/61 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d380::/57 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d400::/54 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d800::/53 } on-error={}
@@ -142,6 +141,7 @@
 :do { add list=DZ address=2a12:f381:b900::/40 } on-error={}
 :do { add list=DZ address=2a12:f382:b900::/40 } on-error={}
 :do { add list=DZ address=2a13:240:f800::/40 } on-error={}
+:do { add list=DZ address=2a13:9500:1e4:3f2::/64 } on-error={}
 :do { add list=DZ address=2a13:a5c3:d100::/46 } on-error={}
 :do { add list=DZ address=2a14:2d45:3d00::/40 } on-error={}
 :do { add list=DZ address=2a14:67c2:824::/48 } on-error={}

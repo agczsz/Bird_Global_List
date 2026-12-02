@@ -83,6 +83,9 @@
 :do { add list=NI address=2a0f:1cc1:e500::/40 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:dd::/64 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:17f::/64 } on-error={}
+:do { add list=NI address=2a0f:ca81:b00b:115::/64 } on-error={}
+:do { add list=NI address=2a0f:ca81:b00b:11d::/64 } on-error={}
+:do { add list=NI address=2a0f:ca81:b00b:149::/64 } on-error={}
 :do { add list=NI address=2a10:500:aa00::/40 } on-error={}
 :do { add list=NI address=2a10:24c0:111c::/47 } on-error={}
 :do { add list=NI address=2a10:24c0:111e::/48 } on-error={}

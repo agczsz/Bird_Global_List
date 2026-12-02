@@ -263,8 +263,8 @@
 :do { add list=GH address=2c0f:f7c0::/32 } on-error={}
 :do { add list=GH address=2c0f:f8e8::/32 } on-error={}
 :do { add list=GH address=2c0f:fa00::/32 } on-error={}
-:do { add list=GH address=2c0f:fa90:0:e::/64 } on-error={}
-:do { add list=GH address=2c0f:fa90:300:2::/64 } on-error={}
+:do { add list=GH address=2c0f:fa90:0:e::2/128 } on-error={}
+:do { add list=GH address=2c0f:fa90:300:2::1/128 } on-error={}
 :do { add list=GH address=2c0f:fca8::/32 } on-error={}
 :do { add list=GH address=2c0f:fcf8::/32 } on-error={}
 :do { add list=GH address=2c0f:fd88::/33 } on-error={}

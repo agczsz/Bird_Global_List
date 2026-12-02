@@ -48,7 +48,9 @@
 :do { add list=BS address=65.243.100.0/22 } on-error={}
 :do { add list=BS address=66.85.2.0/24 } on-error={}
 :do { add list=BS address=66.175.114.32/28 } on-error={}
-:do { add list=BS address=66.205.23.0/27 } on-error={}
+:do { add list=BS address=66.205.23.0/28 } on-error={}
+:do { add list=BS address=66.205.23.16/30 } on-error={}
+:do { add list=BS address=66.205.23.24/29 } on-error={}
 :do { add list=BS address=66.205.23.32/29 } on-error={}
 :do { add list=BS address=66.205.23.40/32 } on-error={}
 :do { add list=BS address=66.205.23.42/31 } on-error={}
@@ -181,13 +183,7 @@
 :do { add list=BS address=184.62.108.238/31 } on-error={}
 :do { add list=BS address=190.15.68.0/22 } on-error={}
 :do { add list=BS address=199.38.198.0/23 } on-error={}
-:do { add list=BS address=204.119.139.0/28 } on-error={}
-:do { add list=BS address=204.119.139.16/29 } on-error={}
-:do { add list=BS address=204.119.139.28/30 } on-error={}
-:do { add list=BS address=204.119.139.32/28 } on-error={}
-:do { add list=BS address=204.119.139.48/30 } on-error={}
-:do { add list=BS address=204.119.139.56/29 } on-error={}
-:do { add list=BS address=204.119.139.96/27 } on-error={}
+:do { add list=BS address=204.119.139.2/32 } on-error={}
 :do { add list=BS address=204.119.139.245/32 } on-error={}
 :do { add list=BS address=204.236.64.0/18 } on-error={}
 :do { add list=BS address=206.48.0.0/23 } on-error={}
@@ -197,9 +193,10 @@
 :do { add list=BS address=206.138.20.0/25 } on-error={}
 :do { add list=BS address=206.138.20.192/26 } on-error={}
 :do { add list=BS address=206.138.21.0/24 } on-error={}
-:do { add list=BS address=206.138.22.0/23 } on-error={}
+:do { add list=BS address=206.138.23.0/24 } on-error={}
 :do { add list=BS address=206.138.26.0/23 } on-error={}
 :do { add list=BS address=206.138.28.0/24 } on-error={}
+:do { add list=BS address=206.138.30.0/26 } on-error={}
 :do { add list=BS address=208.87.32.0/21 } on-error={}
 :do { add list=BS address=208.196.155.0/24 } on-error={}
 :do { add list=BS address=208.246.140.0/22 } on-error={}

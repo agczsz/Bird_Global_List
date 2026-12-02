@@ -42,10 +42,11 @@
 :do { add list=CR address=2606:f4c0:2940::/44 } on-error={}
 :do { add list=CR address=2606:f4c0:b1e0::/44 } on-error={}
 :do { add list=CR address=2606:f4c0:c040::/44 } on-error={}
+:do { add list=CR address=2607:8940:2f1d::/48 } on-error={}
 :do { add list=CR address=2620:0:876:2800::/56 } on-error={}
 :do { add list=CR address=2620:171:3d::/48 } on-error={}
 :do { add list=CR address=2800:f0::/32 } on-error={}
-:do { add list=CR address=2800:3d0:c80:53::/64 } on-error={}
+:do { add list=CR address=2800:3d0:c80:2a::/64 } on-error={}
 :do { add list=CR address=2800:3d0:c80:1009::/64 } on-error={}
 :do { add list=CR address=2800:3d0:c80:1c21::/64 } on-error={}
 :do { add list=CR address=2800:3d0:118e:700::/56 } on-error={}
@@ -573,6 +574,7 @@
 :do { add list=CR address=2a0e:b107:2370::/45 } on-error={}
 :do { add list=CR address=2a0f:1cc1:e790::/44 } on-error={}
 :do { add list=CR address=2a0f:ca80:b00b:3d::/64 } on-error={}
+:do { add list=CR address=2a0f:ca81:b00b:13a::/64 } on-error={}
 :do { add list=CR address=2a10:500:9f00::/40 } on-error={}
 :do { add list=CR address=2a10:24c0:c760::/47 } on-error={}
 :do { add list=CR address=2a10:24c0:c762::/48 } on-error={}

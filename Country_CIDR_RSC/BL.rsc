@@ -68,6 +68,5 @@
 :do { add list=BL address=193.248.7.43/32 } on-error={}
 :do { add list=BL address=193.248.7.93/32 } on-error={}
 :do { add list=BL address=193.248.105.119/32 } on-error={}
-:do { add list=BL address=193.248.108.0/24 } on-error={}
 :do { add list=BL address=194.3.170.9/32 } on-error={}
 :do { add list=BL address=199.71.233.200/29 } on-error={}

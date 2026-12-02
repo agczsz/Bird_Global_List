@@ -101,9 +101,10 @@
 :do { add list=ZM address=2c0f:f938::/32 } on-error={}
 :do { add list=ZM address=2c0f:fa10::/64 } on-error={}
 :do { add list=ZM address=2c0f:fa10:0:801e::/64 } on-error={}
+:do { add list=ZM address=2c0f:fa10:2:80f3::/64 } on-error={}
 :do { add list=ZM address=2c0f:fa10:2:8104::/63 } on-error={}
+:do { add list=ZM address=2c0f:fa10:2:8106::/64 } on-error={}
 :do { add list=ZM address=2c0f:fa10:2:8114::/64 } on-error={}
-:do { add list=ZM address=2c0f:fa10:2:8120::/59 } on-error={}
 :do { add list=ZM address=2c0f:fa10:3:8069::/64 } on-error={}
 :do { add list=ZM address=2c0f:fa10:4:8017::/64 } on-error={}
 :do { add list=ZM address=2c0f:fcc8::/32 } on-error={}

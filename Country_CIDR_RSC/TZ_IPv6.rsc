@@ -49,7 +49,7 @@
 :do { add list=TZ address=2606:54c1:1:1182::/64 } on-error={}
 :do { add list=TZ address=2606:54c3:0:229::/64 } on-error={}
 :do { add list=TZ address=2606:54c3:0:aeb::/64 } on-error={}
-:do { add list=TZ address=2607:8940:21e7:8600::/56 } on-error={}
+:do { add list=TZ address=2607:8940:21e7:8b70::/60 } on-error={}
 :do { add list=TZ address=2620:0:876:4000::/55 } on-error={}
 :do { add list=TZ address=2620:171:85::/48 } on-error={}
 :do { add list=TZ address=2a00:ca0:2003:4000::/52 } on-error={}
@@ -58,7 +58,6 @@
 :do { add list=TZ address=2a00:ca0:201a:4000::/52 } on-error={}
 :do { add list=TZ address=2a00:ca0:2030:4000::/50 } on-error={}
 :do { add list=TZ address=2a00:ca0:2031::/50 } on-error={}
-:do { add list=TZ address=2a01:410:0:6e::/64 } on-error={}
 :do { add list=TZ address=2a02:26f0:127::/48 } on-error={}
 :do { add list=TZ address=2a02:26f7:ec00:4000::/64 } on-error={}
 :do { add list=TZ address=2a02:26f7:ec00:d280::/61 } on-error={}
@@ -176,11 +175,8 @@
 :do { add list=TZ address=2c0f:f538::/32 } on-error={}
 :do { add list=TZ address=2c0f:f6b0::/32 } on-error={}
 :do { add list=TZ address=2c0f:f730::/32 } on-error={}
-:do { add list=TZ address=2c0f:f748:107::66/128 } on-error={}
-:do { add list=TZ address=2c0f:f748:107::6a/128 } on-error={}
 :do { add list=TZ address=2c0f:f7b0::/32 } on-error={}
 :do { add list=TZ address=2c0f:f7d8::/32 } on-error={}
-:do { add list=TZ address=2c0f:f830:8000:4::/62 } on-error={}
 :do { add list=TZ address=2c0f:fb88::/32 } on-error={}
 :do { add list=TZ address=2c0f:fbb8::/32 } on-error={}
 :do { add list=TZ address=2c0f:fcc0::/32 } on-error={}
@@ -191,7 +187,7 @@
 :do { add list=TZ address=2c0f:fda8::/32 } on-error={}
 :do { add list=TZ address=2c0f:fdb0::/32 } on-error={}
 :do { add list=TZ address=2c0f:fdc0::/32 } on-error={}
-:do { add list=TZ address=2c0f:fe40:10::/48 } on-error={}
+:do { add list=TZ address=2c0f:fe40:10:8::/64 } on-error={}
 :do { add list=TZ address=2c0f:fe98::/32 } on-error={}
 :do { add list=TZ address=2c0f:feb0:0:6::/64 } on-error={}
 :do { add list=TZ address=2c0f:feb0:7::/48 } on-error={}

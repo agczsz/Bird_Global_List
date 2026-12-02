@@ -23,6 +23,7 @@
 :do { add list=KH address=2001:470:4912::/48 } on-error={}
 :do { add list=KH address=2001:470:7587::/48 } on-error={}
 :do { add list=KH address=2001:470:e220::/48 } on-error={}
+:do { add list=KH address=2001:470:efcd::/48 } on-error={}
 :do { add list=KH address=2001:470:f4f7::/48 } on-error={}
 :do { add list=KH address=2001:470:f4fc::/48 } on-error={}
 :do { add list=KH address=2001:470:f869::/48 } on-error={}

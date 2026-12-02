@@ -59,7 +59,6 @@
 :do { add list=AF address=2404:6240::/32 } on-error={}
 :do { add list=AF address=2404:9b00::/32 } on-error={}
 :do { add list=AF address=2405:2240::/32 } on-error={}
-:do { add list=AF address=2405:b500:2a0:18::/64 } on-error={}
 :do { add list=AF address=2405:cd40::/32 } on-error={}
 :do { add list=AF address=2406:3940::/32 } on-error={}
 :do { add list=AF address=2406:5700::/32 } on-error={}

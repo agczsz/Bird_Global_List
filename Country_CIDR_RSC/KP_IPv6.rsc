@@ -33,7 +33,6 @@
 :do { add list=KP address=2a07:d887:7800::/40 } on-error={}
 :do { add list=KP address=2a09:3f00:3c0d::/48 } on-error={}
 :do { add list=KP address=2a09:bac3:4678::/52 } on-error={}
-:do { add list=KP address=2a09:bac5:4722:1400::/55 } on-error={}
 :do { add list=KP address=2a09:bac6:4720::/45 } on-error={}
 :do { add list=KP address=2a0a:6040:fcf::/48 } on-error={}
 :do { add list=KP address=2a0a:6040:ff1::/48 } on-error={}

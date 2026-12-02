@@ -299,9 +299,7 @@
 :do { add list=GT address=2803:d100:e750::/44 } on-error={}
 :do { add list=GT address=2803:d100:e760::/44 } on-error={}
 :do { add list=GT address=2803:d100:e770::/44 } on-error={}
-:do { add list=GT address=2803:d100:e780::/43 } on-error={}
-:do { add list=GT address=2803:d100:e7a0::/43 } on-error={}
-:do { add list=GT address=2803:d100:e7c0::/42 } on-error={}
+:do { add list=GT address=2803:d100:e780::/41 } on-error={}
 :do { add list=GT address=2803:d100:e800::/39 } on-error={}
 :do { add list=GT address=2803:d100:ea00::/40 } on-error={}
 :do { add list=GT address=2803:d100:eb00::/42 } on-error={}

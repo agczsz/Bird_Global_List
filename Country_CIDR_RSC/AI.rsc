@@ -66,9 +66,7 @@
 :do { add list=AI address=205.217.232.0/23 } on-error={}
 :do { add list=AI address=205.217.246.0/24 } on-error={}
 :do { add list=AI address=206.214.15.0/24 } on-error={}
-:do { add list=AI address=208.66.48.0/24 } on-error={}
-:do { add list=AI address=208.66.49.0/24 } on-error={}
-:do { add list=AI address=208.66.50.0/23 } on-error={}
+:do { add list=AI address=208.66.48.0/22 } on-error={}
 :do { add list=AI address=208.66.52.0/23 } on-error={}
 :do { add list=AI address=208.66.55.0/24 } on-error={}
 :do { add list=AI address=209.59.76.0/22 } on-error={}

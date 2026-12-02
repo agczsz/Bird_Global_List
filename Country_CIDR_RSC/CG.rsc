@@ -12,6 +12,8 @@
 :do { add list=CG address=57.82.50.0/23 } on-error={}
 :do { add list=CG address=62.115.168.47/32 } on-error={}
 :do { add list=CG address=63.246.41.0/26 } on-error={}
+:do { add list=CG address=66.36.196.0/32 } on-error={}
+:do { add list=CG address=66.36.196.2/31 } on-error={}
 :do { add list=CG address=66.36.196.4/30 } on-error={}
 :do { add list=CG address=66.36.196.8/32 } on-error={}
 :do { add list=CG address=66.36.196.10/31 } on-error={}
@@ -47,6 +49,7 @@
 :do { add list=CG address=102.129.92.0/23 } on-error={}
 :do { add list=CG address=102.129.94.0/24 } on-error={}
 :do { add list=CG address=102.129.95.0/24 } on-error={}
+:do { add list=CG address=102.130.68.77/32 } on-error={}
 :do { add list=CG address=102.141.0.0/18 } on-error={}
 :do { add list=CG address=102.204.124.0/24 } on-error={}
 :do { add list=CG address=102.209.72.0/22 } on-error={}
@@ -104,6 +107,7 @@
 :do { add list=CG address=172.225.242.80/28 } on-error={}
 :do { add list=CG address=185.35.141.153/32 } on-error={}
 :do { add list=CG address=185.183.229.200/32 } on-error={}
+:do { add list=CG address=185.183.229.217/32 } on-error={}
 :do { add list=CG address=185.183.229.221/32 } on-error={}
 :do { add list=CG address=196.43.240.0/24 } on-error={}
 :do { add list=CG address=196.49.56.0/24 } on-error={}
@@ -111,6 +115,15 @@
 :do { add list=CG address=196.60.56.0/24 } on-error={}
 :do { add list=CG address=196.223.32.0/24 } on-error={}
 :do { add list=CG address=197.149.136.0/22 } on-error={}
-:do { add list=CG address=197.157.252.0/22 } on-error={}
+:do { add list=CG address=197.157.252.0/23 } on-error={}
+:do { add list=CG address=197.157.254.0/25 } on-error={}
+:do { add list=CG address=197.157.254.128/27 } on-error={}
+:do { add list=CG address=197.157.254.160/28 } on-error={}
+:do { add list=CG address=197.157.254.176/32 } on-error={}
+:do { add list=CG address=197.157.254.178/31 } on-error={}
+:do { add list=CG address=197.157.254.180/30 } on-error={}
+:do { add list=CG address=197.157.254.184/29 } on-error={}
+:do { add list=CG address=197.157.254.192/26 } on-error={}
+:do { add list=CG address=197.157.255.0/24 } on-error={}
 :do { add list=CG address=197.214.128.0/17 } on-error={}
 :do { add list=CG address=197.255.176.0/20 } on-error={}
