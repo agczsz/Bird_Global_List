@@ -1,5 +1,6 @@
 /log info "Loading TG IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=TG address=2001:978:2:21::f3:17/128 } on-error={}
 :do { add list=TG address=2001:43f8:d10::/47 } on-error={}
 :do { add list=TG address=2001:43f8:1110::/48 } on-error={}
 :do { add list=TG address=2401:b60:1e60::/44 } on-error={}

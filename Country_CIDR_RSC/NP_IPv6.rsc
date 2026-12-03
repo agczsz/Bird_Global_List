@@ -1,5 +1,15 @@
 /log info "Loading NP IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=NP address=2001:470:19:18c::/64 } on-error={}
+:do { add list=NP address=2001:470:19:3b6::/64 } on-error={}
+:do { add list=NP address=2001:470:24:845::/64 } on-error={}
+:do { add list=NP address=2001:470:24:86c::/64 } on-error={}
+:do { add list=NP address=2001:470:36:75b::/64 } on-error={}
+:do { add list=NP address=2001:470:1f27:1f::/64 } on-error={}
+:do { add list=NP address=2001:470:52c9::/48 } on-error={}
+:do { add list=NP address=2001:470:e207::/48 } on-error={}
+:do { add list=NP address=2001:470:f9f4::/48 } on-error={}
+:do { add list=NP address=2001:470:fe23::/48 } on-error={}
 :do { add list=NP address=2001:dd8:7::/48 } on-error={}
 :do { add list=NP address=2001:dd8:10::/47 } on-error={}
 :do { add list=NP address=2001:dd8:24::/48 } on-error={}
@@ -224,6 +234,7 @@
 :do { add list=NP address=2404:7c00:7e00::/39 } on-error={}
 :do { add list=NP address=2404:7c00:8000::/33 } on-error={}
 :do { add list=NP address=2404:9a80::/32 } on-error={}
+:do { add list=NP address=2404:a800:1a00:209::a/128 } on-error={}
 :do { add list=NP address=2405:4cc1:900::/40 } on-error={}
 :do { add list=NP address=2405:55c0::/32 } on-error={}
 :do { add list=NP address=2405:6600::/32 } on-error={}

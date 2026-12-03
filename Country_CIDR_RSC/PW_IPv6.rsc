@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=PW address=2401:6e0::/32 } on-error={}
 :do { add list=PW address=2401:b60:1ad0::/44 } on-error={}
+:do { add list=PW address=2402:4480:2:8::2/128 } on-error={}
 :do { add list=PW address=2404:7800::/32 } on-error={}
 :do { add list=PW address=2406:2d40:2d00::/40 } on-error={}
 :do { add list=PW address=2602:f894:1::/64 } on-error={}

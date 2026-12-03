@@ -77,6 +77,9 @@
 :do { add list=CM address=2a00:ca0:2002:3000::/52 } on-error={}
 :do { add list=CM address=2a00:ca0:202e:7000::/52 } on-error={}
 :do { add list=CM address=2a00:ca0:203c:4000::/50 } on-error={}
+:do { add list=CM address=2a00:dd60:0:1::131/128 } on-error={}
+:do { add list=CM address=2a00:dd60:0:1::18e/127 } on-error={}
+:do { add list=CM address=2a00:dd60:0:1::19c/128 } on-error={}
 :do { add list=CM address=2a02:26f7:efc0:4000::/64 } on-error={}
 :do { add list=CM address=2a02:26f7:efc0:d1c0::/61 } on-error={}
 :do { add list=CM address=2a02:26f7:efc0:d1c8::/63 } on-error={}
@@ -140,7 +143,6 @@
 :do { add list=CM address=2a14:2d45:2e00::/40 } on-error={}
 :do { add list=CM address=2a14:67c2:83c::/48 } on-error={}
 :do { add list=CM address=2c0f:a20::/32 } on-error={}
-:do { add list=CM address=2c0f:3100::/32 } on-error={}
 :do { add list=CM address=2c0f:3640::/32 } on-error={}
 :do { add list=CM address=2c0f:3d40::/32 } on-error={}
 :do { add list=CM address=2c0f:4e00::/33 } on-error={}

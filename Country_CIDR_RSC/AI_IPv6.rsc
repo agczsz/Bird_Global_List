@@ -15,7 +15,6 @@
 :do { add list=AI address=2604:a180:2000::/35 } on-error={}
 :do { add list=AI address=2605:59c0:3300::/40 } on-error={}
 :do { add list=AI address=2605:59c7:a000:260::/64 } on-error={}
-:do { add list=AI address=2605:6280:3::/48 } on-error={}
 :do { add list=AI address=2605:6280:4::/46 } on-error={}
 :do { add list=AI address=2605:6280:8::/45 } on-error={}
 :do { add list=AI address=2605:6280:10::/44 } on-error={}

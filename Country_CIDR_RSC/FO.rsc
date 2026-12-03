@@ -82,7 +82,6 @@
 :do { add list=FO address=193.34.104.48/29 } on-error={}
 :do { add list=FO address=193.34.104.56/30 } on-error={}
 :do { add list=FO address=193.34.104.64/27 } on-error={}
-:do { add list=FO address=193.34.104.96/32 } on-error={}
 :do { add list=FO address=193.34.104.98/32 } on-error={}
 :do { add list=FO address=193.34.104.100/30 } on-error={}
 :do { add list=FO address=193.34.104.104/30 } on-error={}
@@ -100,6 +99,7 @@
 :do { add list=FO address=217.9.141.11/32 } on-error={}
 :do { add list=FO address=217.9.141.12/31 } on-error={}
 :do { add list=FO address=217.9.141.17/32 } on-error={}
+:do { add list=FO address=217.9.141.18/31 } on-error={}
 :do { add list=FO address=217.9.141.25/32 } on-error={}
 :do { add list=FO address=217.9.141.60/31 } on-error={}
 :do { add list=FO address=217.9.141.224/30 } on-error={}

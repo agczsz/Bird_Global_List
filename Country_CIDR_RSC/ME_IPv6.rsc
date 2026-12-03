@@ -71,7 +71,6 @@
 :do { add list=ME address=2a09:bac5:48f8::/45 } on-error={}
 :do { add list=ME address=2a09:bac6:48f8::/45 } on-error={}
 :do { add list=ME address=2a0a:6040:f30::/48 } on-error={}
-:do { add list=ME address=2a0a:6700:8::/48 } on-error={}
 :do { add list=ME address=2a0b:480:d4::/48 } on-error={}
 :do { add list=ME address=2a0b:2bc4::/48 } on-error={}
 :do { add list=ME address=2a0b:4e07:a0::/45 } on-error={}
@@ -79,6 +78,7 @@
 :do { add list=ME address=2a0c:60c0::/29 } on-error={}
 :do { add list=ME address=2a0d:2684:8c::/48 } on-error={}
 :do { add list=ME address=2a0d:3344:3c00::/40 } on-error={}
+:do { add list=ME address=2a0d:d940:571::/48 } on-error={}
 :do { add list=ME address=2a0e:4001:200::/40 } on-error={}
 :do { add list=ME address=2a0f:1cc1:b000::/40 } on-error={}
 :do { add list=ME address=2a0f:1cc5:1f30::/48 } on-error={}

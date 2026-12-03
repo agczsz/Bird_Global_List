@@ -88,4 +88,5 @@
 :do { add list=VU address=202.61.106.0/23 } on-error={}
 :do { add list=VU address=202.77.64.0/20 } on-error={}
 :do { add list=VU address=202.80.32.0/20 } on-error={}
+:do { add list=VU address=202.129.228.90/32 } on-error={}
 :do { add list=VU address=203.191.128.0/22 } on-error={}

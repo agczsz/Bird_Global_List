@@ -4,6 +4,7 @@
 :do { add list=DJ address=2001:470:0:281::2/128 } on-error={}
 :do { add list=DJ address=2001:470:0:43d::2/128 } on-error={}
 :do { add list=DJ address=2001:470:0:764::2/128 } on-error={}
+:do { add list=DJ address=2001:7f8:36::790e:0:1/128 } on-error={}
 :do { add list=DJ address=2001:41a8:3000::/48 } on-error={}
 :do { add list=DJ address=2001:4298::/32 } on-error={}
 :do { add list=DJ address=2001:43f8:9c0::/47 } on-error={}

@@ -46,6 +46,7 @@
 :do { add list=NE address=2a09:bac5:4d68::/45 } on-error={}
 :do { add list=NE address=2a09:bac6:4d68::/45 } on-error={}
 :do { add list=NE address=2a0d:2684:a2::/48 } on-error={}
+:do { add list=NE address=2a0d:d940:581::/48 } on-error={}
 :do { add list=NE address=2a0f:1cc1:d2a0::/44 } on-error={}
 :do { add list=NE address=2a10:24c0:d0a4::/47 } on-error={}
 :do { add list=NE address=2a10:24c0:d0a6::/48 } on-error={}

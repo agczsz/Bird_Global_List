@@ -105,8 +105,6 @@
 :do { add list=KP address=2a14:67c1:a064::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:a100::/44 } on-error={}
 :do { add list=KP address=2a14:67c1:a123::/48 } on-error={}
-:do { add list=KP address=2a14:67c1:b563::/48 } on-error={}
-:do { add list=KP address=2a14:67c1:b5e0::/44 } on-error={}
 :do { add list=KP address=2a14:67c1:b677::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:c702::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:d3f8::/48 } on-error={}

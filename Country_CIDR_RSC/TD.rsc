@@ -1,8 +1,6 @@
 /log info "Loading TD IPv4 Address List"
 /ip firewall address-list
 :do { add list=TD address=5.62.62.80/30 } on-error={}
-:do { add list=TD address=41.218.2.0/24 } on-error={}
-:do { add list=TD address=41.218.3.0/29 } on-error={}
 :do { add list=TD address=41.218.4.4/30 } on-error={}
 :do { add list=TD address=41.218.4.8/29 } on-error={}
 :do { add list=TD address=41.218.4.16/28 } on-error={}
@@ -26,7 +24,6 @@
 :do { add list=TD address=102.211.107.0/24 } on-error={}
 :do { add list=TD address=102.212.248.0/22 } on-error={}
 :do { add list=TD address=102.218.112.0/22 } on-error={}
-:do { add list=TD address=102.220.101.0/24 } on-error={}
 :do { add list=TD address=102.220.196.0/22 } on-error={}
 :do { add list=TD address=102.223.48.0/22 } on-error={}
 :do { add list=TD address=102.223.192.0/22 } on-error={}
@@ -52,6 +49,7 @@
 :do { add list=TD address=104.28.245.18/32 } on-error={}
 :do { add list=TD address=104.29.202.174/31 } on-error={}
 :do { add list=TD address=104.29.202.176/32 } on-error={}
+:do { add list=TD address=129.9.0.149/32 } on-error={}
 :do { add list=TD address=140.248.34.224/31 } on-error={}
 :do { add list=TD address=140.248.37.44/31 } on-error={}
 :do { add list=TD address=140.248.57.214/32 } on-error={}

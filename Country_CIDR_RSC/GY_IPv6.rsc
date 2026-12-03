@@ -21,6 +21,7 @@
 :do { add list=GY address=2803:da00::/32 } on-error={}
 :do { add list=GY address=2803:e340::/32 } on-error={}
 :do { add list=GY address=2803:f110::/32 } on-error={}
+:do { add list=GY address=2803:f950:0:602:190:242:193:33/128 } on-error={}
 :do { add list=GY address=2a02:26f7:e900:4000::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e900:c360::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e901:4000::/64 } on-error={}

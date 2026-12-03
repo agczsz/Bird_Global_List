@@ -82,6 +82,7 @@
 :do { add list=BN address=2606:54c0:528::/45 } on-error={}
 :do { add list=BN address=2606:54c1:1:149::/64 } on-error={}
 :do { add list=BN address=2606:54c3:0:1261::/64 } on-error={}
+:do { add list=BN address=2620:0:876:396::2/128 } on-error={}
 :do { add list=BN address=2620:171:81::/48 } on-error={}
 :do { add list=BN address=2a01:e281:aafc::/48 } on-error={}
 :do { add list=BN address=2a02:26f7:c800:4000::/64 } on-error={}

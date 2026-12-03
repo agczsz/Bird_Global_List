@@ -82,6 +82,10 @@
 :do { add list=NC address=163.116.211.24/32 } on-error={}
 :do { add list=NC address=164.137.174.0/24 } on-error={}
 :do { add list=NC address=164.137.179.0/24 } on-error={}
+:do { add list=NC address=165.225.114.69/32 } on-error={}
+:do { add list=NC address=165.225.114.71/32 } on-error={}
+:do { add list=NC address=165.225.115.13/32 } on-error={}
+:do { add list=NC address=165.225.115.26/32 } on-error={}
 :do { add list=NC address=172.69.47.0/24 } on-error={}
 :do { add list=NC address=172.225.60.64/28 } on-error={}
 :do { add list=NC address=172.225.63.192/27 } on-error={}

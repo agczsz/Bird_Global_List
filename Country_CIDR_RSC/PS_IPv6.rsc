@@ -1,15 +1,19 @@
 /log info "Loading PS IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=PS address=2001:668:0:3:ffff:1:0:289e/128 } on-error={}
+:do { add list=PS address=2001:668:0:3:ffff:1:0:2bd6/128 } on-error={}
 :do { add list=PS address=2001:678:5f4::/48 } on-error={}
 :do { add list=PS address=2001:678:dfc::/48 } on-error={}
 :do { add list=PS address=2001:7f8:72::/48 } on-error={}
 :do { add list=PS address=2001:7f8:12b::/48 } on-error={}
+:do { add list=PS address=2001:2035:0:25db::2/128 } on-error={}
 :do { add list=PS address=2001:4860:7:223::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:623::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:1423::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:1523::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:1623::/64 } on-error={}
 :do { add list=PS address=2001:4860:7:1723::/64 } on-error={}
+:do { add list=PS address=2400:8800:f100::9a/127 } on-error={}
 :do { add list=PS address=2400:cb00:180::/48 } on-error={}
 :do { add list=PS address=2401:b60:1ae0::/44 } on-error={}
 :do { add list=PS address=2605:59c7:a000:a4::/64 } on-error={}

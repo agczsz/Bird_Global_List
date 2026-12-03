@@ -60,6 +60,7 @@
 :do { add list=MT address=2606:54c0:48d0::/45 } on-error={}
 :do { add list=MT address=2606:54c1:1:210::/64 } on-error={}
 :do { add list=MT address=2606:54c3:0:d03::/64 } on-error={}
+:do { add list=MT address=2607:740:1d::/48 } on-error={}
 :do { add list=MT address=2a00:1060::/32 } on-error={}
 :do { add list=MT address=2a00:1cc0::/32 } on-error={}
 :do { add list=MT address=2a00:5280::/32 } on-error={}
@@ -182,6 +183,7 @@
 :do { add list=MT address=2a0d:2684:99::/48 } on-error={}
 :do { add list=MT address=2a0d:3344:6500::/40 } on-error={}
 :do { add list=MT address=2a0d:3344:7100::/40 } on-error={}
+:do { add list=MT address=2a0d:d940:579::/48 } on-error={}
 :do { add list=MT address=2a0e:b107:3d0::/48 } on-error={}
 :do { add list=MT address=2a0f:1cc1:b200::/40 } on-error={}
 :do { add list=MT address=2a10:500:8700::/40 } on-error={}

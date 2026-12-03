@@ -41,6 +41,7 @@
 :do { add list=GQ address=146.75.182.34/31 } on-error={}
 :do { add list=GQ address=146.75.210.34/31 } on-error={}
 :do { add list=GQ address=153.67.144.0/23 } on-error={}
+:do { add list=GQ address=154.62.132.250/32 } on-error={}
 :do { add list=GQ address=162.120.128.15/32 } on-error={}
 :do { add list=GQ address=162.120.129.49/32 } on-error={}
 :do { add list=GQ address=162.120.131.64/32 } on-error={}
@@ -84,7 +85,10 @@
 :do { add list=GQ address=197.214.64.84/31 } on-error={}
 :do { add list=GQ address=197.214.64.87/32 } on-error={}
 :do { add list=GQ address=197.214.64.88/29 } on-error={}
-:do { add list=GQ address=197.214.64.96/28 } on-error={}
+:do { add list=GQ address=197.214.64.96/29 } on-error={}
+:do { add list=GQ address=197.214.64.104/30 } on-error={}
+:do { add list=GQ address=197.214.64.108/31 } on-error={}
+:do { add list=GQ address=197.214.64.111/32 } on-error={}
 :do { add list=GQ address=197.214.64.112/30 } on-error={}
 :do { add list=GQ address=197.214.64.116/31 } on-error={}
 :do { add list=GQ address=197.214.64.119/32 } on-error={}
@@ -102,7 +106,6 @@
 :do { add list=GQ address=197.214.66.48/30 } on-error={}
 :do { add list=GQ address=197.214.66.53/32 } on-error={}
 :do { add list=GQ address=197.214.66.54/31 } on-error={}
-:do { add list=GQ address=197.214.66.56/32 } on-error={}
 :do { add list=GQ address=197.214.66.58/31 } on-error={}
 :do { add list=GQ address=197.214.66.60/31 } on-error={}
 :do { add list=GQ address=197.214.66.66/31 } on-error={}

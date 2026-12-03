@@ -170,6 +170,7 @@
 :do { add list=IR address=2a01:130:10::/48 } on-error={}
 :do { add list=IR address=2a01:3c8::/32 } on-error={}
 :do { add list=IR address=2a01:458::/32 } on-error={}
+:do { add list=IR address=2a01:620:1:2252::2/128 } on-error={}
 :do { add list=IR address=2a01:4ac0::/48 } on-error={}
 :do { add list=IR address=2a01:4ac0:1::/48 } on-error={}
 :do { add list=IR address=2a01:4ac0:2::/48 } on-error={}
@@ -1900,7 +1901,6 @@
 :do { add list=IR address=2a14:b900::/29 } on-error={}
 :do { add list=IR address=2a14:ba00::/29 } on-error={}
 :do { add list=IR address=2a14:c000::/29 } on-error={}
-:do { add list=IR address=2a14:c380:2b0::/44 } on-error={}
 :do { add list=IR address=2a14:c480::/29 } on-error={}
 :do { add list=IR address=2a14:da00::/29 } on-error={}
 :do { add list=IR address=2a14:e300::/29 } on-error={}

@@ -1,21 +1,9 @@
 /log info "Loading SM IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=SM address=2001:470:71:3fd::/64 } on-error={}
+:do { add list=SM address=2001:470:768d::/48 } on-error={}
 :do { add list=SM address=2001:470:b66e::/48 } on-error={}
 :do { add list=SM address=2001:678:28::/48 } on-error={}
-:do { add list=SM address=2001:67c:174:100::/64 } on-error={}
-:do { add list=SM address=2001:67c:174:108::/61 } on-error={}
-:do { add list=SM address=2001:67c:174:110::/60 } on-error={}
-:do { add list=SM address=2001:67c:174:120::/59 } on-error={}
-:do { add list=SM address=2001:67c:174:140::/58 } on-error={}
-:do { add list=SM address=2001:67c:174:180::/57 } on-error={}
-:do { add list=SM address=2001:67c:174:200::/55 } on-error={}
-:do { add list=SM address=2001:67c:174:400::/54 } on-error={}
-:do { add list=SM address=2001:67c:174:800::/53 } on-error={}
-:do { add list=SM address=2001:67c:174:1000::/52 } on-error={}
-:do { add list=SM address=2001:67c:174:2000::/51 } on-error={}
-:do { add list=SM address=2001:67c:174:4000::/50 } on-error={}
-:do { add list=SM address=2001:67c:174:8000::/49 } on-error={}
 :do { add list=SM address=2001:67c:15b8::/48 } on-error={}
 :do { add list=SM address=2001:67c:28d8::/49 } on-error={}
 :do { add list=SM address=2001:67c:28d8:8000::/50 } on-error={}
@@ -98,6 +86,7 @@
 :do { add list=SM address=2a0c:1e00::/29 } on-error={}
 :do { add list=SM address=2a0d:2684:cc::/48 } on-error={}
 :do { add list=SM address=2a0d:3341:af00::/40 } on-error={}
+:do { add list=SM address=2a0d:d940:59d::/48 } on-error={}
 :do { add list=SM address=2a0e:97c0:4bcd::/48 } on-error={}
 :do { add list=SM address=2a0e:b107:bad::/48 } on-error={}
 :do { add list=SM address=2a0e:d340::/48 } on-error={}

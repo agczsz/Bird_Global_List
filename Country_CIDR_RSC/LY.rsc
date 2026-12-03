@@ -26,6 +26,7 @@
 :do { add list=LY address=41.252.0.0/14 } on-error={}
 :do { add list=LY address=43.175.143.0/24 } on-error={}
 :do { add list=LY address=62.68.32.0/19 } on-error={}
+:do { add list=LY address=62.75.10.10/32 } on-error={}
 :do { add list=LY address=62.240.32.0/19 } on-error={}
 :do { add list=LY address=64.86.24.0/24 } on-error={}
 :do { add list=LY address=69.195.182.14/31 } on-error={}
@@ -39,7 +40,15 @@
 :do { add list=LY address=95.210.141.0/24 } on-error={}
 :do { add list=LY address=95.210.147.0/24 } on-error={}
 :do { add list=LY address=95.210.247.0/24 } on-error={}
-:do { add list=LY address=98.97.74.0/23 } on-error={}
+:do { add list=LY address=98.97.74.0/24 } on-error={}
+:do { add list=LY address=98.97.75.0/25 } on-error={}
+:do { add list=LY address=98.97.75.128/28 } on-error={}
+:do { add list=LY address=98.97.75.144/31 } on-error={}
+:do { add list=LY address=98.97.75.146/32 } on-error={}
+:do { add list=LY address=98.97.75.148/30 } on-error={}
+:do { add list=LY address=98.97.75.152/29 } on-error={}
+:do { add list=LY address=98.97.75.160/27 } on-error={}
+:do { add list=LY address=98.97.75.192/26 } on-error={}
 :do { add list=LY address=102.23.220.0/22 } on-error={}
 :do { add list=LY address=102.38.0.0/19 } on-error={}
 :do { add list=LY address=102.68.128.0/21 } on-error={}
@@ -154,6 +163,7 @@
 :do { add list=LY address=140.248.63.135/32 } on-error={}
 :do { add list=LY address=146.75.169.146/31 } on-error={}
 :do { add list=LY address=146.75.186.24/31 } on-error={}
+:do { add list=LY address=148.99.46.2/32 } on-error={}
 :do { add list=LY address=150.228.108.0/23 } on-error={}
 :do { add list=LY address=151.186.151.25/32 } on-error={}
 :do { add list=LY address=151.186.187.35/32 } on-error={}
@@ -218,5 +228,7 @@
 :do { add list=LY address=197.215.158.0/23 } on-error={}
 :do { add list=LY address=197.231.228.0/22 } on-error={}
 :do { add list=LY address=201.3.112.0/21 } on-error={}
+:do { add list=LY address=212.133.82.94/32 } on-error={}
+:do { add list=LY address=213.19.206.18/32 } on-error={}
 :do { add list=LY address=216.6.94.0/24 } on-error={}
 :do { add list=LY address=216.6.110.0/24 } on-error={}

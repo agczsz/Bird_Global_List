@@ -1,5 +1,6 @@
 /log info "Loading CW IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=CW address=2001:7f8:1::a505:5850:1/128 } on-error={}
 :do { add list=CW address=2001:13c7:6004::/47 } on-error={}
 :do { add list=CW address=2605:59c0:7200::/40 } on-error={}
 :do { add list=CW address=2605:59c7:a000:246::/64 } on-error={}
@@ -11,6 +12,12 @@
 :do { add list=CW address=2606:54c0:2738::/45 } on-error={}
 :do { add list=CW address=2606:54c1:1:20f::/64 } on-error={}
 :do { add list=CW address=2606:54c3:0:d05::/64 } on-error={}
+:do { add list=CW address=2607:f438:0:1:63:245:5:75/128 } on-error={}
+:do { add list=CW address=2607:f438:0:1:63:245:5:90/127 } on-error={}
+:do { add list=CW address=2607:f438:0:1:69:79:100:39/128 } on-error={}
+:do { add list=CW address=2607:f438:0:1:69:79:100:51/128 } on-error={}
+:do { add list=CW address=2607:f438:0:1:69:79:100:131/128 } on-error={}
+:do { add list=CW address=2607:f438:0:1:69:79:100:182/128 } on-error={}
 :do { add list=CW address=2607:f438:0:2202:190:242:166:54/128 } on-error={}
 :do { add list=CW address=2607:f438:0:2202:190:242:166:56/128 } on-error={}
 :do { add list=CW address=2607:f438:0:2202:190:242:166:60/128 } on-error={}

@@ -120,6 +120,7 @@
 :do { add list=JM address=2606:54c1:1:276::/64 } on-error={}
 :do { add list=JM address=2606:54c3:0:ad1::/64 } on-error={}
 :do { add list=JM address=2606:c500::/32 } on-error={}
+:do { add list=JM address=2607:f438:0:1012:69:79:101:33/128 } on-error={}
 :do { add list=JM address=2607:fe00::/35 } on-error={}
 :do { add list=JM address=2607:fe00:2000::/35 } on-error={}
 :do { add list=JM address=2607:fe00:4000::/34 } on-error={}

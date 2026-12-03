@@ -31,5 +31,4 @@
 :do { add list=CX address=2a13:a5c3:d424::/46 } on-error={}
 :do { add list=CX address=2a13:b487:5027::/48 } on-error={}
 :do { add list=CX address=2a14:2d45:3500::/40 } on-error={}
-:do { add list=CX address=2a14:67c1:b561::/48 } on-error={}
 :do { add list=CX address=2a14:67c1:b634::/48 } on-error={}

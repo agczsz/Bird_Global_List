@@ -77,6 +77,7 @@
 :do { add list=KI address=172.225.244.64/27 } on-error={}
 :do { add list=KI address=172.226.77.128/26 } on-error={}
 :do { add list=KI address=172.226.77.192/27 } on-error={}
+:do { add list=KI address=180.87.60.189/32 } on-error={}
 :do { add list=KI address=182.54.147.128/25 } on-error={}
 :do { add list=KI address=198.228.96.3/32 } on-error={}
 :do { add list=KI address=202.1.22.0/23 } on-error={}
