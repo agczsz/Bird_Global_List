@@ -1196,7 +1196,8 @@
 :do { add list=VE address=2803:7760::/36 } on-error={}
 :do { add list=VE address=2803:7760:1000::/48 } on-error={}
 :do { add list=VE address=2803:7760:1001::/48 } on-error={}
-:do { add list=VE address=2803:7760:1002::/47 } on-error={}
+:do { add list=VE address=2803:7760:1002::/48 } on-error={}
+:do { add list=VE address=2803:7760:1003::/48 } on-error={}
 :do { add list=VE address=2803:7760:1004::/46 } on-error={}
 :do { add list=VE address=2803:7760:1008::/45 } on-error={}
 :do { add list=VE address=2803:7760:1010::/48 } on-error={}

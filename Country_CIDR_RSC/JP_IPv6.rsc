@@ -55018,7 +55018,9 @@
 :do { add list=JP address=2602:f864:221::/48 } on-error={}
 :do { add list=JP address=2602:f864:222::/48 } on-error={}
 :do { add list=JP address=2602:f864:223::/48 } on-error={}
-:do { add list=JP address=2602:f864:224::/46 } on-error={}
+:do { add list=JP address=2602:f864:224::/47 } on-error={}
+:do { add list=JP address=2602:f864:226::/48 } on-error={}
+:do { add list=JP address=2602:f864:227::/48 } on-error={}
 :do { add list=JP address=2602:f864:228::/46 } on-error={}
 :do { add list=JP address=2602:f864:22c::/47 } on-error={}
 :do { add list=JP address=2602:f864:22e::/48 } on-error={}
@@ -74567,13 +74569,12 @@
 :do { add list=JP address=2a13:aac4:f010::/44 } on-error={}
 :do { add list=JP address=2a13:aac4:f020::/43 } on-error={}
 :do { add list=JP address=2a13:aac4:f040::/44 } on-error={}
-:do { add list=JP address=2a13:aac4:f050::/47 } on-error={}
-:do { add list=JP address=2a13:aac4:f052::/48 } on-error={}
-:do { add list=JP address=2a13:aac4:f053::/48 } on-error={}
+:do { add list=JP address=2a13:aac4:f050::/46 } on-error={}
 :do { add list=JP address=2a13:aac4:f054::/48 } on-error={}
 :do { add list=JP address=2a13:aac4:f056::/47 } on-error={}
 :do { add list=JP address=2a13:aac4:f058::/45 } on-error={}
-:do { add list=JP address=2a13:aac4:f060::/43 } on-error={}
+:do { add list=JP address=2a13:aac4:f060::/44 } on-error={}
+:do { add list=JP address=2a13:aac4:f070::/44 } on-error={}
 :do { add list=JP address=2a13:aac4:f080::/41 } on-error={}
 :do { add list=JP address=2a13:aac4:f100::/40 } on-error={}
 :do { add list=JP address=2a13:aac4:f200::/39 } on-error={}

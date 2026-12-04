@@ -15850,11 +15850,7 @@
 :do { add list=IT address=2a0c:b282::/31 } on-error={}
 :do { add list=IT address=2a0c:b284::/30 } on-error={}
 :do { add list=IT address=2a0c:b641:10:600::/56 } on-error={}
-:do { add list=IT address=2a0c:b641:240::/48 } on-error={}
-:do { add list=IT address=2a0c:b641:241::/48 } on-error={}
-:do { add list=IT address=2a0c:b641:242::/47 } on-error={}
-:do { add list=IT address=2a0c:b641:244::/46 } on-error={}
-:do { add list=IT address=2a0c:b641:248::/45 } on-error={}
+:do { add list=IT address=2a0c:b641:240::/44 } on-error={}
 :do { add list=IT address=2a0c:b641:332::/48 } on-error={}
 :do { add list=IT address=2a0c:b641:334::/46 } on-error={}
 :do { add list=IT address=2a0c:b641:338::/45 } on-error={}

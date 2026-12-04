@@ -586,9 +586,7 @@
 :do { add list=ES address=5.59.88.0/22 } on-error={}
 :do { add list=ES address=5.59.92.0/22 } on-error={}
 :do { add list=ES address=5.59.108.0/22 } on-error={}
-:do { add list=ES address=5.59.112.0/23 } on-error={}
-:do { add list=ES address=5.59.114.0/24 } on-error={}
-:do { add list=ES address=5.59.115.0/24 } on-error={}
+:do { add list=ES address=5.59.112.0/22 } on-error={}
 :do { add list=ES address=5.59.116.0/23 } on-error={}
 :do { add list=ES address=5.59.169.0/24 } on-error={}
 :do { add list=ES address=5.59.171.0/24 } on-error={}
@@ -4949,7 +4947,10 @@
 :do { add list=ES address=79.108.112.0/22 } on-error={}
 :do { add list=ES address=79.108.116.0/23 } on-error={}
 :do { add list=ES address=79.108.118.0/24 } on-error={}
-:do { add list=ES address=79.108.120.0/21 } on-error={}
+:do { add list=ES address=79.108.120.0/22 } on-error={}
+:do { add list=ES address=79.108.124.0/24 } on-error={}
+:do { add list=ES address=79.108.125.0/24 } on-error={}
+:do { add list=ES address=79.108.126.0/23 } on-error={}
 :do { add list=ES address=79.108.228.0/22 } on-error={}
 :do { add list=ES address=79.108.232.0/21 } on-error={}
 :do { add list=ES address=79.108.240.0/20 } on-error={}
@@ -15471,7 +15472,10 @@
 :do { add list=ES address=178.132.59.0/24 } on-error={}
 :do { add list=ES address=178.139.0.0/16 } on-error={}
 :do { add list=ES address=178.156.0.0/20 } on-error={}
-:do { add list=ES address=178.156.16.0/21 } on-error={}
+:do { add list=ES address=178.156.16.0/22 } on-error={}
+:do { add list=ES address=178.156.20.0/23 } on-error={}
+:do { add list=ES address=178.156.22.0/24 } on-error={}
+:do { add list=ES address=178.156.23.0/24 } on-error={}
 :do { add list=ES address=178.156.24.0/24 } on-error={}
 :do { add list=ES address=178.156.25.0/24 } on-error={}
 :do { add list=ES address=178.156.26.0/23 } on-error={}
@@ -16299,7 +16303,8 @@
 :do { add list=ES address=185.70.139.0/24 } on-error={}
 :do { add list=ES address=185.70.152.0/22 } on-error={}
 :do { add list=ES address=185.70.172.0/22 } on-error={}
-:do { add list=ES address=185.71.28.0/23 } on-error={}
+:do { add list=ES address=185.71.28.0/24 } on-error={}
+:do { add list=ES address=185.71.29.0/24 } on-error={}
 :do { add list=ES address=185.71.30.0/24 } on-error={}
 :do { add list=ES address=185.71.31.0/24 } on-error={}
 :do { add list=ES address=185.71.137.0/24 } on-error={}

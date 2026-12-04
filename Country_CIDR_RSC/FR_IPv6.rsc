@@ -55656,7 +55656,10 @@
 :do { add list=FR address=2a0f:b240:1600::/48 } on-error={}
 :do { add list=FR address=2a0f:b240:1602::/47 } on-error={}
 :do { add list=FR address=2a0f:b240:1604::/46 } on-error={}
-:do { add list=FR address=2a0f:b240:1608::/45 } on-error={}
+:do { add list=FR address=2a0f:b240:1608::/46 } on-error={}
+:do { add list=FR address=2a0f:b240:160c::/47 } on-error={}
+:do { add list=FR address=2a0f:b240:160e::/48 } on-error={}
+:do { add list=FR address=2a0f:b240:160f::/48 } on-error={}
 :do { add list=FR address=2a0f:b240:1610::/44 } on-error={}
 :do { add list=FR address=2a0f:b240:1620::/43 } on-error={}
 :do { add list=FR address=2a0f:b240:1640::/42 } on-error={}

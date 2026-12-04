@@ -17,7 +17,9 @@
 :do { add list=AU address=1.44.8.0/21 } on-error={}
 :do { add list=AU address=1.44.16.0/21 } on-error={}
 :do { add list=AU address=1.44.24.0/21 } on-error={}
-:do { add list=AU address=1.44.32.0/19 } on-error={}
+:do { add list=AU address=1.44.32.0/20 } on-error={}
+:do { add list=AU address=1.44.48.0/21 } on-error={}
+:do { add list=AU address=1.44.56.0/21 } on-error={}
 :do { add list=AU address=1.44.64.0/19 } on-error={}
 :do { add list=AU address=1.44.96.0/24 } on-error={}
 :do { add list=AU address=1.44.97.0/24 } on-error={}

@@ -83,7 +83,8 @@
 :do { add list=AZ address=2a01:6480:40::/47 } on-error={}
 :do { add list=AZ address=2a01:6480:42::/48 } on-error={}
 :do { add list=AZ address=2a01:6480:43::/48 } on-error={}
-:do { add list=AZ address=2a01:6480:44::/46 } on-error={}
+:do { add list=AZ address=2a01:6480:44::/47 } on-error={}
+:do { add list=AZ address=2a01:6480:46::/47 } on-error={}
 :do { add list=AZ address=2a01:6480:48::/45 } on-error={}
 :do { add list=AZ address=2a01:6480:50::/44 } on-error={}
 :do { add list=AZ address=2a01:6480:60::/43 } on-error={}

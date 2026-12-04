@@ -4232,7 +4232,11 @@
 :do { add list=IL address=2a07:5680:9::/48 } on-error={}
 :do { add list=IL address=2a07:5680:a::/47 } on-error={}
 :do { add list=IL address=2a07:5680:c::/46 } on-error={}
-:do { add list=IL address=2a07:5680:10::/44 } on-error={}
+:do { add list=IL address=2a07:5680:10::/48 } on-error={}
+:do { add list=IL address=2a07:5680:11::/48 } on-error={}
+:do { add list=IL address=2a07:5680:12::/47 } on-error={}
+:do { add list=IL address=2a07:5680:14::/46 } on-error={}
+:do { add list=IL address=2a07:5680:18::/45 } on-error={}
 :do { add list=IL address=2a07:5680:20::/43 } on-error={}
 :do { add list=IL address=2a07:5680:40::/42 } on-error={}
 :do { add list=IL address=2a07:5680:80::/41 } on-error={}

@@ -4090,12 +4090,7 @@
 :do { add list=JP address=49.98.26.0/23 } on-error={}
 :do { add list=JP address=49.98.28.0/23 } on-error={}
 :do { add list=JP address=49.98.30.0/23 } on-error={}
-:do { add list=JP address=49.98.32.0/21 } on-error={}
-:do { add list=JP address=49.98.40.0/22 } on-error={}
-:do { add list=JP address=49.98.44.0/22 } on-error={}
-:do { add list=JP address=49.98.48.0/21 } on-error={}
-:do { add list=JP address=49.98.56.0/22 } on-error={}
-:do { add list=JP address=49.98.60.0/22 } on-error={}
+:do { add list=JP address=49.98.32.0/19 } on-error={}
 :do { add list=JP address=49.98.64.0/18 } on-error={}
 :do { add list=JP address=49.98.128.0/17 } on-error={}
 :do { add list=JP address=49.99.0.0/16 } on-error={}
@@ -9370,8 +9365,7 @@
 :do { add list=JP address=103.12.54.0/24 } on-error={}
 :do { add list=JP address=103.12.55.0/24 } on-error={}
 :do { add list=JP address=103.12.158.0/24 } on-error={}
-:do { add list=JP address=103.13.16.0/24 } on-error={}
-:do { add list=JP address=103.13.17.0/24 } on-error={}
+:do { add list=JP address=103.13.16.0/23 } on-error={}
 :do { add list=JP address=103.13.19.0/24 } on-error={}
 :do { add list=JP address=103.13.20.0/22 } on-error={}
 :do { add list=JP address=103.13.24.0/23 } on-error={}
@@ -16090,7 +16084,9 @@
 :do { add list=JP address=133.241.40.0/22 } on-error={}
 :do { add list=JP address=133.241.44.0/22 } on-error={}
 :do { add list=JP address=133.241.48.0/20 } on-error={}
-:do { add list=JP address=133.241.64.0/18 } on-error={}
+:do { add list=JP address=133.241.64.0/20 } on-error={}
+:do { add list=JP address=133.241.80.0/20 } on-error={}
+:do { add list=JP address=133.241.96.0/19 } on-error={}
 :do { add list=JP address=133.241.128.0/17 } on-error={}
 :do { add list=JP address=133.242.0.0/16 } on-error={}
 :do { add list=JP address=133.243.0.0/16 } on-error={}
@@ -22228,7 +22224,8 @@
 :do { add list=JP address=186.247.39.0/24 } on-error={}
 :do { add list=JP address=186.247.40.0/23 } on-error={}
 :do { add list=JP address=187.5.0.0/23 } on-error={}
-:do { add list=JP address=187.5.4.0/23 } on-error={}
+:do { add list=JP address=187.5.4.0/24 } on-error={}
+:do { add list=JP address=187.5.5.0/24 } on-error={}
 :do { add list=JP address=187.14.62.0/23 } on-error={}
 :do { add list=JP address=187.15.132.0/23 } on-error={}
 :do { add list=JP address=187.15.134.0/23 } on-error={}
@@ -22328,7 +22325,9 @@
 :do { add list=JP address=191.222.46.0/24 } on-error={}
 :do { add list=JP address=191.222.208.0/21 } on-error={}
 :do { add list=JP address=191.222.223.0/24 } on-error={}
-:do { add list=JP address=191.222.240.0/22 } on-error={}
+:do { add list=JP address=191.222.240.0/24 } on-error={}
+:do { add list=JP address=191.222.241.0/24 } on-error={}
+:do { add list=JP address=191.222.242.0/23 } on-error={}
 :do { add list=JP address=191.222.244.0/23 } on-error={}
 :do { add list=JP address=191.222.246.0/24 } on-error={}
 :do { add list=JP address=191.223.220.0/23 } on-error={}

@@ -1316,7 +1316,9 @@
 :do { add list=FI address=66.201.0.0/24 } on-error={}
 :do { add list=FI address=66.201.3.0/24 } on-error={}
 :do { add list=FI address=66.201.8.0/21 } on-error={}
-:do { add list=FI address=66.201.16.0/20 } on-error={}
+:do { add list=FI address=66.201.16.0/21 } on-error={}
+:do { add list=FI address=66.201.24.0/22 } on-error={}
+:do { add list=FI address=66.201.28.0/22 } on-error={}
 :do { add list=FI address=66.234.144.0/24 } on-error={}
 :do { add list=FI address=66.234.150.0/24 } on-error={}
 :do { add list=FI address=66.249.94.65/32 } on-error={}
@@ -2567,7 +2569,9 @@
 :do { add list=FI address=93.190.127.0/24 } on-error={}
 :do { add list=FI address=93.191.120.0/21 } on-error={}
 :do { add list=FI address=94.22.0.0/16 } on-error={}
-:do { add list=FI address=94.101.0.0/21 } on-error={}
+:do { add list=FI address=94.101.0.0/23 } on-error={}
+:do { add list=FI address=94.101.2.0/23 } on-error={}
+:do { add list=FI address=94.101.4.0/22 } on-error={}
 :do { add list=FI address=94.101.8.0/23 } on-error={}
 :do { add list=FI address=94.101.12.0/23 } on-error={}
 :do { add list=FI address=94.101.14.0/24 } on-error={}

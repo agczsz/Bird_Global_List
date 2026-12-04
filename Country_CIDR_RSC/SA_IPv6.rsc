@@ -506,12 +506,7 @@
 :do { add list=SA address=2001:16a2:bc88::/46 } on-error={}
 :do { add list=SA address=2001:16a2:bc8c::/46 } on-error={}
 :do { add list=SA address=2001:16a2:bc90::/44 } on-error={}
-:do { add list=SA address=2001:16a2:bca0::/44 } on-error={}
-:do { add list=SA address=2001:16a2:bcb0::/45 } on-error={}
-:do { add list=SA address=2001:16a2:bcb8::/46 } on-error={}
-:do { add list=SA address=2001:16a2:bcbc::/47 } on-error={}
-:do { add list=SA address=2001:16a2:bcbe::/48 } on-error={}
-:do { add list=SA address=2001:16a2:bcbf::/48 } on-error={}
+:do { add list=SA address=2001:16a2:bca0::/43 } on-error={}
 :do { add list=SA address=2001:16a2:bcc0::/43 } on-error={}
 :do { add list=SA address=2001:16a2:bce0::/45 } on-error={}
 :do { add list=SA address=2001:16a2:bce8::/46 } on-error={}
