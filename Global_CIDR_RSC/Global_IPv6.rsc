@@ -9307,7 +9307,15 @@
 :do { add list=Global address=2402:8804::/30 } on-error={}
 :do { add list=Global address=2402:8802::/31 } on-error={}
 :do { add list=Global address=2402:8801::/32 } on-error={}
-:do { add list=Global address=2402:8600::/23 } on-error={}
+:do { add list=Global address=2402:8700::/24 } on-error={}
+:do { add list=Global address=2402:8680::/25 } on-error={}
+:do { add list=Global address=2402:8600::/26 } on-error={}
+:do { add list=Global address=2402:8640::/27 } on-error={}
+:do { add list=Global address=2402:8670::/28 } on-error={}
+:do { add list=Global address=2402:8668::/29 } on-error={}
+:do { add list=Global address=2402:8664::/30 } on-error={}
+:do { add list=Global address=2402:8662::/31 } on-error={}
+:do { add list=Global address=2402:8661::/32 } on-error={}
 :do { add list=Global address=2402:8500::/25 } on-error={}
 :do { add list=Global address=2402:8580::/26 } on-error={}
 :do { add list=Global address=2402:85e0::/27 } on-error={}
