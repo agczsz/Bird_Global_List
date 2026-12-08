@@ -20,6 +20,7 @@
 :do { add list=MV address=80.95.153.250/32 } on-error={}
 :do { add list=MV address=83.137.200.0/21 } on-error={}
 :do { add list=MV address=90.96.186.88/32 } on-error={}
+:do { add list=MV address=103.4.96.157/32 } on-error={}
 :do { add list=MV address=103.15.52.0/22 } on-error={}
 :do { add list=MV address=103.19.224.0/22 } on-error={}
 :do { add list=MV address=103.27.171.153/32 } on-error={}
@@ -31,7 +32,6 @@
 :do { add list=MV address=103.84.132.0/24 } on-error={}
 :do { add list=MV address=103.84.134.0/24 } on-error={}
 :do { add list=MV address=103.87.125.22/32 } on-error={}
-:do { add list=MV address=103.87.125.86/32 } on-error={}
 :do { add list=MV address=103.103.66.0/24 } on-error={}
 :do { add list=MV address=103.110.40.0/24 } on-error={}
 :do { add list=MV address=103.110.109.0/24 } on-error={}
@@ -162,7 +162,8 @@
 :do { add list=MV address=202.21.182.0/23 } on-error={}
 :do { add list=MV address=202.21.184.0/24 } on-error={}
 :do { add list=MV address=202.21.185.0/24 } on-error={}
-:do { add list=MV address=202.21.186.0/23 } on-error={}
+:do { add list=MV address=202.21.186.0/24 } on-error={}
+:do { add list=MV address=202.21.187.0/24 } on-error={}
 :do { add list=MV address=202.21.188.0/23 } on-error={}
 :do { add list=MV address=202.21.190.0/24 } on-error={}
 :do { add list=MV address=202.21.191.0/24 } on-error={}

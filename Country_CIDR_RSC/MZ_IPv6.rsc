@@ -206,6 +206,5 @@
 :do { add list=MZ address=2c0f:feb0:1:2::b9/128 } on-error={}
 :do { add list=MZ address=2c0f:feb0:1:2::be/128 } on-error={}
 :do { add list=MZ address=2c0f:feb0:1:2::c0a/128 } on-error={}
-:do { add list=MZ address=2c0f:feb0:1:2::c0e/128 } on-error={}
 :do { add list=MZ address=2c0f:feb0:9::/48 } on-error={}
 :do { add list=MZ address=2c0f:feb0:1d::/48 } on-error={}

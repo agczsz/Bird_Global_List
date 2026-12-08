@@ -1,6 +1,7 @@
 /log info "Loading AD IPv4 Address List"
 /ip firewall address-list
 :do { add list=AD address=2.152.216.0/21 } on-error={}
+:do { add list=AD address=5.53.1.107/32 } on-error={}
 :do { add list=AD address=5.62.62.4/30 } on-error={}
 :do { add list=AD address=34.99.136.0/23 } on-error={}
 :do { add list=AD address=34.99.208.0/23 } on-error={}
@@ -161,10 +162,12 @@
 :do { add list=AD address=185.87.40.0/21 } on-error={}
 :do { add list=AD address=185.112.132.3/32 } on-error={}
 :do { add list=AD address=185.132.200.0/22 } on-error={}
+:do { add list=AD address=185.138.17.168/32 } on-error={}
 :do { add list=AD address=185.194.56.0/22 } on-error={}
 :do { add list=AD address=185.230.54.0/24 } on-error={}
 :do { add list=AD address=185.247.24.0/22 } on-error={}
 :do { add list=AD address=188.241.26.0/23 } on-error={}
+:do { add list=AD address=191.168.89.1/32 } on-error={}
 :do { add list=AD address=193.227.113.0/24 } on-error={}
 :do { add list=AD address=194.158.64.0/19 } on-error={}
 :do { add list=AD address=202.181.129.176/29 } on-error={}

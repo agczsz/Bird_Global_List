@@ -1,13 +1,5 @@
 /log info "Loading BQ IPv4 Address List"
 /ip firewall address-list
-:do { add list=BQ address=65.208.123.128/31 } on-error={}
-:do { add list=BQ address=65.208.123.140/32 } on-error={}
-:do { add list=BQ address=65.208.123.154/32 } on-error={}
-:do { add list=BQ address=65.208.123.172/32 } on-error={}
-:do { add list=BQ address=65.208.123.194/31 } on-error={}
-:do { add list=BQ address=65.208.123.213/32 } on-error={}
-:do { add list=BQ address=65.208.123.230/32 } on-error={}
-:do { add list=BQ address=65.208.123.243/32 } on-error={}
 :do { add list=BQ address=69.195.173.50/31 } on-error={}
 :do { add list=BQ address=90.96.182.153/32 } on-error={}
 :do { add list=BQ address=104.28.8.137/32 } on-error={}
@@ -29,6 +21,7 @@
 :do { add list=BQ address=138.99.212.57/32 } on-error={}
 :do { add list=BQ address=138.99.212.58/32 } on-error={}
 :do { add list=BQ address=138.99.212.111/32 } on-error={}
+:do { add list=BQ address=138.99.212.154/32 } on-error={}
 :do { add list=BQ address=138.99.212.171/32 } on-error={}
 :do { add list=BQ address=138.99.212.197/32 } on-error={}
 :do { add list=BQ address=138.99.213.109/32 } on-error={}
@@ -50,11 +43,6 @@
 :do { add list=BQ address=143.0.32.0/22 } on-error={}
 :do { add list=BQ address=143.105.254.0/23 } on-error={}
 :do { add list=BQ address=146.75.252.4/31 } on-error={}
-:do { add list=BQ address=153.67.112.136/32 } on-error={}
-:do { add list=BQ address=153.67.112.170/32 } on-error={}
-:do { add list=BQ address=153.67.112.180/32 } on-error={}
-:do { add list=BQ address=153.67.112.196/32 } on-error={}
-:do { add list=BQ address=153.67.114.253/32 } on-error={}
 :do { add list=BQ address=161.0.80.0/20 } on-error={}
 :do { add list=BQ address=162.120.196.233/32 } on-error={}
 :do { add list=BQ address=162.120.202.202/32 } on-error={}
@@ -91,6 +79,7 @@
 :do { add list=BQ address=190.107.255.138/32 } on-error={}
 :do { add list=BQ address=190.107.255.142/32 } on-error={}
 :do { add list=BQ address=190.107.255.169/32 } on-error={}
+:do { add list=BQ address=190.123.16.120/29 } on-error={}
 :do { add list=BQ address=190.123.16.152/29 } on-error={}
 :do { add list=BQ address=190.123.16.171/32 } on-error={}
 :do { add list=BQ address=190.123.16.207/32 } on-error={}

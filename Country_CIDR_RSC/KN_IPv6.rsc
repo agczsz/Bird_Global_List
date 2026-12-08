@@ -21,8 +21,6 @@
 :do { add list=KN address=2606:54c0:4670::/45 } on-error={}
 :do { add list=KN address=2606:54c1:1:3f6::/64 } on-error={}
 :do { add list=KN address=2606:54c3:0:101::/64 } on-error={}
-:do { add list=KN address=2607:f438:0:2303:67:230:100:153/128 } on-error={}
-:do { add list=KN address=2620:0:876:317::2/128 } on-error={}
 :do { add list=KN address=2620:6b:2000::/48 } on-error={}
 :do { add list=KN address=2620:171:b2::/48 } on-error={}
 :do { add list=KN address=2a02:26f7:e8c0:4000::/64 } on-error={}

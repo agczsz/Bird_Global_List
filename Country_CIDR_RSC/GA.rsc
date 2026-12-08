@@ -50,8 +50,6 @@
 :do { add list=GA address=140.248.62.75/32 } on-error={}
 :do { add list=GA address=140.248.63.75/32 } on-error={}
 :do { add list=GA address=146.75.162.32/31 } on-error={}
-:do { add list=GA address=149.6.144.242/32 } on-error={}
-:do { add list=GA address=149.11.174.42/32 } on-error={}
 :do { add list=GA address=153.67.152.0/23 } on-error={}
 :do { add list=GA address=154.0.32.0/19 } on-error={}
 :do { add list=GA address=154.0.176.0/20 } on-error={}
@@ -75,12 +73,13 @@
 :do { add list=GA address=172.224.230.112/28 } on-error={}
 :do { add list=GA address=172.225.99.0/27 } on-error={}
 :do { add list=GA address=172.225.242.160/28 } on-error={}
-:do { add list=GA address=185.56.51.246/32 } on-error={}
+:do { add list=GA address=185.56.51.247/32 } on-error={}
 :do { add list=GA address=192.188.164.0/22 } on-error={}
 :do { add list=GA address=192.189.139.0/24 } on-error={}
 :do { add list=GA address=192.189.140.0/24 } on-error={}
 :do { add list=GA address=193.251.247.104/32 } on-error={}
 :do { add list=GA address=193.251.248.34/32 } on-error={}
+:do { add list=GA address=193.251.255.238/32 } on-error={}
 :do { add list=GA address=196.49.17.0/24 } on-error={}
 :do { add list=GA address=196.50.32.0/23 } on-error={}
 :do { add list=GA address=196.223.39.0/24 } on-error={}

@@ -53,8 +53,6 @@
 :do { add list=TG address=2a09:bac4:16b8::/45 } on-error={}
 :do { add list=TG address=2a09:bac5:56a8::/45 } on-error={}
 :do { add list=TG address=2a09:bac6:56a8::/45 } on-error={}
-:do { add list=TG address=2a0b:2080:107::/48 } on-error={}
-:do { add list=TG address=2a0b:2080:109::/64 } on-error={}
 :do { add list=TG address=2a0d:2684:d9::/48 } on-error={}
 :do { add list=TG address=2a0f:1cc1:d330::/44 } on-error={}
 :do { add list=TG address=2a10:500:3a00::/40 } on-error={}

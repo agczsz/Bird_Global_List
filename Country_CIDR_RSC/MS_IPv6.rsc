@@ -6,7 +6,7 @@
 :do { add list=MS address=2605:59c7:a000:319::/64 } on-error={}
 :do { add list=MS address=2605:9e40:c000:1200::/55 } on-error={}
 :do { add list=MS address=2605:9e40:c000:1400::/56 } on-error={}
-:do { add list=MS address=2605:9e40:c000:1700::/56 } on-error={}
+:do { add list=MS address=2605:9e40:c000:1600::/55 } on-error={}
 :do { add list=MS address=2606:40:3:4c00::/54 } on-error={}
 :do { add list=MS address=2606:40:67:4000::/54 } on-error={}
 :do { add list=MS address=2606:40:20f5:e000::/54 } on-error={}
@@ -15,7 +15,14 @@
 :do { add list=MS address=2606:54c0:48c8::/45 } on-error={}
 :do { add list=MS address=2606:54c1:1:2da::/64 } on-error={}
 :do { add list=MS address=2606:54c3:0:87f::/64 } on-error={}
-:do { add list=MS address=2620:0:876:1600::/56 } on-error={}
+:do { add list=MS address=2620:0:876:1601::/64 } on-error={}
+:do { add list=MS address=2620:0:876:1602::/63 } on-error={}
+:do { add list=MS address=2620:0:876:1604::/62 } on-error={}
+:do { add list=MS address=2620:0:876:1608::/61 } on-error={}
+:do { add list=MS address=2620:0:876:1610::/60 } on-error={}
+:do { add list=MS address=2620:0:876:1620::/59 } on-error={}
+:do { add list=MS address=2620:0:876:1640::/58 } on-error={}
+:do { add list=MS address=2620:0:876:1680::/57 } on-error={}
 :do { add list=MS address=2a02:26f7:e840:4000::/64 } on-error={}
 :do { add list=MS address=2a02:26f7:e840:c580::/64 } on-error={}
 :do { add list=MS address=2a02:26f7:e841:4000::/64 } on-error={}

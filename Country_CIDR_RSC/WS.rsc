@@ -11,6 +11,7 @@
 :do { add list=WS address=103.131.62.0/23 } on-error={}
 :do { add list=WS address=103.143.149.0/24 } on-error={}
 :do { add list=WS address=103.154.194.0/23 } on-error={}
+:do { add list=WS address=103.254.224.73/32 } on-error={}
 :do { add list=WS address=104.28.15.94/31 } on-error={}
 :do { add list=WS address=104.28.15.96/32 } on-error={}
 :do { add list=WS address=104.28.29.87/32 } on-error={}

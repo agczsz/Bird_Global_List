@@ -4,6 +4,7 @@
 :do { add list=SJ address=62.92.147.250/32 } on-error={}
 :do { add list=SJ address=62.92.230.30/32 } on-error={}
 :do { add list=SJ address=62.92.239.166/32 } on-error={}
+:do { add list=SJ address=62.92.245.190/32 } on-error={}
 :do { add list=SJ address=88.89.211.226/32 } on-error={}
 :do { add list=SJ address=88.90.190.154/32 } on-error={}
 :do { add list=SJ address=104.28.13.22/31 } on-error={}
@@ -28,4 +29,5 @@
 :do { add list=SJ address=193.212.115.158/32 } on-error={}
 :do { add list=SJ address=193.215.83.2/32 } on-error={}
 :do { add list=SJ address=194.248.39.154/32 } on-error={}
+:do { add list=SJ address=194.248.248.168/32 } on-error={}
 :do { add list=SJ address=212.105.148.0/23 } on-error={}

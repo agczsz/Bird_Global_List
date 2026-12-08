@@ -12,6 +12,7 @@
 :do { add list=GY address=2606:54c0:3908::/45 } on-error={}
 :do { add list=GY address=2606:54c1:1:370::/64 } on-error={}
 :do { add list=GY address=2606:54c3:0:4ab::/64 } on-error={}
+:do { add list=GY address=2607:f438:0:1:69:79:100:232/128 } on-error={}
 :do { add list=GY address=2800:3c0::/32 } on-error={}
 :do { add list=GY address=2801:16:e0::/48 } on-error={}
 :do { add list=GY address=2803:d00::/32 } on-error={}
@@ -21,7 +22,7 @@
 :do { add list=GY address=2803:da00::/32 } on-error={}
 :do { add list=GY address=2803:e340::/32 } on-error={}
 :do { add list=GY address=2803:f110::/32 } on-error={}
-:do { add list=GY address=2803:f950:0:602:190:242:193:33/128 } on-error={}
+:do { add list=GY address=2803:f950:0:602::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e900:4000::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e900:c360::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e901:4000::/64 } on-error={}

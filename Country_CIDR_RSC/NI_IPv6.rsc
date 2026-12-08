@@ -30,10 +30,8 @@
 :do { add list=NI address=2803:1c40::/32 } on-error={}
 :do { add list=NI address=2803:1e00::/32 } on-error={}
 :do { add list=NI address=2803:2410::/32 } on-error={}
-:do { add list=NI address=2803:2b00:ffff:ffff:ffff:ffff:0:85/128 } on-error={}
 :do { add list=NI address=2803:2d60::/32 } on-error={}
 :do { add list=NI address=2803:3fd0::/32 } on-error={}
-:do { add list=NI address=2803:4600:1015:b600::/56 } on-error={}
 :do { add list=NI address=2803:6a80::/32 } on-error={}
 :do { add list=NI address=2803:8610::/32 } on-error={}
 :do { add list=NI address=2803:8880::/32 } on-error={}
@@ -84,9 +82,6 @@
 :do { add list=NI address=2a0f:1cc1:e500::/40 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:dd::/64 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:17f::/64 } on-error={}
-:do { add list=NI address=2a0f:ca81:b00b:115::/64 } on-error={}
-:do { add list=NI address=2a0f:ca81:b00b:11d::/64 } on-error={}
-:do { add list=NI address=2a0f:ca81:b00b:149::/64 } on-error={}
 :do { add list=NI address=2a10:500:aa00::/40 } on-error={}
 :do { add list=NI address=2a10:24c0:111c::/47 } on-error={}
 :do { add list=NI address=2a10:24c0:111e::/48 } on-error={}

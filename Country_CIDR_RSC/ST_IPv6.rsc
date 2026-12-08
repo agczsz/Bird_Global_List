@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=ST address=2001:470:19:5a::/64 } on-error={}
 :do { add list=ST address=2001:470:24:ef::/64 } on-error={}
+:do { add list=ST address=2001:470:ed59::/48 } on-error={}
 :do { add list=ST address=2001:470:f117::/48 } on-error={}
 :do { add list=ST address=2001:470:f83b::/48 } on-error={}
 :do { add list=ST address=2001:470:fd6f::/48 } on-error={}

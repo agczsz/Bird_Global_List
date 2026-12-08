@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=FO address=5.23.65.218/32 } on-error={}
 :do { add list=FO address=5.23.65.220/32 } on-error={}
+:do { add list=FO address=5.23.65.222/32 } on-error={}
 :do { add list=FO address=5.62.62.128/30 } on-error={}
 :do { add list=FO address=9.246.78.0/23 } on-error={}
 :do { add list=FO address=37.120.252.0/23 } on-error={}
@@ -68,17 +69,22 @@
 :do { add list=FO address=185.88.228.0/22 } on-error={}
 :do { add list=FO address=185.112.132.13/32 } on-error={}
 :do { add list=FO address=185.171.172.0/22 } on-error={}
-:do { add list=FO address=193.4.102.4/30 } on-error={}
+:do { add list=FO address=193.4.102.5/32 } on-error={}
+:do { add list=FO address=193.4.102.6/32 } on-error={}
 :do { add list=FO address=193.4.247.36/30 } on-error={}
 :do { add list=FO address=193.4.247.64/30 } on-error={}
-:do { add list=FO address=193.4.247.94/32 } on-error={}
+:do { add list=FO address=193.4.247.94/31 } on-error={}
 :do { add list=FO address=193.4.247.96/31 } on-error={}
 :do { add list=FO address=193.34.104.0/29 } on-error={}
 :do { add list=FO address=193.34.104.8/31 } on-error={}
 :do { add list=FO address=193.34.104.10/32 } on-error={}
-:do { add list=FO address=193.34.104.12/30 } on-error={}
+:do { add list=FO address=193.34.104.13/32 } on-error={}
+:do { add list=FO address=193.34.104.14/31 } on-error={}
 :do { add list=FO address=193.34.104.16/28 } on-error={}
-:do { add list=FO address=193.34.104.32/28 } on-error={}
+:do { add list=FO address=193.34.104.32/30 } on-error={}
+:do { add list=FO address=193.34.104.36/32 } on-error={}
+:do { add list=FO address=193.34.104.38/31 } on-error={}
+:do { add list=FO address=193.34.104.40/29 } on-error={}
 :do { add list=FO address=193.34.104.48/29 } on-error={}
 :do { add list=FO address=193.34.104.56/30 } on-error={}
 :do { add list=FO address=193.34.104.64/27 } on-error={}

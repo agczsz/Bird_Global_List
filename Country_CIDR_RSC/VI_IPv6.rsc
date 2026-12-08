@@ -11,6 +11,7 @@
 :do { add list=VI address=2001:470:1f13:1f1::/64 } on-error={}
 :do { add list=VI address=2001:470:1f21:89::/64 } on-error={}
 :do { add list=VI address=2001:470:e33e::/48 } on-error={}
+:do { add list=VI address=2001:470:efe3::/48 } on-error={}
 :do { add list=VI address=2001:470:f055::/48 } on-error={}
 :do { add list=VI address=2001:470:f074::/48 } on-error={}
 :do { add list=VI address=2001:470:f2fc::/48 } on-error={}
@@ -60,7 +61,18 @@
 :do { add list=VI address=2606:54c3:0:1096::/64 } on-error={}
 :do { add list=VI address=2606:5a00::/32 } on-error={}
 :do { add list=VI address=2606:6a40:10::/44 } on-error={}
-:do { add list=VI address=2606:6a40:70::/44 } on-error={}
+:do { add list=VI address=2606:6a40:70::/46 } on-error={}
+:do { add list=VI address=2606:6a40:74::/48 } on-error={}
+:do { add list=VI address=2606:6a40:75::/49 } on-error={}
+:do { add list=VI address=2606:6a40:75:8000::/50 } on-error={}
+:do { add list=VI address=2606:6a40:75:c100::/56 } on-error={}
+:do { add list=VI address=2606:6a40:75:c200::/55 } on-error={}
+:do { add list=VI address=2606:6a40:75:c400::/54 } on-error={}
+:do { add list=VI address=2606:6a40:75:c800::/53 } on-error={}
+:do { add list=VI address=2606:6a40:75:d000::/52 } on-error={}
+:do { add list=VI address=2606:6a40:75:e000::/51 } on-error={}
+:do { add list=VI address=2606:6a40:76::/47 } on-error={}
+:do { add list=VI address=2606:6a40:78::/45 } on-error={}
 :do { add list=VI address=2606:fd40::/32 } on-error={}
 :do { add list=VI address=2607:8580::/32 } on-error={}
 :do { add list=VI address=2607:f838::/32 } on-error={}
@@ -98,7 +110,6 @@
 :do { add list=VI address=2a04:4e41:721d::/48 } on-error={}
 :do { add list=VI address=2a05:dfc1:8c2e::/48 } on-error={}
 :do { add list=VI address=2a07:d887:ee00::/40 } on-error={}
-:do { add list=VI address=2a09:3f00:3c20::/44 } on-error={}
 :do { add list=VI address=2a09:3f00:3c34::/47 } on-error={}
 :do { add list=VI address=2a09:3f00:3c38::/45 } on-error={}
 :do { add list=VI address=2a09:3f00:3c40::/47 } on-error={}

@@ -4,6 +4,7 @@
 :do { add list=BZ address=2001:470:1f05:616::/64 } on-error={}
 :do { add list=BZ address=2001:470:ba48::/48 } on-error={}
 :do { add list=BZ address=2001:470:d988::/48 } on-error={}
+:do { add list=BZ address=2001:470:efce::/48 } on-error={}
 :do { add list=BZ address=2001:470:fe82::/48 } on-error={}
 :do { add list=BZ address=2001:3786:2929:200::/56 } on-error={}
 :do { add list=BZ address=2401:b60:1160::/44 } on-error={}

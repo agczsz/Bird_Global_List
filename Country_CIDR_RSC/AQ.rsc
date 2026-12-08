@@ -63,9 +63,7 @@
 :do { add list=AQ address=140.248.62.8/32 } on-error={}
 :do { add list=AQ address=140.248.63.8/32 } on-error={}
 :do { add list=AQ address=143.14.105.0/24 } on-error={}
-:do { add list=AQ address=143.14.106.0/24 } on-error={}
 :do { add list=AQ address=160.25.104.127/32 } on-error={}
-:do { add list=AQ address=160.25.105.127/32 } on-error={}
 :do { add list=AQ address=162.120.140.206/32 } on-error={}
 :do { add list=AQ address=162.120.210.1/32 } on-error={}
 :do { add list=AQ address=162.120.235.189/32 } on-error={}

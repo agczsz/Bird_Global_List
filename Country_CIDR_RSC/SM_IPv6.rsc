@@ -56,6 +56,7 @@
 :do { add list=SM address=2a02:26f7:bc49:4000::/64 } on-error={}
 :do { add list=SM address=2a02:7f60::/32 } on-error={}
 :do { add list=SM address=2a03:8b00::/32 } on-error={}
+:do { add list=SM address=2a04:1b00:80::/47 } on-error={}
 :do { add list=SM address=2a04:4e41:1328::/48 } on-error={}
 :do { add list=SM address=2a04:4e41:183e::/48 } on-error={}
 :do { add list=SM address=2a04:4e41:402c:b000::/52 } on-error={}

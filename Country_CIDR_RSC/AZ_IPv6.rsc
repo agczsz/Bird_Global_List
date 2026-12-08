@@ -1,13 +1,15 @@
 /log info "Loading AZ IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=AZ address=2001:67c:29f0::19:6925:1/128 } on-error={}
-:do { add list=AZ address=2001:7f8::3:13d:0:1/128 } on-error={}
 :do { add list=AZ address=2001:7f8:20:101::208:11/128 } on-error={}
 :do { add list=AZ address=2001:1900:5:2:2::3f1a/128 } on-error={}
+:do { add list=AZ address=2001:2035:0:2925::2/128 } on-error={}
+:do { add list=AZ address=2001:2035:0:2bfa::2/128 } on-error={}
 :do { add list=AZ address=2001:3400::/29 } on-error={}
 :do { add list=AZ address=2001:3786:3373:400::/56 } on-error={}
 :do { add list=AZ address=2001:3786:5015:200::/56 } on-error={}
 :do { add list=AZ address=2001:3c00::/29 } on-error={}
+:do { add list=AZ address=2001:41a8:600:2::172/128 } on-error={}
 :do { add list=AZ address=2001:4860:7:204::/64 } on-error={}
 :do { add list=AZ address=2001:4860:7:604::/64 } on-error={}
 :do { add list=AZ address=2001:4860:7:1404::/64 } on-error={}
@@ -271,7 +273,6 @@
 :do { add list=AZ address=2a0d:4dc0::/32 } on-error={}
 :do { add list=AZ address=2a0d:6f80:2a44::/48 } on-error={}
 :do { add list=AZ address=2a0d:d700::/29 } on-error={}
-:do { add list=AZ address=2a0d:d940:514::/48 } on-error={}
 :do { add list=AZ address=2a0e:4001:50::/44 } on-error={}
 :do { add list=AZ address=2a0e:9ec0::/29 } on-error={}
 :do { add list=AZ address=2a0e:aec0::/29 } on-error={}
@@ -311,7 +312,6 @@
 :do { add list=AZ address=2a13:65c0::/29 } on-error={}
 :do { add list=AZ address=2a13:6f40::/29 } on-error={}
 :do { add list=AZ address=2a13:8700::/29 } on-error={}
-:do { add list=AZ address=2a13:9500:1e4:13::/64 } on-error={}
 :do { add list=AZ address=2a13:9500:1e6::/48 } on-error={}
 :do { add list=AZ address=2a13:9a00::/29 } on-error={}
 :do { add list=AZ address=2a13:9c80::/29 } on-error={}

@@ -176,7 +176,6 @@
 :do { add list=SY address=2a0d:3341:f800::/40 } on-error={}
 :do { add list=SY address=2a0d:4100::/32 } on-error={}
 :do { add list=SY address=2a0d:8b80::/29 } on-error={}
-:do { add list=SY address=2a0d:d940:5d4::/48 } on-error={}
 :do { add list=SY address=2a0d:e900::/29 } on-error={}
 :do { add list=SY address=2a0f:1cc5:1f91::/48 } on-error={}
 :do { add list=SY address=2a0f:5707:ffa6:1::/64 } on-error={}
@@ -214,6 +213,8 @@
 :do { add list=SY address=2a12:f381:eb00::/40 } on-error={}
 :do { add list=SY address=2a12:f382:eb00::/40 } on-error={}
 :do { add list=SY address=2a13:7200:2::/48 } on-error={}
+:do { add list=SY address=2a13:9500:1e4:92f::/64 } on-error={}
+:do { add list=SY address=2a13:9500:1e4:17d4::/64 } on-error={}
 :do { add list=SY address=2a13:a5c3:d4a0::/46 } on-error={}
 :do { add list=SY address=2a13:b8c0::/29 } on-error={}
 :do { add list=SY address=2a13:c780::/29 } on-error={}

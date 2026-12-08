@@ -39,15 +39,7 @@
 :do { add list=NI address=87.120.108.0/32 } on-error={}
 :do { add list=NI address=90.96.177.205/32 } on-error={}
 :do { add list=NI address=90.96.177.206/32 } on-error={}
-:do { add list=NI address=98.97.50.0/25 } on-error={}
-:do { add list=NI address=98.97.50.128/26 } on-error={}
-:do { add list=NI address=98.97.50.192/29 } on-error={}
-:do { add list=NI address=98.97.50.200/30 } on-error={}
-:do { add list=NI address=98.97.50.205/32 } on-error={}
-:do { add list=NI address=98.97.50.206/31 } on-error={}
-:do { add list=NI address=98.97.50.208/28 } on-error={}
-:do { add list=NI address=98.97.50.224/27 } on-error={}
-:do { add list=NI address=98.97.51.0/24 } on-error={}
+:do { add list=NI address=98.97.50.0/23 } on-error={}
 :do { add list=NI address=104.28.12.27/32 } on-error={}
 :do { add list=NI address=104.28.12.28/31 } on-error={}
 :do { add list=NI address=104.28.23.135/32 } on-error={}
@@ -262,8 +254,6 @@
 :do { add list=NI address=186.32.10.0/23 } on-error={}
 :do { add list=NI address=186.33.28.0/22 } on-error={}
 :do { add list=NI address=186.76.0.0/15 } on-error={}
-:do { add list=NI address=186.148.109.83/32 } on-error={}
-:do { add list=NI address=186.148.111.77/32 } on-error={}
 :do { add list=NI address=190.53.32.0/21 } on-error={}
 :do { add list=NI address=190.53.40.0/22 } on-error={}
 :do { add list=NI address=190.53.44.0/23 } on-error={}
@@ -287,6 +277,7 @@
 :do { add list=NI address=190.181.160.0/19 } on-error={}
 :do { add list=NI address=190.184.0.0/17 } on-error={}
 :do { add list=NI address=190.212.0.0/16 } on-error={}
+:do { add list=NI address=190.242.173.87/32 } on-error={}
 :do { add list=NI address=190.242.176.36/30 } on-error={}
 :do { add list=NI address=190.242.176.40/29 } on-error={}
 :do { add list=NI address=190.242.176.48/28 } on-error={}

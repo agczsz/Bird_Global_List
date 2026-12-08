@@ -34,10 +34,10 @@
 :do { add list=AD address=2001:470:da0b::/48 } on-error={}
 :do { add list=AD address=2001:470:ddb8::/48 } on-error={}
 :do { add list=AD address=2001:470:df2c::/48 } on-error={}
+:do { add list=AD address=2001:470:ef14::/48 } on-error={}
 :do { add list=AD address=2001:470:fc96::/48 } on-error={}
 :do { add list=AD address=2001:470:ffd6::/48 } on-error={}
 :do { add list=AD address=2001:3786:5005:300::/56 } on-error={}
-:do { add list=AD address=2001:3786:6969:600::/56 } on-error={}
 :do { add list=AD address=2401:b60:1050::/44 } on-error={}
 :do { add list=AD address=2401:2060:b000::/47 } on-error={}
 :do { add list=AD address=2600:70ff:b3c8::/48 } on-error={}

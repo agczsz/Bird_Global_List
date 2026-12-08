@@ -216,7 +216,7 @@
 :do { add list=VU address=2a07:d883:340::/42 } on-error={}
 :do { add list=VU address=2a07:d883:380::/41 } on-error={}
 :do { add list=VU address=2a07:d883:500::/40 } on-error={}
-:do { add list=VU address=2a07:d883:706::/47 } on-error={}
+:do { add list=VU address=2a07:d883:707::/48 } on-error={}
 :do { add list=VU address=2a07:d883:708::/45 } on-error={}
 :do { add list=VU address=2a07:d883:710::/44 } on-error={}
 :do { add list=VU address=2a07:d883:720::/43 } on-error={}

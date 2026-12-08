@@ -46,11 +46,6 @@
 :do { add list=CU address=2606:54c3:0:9e5::/64 } on-error={}
 :do { add list=CU address=2606:54c3:0:164f::/64 } on-error={}
 :do { add list=CU address=2606:54c3:0:1a75::/64 } on-error={}
-:do { add list=CU address=2620:0:1cff:dead:beef::3405/128 } on-error={}
-:do { add list=CU address=2620:0:1cff:dead:beef::6219/128 } on-error={}
-:do { add list=CU address=2620:0:1cff:dead:beef::622d/128 } on-error={}
-:do { add list=CU address=2620:134:b0ff::bfe/128 } on-error={}
-:do { add list=CU address=2620:134:b0ff::c4a/128 } on-error={}
 :do { add list=CU address=2800:230::/32 } on-error={}
 :do { add list=CU address=2800:360::/32 } on-error={}
 :do { add list=CU address=2800:910::/32 } on-error={}

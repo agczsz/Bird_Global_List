@@ -7,7 +7,6 @@
 :do { add list=GY address=69.79.100.133/32 } on-error={}
 :do { add list=GY address=69.195.187.24/31 } on-error={}
 :do { add list=GY address=80.255.63.32/29 } on-error={}
-:do { add list=GY address=81.253.182.61/32 } on-error={}
 :do { add list=GY address=90.96.189.140/32 } on-error={}
 :do { add list=GY address=104.28.10.113/32 } on-error={}
 :do { add list=GY address=104.28.10.114/31 } on-error={}
@@ -99,6 +98,6 @@
 :do { add list=GY address=190.108.200.0/21 } on-error={}
 :do { add list=GY address=190.108.208.0/21 } on-error={}
 :do { add list=GY address=190.124.220.0/22 } on-error={}
-:do { add list=GY address=190.242.180.35/32 } on-error={}
-:do { add list=GY address=190.242.193.32/30 } on-error={}
+:do { add list=GY address=190.242.193.32/31 } on-error={}
+:do { add list=GY address=190.242.193.35/32 } on-error={}
 :do { add list=GY address=198.45.242.0/27 } on-error={}

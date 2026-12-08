@@ -1,5 +1,7 @@
 /log info "Loading CV IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=CV address=2001:b18:cccc::1031/128 } on-error={}
+:do { add list=CV address=2001:2035:0:2cdb::/64 } on-error={}
 :do { add list=CV address=2001:43f8:16c0::/47 } on-error={}
 :do { add list=CV address=2001:43fc:1000::/48 } on-error={}
 :do { add list=CV address=2001:43fd:5000::/48 } on-error={}
@@ -15,7 +17,6 @@
 :do { add list=CV address=2606:54c0:2730::/45 } on-error={}
 :do { add list=CV address=2606:54c1:1:1ca::/64 } on-error={}
 :do { add list=CV address=2606:54c3:0:e8f::/64 } on-error={}
-:do { add list=CV address=2804:3674::400:cf/128 } on-error={}
 :do { add list=CV address=2a02:26f7:cc40:4000::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc40:c180::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc41:4000::/64 } on-error={}

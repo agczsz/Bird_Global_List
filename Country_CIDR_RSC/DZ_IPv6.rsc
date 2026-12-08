@@ -62,10 +62,12 @@
 :do { add list=DZ address=2a02:26f7:ef83:4000::/64 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84::/50 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:4000::/64 } on-error={}
+:do { add list=DZ address=2a02:26f7:ef84:d000::/55 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d300::/58 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d360::/60 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d370::/62 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d374::/64 } on-error={}
+:do { add list=DZ address=2a02:26f7:ef84:d378::/61 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d380::/57 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d400::/54 } on-error={}
 :do { add list=DZ address=2a02:26f7:ef84:d800::/53 } on-error={}
@@ -137,6 +139,8 @@
 :do { add list=DZ address=2a10:24c4:23e0::/44 } on-error={}
 :do { add list=DZ address=2a10:24c4:63c0::/43 } on-error={}
 :do { add list=DZ address=2a10:24c4:63e0::/44 } on-error={}
+:do { add list=DZ address=2a10:fa85:4000::/34 } on-error={}
+:do { add list=DZ address=2a10:fa85:8000::/33 } on-error={}
 :do { add list=DZ address=2a10:fa87::/32 } on-error={}
 :do { add list=DZ address=2a11:f140:a000::/36 } on-error={}
 :do { add list=DZ address=2a12:f381:b900::/40 } on-error={}
@@ -146,6 +150,7 @@
 :do { add list=DZ address=2a13:a5c3:d100::/46 } on-error={}
 :do { add list=DZ address=2a14:2d45:3d00::/40 } on-error={}
 :do { add list=DZ address=2a14:67c2:824::/48 } on-error={}
+:do { add list=DZ address=2a14:7583:efdd::/48 } on-error={}
 :do { add list=DZ address=2c0f:11a0::/32 } on-error={}
 :do { add list=DZ address=2c0f:41a0::/32 } on-error={}
 :do { add list=DZ address=2c0f:58a0::/32 } on-error={}

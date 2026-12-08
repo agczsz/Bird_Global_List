@@ -83,7 +83,10 @@
 :do { add list=GQ address=2c0f:f8c0:0:1::69/128 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::6a/127 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::6c/126 } on-error={}
-:do { add list=GQ address=2c0f:f8c0:0:1::70/124 } on-error={}
+:do { add list=GQ address=2c0f:f8c0:0:1::71/128 } on-error={}
+:do { add list=GQ address=2c0f:f8c0:0:1::72/127 } on-error={}
+:do { add list=GQ address=2c0f:f8c0:0:1::74/126 } on-error={}
+:do { add list=GQ address=2c0f:f8c0:0:1::78/125 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::80/121 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::100/120 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::200/119 } on-error={}

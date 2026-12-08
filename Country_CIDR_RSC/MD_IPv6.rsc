@@ -14,6 +14,7 @@
 :do { add list=MD address=2001:470:213f::/48 } on-error={}
 :do { add list=MD address=2001:470:22d5::/48 } on-error={}
 :do { add list=MD address=2001:470:2381::/48 } on-error={}
+:do { add list=MD address=2001:470:49fe::/48 } on-error={}
 :do { add list=MD address=2001:470:5300::/48 } on-error={}
 :do { add list=MD address=2001:470:5976::/48 } on-error={}
 :do { add list=MD address=2001:470:59b1::/48 } on-error={}
@@ -53,6 +54,7 @@
 :do { add list=MD address=2001:4860:7:161d::/64 } on-error={}
 :do { add list=MD address=2001:4860:7:171d::/64 } on-error={}
 :do { add list=MD address=2001:4b50:7c0::/42 } on-error={}
+:do { add list=MD address=2001:4d80:0:3::2/128 } on-error={}
 :do { add list=MD address=2400:cb00:166::/48 } on-error={}
 :do { add list=MD address=2400:cb00:714::/48 } on-error={}
 :do { add list=MD address=2400:cb00:aa61::/48 } on-error={}
@@ -80,6 +82,7 @@
 :do { add list=MD address=2606:f4c0:2080::/44 } on-error={}
 :do { add list=MD address=2606:f4c0:b420::/44 } on-error={}
 :do { add list=MD address=2606:f4c0:ba20::/44 } on-error={}
+:do { add list=MD address=2620:0:876:389::/64 } on-error={}
 :do { add list=MD address=2620:171:73::/48 } on-error={}
 :do { add list=MD address=2a00:1728:3e::/47 } on-error={}
 :do { add list=MD address=2a00:1858::/32 } on-error={}
@@ -259,8 +262,6 @@
 :do { add list=MD address=2a02:2d8:3:b000::/56 } on-error={}
 :do { add list=MD address=2a02:a30::/29 } on-error={}
 :do { add list=MD address=2a02:e00:ffe8::/64 } on-error={}
-:do { add list=MD address=2a02:e00:ffe8:20::/59 } on-error={}
-:do { add list=MD address=2a02:e00:ffe8:40::/58 } on-error={}
 :do { add list=MD address=2a02:fd0::/32 } on-error={}
 :do { add list=MD address=2a02:1618::/32 } on-error={}
 :do { add list=MD address=2a02:26f7:ddc0:4000::/64 } on-error={}
@@ -311,8 +312,7 @@
 :do { add list=MD address=2a07:d887:8a00::/40 } on-error={}
 :do { add list=MD address=2a09:25c0::/29 } on-error={}
 :do { add list=MD address=2a09:4440::/29 } on-error={}
-:do { add list=MD address=2a09:7c40::/31 } on-error={}
-:do { add list=MD address=2a09:7c42::/32 } on-error={}
+:do { add list=MD address=2a09:7c40::/30 } on-error={}
 :do { add list=MD address=2a09:7c44::/32 } on-error={}
 :do { add list=MD address=2a09:7c46::/32 } on-error={}
 :do { add list=MD address=2a09:bac0:166::/48 } on-error={}

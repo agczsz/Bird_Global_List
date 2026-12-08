@@ -16,8 +16,14 @@
 :do { add list=MP address=64.86.75.64/26 } on-error={}
 :do { add list=MP address=64.86.75.160/27 } on-error={}
 :do { add list=MP address=64.86.75.192/26 } on-error={}
-:do { add list=MP address=65.181.29.159/32 } on-error={}
-:do { add list=MP address=69.44.202.0/24 } on-error={}
+:do { add list=MP address=69.44.202.0/32 } on-error={}
+:do { add list=MP address=69.44.202.2/31 } on-error={}
+:do { add list=MP address=69.44.202.4/30 } on-error={}
+:do { add list=MP address=69.44.202.8/29 } on-error={}
+:do { add list=MP address=69.44.202.16/28 } on-error={}
+:do { add list=MP address=69.44.202.32/27 } on-error={}
+:do { add list=MP address=69.44.202.64/26 } on-error={}
+:do { add list=MP address=69.44.202.128/25 } on-error={}
 :do { add list=MP address=69.195.191.108/31 } on-error={}
 :do { add list=MP address=90.96.191.182/32 } on-error={}
 :do { add list=MP address=101.99.248.0/24 } on-error={}
@@ -109,7 +115,6 @@
 :do { add list=MP address=210.23.87.192/27 } on-error={}
 :do { add list=MP address=210.23.87.224/28 } on-error={}
 :do { add list=MP address=210.23.87.244/30 } on-error={}
-:do { add list=MP address=210.23.88.154/31 } on-error={}
 :do { add list=MP address=210.23.92.240/32 } on-error={}
 :do { add list=MP address=210.23.94.0/32 } on-error={}
 :do { add list=MP address=210.23.94.2/31 } on-error={}

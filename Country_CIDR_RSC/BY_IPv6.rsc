@@ -8,7 +8,6 @@
 :do { add list=BY address=2001:7f9:10::/48 } on-error={}
 :do { add list=BY address=2001:3786:4444:400::/56 } on-error={}
 :do { add list=BY address=2001:3786:5007:200::/56 } on-error={}
-:do { add list=BY address=2001:3786:6969:100::/56 } on-error={}
 :do { add list=BY address=2001:4860:7:205::/64 } on-error={}
 :do { add list=BY address=2001:4860:7:605::/64 } on-error={}
 :do { add list=BY address=2001:4860:7:1405::/64 } on-error={}
@@ -56,6 +55,8 @@
 :do { add list=BY address=2a02:128:1400::/38 } on-error={}
 :do { add list=BY address=2a02:128:1800::/37 } on-error={}
 :do { add list=BY address=2a02:2d8::57f5:e061/128 } on-error={}
+:do { add list=BY address=2a02:2d8:2:c001:232a::1/128 } on-error={}
+:do { add list=BY address=2a02:2d9::8b2d:f279/128 } on-error={}
 :do { add list=BY address=2a02:6b8:0:1e00::/56 } on-error={}
 :do { add list=BY address=2a02:6bf:8040::/48 } on-error={}
 :do { add list=BY address=2a02:6bf:a05d::/48 } on-error={}
@@ -81,14 +82,6 @@
 :do { add list=BY address=2a02:26f7:e10c:d490::/61 } on-error={}
 :do { add list=BY address=2a02:26f7:e10c:d498::/62 } on-error={}
 :do { add list=BY address=2a02:26f7:e10d:4000::/64 } on-error={}
-:do { add list=BY address=2a02:5740:47::/48 } on-error={}
-:do { add list=BY address=2a02:5741:47::/48 } on-error={}
-:do { add list=BY address=2a02:5742:47::/48 } on-error={}
-:do { add list=BY address=2a02:5743:47::/48 } on-error={}
-:do { add list=BY address=2a02:5744:47::/48 } on-error={}
-:do { add list=BY address=2a02:5745:47::/48 } on-error={}
-:do { add list=BY address=2a02:5746:47::/48 } on-error={}
-:do { add list=BY address=2a02:5747:47::/48 } on-error={}
 :do { add list=BY address=2a02:d240::/30 } on-error={}
 :do { add list=BY address=2a02:d244::/31 } on-error={}
 :do { add list=BY address=2a02:d246::/32 } on-error={}
@@ -476,6 +469,7 @@
 :do { add list=BY address=2a0a:7d81::/32 } on-error={}
 :do { add list=BY address=2a0a:7d82::/31 } on-error={}
 :do { add list=BY address=2a0a:7d84::/30 } on-error={}
+:do { add list=BY address=2a0a:8f80:4214::/48 } on-error={}
 :do { add list=BY address=2a0a:eac0::/29 } on-error={}
 :do { add list=BY address=2a0a:f240::/29 } on-error={}
 :do { add list=BY address=2a0b:8680::/29 } on-error={}

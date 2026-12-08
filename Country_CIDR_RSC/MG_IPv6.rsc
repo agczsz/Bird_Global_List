@@ -108,8 +108,15 @@
 :do { add list=MG address=2606:54c3:0:5cd::/64 } on-error={}
 :do { add list=MG address=2620:0:876:6400::/56 } on-error={}
 :do { add list=MG address=2620:0:1cff:dead:bef1:100:1:483/128 } on-error={}
-:do { add list=MG address=2620:0:1cff:dead:bef1:100:1:c5b/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:1:c03/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:1:c59/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:3:481/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:3:bb7/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:12:403/128 } on-error={}
 :do { add list=MG address=2620:0:1cff:dead:bef1:100:13:38d/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:13:c15/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:14:c0f/128 } on-error={}
+:do { add list=MG address=2620:0:1cff:dead:bef1:100:14:c11/128 } on-error={}
 :do { add list=MG address=2620:134:b054:100::44/127 } on-error={}
 :do { add list=MG address=2620:171:ae::/48 } on-error={}
 :do { add list=MG address=2a00:ca0:2003:d000::/52 } on-error={}

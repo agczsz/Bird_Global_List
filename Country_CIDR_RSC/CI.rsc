@@ -36,6 +36,7 @@
 :do { add list=CI address=41.79.100.0/22 } on-error={}
 :do { add list=CI address=41.79.112.0/22 } on-error={}
 :do { add list=CI address=41.79.140.0/22 } on-error={}
+:do { add list=CI address=41.84.12.211/32 } on-error={}
 :do { add list=CI address=41.84.160.0/19 } on-error={}
 :do { add list=CI address=41.87.32.0/19 } on-error={}
 :do { add list=CI address=41.139.64.0/18 } on-error={}
@@ -116,7 +117,7 @@
 :do { add list=CI address=102.67.96.46/32 } on-error={}
 :do { add list=CI address=102.67.97.6/32 } on-error={}
 :do { add list=CI address=102.67.97.33/32 } on-error={}
-:do { add list=CI address=102.67.99.128/32 } on-error={}
+:do { add list=CI address=102.67.99.128/31 } on-error={}
 :do { add list=CI address=102.67.192.0/18 } on-error={}
 :do { add list=CI address=102.130.224.0/23 } on-error={}
 :do { add list=CI address=102.130.226.0/27 } on-error={}
@@ -237,11 +238,11 @@
 :do { add list=CI address=154.68.49.116/31 } on-error={}
 :do { add list=CI address=154.68.49.118/32 } on-error={}
 :do { add list=CI address=154.68.49.120/29 } on-error={}
-:do { add list=CI address=154.68.49.128/29 } on-error={}
-:do { add list=CI address=154.68.49.136/30 } on-error={}
-:do { add list=CI address=154.68.49.140/31 } on-error={}
-:do { add list=CI address=154.68.49.143/32 } on-error={}
-:do { add list=CI address=154.68.49.144/28 } on-error={}
+:do { add list=CI address=154.68.49.128/28 } on-error={}
+:do { add list=CI address=154.68.49.144/30 } on-error={}
+:do { add list=CI address=154.68.49.148/32 } on-error={}
+:do { add list=CI address=154.68.49.150/31 } on-error={}
+:do { add list=CI address=154.68.49.152/29 } on-error={}
 :do { add list=CI address=154.68.49.160/27 } on-error={}
 :do { add list=CI address=154.68.49.192/29 } on-error={}
 :do { add list=CI address=154.68.49.200/30 } on-error={}
@@ -289,6 +290,7 @@
 :do { add list=CI address=164.160.32.0/22 } on-error={}
 :do { add list=CI address=164.160.40.0/22 } on-error={}
 :do { add list=CI address=164.160.100.0/22 } on-error={}
+:do { add list=CI address=165.90.211.26/32 } on-error={}
 :do { add list=CI address=165.90.211.38/32 } on-error={}
 :do { add list=CI address=165.90.211.42/32 } on-error={}
 :do { add list=CI address=169.239.64.0/22 } on-error={}
@@ -302,6 +304,8 @@
 :do { add list=CI address=172.225.160.80/28 } on-error={}
 :do { add list=CI address=179.64.84.0/23 } on-error={}
 :do { add list=CI address=184.25.239.0/24 } on-error={}
+:do { add list=CI address=185.56.51.246/32 } on-error={}
+:do { add list=CI address=185.183.229.197/32 } on-error={}
 :do { add list=CI address=185.199.166.225/32 } on-error={}
 :do { add list=CI address=185.199.166.234/32 } on-error={}
 :do { add list=CI address=185.199.166.250/32 } on-error={}
@@ -319,11 +323,7 @@
 :do { add list=CI address=193.39.195.50/32 } on-error={}
 :do { add list=CI address=193.39.195.74/32 } on-error={}
 :do { add list=CI address=193.221.218.0/24 } on-error={}
-:do { add list=CI address=193.251.240.24/32 } on-error={}
-:do { add list=CI address=193.251.240.171/32 } on-error={}
-:do { add list=CI address=193.251.243.103/32 } on-error={}
-:do { add list=CI address=193.251.243.146/32 } on-error={}
-:do { add list=CI address=193.251.243.194/31 } on-error={}
+:do { add list=CI address=193.251.143.55/32 } on-error={}
 :do { add list=CI address=195.22.217.215/32 } on-error={}
 :do { add list=CI address=195.166.224.0/19 } on-error={}
 :do { add list=CI address=195.219.129.44/32 } on-error={}
@@ -368,9 +368,7 @@
 :do { add list=CI address=196.201.64.0/19 } on-error={}
 :do { add list=CI address=196.201.160.0/19 } on-error={}
 :do { add list=CI address=196.201.248.0/21 } on-error={}
-:do { add list=CI address=196.216.157.0/24 } on-error={}
 :do { add list=CI address=196.216.159.50/32 } on-error={}
-:do { add list=CI address=196.216.159.85/32 } on-error={}
 :do { add list=CI address=196.216.159.200/32 } on-error={}
 :do { add list=CI address=196.216.171.0/24 } on-error={}
 :do { add list=CI address=196.216.184.0/22 } on-error={}
@@ -412,6 +410,7 @@
 :do { add list=CI address=212.115.189.224/29 } on-error={}
 :do { add list=CI address=212.133.84.20/32 } on-error={}
 :do { add list=CI address=213.136.96.0/19 } on-error={}
+:do { add list=CI address=213.144.187.239/32 } on-error={}
 :do { add list=CI address=213.156.254.6/32 } on-error={}
 :do { add list=CI address=213.254.205.0/32 } on-error={}
 :do { add list=CI address=213.254.205.2/31 } on-error={}

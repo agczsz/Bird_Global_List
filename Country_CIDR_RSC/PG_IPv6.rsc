@@ -6,9 +6,10 @@
 :do { add list=PG address=2001:470:24:124::/64 } on-error={}
 :do { add list=PG address=2001:470:24:91e::/64 } on-error={}
 :do { add list=PG address=2001:470:36:856::/64 } on-error={}
-:do { add list=PG address=2001:470:19d::2/128 } on-error={}
+:do { add list=PG address=2001:470:19d::/64 } on-error={}
 :do { add list=PG address=2001:470:1f1f:1e::/64 } on-error={}
 :do { add list=PG address=2001:470:5a19::/48 } on-error={}
+:do { add list=PG address=2001:470:eea2::/48 } on-error={}
 :do { add list=PG address=2001:470:fa9c::/48 } on-error={}
 :do { add list=PG address=2001:470:fce8::/48 } on-error={}
 :do { add list=PG address=2001:470:fd4e::/48 } on-error={}

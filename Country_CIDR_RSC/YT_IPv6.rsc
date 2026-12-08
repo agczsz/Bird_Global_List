@@ -11,9 +11,16 @@
 :do { add list=YT address=2606:54c3:0:1455::/64 } on-error={}
 :do { add list=YT address=2a01:cb22:4202:c000::/56 } on-error={}
 :do { add list=YT address=2a01:cb22:4202:c200::/56 } on-error={}
-:do { add list=YT address=2a01:cb22:4300:9100::/56 } on-error={}
 :do { add list=YT address=2a01:cb22:4301:e800::/56 } on-error={}
 :do { add list=YT address=2a01:cb22:8000::/41 } on-error={}
+:do { add list=YT address=2a01:cb22:8801::/48 } on-error={}
+:do { add list=YT address=2a01:cb22:8805:7000::/64 } on-error={}
+:do { add list=YT address=2a01:cb22:8840:5f00::/64 } on-error={}
+:do { add list=YT address=2a01:cb22:8841:dc00::/64 } on-error={}
+:do { add list=YT address=2a01:cb22:8843::/48 } on-error={}
+:do { add list=YT address=2a01:cb22:8847::/48 } on-error={}
+:do { add list=YT address=2a01:cb22:884b:7100::/64 } on-error={}
+:do { add list=YT address=2a01:cb22:884d:5a00::/64 } on-error={}
 :do { add list=YT address=2a02:26f7:d280:4000::/64 } on-error={}
 :do { add list=YT address=2a02:26f7:d280:c9c0::/64 } on-error={}
 :do { add list=YT address=2a02:26f7:d281:4000::/64 } on-error={}

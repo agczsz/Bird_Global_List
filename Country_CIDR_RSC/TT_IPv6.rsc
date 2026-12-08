@@ -105,5 +105,6 @@
 :do { add list=TT address=2a12:f381:fd00::/40 } on-error={}
 :do { add list=TT address=2a12:f382:fd00::/40 } on-error={}
 :do { add list=TT address=2a13:241:5400::/40 } on-error={}
+:do { add list=TT address=2a13:9500:1e4:1f5::/64 } on-error={}
 :do { add list=TT address=2a14:2d45:e000::/40 } on-error={}
 :do { add list=TT address=2a14:67c2:804::/48 } on-error={}

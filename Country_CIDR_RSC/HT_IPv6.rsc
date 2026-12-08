@@ -10,6 +10,7 @@
 :do { add list=HT address=2001:470:30d5::/48 } on-error={}
 :do { add list=HT address=2001:470:6883::/48 } on-error={}
 :do { add list=HT address=2001:470:d95f::/48 } on-error={}
+:do { add list=HT address=2001:470:ec33::/48 } on-error={}
 :do { add list=HT address=2001:470:f31f::/48 } on-error={}
 :do { add list=HT address=2001:470:f375::/48 } on-error={}
 :do { add list=HT address=2001:470:f499::/48 } on-error={}

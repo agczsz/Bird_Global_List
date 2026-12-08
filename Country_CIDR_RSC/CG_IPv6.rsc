@@ -10,6 +10,7 @@
 :do { add list=CG address=2606:54c0:1d58::/45 } on-error={}
 :do { add list=CG address=2606:54c1:1:13f::/64 } on-error={}
 :do { add list=CG address=2606:54c3:0:128b::/64 } on-error={}
+:do { add list=CG address=2620:0:876:468::/64 } on-error={}
 :do { add list=CG address=2a00:ca0:2002:4000::/52 } on-error={}
 :do { add list=CG address=2a00:ca0:2005:2000::/52 } on-error={}
 :do { add list=CG address=2a00:ca0:2005:a000::/52 } on-error={}

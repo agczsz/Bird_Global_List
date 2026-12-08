@@ -2,8 +2,6 @@
 /ip firewall address-list
 :do { add list=NF address=5.62.56.156/30 } on-error={}
 :do { add list=NF address=5.62.58.148/30 } on-error={}
-:do { add list=NF address=14.1.87.225/32 } on-error={}
-:do { add list=NF address=65.181.0.252/32 } on-error={}
 :do { add list=NF address=103.43.204.0/23 } on-error={}
 :do { add list=NF address=104.28.12.21/32 } on-error={}
 :do { add list=NF address=104.28.12.22/31 } on-error={}
@@ -50,10 +48,5 @@
 :do { add list=NF address=172.225.175.144/28 } on-error={}
 :do { add list=NF address=172.225.230.176/28 } on-error={}
 :do { add list=NF address=172.225.244.112/28 } on-error={}
-:do { add list=NF address=179.65.156.167/32 } on-error={}
-:do { add list=NF address=179.65.157.71/32 } on-error={}
-:do { add list=NF address=179.65.157.129/32 } on-error={}
-:do { add list=NF address=179.65.157.178/32 } on-error={}
 :do { add list=NF address=203.29.115.8/31 } on-error={}
 :do { add list=NF address=203.142.221.0/24 } on-error={}
-:do { add list=NF address=206.83.117.102/32 } on-error={}

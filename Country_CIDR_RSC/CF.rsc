@@ -3,16 +3,6 @@
 :do { add list=CF address=5.62.62.76/30 } on-error={}
 :do { add list=CF address=41.78.120.0/22 } on-error={}
 :do { add list=CF address=41.138.248.182/32 } on-error={}
-:do { add list=CF address=41.181.105.24/29 } on-error={}
-:do { add list=CF address=41.181.105.32/30 } on-error={}
-:do { add list=CF address=41.181.105.76/31 } on-error={}
-:do { add list=CF address=41.181.105.88/32 } on-error={}
-:do { add list=CF address=41.181.105.132/32 } on-error={}
-:do { add list=CF address=41.181.105.152/29 } on-error={}
-:do { add list=CF address=41.181.105.160/31 } on-error={}
-:do { add list=CF address=41.181.105.176/32 } on-error={}
-:do { add list=CF address=41.181.105.238/31 } on-error={}
-:do { add list=CF address=41.181.189.195/32 } on-error={}
 :do { add list=CF address=41.194.3.0/27 } on-error={}
 :do { add list=CF address=41.194.3.32/28 } on-error={}
 :do { add list=CF address=41.194.3.48/31 } on-error={}
