@@ -1,7 +1,6 @@
 /log info "Loading SN IPv4 Address List"
 /ip firewall address-list
 :do { add list=SN address=5.62.63.108/30 } on-error={}
-:do { add list=SN address=34.175.234.195/32 } on-error={}
 :do { add list=SN address=41.82.0.0/15 } on-error={}
 :do { add list=SN address=41.194.26.128/25 } on-error={}
 :do { add list=SN address=41.208.128.0/19 } on-error={}
@@ -50,6 +49,8 @@
 :do { add list=SN address=69.84.203.192/26 } on-error={}
 :do { add list=SN address=69.195.185.136/30 } on-error={}
 :do { add list=SN address=74.244.84.0/23 } on-error={}
+:do { add list=SN address=74.245.19.0/24 } on-error={}
+:do { add list=SN address=74.245.20.0/24 } on-error={}
 :do { add list=SN address=79.140.90.15/32 } on-error={}
 :do { add list=SN address=80.15.245.0/24 } on-error={}
 :do { add list=SN address=81.52.179.170/32 } on-error={}

@@ -225,7 +225,6 @@
 :do { add list=MA address=2a10:fa81:1888::/48 } on-error={}
 :do { add list=MA address=2a11:840:53::/48 } on-error={}
 :do { add list=MA address=2a11:a40::/29 } on-error={}
-:do { add list=MA address=2a11:f142:b000::/36 } on-error={}
 :do { add list=MA address=2a12:f381:5200::/40 } on-error={}
 :do { add list=MA address=2a12:f382:5200::/40 } on-error={}
 :do { add list=MA address=2a13:241:3b00::/40 } on-error={}

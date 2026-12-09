@@ -57,7 +57,6 @@
 :do { add list=LS address=2a10:24c4:5700::/43 } on-error={}
 :do { add list=LS address=2a10:24c4:5720::/44 } on-error={}
 :do { add list=LS address=2a10:ccc1:10a::/48 } on-error={}
-:do { add list=LS address=2a11:f142:3000::/36 } on-error={}
 :do { add list=LS address=2a12:f381:5700::/40 } on-error={}
 :do { add list=LS address=2a12:f382:5700::/40 } on-error={}
 :do { add list=LS address=2a13:a5c3:d154::/46 } on-error={}

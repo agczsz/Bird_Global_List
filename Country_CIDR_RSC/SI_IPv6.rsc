@@ -5,6 +5,7 @@
 :do { add list=SI address=2001:470:1:5be::/64 } on-error={}
 :do { add list=SI address=2001:470:24:826::/64 } on-error={}
 :do { add list=SI address=2001:470:435:1::/64 } on-error={}
+:do { add list=SI address=2001:470:1f0b:118::/64 } on-error={}
 :do { add list=SI address=2001:470:1f13:1a0::/64 } on-error={}
 :do { add list=SI address=2001:470:2020::/48 } on-error={}
 :do { add list=SI address=2001:470:2118::/48 } on-error={}
@@ -466,8 +467,7 @@
 :do { add list=SI address=2a00:1600::/29 } on-error={}
 :do { add list=SI address=2a00:1a20::/29 } on-error={}
 :do { add list=SI address=2a00:5540:385::/48 } on-error={}
-:do { add list=SI address=2a00:5540:386::/48 } on-error={}
-:do { add list=SI address=2a00:5540:387::/48 } on-error={}
+:do { add list=SI address=2a00:5540:386::/47 } on-error={}
 :do { add list=SI address=2a00:5540:388::/48 } on-error={}
 :do { add list=SI address=2a00:5542:2000::/46 } on-error={}
 :do { add list=SI address=2a00:5542:2004::/46 } on-error={}

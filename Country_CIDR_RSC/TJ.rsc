@@ -27,6 +27,7 @@
 :do { add list=TJ address=62.89.223.0/24 } on-error={}
 :do { add list=TJ address=62.122.136.0/21 } on-error={}
 :do { add list=TJ address=69.195.169.132/31 } on-error={}
+:do { add list=TJ address=74.245.44.0/24 } on-error={}
 :do { add list=TJ address=77.95.0.0/21 } on-error={}
 :do { add list=TJ address=77.244.144.0/23 } on-error={}
 :do { add list=TJ address=77.244.146.0/24 } on-error={}
@@ -76,6 +77,7 @@
 :do { add list=TJ address=104.28.233.28/30 } on-error={}
 :do { add list=TJ address=104.29.196.182/31 } on-error={}
 :do { add list=TJ address=104.29.196.184/31 } on-error={}
+:do { add list=TJ address=104.30.183.220/32 } on-error={}
 :do { add list=TJ address=104.238.201.0/24 } on-error={}
 :do { add list=TJ address=109.68.232.0/21 } on-error={}
 :do { add list=TJ address=109.74.64.0/21 } on-error={}

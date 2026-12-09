@@ -22,6 +22,7 @@
 :do { add list=PG address=57.71.0.0/20 } on-error={}
 :do { add list=PG address=64.71.131.29/32 } on-error={}
 :do { add list=PG address=64.71.151.201/32 } on-error={}
+:do { add list=PG address=66.198.34.0/29 } on-error={}
 :do { add list=PG address=69.195.171.124/31 } on-error={}
 :do { add list=PG address=69.195.183.18/31 } on-error={}
 :do { add list=PG address=75.125.93.0/24 } on-error={}

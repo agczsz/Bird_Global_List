@@ -66,6 +66,7 @@
 :do { add list=SZ address=69.63.71.184/31 } on-error={}
 :do { add list=SZ address=69.63.71.187/32 } on-error={}
 :do { add list=SZ address=69.63.71.188/30 } on-error={}
+:do { add list=SZ address=69.63.71.192/31 } on-error={}
 :do { add list=SZ address=69.63.71.195/32 } on-error={}
 :do { add list=SZ address=69.63.71.196/30 } on-error={}
 :do { add list=SZ address=69.63.71.200/29 } on-error={}

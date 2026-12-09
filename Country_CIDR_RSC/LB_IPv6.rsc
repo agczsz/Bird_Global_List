@@ -373,7 +373,6 @@
 :do { add list=LB address=2a10:6dc0::/32 } on-error={}
 :do { add list=LB address=2a10:9140::/29 } on-error={}
 :do { add list=LB address=2a10:c200::/29 } on-error={}
-:do { add list=LB address=2a11:f145:5000::/36 } on-error={}
 :do { add list=LB address=2a12:2640::/29 } on-error={}
 :do { add list=LB address=2a12:4b80::/29 } on-error={}
 :do { add list=LB address=2a12:f381:5c00::/40 } on-error={}

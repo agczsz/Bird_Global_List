@@ -84,7 +84,6 @@
 :do { add list=KP address=2a10:24c4:38e0::/44 } on-error={}
 :do { add list=KP address=2a10:24c4:78c0::/43 } on-error={}
 :do { add list=KP address=2a10:24c4:78e0::/44 } on-error={}
-:do { add list=KP address=2a11:f145::/36 } on-error={}
 :do { add list=KP address=2a12:bec0:160::/48 } on-error={}
 :do { add list=KP address=2a12:bec4:1110::/44 } on-error={}
 :do { add list=KP address=2a12:bec4:13f2::/48 } on-error={}

@@ -697,7 +697,7 @@
 :do { add list=CL address=2604:e700:a1::/48 } on-error={}
 :do { add list=CL address=2605:340:f0a7::/48 } on-error={}
 :do { add list=CL address=2605:4300:e400::/40 } on-error={}
-:do { add list=CL address=2605:59c0:5014::/64 } on-error={}
+:do { add list=CL address=2605:59c0:5014::/48 } on-error={}
 :do { add list=CL address=2605:59c7:9010::/64 } on-error={}
 :do { add list=CL address=2605:59c7:a000:184::/64 } on-error={}
 :do { add list=CL address=2605:59c7:a000:18e::/64 } on-error={}

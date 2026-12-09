@@ -11,6 +11,7 @@
 :do { add list=TJ address=2406:2d40:4a00::/40 } on-error={}
 :do { add list=TJ address=2406:2d40:9300::/40 } on-error={}
 :do { add list=TJ address=2602:814:ff68::/46 } on-error={}
+:do { add list=TJ address=2605:59c0:504f::/48 } on-error={}
 :do { add list=TJ address=2605:59c0:8c00::/40 } on-error={}
 :do { add list=TJ address=2605:59c7:a000:13f::/64 } on-error={}
 :do { add list=TJ address=2606:40:43:c00::/54 } on-error={}
@@ -59,6 +60,7 @@
 :do { add list=TJ address=2a07:d887:d900::/40 } on-error={}
 :do { add list=TJ address=2a09:3980::/32 } on-error={}
 :do { add list=TJ address=2a09:7140::/29 } on-error={}
+:do { add list=TJ address=2a09:bac0:1000:1ce9::/64 } on-error={}
 :do { add list=TJ address=2a09:bac1:6f80::/64 } on-error={}
 :do { add list=TJ address=2a09:bac1:6fa0::/64 } on-error={}
 :do { add list=TJ address=2a09:bac1:6fc0::/64 } on-error={}
@@ -93,7 +95,6 @@
 :do { add list=TJ address=2a10:24c4:79c0::/43 } on-error={}
 :do { add list=TJ address=2a10:24c4:79e0::/44 } on-error={}
 :do { add list=TJ address=2a11:b940::/29 } on-error={}
-:do { add list=TJ address=2a11:f146:3000::/36 } on-error={}
 :do { add list=TJ address=2a12:7c0::/32 } on-error={}
 :do { add list=TJ address=2a12:cec0::/32 } on-error={}
 :do { add list=TJ address=2a12:cec1::/32 } on-error={}

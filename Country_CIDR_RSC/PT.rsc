@@ -126,7 +126,6 @@
 :do { add list=PT address=34.103.255.160/28 } on-error={}
 :do { add list=PT address=34.103.255.176/30 } on-error={}
 :do { add list=PT address=34.103.255.180/32 } on-error={}
-:do { add list=PT address=34.175.65.69/32 } on-error={}
 :do { add list=PT address=37.1.187.24/32 } on-error={}
 :do { add list=PT address=37.1.187.44/32 } on-error={}
 :do { add list=PT address=37.1.187.61/32 } on-error={}

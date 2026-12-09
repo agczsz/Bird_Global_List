@@ -1634,7 +1634,6 @@
 :do { add list=QA address=2a10:24c4:6900::/43 } on-error={}
 :do { add list=QA address=2a10:24c4:6920::/44 } on-error={}
 :do { add list=QA address=2a10:d600::/29 } on-error={}
-:do { add list=QA address=2a11:f145:d000::/36 } on-error={}
 :do { add list=QA address=2a12:f381:2400::/40 } on-error={}
 :do { add list=QA address=2a12:f382:2400::/40 } on-error={}
 :do { add list=QA address=2a13:241:4600::/40 } on-error={}

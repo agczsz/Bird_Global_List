@@ -60,7 +60,6 @@
 :do { add list=SO address=2a10:24c4:1be0::/44 } on-error={}
 :do { add list=SO address=2a10:24c4:5bc0::/43 } on-error={}
 :do { add list=SO address=2a10:24c4:5be0::/44 } on-error={}
-:do { add list=SO address=2a11:f143:5000::/36 } on-error={}
 :do { add list=SO address=2a12:bec0:685::/48 } on-error={}
 :do { add list=SO address=2a12:f381:1200::/40 } on-error={}
 :do { add list=SO address=2a12:f382:1200::/40 } on-error={}

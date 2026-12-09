@@ -60,7 +60,10 @@
 :do { add list=HU address=2001:470:1f1a:748::/62 } on-error={}
 :do { add list=HU address=2001:470:1f1a:74c::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:74f::/64 } on-error={}
-:do { add list=HU address=2001:470:1f1a:750::/60 } on-error={}
+:do { add list=HU address=2001:470:1f1a:750::/61 } on-error={}
+:do { add list=HU address=2001:470:1f1a:758::/63 } on-error={}
+:do { add list=HU address=2001:470:1f1a:75b::/64 } on-error={}
+:do { add list=HU address=2001:470:1f1a:75c::/62 } on-error={}
 :do { add list=HU address=2001:470:1f1a:762::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:764::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:767::/64 } on-error={}
@@ -71,16 +74,16 @@
 :do { add list=HU address=2001:470:1f1a:788::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:78a::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:78c::/63 } on-error={}
-:do { add list=HU address=2001:470:1f1a:790::/62 } on-error={}
+:do { add list=HU address=2001:470:1f1a:791::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:798::/62 } on-error={}
 :do { add list=HU address=2001:470:1f1a:79e::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7a0::/62 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7a4::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7a7::/64 } on-error={}
-:do { add list=HU address=2001:470:1f1a:7a8::/63 } on-error={}
+:do { add list=HU address=2001:470:1f1a:7a9::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7ab::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7af::/64 } on-error={}
-:do { add list=HU address=2001:470:1f1a:7b0::/62 } on-error={}
+:do { add list=HU address=2001:470:1f1a:7b2::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7b4::/63 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7b7::/64 } on-error={}
 :do { add list=HU address=2001:470:1f1a:7bb::/64 } on-error={}
@@ -1117,6 +1120,7 @@
 :do { add list=HU address=2a01:3e0:3400:100::/60 } on-error={}
 :do { add list=HU address=2a01:3e0:3401::/48 } on-error={}
 :do { add list=HU address=2a01:3e0:ff00:2000::1f/128 } on-error={}
+:do { add list=HU address=2a01:3e2:3400::/64 } on-error={}
 :do { add list=HU address=2a01:3e4:3400::/64 } on-error={}
 :do { add list=HU address=2a01:4a0:0:2112::23/128 } on-error={}
 :do { add list=HU address=2a01:4a0:0:2113::23/128 } on-error={}
@@ -1868,6 +1872,7 @@
 :do { add list=HU address=2a13:7705:ff64::/48 } on-error={}
 :do { add list=HU address=2a13:9e00::/32 } on-error={}
 :do { add list=HU address=2a13:a5c3:d040::/46 } on-error={}
+:do { add list=HU address=2a13:c8c4:fd82::/47 } on-error={}
 :do { add list=HU address=2a14:1440::/29 } on-error={}
 :do { add list=HU address=2a14:2280::/29 } on-error={}
 :do { add list=HU address=2a14:2d45:6300::/40 } on-error={}

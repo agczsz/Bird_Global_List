@@ -620,6 +620,7 @@
 :do { add list=GU address=202.128.31.32/27 } on-error={}
 :do { add list=GU address=202.128.31.64/30 } on-error={}
 :do { add list=GU address=202.128.31.68/32 } on-error={}
+:do { add list=GU address=202.128.31.71/32 } on-error={}
 :do { add list=GU address=202.128.31.72/29 } on-error={}
 :do { add list=GU address=202.128.31.80/31 } on-error={}
 :do { add list=GU address=202.128.31.83/32 } on-error={}

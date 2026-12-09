@@ -575,6 +575,7 @@
 :do { add list=DO address=154.18.248.0/22 } on-error={}
 :do { add list=DO address=154.21.15.0/24 } on-error={}
 :do { add list=DO address=154.40.139.0/24 } on-error={}
+:do { add list=DO address=154.41.94.0/24 } on-error={}
 :do { add list=DO address=154.41.144.0/20 } on-error={}
 :do { add list=DO address=154.43.45.0/24 } on-error={}
 :do { add list=DO address=154.43.56.0/24 } on-error={}

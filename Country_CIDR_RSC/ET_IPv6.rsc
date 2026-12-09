@@ -79,7 +79,6 @@
 :do { add list=ET address=2a10:24c4:14e0::/44 } on-error={}
 :do { add list=ET address=2a10:24c4:54c0::/43 } on-error={}
 :do { add list=ET address=2a10:24c4:54e0::/44 } on-error={}
-:do { add list=ET address=2a11:f141:b000::/36 } on-error={}
 :do { add list=ET address=2a12:f381:bf00::/40 } on-error={}
 :do { add list=ET address=2a12:f382:bf00::/40 } on-error={}
 :do { add list=ET address=2a13:241:1700::/40 } on-error={}

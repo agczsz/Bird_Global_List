@@ -172,7 +172,6 @@
 :do { add list=MG address=2a10:24c4:17a0::/44 } on-error={}
 :do { add list=MG address=2a10:24c4:5780::/43 } on-error={}
 :do { add list=MG address=2a10:24c4:57a0::/44 } on-error={}
-:do { add list=MG address=2a11:f142:6000::/36 } on-error={}
 :do { add list=MG address=2a12:bec0:411::/48 } on-error={}
 :do { add list=MG address=2a12:f381:4d00::/40 } on-error={}
 :do { add list=MG address=2a12:f382:4d00::/40 } on-error={}

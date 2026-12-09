@@ -197,7 +197,6 @@
 :do { add list=MW address=2a10:24c4:57c0::/43 } on-error={}
 :do { add list=MW address=2a10:24c4:57e0::/44 } on-error={}
 :do { add list=MW address=2a10:ccc1:10f::/48 } on-error={}
-:do { add list=MW address=2a11:f142:7000::/36 } on-error={}
 :do { add list=MW address=2a12:f381:3f00::/40 } on-error={}
 :do { add list=MW address=2a12:f382:3f00::/40 } on-error={}
 :do { add list=MW address=2a13:241:3200::/40 } on-error={}

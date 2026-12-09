@@ -13,6 +13,7 @@
 :do { add list=DJ address=2401:b60:13c0::/44 } on-error={}
 :do { add list=DJ address=2602:814:fce4::/46 } on-error={}
 :do { add list=DJ address=2605:59c0:1400::/40 } on-error={}
+:do { add list=DJ address=2605:59c0:5042::/48 } on-error={}
 :do { add list=DJ address=2605:59c7:a000:fe::/64 } on-error={}
 :do { add list=DJ address=2605:59c8:5800::/38 } on-error={}
 :do { add list=DJ address=2606:40:a9:a400::/54 } on-error={}

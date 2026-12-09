@@ -142,7 +142,6 @@
 :do { add list=DZ address=2a10:fa85:4000::/34 } on-error={}
 :do { add list=DZ address=2a10:fa85:8000::/33 } on-error={}
 :do { add list=DZ address=2a10:fa87::/32 } on-error={}
-:do { add list=DZ address=2a11:f140:a000::/36 } on-error={}
 :do { add list=DZ address=2a12:f381:b900::/40 } on-error={}
 :do { add list=DZ address=2a12:f382:b900::/40 } on-error={}
 :do { add list=DZ address=2a13:240:f800::/40 } on-error={}

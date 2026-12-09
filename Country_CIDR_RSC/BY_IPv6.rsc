@@ -503,7 +503,6 @@
 :do { add list=BY address=2a10:24c4:64e0::/44 } on-error={}
 :do { add list=BY address=2a11:27c0:150::/44 } on-error={}
 :do { add list=BY address=2a11:4ac0:20::/44 } on-error={}
-:do { add list=BY address=2a11:f147::/36 } on-error={}
 :do { add list=BY address=2a12:f381:a200::/40 } on-error={}
 :do { add list=BY address=2a12:f382:a200::/40 } on-error={}
 :do { add list=BY address=2a13:a5c3:d00c::/46 } on-error={}

@@ -110,6 +110,8 @@
 :do { add list=PY address=69.195.173.240/31 } on-error={}
 :do { add list=PY address=69.195.181.238/31 } on-error={}
 :do { add list=PY address=69.195.181.240/31 } on-error={}
+:do { add list=PY address=74.245.59.0/24 } on-error={}
+:do { add list=PY address=74.245.60.0/24 } on-error={}
 :do { add list=PY address=75.125.144.0/24 } on-error={}
 :do { add list=PY address=83.137.198.88/29 } on-error={}
 :do { add list=PY address=83.137.199.88/29 } on-error={}
@@ -358,16 +360,9 @@
 :do { add list=PY address=170.51.76.0/22 } on-error={}
 :do { add list=PY address=170.51.96.0/23 } on-error={}
 :do { add list=PY address=170.51.112.0/20 } on-error={}
-:do { add list=PY address=170.51.144.0/26 } on-error={}
-:do { add list=PY address=170.51.144.72/29 } on-error={}
-:do { add list=PY address=170.51.144.80/28 } on-error={}
-:do { add list=PY address=170.51.144.96/27 } on-error={}
-:do { add list=PY address=170.51.144.128/25 } on-error={}
-:do { add list=PY address=170.51.145.0/24 } on-error={}
-:do { add list=PY address=170.51.146.0/23 } on-error={}
+:do { add list=PY address=170.51.144.0/22 } on-error={}
 :do { add list=PY address=170.51.148.0/26 } on-error={}
 :do { add list=PY address=170.51.148.64/27 } on-error={}
-:do { add list=PY address=170.51.148.96/30 } on-error={}
 :do { add list=PY address=170.51.148.104/29 } on-error={}
 :do { add list=PY address=170.51.148.112/28 } on-error={}
 :do { add list=PY address=170.51.148.128/25 } on-error={}
@@ -395,8 +390,7 @@
 :do { add list=PY address=170.51.181.0/24 } on-error={}
 :do { add list=PY address=170.51.182.0/23 } on-error={}
 :do { add list=PY address=170.51.184.0/26 } on-error={}
-:do { add list=PY address=170.51.184.80/29 } on-error={}
-:do { add list=PY address=170.51.184.88/30 } on-error={}
+:do { add list=PY address=170.51.184.80/28 } on-error={}
 :do { add list=PY address=170.51.184.96/27 } on-error={}
 :do { add list=PY address=170.51.184.144/28 } on-error={}
 :do { add list=PY address=170.51.184.160/27 } on-error={}
@@ -419,6 +413,7 @@
 :do { add list=PY address=170.233.112.90/32 } on-error={}
 :do { add list=PY address=170.233.112.92/30 } on-error={}
 :do { add list=PY address=170.233.112.106/32 } on-error={}
+:do { add list=PY address=170.233.112.112/29 } on-error={}
 :do { add list=PY address=170.233.112.120/31 } on-error={}
 :do { add list=PY address=170.233.112.123/32 } on-error={}
 :do { add list=PY address=170.233.112.126/31 } on-error={}

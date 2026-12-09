@@ -68,7 +68,6 @@
 :do { add list=SL address=2a10:24c4:1ba0::/44 } on-error={}
 :do { add list=SL address=2a10:24c4:5b80::/43 } on-error={}
 :do { add list=SL address=2a10:24c4:5ba0::/44 } on-error={}
-:do { add list=SL address=2a11:f143:4000::/36 } on-error={}
 :do { add list=SL address=2a12:f381:7f00::/40 } on-error={}
 :do { add list=SL address=2a12:f382:7f00::/40 } on-error={}
 :do { add list=SL address=2a13:241:4c00::/40 } on-error={}

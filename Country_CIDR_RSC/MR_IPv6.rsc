@@ -58,7 +58,6 @@
 :do { add list=MR address=2a10:24c4:1860::/44 } on-error={}
 :do { add list=MR address=2a10:24c4:5840::/43 } on-error={}
 :do { add list=MR address=2a10:24c4:5860::/44 } on-error={}
-:do { add list=MR address=2a11:f142:9000::/36 } on-error={}
 :do { add list=MR address=2a12:f381:4400::/40 } on-error={}
 :do { add list=MR address=2a12:f382:4400::/40 } on-error={}
 :do { add list=MR address=2a13:241:3500::/40 } on-error={}

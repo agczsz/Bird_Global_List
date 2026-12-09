@@ -113,9 +113,9 @@
 :do { add list=CZ address=2001:470:6e:845::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:846::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:864::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:866::/63 } on-error={}
+:do { add list=CZ address=2001:470:6e:866::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:877::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:894::/62 } on-error={}
+:do { add list=CZ address=2001:470:6e:897::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:8c4::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:8e6::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:8e8::/64 } on-error={}
@@ -139,7 +139,7 @@
 :do { add list=CZ address=2001:470:6e:91e::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:924::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:926::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:928::/63 } on-error={}
+:do { add list=CZ address=2001:470:6e:928::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:92b::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:92c::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:92f::/64 } on-error={}
@@ -150,7 +150,7 @@
 :do { add list=CZ address=2001:470:6e:93c::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:93e::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:941::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:942::/63 } on-error={}
+:do { add list=CZ address=2001:470:6e:943::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:944::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:946::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:948::/62 } on-error={}
@@ -161,7 +161,8 @@
 :do { add list=CZ address=2001:470:6e:954::/62 } on-error={}
 :do { add list=CZ address=2001:470:6e:958::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:95a::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:95c::/62 } on-error={}
+:do { add list=CZ address=2001:470:6e:95d::/64 } on-error={}
+:do { add list=CZ address=2001:470:6e:95e::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:960::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:963::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:964::/63 } on-error={}
@@ -178,10 +179,10 @@
 :do { add list=CZ address=2001:470:6e:97c::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:97e::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:981::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:982::/63 } on-error={}
+:do { add list=CZ address=2001:470:6e:983::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:985::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:987::/64 } on-error={}
-:do { add list=CZ address=2001:470:6e:988::/61 } on-error={}
+:do { add list=CZ address=2001:470:6e:989::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:992::/63 } on-error={}
 :do { add list=CZ address=2001:470:6e:997::/64 } on-error={}
 :do { add list=CZ address=2001:470:6e:99a::/64 } on-error={}
@@ -484,8 +485,8 @@
 :do { add list=CZ address=2001:470:6f:ca1::/64 } on-error={}
 :do { add list=CZ address=2001:470:71:31a::/64 } on-error={}
 :do { add list=CZ address=2001:470:11d::/48 } on-error={}
-:do { add list=CZ address=2001:470:474::/48 } on-error={}
-:do { add list=CZ address=2001:470:5c3::/48 } on-error={}
+:do { add list=CZ address=2001:470:474:1::/64 } on-error={}
+:do { add list=CZ address=2001:470:5c3:1::/64 } on-error={}
 :do { add list=CZ address=2001:470:1822::/48 } on-error={}
 :do { add list=CZ address=2001:470:182a::/48 } on-error={}
 :do { add list=CZ address=2001:470:18ae::/48 } on-error={}

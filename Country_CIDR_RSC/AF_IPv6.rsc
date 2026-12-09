@@ -155,7 +155,6 @@
 :do { add list=AF address=2a10:24c4:7580::/43 } on-error={}
 :do { add list=AF address=2a10:24c4:75a0::/44 } on-error={}
 :do { add list=AF address=2a10:fa81:1802::/48 } on-error={}
-:do { add list=AF address=2a11:f143:f000::/36 } on-error={}
 :do { add list=AF address=2a12:f381:8200::/40 } on-error={}
 :do { add list=AF address=2a12:f382:8200::/40 } on-error={}
 :do { add list=AF address=2a13:240:f600::/40 } on-error={}

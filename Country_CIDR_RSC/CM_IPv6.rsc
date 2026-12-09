@@ -135,7 +135,6 @@
 :do { add list=CM address=2a10:24c4:12a0::/44 } on-error={}
 :do { add list=CM address=2a10:24c4:5280::/43 } on-error={}
 :do { add list=CM address=2a10:24c4:52a0::/44 } on-error={}
-:do { add list=CM address=2a11:f141::/36 } on-error={}
 :do { add list=CM address=2a12:f381:ac00::/40 } on-error={}
 :do { add list=CM address=2a12:f382:ac00::/40 } on-error={}
 :do { add list=CM address=2a13:241:c00::/40 } on-error={}

@@ -74,7 +74,6 @@
 :do { add list=TL address=2a10:24c4:3a20::/44 } on-error={}
 :do { add list=TL address=2a10:24c4:7a00::/43 } on-error={}
 :do { add list=TL address=2a10:24c4:7a20::/44 } on-error={}
-:do { add list=TL address=2a11:f144:7000::/36 } on-error={}
 :do { add list=TL address=2a12:f381:e200::/40 } on-error={}
 :do { add list=TL address=2a12:f382:e200::/40 } on-error={}
 :do { add list=TL address=2a13:a5c3:d4b0::/46 } on-error={}

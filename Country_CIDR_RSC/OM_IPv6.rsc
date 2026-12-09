@@ -966,6 +966,7 @@
 :do { add list=OM address=2603:c0fd:2000::/36 } on-error={}
 :do { add list=OM address=2603:c0fe::/35 } on-error={}
 :do { add list=OM address=2603:c0fe:4000::/35 } on-error={}
+:do { add list=OM address=2605:59c0:502c::/48 } on-error={}
 :do { add list=OM address=2605:59c7:a000:c9::/64 } on-error={}
 :do { add list=OM address=2605:59c7:a000:1b6::/64 } on-error={}
 :do { add list=OM address=2606:54c0:4e30::/44 } on-error={}
@@ -1251,7 +1252,6 @@
 :do { add list=OM address=2a10:e800:8000::/33 } on-error={}
 :do { add list=OM address=2a10:fa81:18ab::/48 } on-error={}
 :do { add list=OM address=2a11:96c0::/29 } on-error={}
-:do { add list=OM address=2a11:f145:a000::/36 } on-error={}
 :do { add list=OM address=2a12:5ac0::/32 } on-error={}
 :do { add list=OM address=2a12:f381:3200::/40 } on-error={}
 :do { add list=OM address=2a12:f382:3200::/40 } on-error={}

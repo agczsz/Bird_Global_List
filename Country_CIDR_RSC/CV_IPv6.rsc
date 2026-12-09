@@ -106,7 +106,6 @@
 :do { add list=CV address=2a10:24c4:1260::/44 } on-error={}
 :do { add list=CV address=2a10:24c4:5240::/43 } on-error={}
 :do { add list=CV address=2a10:24c4:5260::/44 } on-error={}
-:do { add list=CV address=2a11:f141:1000::/36 } on-error={}
 :do { add list=CV address=2a12:f381:b100::/40 } on-error={}
 :do { add list=CV address=2a12:f382:b100::/40 } on-error={}
 :do { add list=CV address=2a13:241:d00::/40 } on-error={}

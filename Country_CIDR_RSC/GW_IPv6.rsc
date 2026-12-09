@@ -64,7 +64,6 @@
 :do { add list=GW address=2a10:24c4:1660::/44 } on-error={}
 :do { add list=GW address=2a10:24c4:5640::/43 } on-error={}
 :do { add list=GW address=2a10:24c4:5660::/44 } on-error={}
-:do { add list=GW address=2a11:f142::/36 } on-error={}
 :do { add list=GW address=2a12:f381:7a00::/40 } on-error={}
 :do { add list=GW address=2a12:f382:7a00::/40 } on-error={}
 :do { add list=GW address=2a13:a5c3:d14c::/46 } on-error={}

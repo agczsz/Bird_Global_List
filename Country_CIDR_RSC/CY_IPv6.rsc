@@ -120,6 +120,7 @@
 :do { add list=CY address=2a00:1aa0:2::/48 } on-error={}
 :do { add list=CY address=2a00:1ec0::/55 } on-error={}
 :do { add list=CY address=2a00:1ec0:0:201::/64 } on-error={}
+:do { add list=CY address=2a00:1ec0:0:202::/64 } on-error={}
 :do { add list=CY address=2a00:1ec0:0:204::/62 } on-error={}
 :do { add list=CY address=2a00:1ec0:0:208::/61 } on-error={}
 :do { add list=CY address=2a00:1ec0:0:210::/60 } on-error={}
@@ -975,7 +976,6 @@
 :do { add list=CY address=2a11:ec07:4000::/34 } on-error={}
 :do { add list=CY address=2a11:ec07:8000::/33 } on-error={}
 :do { add list=CY address=2a11:f080::/29 } on-error={}
-:do { add list=CY address=2a11:f147:5000::/36 } on-error={}
 :do { add list=CY address=2a11:f780::/29 } on-error={}
 :do { add list=CY address=2a11:f980::/29 } on-error={}
 :do { add list=CY address=2a11:fa80::/29 } on-error={}
@@ -1026,7 +1026,6 @@
 :do { add list=CY address=2a13:9300::/29 } on-error={}
 :do { add list=CY address=2a13:9500:bc::/48 } on-error={}
 :do { add list=CY address=2a13:9500:1e4:171::/64 } on-error={}
-:do { add list=CY address=2a13:9500:20e::/48 } on-error={}
 :do { add list=CY address=2a13:a5c3:d020::/46 } on-error={}
 :do { add list=CY address=2a13:a5c3:d42c::/46 } on-error={}
 :do { add list=CY address=2a13:a5c7:3130::/48 } on-error={}

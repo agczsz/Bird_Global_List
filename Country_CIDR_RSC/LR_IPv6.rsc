@@ -71,7 +71,6 @@
 :do { add list=LR address=2a10:24c4:1760::/44 } on-error={}
 :do { add list=LR address=2a10:24c4:5740::/43 } on-error={}
 :do { add list=LR address=2a10:24c4:5760::/44 } on-error={}
-:do { add list=LR address=2a11:f142:4000::/36 } on-error={}
 :do { add list=LR address=2a12:f381:5800::/40 } on-error={}
 :do { add list=LR address=2a12:f382:5800::/40 } on-error={}
 :do { add list=LR address=2a13:241:2e00::/40 } on-error={}

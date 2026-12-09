@@ -99,7 +99,6 @@
 :do { add list=TN address=2a10:24c4:2a60::/44 } on-error={}
 :do { add list=TN address=2a10:24c4:6a40::/43 } on-error={}
 :do { add list=TN address=2a10:24c4:6a60::/44 } on-error={}
-:do { add list=TN address=2a11:f143:b000::/36 } on-error={}
 :do { add list=TN address=2a12:f381:ff00::/40 } on-error={}
 :do { add list=TN address=2a12:f382:ff00::/40 } on-error={}
 :do { add list=TN address=2a13:241:5500::/40 } on-error={}

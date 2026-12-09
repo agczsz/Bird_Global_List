@@ -73,7 +73,6 @@
 :do { add list=BW address=2a10:24c4:11a0::/44 } on-error={}
 :do { add list=BW address=2a10:24c4:5180::/43 } on-error={}
 :do { add list=BW address=2a10:24c4:51a0::/44 } on-error={}
-:do { add list=BW address=2a11:f140:d000::/36 } on-error={}
 :do { add list=BW address=2a12:f381:a100::/40 } on-error={}
 :do { add list=BW address=2a12:f382:a100::/40 } on-error={}
 :do { add list=BW address=2a13:241:800::/40 } on-error={}

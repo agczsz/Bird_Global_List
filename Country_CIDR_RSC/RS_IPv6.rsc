@@ -678,7 +678,7 @@
 :do { add list=RS address=2a03:620::/32 } on-error={}
 :do { add list=RS address=2a03:f80:381::/48 } on-error={}
 :do { add list=RS address=2a03:1560::/32 } on-error={}
-:do { add list=RS address=2a03:2887:ff37::/48 } on-error={}
+:do { add list=RS address=2a03:2887:ff37::/64 } on-error={}
 :do { add list=RS address=2a03:4960::/32 } on-error={}
 :do { add list=RS address=2a03:5fe0::/31 } on-error={}
 :do { add list=RS address=2a03:5fe2::/32 } on-error={}

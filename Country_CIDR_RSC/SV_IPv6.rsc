@@ -46,7 +46,6 @@
 :do { add list=SV address=2803:3150::/32 } on-error={}
 :do { add list=SV address=2803:4600:1042:8900::/56 } on-error={}
 :do { add list=SV address=2803:4600:1061:e500::/56 } on-error={}
-:do { add list=SV address=2803:4600:106c:f800::/56 } on-error={}
 :do { add list=SV address=2803:4730::/32 } on-error={}
 :do { add list=SV address=2803:5040::/32 } on-error={}
 :do { add list=SV address=2803:5320:a000::/40 } on-error={}

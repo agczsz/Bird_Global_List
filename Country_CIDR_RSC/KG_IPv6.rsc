@@ -16,6 +16,7 @@
 :do { add list=KG address=2404:2280:2b9::/48 } on-error={}
 :do { add list=KG address=2406:2d40:3e00::/40 } on-error={}
 :do { add list=KG address=2602:814:fdcc::/46 } on-error={}
+:do { add list=KG address=2605:59c0:5049::/48 } on-error={}
 :do { add list=KG address=2605:59c7:a000:176::/64 } on-error={}
 :do { add list=KG address=2606:40:10:9800::/54 } on-error={}
 :do { add list=KG address=2606:40:42:cc00::/54 } on-error={}
@@ -134,7 +135,6 @@
 :do { add list=KG address=2a10:24c4:76e0::/44 } on-error={}
 :do { add list=KG address=2a11:2cc0:20::/47 } on-error={}
 :do { add list=KG address=2a11:a380::/29 } on-error={}
-:do { add list=KG address=2a11:f145:3000::/36 } on-error={}
 :do { add list=KG address=2a12:db40::/29 } on-error={}
 :do { add list=KG address=2a12:f381:6800::/40 } on-error={}
 :do { add list=KG address=2a12:f382:6800::/40 } on-error={}

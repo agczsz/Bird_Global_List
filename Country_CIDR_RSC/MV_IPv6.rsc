@@ -151,7 +151,6 @@
 :do { add list=MV address=2a10:24c0:bc79::/48 } on-error={}
 :do { add list=MV address=2a10:24c4:37c0::/44 } on-error={}
 :do { add list=MV address=2a10:24c4:77c0::/44 } on-error={}
-:do { add list=MV address=2a11:f145:7000::/36 } on-error={}
 :do { add list=MV address=2a12:f381:4000::/40 } on-error={}
 :do { add list=MV address=2a12:f382:4000::/40 } on-error={}
 :do { add list=MV address=2a13:241:3300::/40 } on-error={}

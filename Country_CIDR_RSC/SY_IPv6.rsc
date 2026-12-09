@@ -208,7 +208,6 @@
 :do { add list=SY address=2a11:5300::/29 } on-error={}
 :do { add list=SY address=2a11:9d80::/29 } on-error={}
 :do { add list=SY address=2a11:ccc0::/29 } on-error={}
-:do { add list=SY address=2a11:f146:2000::/36 } on-error={}
 :do { add list=SY address=2a12:1500::/29 } on-error={}
 :do { add list=SY address=2a12:f381:eb00::/40 } on-error={}
 :do { add list=SY address=2a12:f382:eb00::/40 } on-error={}

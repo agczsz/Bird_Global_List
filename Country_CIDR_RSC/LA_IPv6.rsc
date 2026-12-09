@@ -184,7 +184,6 @@
 :do { add list=LA address=2a10:24c4:3720::/44 } on-error={}
 :do { add list=LA address=2a10:24c4:7700::/43 } on-error={}
 :do { add list=LA address=2a10:24c4:7720::/44 } on-error={}
-:do { add list=LA address=2a11:f145:4000::/36 } on-error={}
 :do { add list=LA address=2a12:f381:5e00::/40 } on-error={}
 :do { add list=LA address=2a12:f382:5e00::/40 } on-error={}
 :do { add list=LA address=2a13:241:2c00::/40 } on-error={}

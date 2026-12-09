@@ -620,7 +620,6 @@
 :do { add list=MN address=2a10:24c4:3820::/44 } on-error={}
 :do { add list=MN address=2a10:24c4:7800::/43 } on-error={}
 :do { add list=MN address=2a10:24c4:7820::/44 } on-error={}
-:do { add list=MN address=2a11:f145:8000::/36 } on-error={}
 :do { add list=MN address=2a12:f381:4800::/40 } on-error={}
 :do { add list=MN address=2a12:f382:4800::/40 } on-error={}
 :do { add list=MN address=2a13:241:3900::/40 } on-error={}

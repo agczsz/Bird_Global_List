@@ -58,7 +58,6 @@
 :do { add list=LY address=2a10:24c4:2760::/44 } on-error={}
 :do { add list=LY address=2a10:24c4:6740::/43 } on-error={}
 :do { add list=LY address=2a10:24c4:6760::/44 } on-error={}
-:do { add list=LY address=2a11:f142:5000::/36 } on-error={}
 :do { add list=LY address=2a12:f381:5300::/40 } on-error={}
 :do { add list=LY address=2a12:f382:5300::/40 } on-error={}
 :do { add list=LY address=2a13:241:2f00::/40 } on-error={}

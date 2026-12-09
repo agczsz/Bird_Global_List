@@ -193,7 +193,6 @@
 :do { add list=KW address=2a10:be80::/29 } on-error={}
 :do { add list=KW address=2a10:fa81:187a::/48 } on-error={}
 :do { add list=KW address=2a11:6240::/29 } on-error={}
-:do { add list=KW address=2a11:f145:2000::/36 } on-error={}
 :do { add list=KW address=2a13:241:2a00::/40 } on-error={}
 :do { add list=KW address=2a13:3740::/29 } on-error={}
 :do { add list=KW address=2a13:a5c3:d45c::/46 } on-error={}

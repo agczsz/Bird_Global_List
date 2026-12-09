@@ -8,7 +8,7 @@
 :do { add list=KE address=2001:470:19:c1c::/64 } on-error={}
 :do { add list=KE address=2001:470:422:1::/64 } on-error={}
 :do { add list=KE address=2001:470:57d:1::/64 } on-error={}
-:do { add list=KE address=2001:470:640::/48 } on-error={}
+:do { add list=KE address=2001:470:640:1::/64 } on-error={}
 :do { add list=KE address=2001:470:1f21:58::/64 } on-error={}
 :do { add list=KE address=2001:470:1f27:27::/64 } on-error={}
 :do { add list=KE address=2001:470:1f27:34::/64 } on-error={}
@@ -765,8 +765,7 @@
 :do { add list=KE address=2604:b040:13::4:3:0/112 } on-error={}
 :do { add list=KE address=2604:b040:13::5:3:0/112 } on-error={}
 :do { add list=KE address=2605:340:f0cb::/48 } on-error={}
-:do { add list=KE address=2605:59c0:5028::/64 } on-error={}
-:do { add list=KE address=2605:59c0:504e::/64 } on-error={}
+:do { add list=KE address=2605:59c0:5028::/48 } on-error={}
 :do { add list=KE address=2605:59c1:4400::/38 } on-error={}
 :do { add list=KE address=2605:59c7:9050::/62 } on-error={}
 :do { add list=KE address=2605:59c7:9050:4::/63 } on-error={}
@@ -1075,7 +1074,6 @@
 :do { add list=KE address=2a10:24c4:56c0::/43 } on-error={}
 :do { add list=KE address=2a10:24c4:56e0::/44 } on-error={}
 :do { add list=KE address=2a10:fa81:1872::/48 } on-error={}
-:do { add list=KE address=2a11:f142:2000::/36 } on-error={}
 :do { add list=KE address=2a12:f381:6700::/40 } on-error={}
 :do { add list=KE address=2a12:f382:6700::/40 } on-error={}
 :do { add list=KE address=2a13:241:2900::/40 } on-error={}
@@ -1265,6 +1263,7 @@
 :do { add list=KE address=2c0f:5d20::/32 } on-error={}
 :do { add list=KE address=2c0f:5da0::/32 } on-error={}
 :do { add list=KE address=2c0f:5e80::/32 } on-error={}
+:do { add list=KE address=2c0f:5ea0::/32 } on-error={}
 :do { add list=KE address=2c0f:5fc0::/32 } on-error={}
 :do { add list=KE address=2c0f:6300::/32 } on-error={}
 :do { add list=KE address=2c0f:64c0::/32 } on-error={}

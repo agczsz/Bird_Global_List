@@ -81,6 +81,8 @@
 :do { add list=AL address=80.91.126.0/23 } on-error={}
 :do { add list=AL address=80.239.195.99/32 } on-error={}
 :do { add list=AL address=81.26.200.0/21 } on-error={}
+:do { add list=AL address=82.22.148.0/22 } on-error={}
+:do { add list=AL address=82.22.152.0/22 } on-error={}
 :do { add list=AL address=82.22.186.0/24 } on-error={}
 :do { add list=AL address=82.22.190.0/24 } on-error={}
 :do { add list=AL address=82.24.231.0/24 } on-error={}

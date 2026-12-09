@@ -166,6 +166,7 @@
 :do { add list=AZ address=2a09:9d00:baba::/48 } on-error={}
 :do { add list=AZ address=2a09:a702:59::/48 } on-error={}
 :do { add list=AZ address=2a09:bac0:1000:435::/64 } on-error={}
+:do { add list=AZ address=2a09:bac0:1000:1cf0::/64 } on-error={}
 :do { add list=AZ address=2a09:bac1:980::/64 } on-error={}
 :do { add list=AZ address=2a09:bac1:980:98::/64 } on-error={}
 :do { add list=AZ address=2a09:bac1:980:448::/64 } on-error={}
@@ -298,7 +299,6 @@
 :do { add list=AZ address=2a10:24c4:6460::/44 } on-error={}
 :do { add list=AZ address=2a10:25c0::/29 } on-error={}
 :do { add list=AZ address=2a10:d880::/29 } on-error={}
-:do { add list=AZ address=2a11:f146:f000::/36 } on-error={}
 :do { add list=AZ address=2a12:8bc0::/29 } on-error={}
 :do { add list=AZ address=2a12:bec4:1571:fa15::/64 } on-error={}
 :do { add list=AZ address=2a12:d1c0::/29 } on-error={}

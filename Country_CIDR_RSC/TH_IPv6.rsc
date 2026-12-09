@@ -278,6 +278,7 @@
 :do { add list=TH address=2001:470:1f2d:68::/64 } on-error={}
 :do { add list=TH address=2001:470:2049::/48 } on-error={}
 :do { add list=TH address=2001:470:215e::/48 } on-error={}
+:do { add list=TH address=2001:470:309c::/48 } on-error={}
 :do { add list=TH address=2001:470:40eb::/48 } on-error={}
 :do { add list=TH address=2001:470:4176::/48 } on-error={}
 :do { add list=TH address=2001:470:5143::/48 } on-error={}
@@ -1253,7 +1254,9 @@
 :do { add list=TH address=2001:44c8:6080::/43 } on-error={}
 :do { add list=TH address=2001:44c8:60a0::/44 } on-error={}
 :do { add list=TH address=2001:44c8:60b0::/44 } on-error={}
-:do { add list=TH address=2001:44c8:60c0::/42 } on-error={}
+:do { add list=TH address=2001:44c8:60c0::/44 } on-error={}
+:do { add list=TH address=2001:44c8:60d0::/44 } on-error={}
+:do { add list=TH address=2001:44c8:60e0::/43 } on-error={}
 :do { add list=TH address=2001:44c8:6100::/40 } on-error={}
 :do { add list=TH address=2001:44c8:6200::/42 } on-error={}
 :do { add list=TH address=2001:44c8:6240::/43 } on-error={}
@@ -3726,6 +3729,7 @@
 :do { add list=TH address=240d:c010:1a3::/61 } on-error={}
 :do { add list=TH address=240d:c010:1a4::/61 } on-error={}
 :do { add list=TH address=240d:c010:1fd::/48 } on-error={}
+:do { add list=TH address=2427:2000:ffa0:200::/64 } on-error={}
 :do { add list=TH address=2600:1417:4f::/48 } on-error={}
 :do { add list=TH address=2600:1417:5f::/48 } on-error={}
 :do { add list=TH address=2600:1417:2000::/48 } on-error={}

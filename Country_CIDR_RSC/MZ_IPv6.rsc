@@ -78,7 +78,6 @@
 :do { add list=MZ address=2a10:24c4:1920::/44 } on-error={}
 :do { add list=MZ address=2a10:24c4:5900::/43 } on-error={}
 :do { add list=MZ address=2a10:24c4:5920::/44 } on-error={}
-:do { add list=MZ address=2a11:f142:c000::/36 } on-error={}
 :do { add list=MZ address=2a12:f381:3c00::/40 } on-error={}
 :do { add list=MZ address=2a12:f382:3c00::/40 } on-error={}
 :do { add list=MZ address=2a13:241:3c00::/40 } on-error={}

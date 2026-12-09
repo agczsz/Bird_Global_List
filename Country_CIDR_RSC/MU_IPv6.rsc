@@ -2384,7 +2384,6 @@
 :do { add list=MU address=2a09:bac0:1000:116d::/64 } on-error={}
 :do { add list=MU address=2a09:bac0:1000:11d3::/64 } on-error={}
 :do { add list=MU address=2a09:bac0:1000:13b5::/64 } on-error={}
-:do { add list=MU address=2a09:bac0:1000:1b7f::/64 } on-error={}
 :do { add list=MU address=2a09:bac1:4f00::/64 } on-error={}
 :do { add list=MU address=2a09:bac1:4f00:20::/64 } on-error={}
 :do { add list=MU address=2a09:bac1:4f20::/64 } on-error={}
@@ -2415,7 +2414,6 @@
 :do { add list=MU address=2a10:24c4:18a0::/44 } on-error={}
 :do { add list=MU address=2a10:24c4:5880::/43 } on-error={}
 :do { add list=MU address=2a10:24c4:58a0::/44 } on-error={}
-:do { add list=MU address=2a11:f142:a000::/36 } on-error={}
 :do { add list=MU address=2a12:f381:4100::/40 } on-error={}
 :do { add list=MU address=2a12:f382:4100::/40 } on-error={}
 :do { add list=MU address=2a13:241:3600::/40 } on-error={}
@@ -5094,7 +5092,11 @@
 :do { add list=MU address=2c0f:5e84::/30 } on-error={}
 :do { add list=MU address=2c0f:5e88::/29 } on-error={}
 :do { add list=MU address=2c0f:5e90::/28 } on-error={}
-:do { add list=MU address=2c0f:5ea0::/27 } on-error={}
+:do { add list=MU address=2c0f:5ea1::/32 } on-error={}
+:do { add list=MU address=2c0f:5ea2::/31 } on-error={}
+:do { add list=MU address=2c0f:5ea4::/30 } on-error={}
+:do { add list=MU address=2c0f:5ea8::/29 } on-error={}
+:do { add list=MU address=2c0f:5eb0::/28 } on-error={}
 :do { add list=MU address=2c0f:5ec1::/32 } on-error={}
 :do { add list=MU address=2c0f:5ec2::/31 } on-error={}
 :do { add list=MU address=2c0f:5ec4::/30 } on-error={}

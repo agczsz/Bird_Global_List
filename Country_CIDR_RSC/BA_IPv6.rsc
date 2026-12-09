@@ -194,7 +194,6 @@
 :do { add list=BA address=2a10:24c4:2520::/44 } on-error={}
 :do { add list=BA address=2a10:24c4:6500::/43 } on-error={}
 :do { add list=BA address=2a10:24c4:6520::/44 } on-error={}
-:do { add list=BA address=2a11:f147:2000::/36 } on-error={}
 :do { add list=BA address=2a12:1d80::/29 } on-error={}
 :do { add list=BA address=2a12:f381:8f00::/40 } on-error={}
 :do { add list=BA address=2a12:f382:8f00::/40 } on-error={}

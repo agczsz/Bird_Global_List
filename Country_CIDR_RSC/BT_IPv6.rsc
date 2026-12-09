@@ -248,7 +248,6 @@
 :do { add list=BT address=2a10:24c4:35e0::/44 } on-error={}
 :do { add list=BT address=2a10:24c4:75c0::/43 } on-error={}
 :do { add list=BT address=2a10:24c4:75e0::/44 } on-error={}
-:do { add list=BT address=2a11:f144:2000::/36 } on-error={}
 :do { add list=BT address=2a12:f381:9f00::/40 } on-error={}
 :do { add list=BT address=2a12:f382:9f00::/40 } on-error={}
 :do { add list=BT address=2a13:241:500::/40 } on-error={}

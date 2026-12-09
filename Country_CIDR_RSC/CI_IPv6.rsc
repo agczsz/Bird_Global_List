@@ -98,7 +98,6 @@
 :do { add list=CI address=2a10:24c4:16a0::/44 } on-error={}
 :do { add list=CI address=2a10:24c4:5680::/43 } on-error={}
 :do { add list=CI address=2a10:24c4:56a0::/44 } on-error={}
-:do { add list=CI address=2a11:f142:1000::/36 } on-error={}
 :do { add list=CI address=2a12:f381:a900::/40 } on-error={}
 :do { add list=CI address=2a12:f382:a900::/40 } on-error={}
 :do { add list=CI address=2a13:241:1200::/40 } on-error={}

@@ -53,6 +53,7 @@
 :do { add list=XK address=2a11:1580:4000::/34 } on-error={}
 :do { add list=XK address=2a11:1580:8000::/33 } on-error={}
 :do { add list=XK address=2a12:4040:39ea::/48 } on-error={}
+:do { add list=XK address=2a12:4040:ccae::/48 } on-error={}
 :do { add list=XK address=2a12:4041::/47 } on-error={}
 :do { add list=XK address=2a12:4041:3::/48 } on-error={}
 :do { add list=XK address=2a12:4041:4::/47 } on-error={}

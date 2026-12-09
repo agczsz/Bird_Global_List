@@ -107,7 +107,6 @@
 :do { add list=YE address=2a10:24c4:2b20::/44 } on-error={}
 :do { add list=YE address=2a10:24c4:6b00::/43 } on-error={}
 :do { add list=YE address=2a10:24c4:6b20::/44 } on-error={}
-:do { add list=YE address=2a11:f146:a000::/36 } on-error={}
 :do { add list=YE address=2a12:f381:a00::/40 } on-error={}
 :do { add list=YE address=2a12:f382:a00::/40 } on-error={}
 :do { add list=YE address=2a13:241:5b00::/40 } on-error={}

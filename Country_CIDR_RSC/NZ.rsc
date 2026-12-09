@@ -716,6 +716,7 @@
 :do { add list=NZ address=63.249.130.0/24 } on-error={}
 :do { add list=NZ address=64.17.157.216/29 } on-error={}
 :do { add list=NZ address=64.39.237.0/24 } on-error={}
+:do { add list=NZ address=64.62.134.33/32 } on-error={}
 :do { add list=NZ address=64.62.134.34/32 } on-error={}
 :do { add list=NZ address=64.62.202.221/32 } on-error={}
 :do { add list=NZ address=64.62.202.222/32 } on-error={}
@@ -1817,7 +1818,7 @@
 :do { add list=NZ address=114.129.43.8/30 } on-error={}
 :do { add list=NZ address=114.129.43.18/31 } on-error={}
 :do { add list=NZ address=114.129.43.20/30 } on-error={}
-:do { add list=NZ address=114.129.43.26/31 } on-error={}
+:do { add list=NZ address=114.129.43.24/30 } on-error={}
 :do { add list=NZ address=114.129.43.50/31 } on-error={}
 :do { add list=NZ address=114.129.43.56/29 } on-error={}
 :do { add list=NZ address=114.129.43.68/30 } on-error={}

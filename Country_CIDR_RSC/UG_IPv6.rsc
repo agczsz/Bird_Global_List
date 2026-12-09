@@ -113,6 +113,7 @@
 :do { add list=UG address=2400:cb00:926::/48 } on-error={}
 :do { add list=UG address=2401:b60:1ef0::/44 } on-error={}
 :do { add list=UG address=2602:814:ff98::/46 } on-error={}
+:do { add list=UG address=2605:59c0:504e::/48 } on-error={}
 :do { add list=UG address=2605:59c0:5100::/40 } on-error={}
 :do { add list=UG address=2605:59c7:a000:78::/64 } on-error={}
 :do { add list=UG address=2605:59c8:8400::/38 } on-error={}
@@ -180,7 +181,6 @@
 :do { add list=UG address=2a10:24c4:5cc0::/43 } on-error={}
 :do { add list=UG address=2a10:24c4:5ce0::/44 } on-error={}
 :do { add list=UG address=2a10:fa81:18e6::/48 } on-error={}
-:do { add list=UG address=2a11:f143:c000::/36 } on-error={}
 :do { add list=UG address=2a12:f381:f800::/40 } on-error={}
 :do { add list=UG address=2a12:f382:f800::/40 } on-error={}
 :do { add list=UG address=2a13:a5c3:d1c0::/46 } on-error={}

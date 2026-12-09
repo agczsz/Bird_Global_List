@@ -285,8 +285,7 @@
 :do { add list=GT address=140.248.61.90/32 } on-error={}
 :do { add list=GT address=140.248.62.90/32 } on-error={}
 :do { add list=GT address=140.248.63.90/32 } on-error={}
-:do { add list=GT address=141.109.74.128/25 } on-error={}
-:do { add list=GT address=141.109.75.0/24 } on-error={}
+:do { add list=GT address=141.109.74.0/23 } on-error={}
 :do { add list=GT address=141.136.58.0/24 } on-error={}
 :do { add list=GT address=141.136.59.0/24 } on-error={}
 :do { add list=GT address=141.136.60.0/24 } on-error={}
@@ -598,17 +597,13 @@
 :do { add list=GT address=190.4.16.0/29 } on-error={}
 :do { add list=GT address=190.4.16.96/29 } on-error={}
 :do { add list=GT address=190.4.16.112/29 } on-error={}
-:do { add list=GT address=190.4.16.208/28 } on-error={}
-:do { add list=GT address=190.4.16.248/29 } on-error={}
 :do { add list=GT address=190.4.20.0/29 } on-error={}
 :do { add list=GT address=190.4.20.8/32 } on-error={}
 :do { add list=GT address=190.4.20.10/31 } on-error={}
 :do { add list=GT address=190.4.20.12/30 } on-error={}
 :do { add list=GT address=190.4.20.16/28 } on-error={}
 :do { add list=GT address=190.4.20.32/27 } on-error={}
-:do { add list=GT address=190.4.20.72/29 } on-error={}
-:do { add list=GT address=190.4.20.80/28 } on-error={}
-:do { add list=GT address=190.4.20.96/27 } on-error={}
+:do { add list=GT address=190.4.20.64/26 } on-error={}
 :do { add list=GT address=190.4.20.128/29 } on-error={}
 :do { add list=GT address=190.4.20.136/30 } on-error={}
 :do { add list=GT address=190.4.20.140/31 } on-error={}
@@ -635,10 +630,6 @@
 :do { add list=GT address=190.4.25.97/32 } on-error={}
 :do { add list=GT address=190.4.25.98/32 } on-error={}
 :do { add list=GT address=190.4.25.241/32 } on-error={}
-:do { add list=GT address=190.4.29.32/29 } on-error={}
-:do { add list=GT address=190.4.29.84/30 } on-error={}
-:do { add list=GT address=190.4.29.112/30 } on-error={}
-:do { add list=GT address=190.4.29.120/29 } on-error={}
 :do { add list=GT address=190.4.29.184/30 } on-error={}
 :do { add list=GT address=190.4.29.240/30 } on-error={}
 :do { add list=GT address=190.4.33.21/32 } on-error={}
@@ -1073,6 +1064,7 @@
 :do { add list=GT address=200.124.127.0/24 } on-error={}
 :do { add list=GT address=201.131.73.0/24 } on-error={}
 :do { add list=GT address=201.216.128.0/18 } on-error={}
+:do { add list=GT address=201.218.137.0/24 } on-error={}
 :do { add list=GT address=201.222.60.0/22 } on-error={}
 :do { add list=GT address=202.181.130.112/29 } on-error={}
 :do { add list=GT address=203.153.9.0/24 } on-error={}

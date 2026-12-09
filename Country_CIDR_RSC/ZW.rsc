@@ -180,7 +180,6 @@
 :do { add list=ZW address=41.175.135.0/27 } on-error={}
 :do { add list=ZW address=41.175.136.0/24 } on-error={}
 :do { add list=ZW address=41.175.139.0/24 } on-error={}
-:do { add list=ZW address=41.175.140.0/24 } on-error={}
 :do { add list=ZW address=41.175.144.0/22 } on-error={}
 :do { add list=ZW address=41.175.148.16/30 } on-error={}
 :do { add list=ZW address=41.175.148.22/31 } on-error={}

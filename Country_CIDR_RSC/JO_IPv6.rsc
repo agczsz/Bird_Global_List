@@ -214,6 +214,7 @@
 :do { add list=JO address=2a09:bac0:1000:11dd::/64 } on-error={}
 :do { add list=JO address=2a09:bac0:1000:13ad::/64 } on-error={}
 :do { add list=JO address=2a09:bac0:1000:1b89::/64 } on-error={}
+:do { add list=JO address=2a09:bac0:1000:1cee::/64 } on-error={}
 :do { add list=JO address=2a09:bac1:3a80::/64 } on-error={}
 :do { add list=JO address=2a09:bac1:3a80:10::/64 } on-error={}
 :do { add list=JO address=2a09:bac1:3a80:138::/64 } on-error={}
@@ -308,7 +309,6 @@
 :do { add list=JO address=2a10:fa80:c800::/37 } on-error={}
 :do { add list=JO address=2a10:fa81:1870::/48 } on-error={}
 :do { add list=JO address=2a11:d180::/29 } on-error={}
-:do { add list=JO address=2a11:f144:e000::/36 } on-error={}
 :do { add list=JO address=2a12:f381:6500::/40 } on-error={}
 :do { add list=JO address=2a12:f382:6500::/40 } on-error={}
 :do { add list=JO address=2a13:241:2700::/40 } on-error={}

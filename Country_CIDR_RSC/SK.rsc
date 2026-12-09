@@ -784,6 +784,8 @@
 :do { add list=SK address=151.186.149.182/32 } on-error={}
 :do { add list=SK address=151.186.151.149/32 } on-error={}
 :do { add list=SK address=151.186.151.150/32 } on-error={}
+:do { add list=SK address=151.186.151.165/32 } on-error={}
+:do { add list=SK address=151.186.151.166/32 } on-error={}
 :do { add list=SK address=151.186.151.203/32 } on-error={}
 :do { add list=SK address=151.186.151.204/32 } on-error={}
 :do { add list=SK address=151.186.187.57/32 } on-error={}

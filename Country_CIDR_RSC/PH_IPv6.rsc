@@ -22,6 +22,7 @@
 :do { add list=PH address=2001:470:19:675::/64 } on-error={}
 :do { add list=PH address=2001:470:19:6ce::/64 } on-error={}
 :do { add list=PH address=2001:470:19:6f9::/64 } on-error={}
+:do { add list=PH address=2001:470:19:751::/64 } on-error={}
 :do { add list=PH address=2001:470:19:851::/64 } on-error={}
 :do { add list=PH address=2001:470:19:89d::/64 } on-error={}
 :do { add list=PH address=2001:470:19:df0::/63 } on-error={}
@@ -5385,6 +5386,7 @@
 :do { add list=PH address=240d:c010:119::/64 } on-error={}
 :do { add list=PH address=240d:c010:119:2::/63 } on-error={}
 :do { add list=PH address=240d:c010:119:4::/62 } on-error={}
+:do { add list=PH address=245f:2000:fff0:400::/64 } on-error={}
 :do { add list=PH address=2600:1417:4::/48 } on-error={}
 :do { add list=PH address=2600:1ffd:1f2b:4d4e::/64 } on-error={}
 :do { add list=PH address=2600:70ff:a477::/48 } on-error={}
@@ -5445,6 +5447,7 @@
 :do { add list=PH address=2602:ffe4:c4e::/47 } on-error={}
 :do { add list=PH address=2602:ffe4:c56::/48 } on-error={}
 :do { add list=PH address=2602:ffe4:c5e::/48 } on-error={}
+:do { add list=PH address=2602:ffe4:c98:6169::/64 } on-error={}
 :do { add list=PH address=2604:5c00:1c9:c000::/64 } on-error={}
 :do { add list=PH address=2604:b040:13:900::1:0/112 } on-error={}
 :do { add list=PH address=2604:b040:13:900:0:1:1:0/112 } on-error={}
@@ -5452,7 +5455,7 @@
 :do { add list=PH address=2604:b040:13:900:0:3:1:0/112 } on-error={}
 :do { add list=PH address=2604:b040:13:900:0:4:1:0/112 } on-error={}
 :do { add list=PH address=2604:b040:13:900:0:5:1:0/112 } on-error={}
-:do { add list=PH address=2605:59c0:501b::/64 } on-error={}
+:do { add list=PH address=2605:59c0:501b::/48 } on-error={}
 :do { add list=PH address=2605:59c7:9042:1::/64 } on-error={}
 :do { add list=PH address=2605:59c7:a000:53::/64 } on-error={}
 :do { add list=PH address=2605:59c7:a000:12e::/64 } on-error={}
@@ -5910,7 +5913,6 @@
 :do { add list=PH address=2a00:79e0:ffe4:a300::/56 } on-error={}
 :do { add list=PH address=2a00:79e0:ffe4:d300::/56 } on-error={}
 :do { add list=PH address=2a00:79e0:ffe5:7600::/56 } on-error={}
-:do { add list=PH address=2a00:79e1:2000:2e01::/64 } on-error={}
 :do { add list=PH address=2a00:79e1:2000:2f00::/56 } on-error={}
 :do { add list=PH address=2a00:79e1:3000:300::/56 } on-error={}
 :do { add list=PH address=2a00:79e1:3000:800::/56 } on-error={}

@@ -765,7 +765,6 @@
 :do { add list=IS address=2a10:ccc0:108::/45 } on-error={}
 :do { add list=IS address=2a11:24c0::/29 } on-error={}
 :do { add list=IS address=2a11:4143:1002::/64 } on-error={}
-:do { add list=IS address=2a11:f147:f000::/36 } on-error={}
 :do { add list=IS address=2a12:bec0:21::/48 } on-error={}
 :do { add list=IS address=2a12:bec0:39c::/48 } on-error={}
 :do { add list=IS address=2a12:bec0:683::/48 } on-error={}

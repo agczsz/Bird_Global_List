@@ -200,7 +200,7 @@
 :do { add list=NG address=2604:c980:3400::/40 } on-error={}
 :do { add list=NG address=2605:340:f0ad::/48 } on-error={}
 :do { add list=NG address=2605:59c0:e00::/40 } on-error={}
-:do { add list=NG address=2605:59c0:500f::/64 } on-error={}
+:do { add list=NG address=2605:59c0:500f::/48 } on-error={}
 :do { add list=NG address=2605:59c1:1800::/38 } on-error={}
 :do { add list=NG address=2605:59c7:9051::/63 } on-error={}
 :do { add list=NG address=2605:59c7:9051:2::/64 } on-error={}
@@ -688,7 +688,6 @@
 :do { add list=NG address=2a11:6c7:f52::/47 } on-error={}
 :do { add list=NG address=2a11:6c7:5000::/40 } on-error={}
 :do { add list=NG address=2a11:840:13::/48 } on-error={}
-:do { add list=NG address=2a11:f142:f000::/36 } on-error={}
 :do { add list=NG address=2a12:bec0:396::/48 } on-error={}
 :do { add list=NG address=2a12:cb40:420::/44 } on-error={}
 :do { add list=NG address=2a12:f381:7c00::/40 } on-error={}

@@ -383,7 +383,7 @@
 :do { add list=MU address=102.183.0.0/16 } on-error={}
 :do { add list=MU address=102.192.0.0/13 } on-error={}
 :do { add list=MU address=102.200.4.0/22 } on-error={}
-:do { add list=MU address=102.200.12.0/23 } on-error={}
+:do { add list=MU address=102.200.13.0/24 } on-error={}
 :do { add list=MU address=102.200.24.0/21 } on-error={}
 :do { add list=MU address=102.200.32.0/19 } on-error={}
 :do { add list=MU address=102.200.64.0/19 } on-error={}
@@ -591,8 +591,6 @@
 :do { add list=MU address=105.16.4.99/32 } on-error={}
 :do { add list=MU address=105.16.4.100/32 } on-error={}
 :do { add list=MU address=105.16.4.103/32 } on-error={}
-:do { add list=MU address=105.16.4.104/32 } on-error={}
-:do { add list=MU address=105.16.4.107/32 } on-error={}
 :do { add list=MU address=105.16.4.160/32 } on-error={}
 :do { add list=MU address=105.16.4.163/32 } on-error={}
 :do { add list=MU address=105.16.4.164/32 } on-error={}
@@ -1058,6 +1056,7 @@
 :do { add list=MU address=196.11.31.0/24 } on-error={}
 :do { add list=MU address=196.11.75.0/24 } on-error={}
 :do { add list=MU address=196.11.250.0/23 } on-error={}
+:do { add list=MU address=196.12.133.192/27 } on-error={}
 :do { add list=MU address=196.13.102.0/24 } on-error={}
 :do { add list=MU address=196.13.106.0/24 } on-error={}
 :do { add list=MU address=196.13.125.0/24 } on-error={}

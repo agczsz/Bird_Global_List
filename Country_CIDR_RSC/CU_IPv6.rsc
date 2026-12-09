@@ -13,6 +13,7 @@
 :do { add list=CU address=2001:470:24:8bc::/64 } on-error={}
 :do { add list=CU address=2001:470:1f27:84::/64 } on-error={}
 :do { add list=CU address=2001:470:1f2b:f1::/64 } on-error={}
+:do { add list=CU address=2001:470:4951::/48 } on-error={}
 :do { add list=CU address=2001:470:88de::/48 } on-error={}
 :do { add list=CU address=2001:470:88e5::/48 } on-error={}
 :do { add list=CU address=2001:470:8947::/48 } on-error={}

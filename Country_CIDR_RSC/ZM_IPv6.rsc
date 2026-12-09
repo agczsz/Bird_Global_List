@@ -85,7 +85,6 @@
 :do { add list=ZM address=2a10:24c4:1d20::/44 } on-error={}
 :do { add list=ZM address=2a10:24c4:5d00::/43 } on-error={}
 :do { add list=ZM address=2a10:24c4:5d20::/44 } on-error={}
-:do { add list=ZM address=2a11:f143:d000::/36 } on-error={}
 :do { add list=ZM address=2a12:f381:700::/40 } on-error={}
 :do { add list=ZM address=2a12:f382:700::/40 } on-error={}
 :do { add list=ZM address=2a13:241:5c00::/40 } on-error={}
