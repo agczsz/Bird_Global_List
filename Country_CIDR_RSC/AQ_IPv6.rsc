@@ -87,7 +87,6 @@
 :do { add list=AQ address=2a07:54c1:41ee:4000::/50 } on-error={}
 :do { add list=AQ address=2a07:54c1:41ee:8000::/49 } on-error={}
 :do { add list=AQ address=2a07:d887:800::/40 } on-error={}
-:do { add list=AQ address=2a09:3f00:3c0a::/48 } on-error={}
 :do { add list=AQ address=2a09:54c5:10a0::/48 } on-error={}
 :do { add list=AQ address=2a09:54c5:10a3::/48 } on-error={}
 :do { add list=AQ address=2a09:54c5:10a4::/46 } on-error={}
@@ -254,7 +253,6 @@
 :do { add list=AQ address=2a13:b487:1118::/45 } on-error={}
 :do { add list=AQ address=2a13:b487:1120::/43 } on-error={}
 :do { add list=AQ address=2a13:b487:5008::/48 } on-error={}
-:do { add list=AQ address=2a13:edc0:910::/44 } on-error={}
 :do { add list=AQ address=2a14:7c0:4be0::/48 } on-error={}
 :do { add list=AQ address=2a14:67c1:a061::/48 } on-error={}
 :do { add list=AQ address=2a14:67c1:b066:2222::/64 } on-error={}

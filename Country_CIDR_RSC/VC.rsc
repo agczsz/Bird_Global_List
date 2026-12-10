@@ -80,7 +80,6 @@
 :do { add list=VC address=192.214.116.0/22 } on-error={}
 :do { add list=VC address=196.1.161.0/24 } on-error={}
 :do { add list=VC address=196.1.169.0/24 } on-error={}
-:do { add list=VC address=199.127.199.0/26 } on-error={}
 :do { add list=VC address=199.127.199.82/32 } on-error={}
 :do { add list=VC address=199.127.199.93/32 } on-error={}
 :do { add list=VC address=199.127.199.157/32 } on-error={}

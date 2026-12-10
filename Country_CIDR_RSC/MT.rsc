@@ -50,9 +50,7 @@
 :do { add list=MT address=46.202.30.160/29 } on-error={}
 :do { add list=MT address=46.202.30.180/30 } on-error={}
 :do { add list=MT address=46.202.30.184/29 } on-error={}
-:do { add list=MT address=46.202.30.192/29 } on-error={}
-:do { add list=MT address=46.202.30.202/31 } on-error={}
-:do { add list=MT address=46.202.30.204/30 } on-error={}
+:do { add list=MT address=46.202.30.192/28 } on-error={}
 :do { add list=MT address=46.202.30.208/29 } on-error={}
 :do { add list=MT address=46.202.30.216/30 } on-error={}
 :do { add list=MT address=46.202.30.224/28 } on-error={}
@@ -418,7 +416,6 @@
 :do { add list=MT address=195.160.232.111/32 } on-error={}
 :do { add list=MT address=195.160.233.0/24 } on-error={}
 :do { add list=MT address=195.160.235.0/24 } on-error={}
-:do { add list=MT address=195.219.197.121/32 } on-error={}
 :do { add list=MT address=195.234.51.0/24 } on-error={}
 :do { add list=MT address=203.61.118.80/28 } on-error={}
 :do { add list=MT address=204.68.252.39/32 } on-error={}

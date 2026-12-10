@@ -4225,11 +4225,7 @@
 :do { add list=CO address=2803:2930::/34 } on-error={}
 :do { add list=CO address=2803:2930:4000::/34 } on-error={}
 :do { add list=CO address=2803:2930:8000::/33 } on-error={}
-:do { add list=CO address=2803:2990::/36 } on-error={}
-:do { add list=CO address=2803:2990:1000::/36 } on-error={}
-:do { add list=CO address=2803:2990:2000::/35 } on-error={}
-:do { add list=CO address=2803:2990:4000::/34 } on-error={}
-:do { add list=CO address=2803:2990:8000::/33 } on-error={}
+:do { add list=CO address=2803:2990::/32 } on-error={}
 :do { add list=CO address=2803:2a80::/32 } on-error={}
 :do { add list=CO address=2803:2b50::/32 } on-error={}
 :do { add list=CO address=2803:2cb0::/32 } on-error={}

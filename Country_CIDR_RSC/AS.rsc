@@ -26,7 +26,6 @@
 :do { add list=AS address=67.218.63.224/27 } on-error={}
 :do { add list=AS address=69.195.179.178/31 } on-error={}
 :do { add list=AS address=90.96.185.217/32 } on-error={}
-:do { add list=AS address=96.45.39.236/32 } on-error={}
 :do { add list=AS address=103.117.168.0/22 } on-error={}
 :do { add list=AS address=104.28.8.40/31 } on-error={}
 :do { add list=AS address=104.28.8.42/32 } on-error={}

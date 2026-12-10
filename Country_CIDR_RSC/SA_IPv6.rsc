@@ -389,13 +389,7 @@
 :do { add list=SA address=2001:16a2:bc8c::/46 } on-error={}
 :do { add list=SA address=2001:16a2:bc90::/44 } on-error={}
 :do { add list=SA address=2001:16a2:bca0::/43 } on-error={}
-:do { add list=SA address=2001:16a2:bcc0::/43 } on-error={}
-:do { add list=SA address=2001:16a2:bce0::/45 } on-error={}
-:do { add list=SA address=2001:16a2:bce8::/46 } on-error={}
-:do { add list=SA address=2001:16a2:bcec::/47 } on-error={}
-:do { add list=SA address=2001:16a2:bcee::/48 } on-error={}
-:do { add list=SA address=2001:16a2:bcef::/48 } on-error={}
-:do { add list=SA address=2001:16a2:bcf0::/44 } on-error={}
+:do { add list=SA address=2001:16a2:bcc0::/42 } on-error={}
 :do { add list=SA address=2001:16a2:bd00::/42 } on-error={}
 :do { add list=SA address=2001:16a2:bd40::/43 } on-error={}
 :do { add list=SA address=2001:16a2:bd60::/44 } on-error={}
@@ -433,9 +427,7 @@
 :do { add list=SA address=2001:16a2:be18::/47 } on-error={}
 :do { add list=SA address=2001:16a2:be1a::/48 } on-error={}
 :do { add list=SA address=2001:16a2:be1b::/48 } on-error={}
-:do { add list=SA address=2001:16a2:be1c::/47 } on-error={}
-:do { add list=SA address=2001:16a2:be1e::/48 } on-error={}
-:do { add list=SA address=2001:16a2:be1f::/48 } on-error={}
+:do { add list=SA address=2001:16a2:be1c::/46 } on-error={}
 :do { add list=SA address=2001:16a2:be20::/48 } on-error={}
 :do { add list=SA address=2001:16a2:be21::/48 } on-error={}
 :do { add list=SA address=2001:16a2:be22::/47 } on-error={}
@@ -727,7 +719,8 @@
 :do { add list=SA address=2001:16a3:2200::/42 } on-error={}
 :do { add list=SA address=2001:16a3:2240::/45 } on-error={}
 :do { add list=SA address=2001:16a3:2248::/47 } on-error={}
-:do { add list=SA address=2001:16a3:224a::/47 } on-error={}
+:do { add list=SA address=2001:16a3:224a::/48 } on-error={}
+:do { add list=SA address=2001:16a3:224b::/48 } on-error={}
 :do { add list=SA address=2001:16a3:224c::/46 } on-error={}
 :do { add list=SA address=2001:16a3:2250::/44 } on-error={}
 :do { add list=SA address=2001:16a3:2260::/43 } on-error={}

@@ -97,6 +97,7 @@
 :do { add list=PS address=77.91.160.0/19 } on-error={}
 :do { add list=PS address=77.95.223.0/24 } on-error={}
 :do { add list=PS address=79.176.0.128/28 } on-error={}
+:do { add list=PS address=79.176.0.220/30 } on-error={}
 :do { add list=PS address=80.81.196.250/32 } on-error={}
 :do { add list=PS address=81.168.63.0/24 } on-error={}
 :do { add list=PS address=82.26.88.19/32 } on-error={}
@@ -106,8 +107,7 @@
 :do { add list=PS address=82.26.88.128/27 } on-error={}
 :do { add list=PS address=82.26.88.160/28 } on-error={}
 :do { add list=PS address=82.26.88.176/29 } on-error={}
-:do { add list=PS address=82.26.88.208/29 } on-error={}
-:do { add list=PS address=82.26.88.216/30 } on-error={}
+:do { add list=PS address=82.26.88.208/28 } on-error={}
 :do { add list=PS address=82.26.88.232/29 } on-error={}
 :do { add list=PS address=82.26.88.240/29 } on-error={}
 :do { add list=PS address=82.38.112.0/24 } on-error={}

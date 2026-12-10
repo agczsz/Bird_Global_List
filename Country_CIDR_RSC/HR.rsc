@@ -893,7 +893,9 @@
 :do { add list=HR address=185.15.30.160/27 } on-error={}
 :do { add list=HR address=185.15.30.192/26 } on-error={}
 :do { add list=HR address=185.15.31.0/24 } on-error={}
+:do { add list=HR address=185.18.15.242/32 } on-error={}
 :do { add list=HR address=185.18.15.248/32 } on-error={}
+:do { add list=HR address=185.18.15.251/32 } on-error={}
 :do { add list=HR address=185.18.60.0/22 } on-error={}
 :do { add list=HR address=185.20.28.0/22 } on-error={}
 :do { add list=HR address=185.38.176.0/22 } on-error={}

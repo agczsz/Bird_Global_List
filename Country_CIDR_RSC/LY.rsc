@@ -202,7 +202,7 @@
 :do { add list=LY address=187.15.146.126/31 } on-error={}
 :do { add list=LY address=187.15.146.128/25 } on-error={}
 :do { add list=LY address=188.164.64.64/26 } on-error={}
-:do { add list=LY address=188.164.65.96/27 } on-error={}
+:do { add list=LY address=188.164.65.64/26 } on-error={}
 :do { add list=LY address=188.164.67.64/26 } on-error={}
 :do { add list=LY address=188.164.68.128/26 } on-error={}
 :do { add list=LY address=188.164.81.0/27 } on-error={}

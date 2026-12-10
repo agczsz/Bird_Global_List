@@ -140,6 +140,7 @@
 :do { add list=TN address=41.231.254.0/24 } on-error={}
 :do { add list=TN address=41.231.255.0/24 } on-error={}
 :do { add list=TN address=43.109.207.0/24 } on-error={}
+:do { add list=TN address=45.134.156.0/24 } on-error={}
 :do { add list=TN address=57.82.40.0/22 } on-error={}
 :do { add list=TN address=57.85.32.0/20 } on-error={}
 :do { add list=TN address=66.96.118.0/26 } on-error={}

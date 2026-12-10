@@ -153,6 +153,7 @@
 :do { add list=TZ address=41.223.180.0/22 } on-error={}
 :do { add list=TZ address=41.223.228.0/22 } on-error={}
 :do { add list=TZ address=43.109.158.0/23 } on-error={}
+:do { add list=TZ address=45.134.157.0/24 } on-error={}
 :do { add list=TZ address=45.159.111.204/30 } on-error={}
 :do { add list=TZ address=45.220.48.0/24 } on-error={}
 :do { add list=TZ address=45.221.192.0/21 } on-error={}

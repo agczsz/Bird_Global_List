@@ -2341,6 +2341,7 @@
 :do { add list=TW address=2400:8800:f100:3::/64 } on-error={}
 :do { add list=TW address=2400:8800:f100:23::/64 } on-error={}
 :do { add list=TW address=2400:8800:f100:24::/64 } on-error={}
+:do { add list=TW address=2400:8800:fc11::/48 } on-error={}
 :do { add list=TW address=2400:91e0::/32 } on-error={}
 :do { add list=TW address=2400:9360::/32 } on-error={}
 :do { add list=TW address=2400:93a0::/32 } on-error={}
@@ -6595,7 +6596,6 @@
 :do { add list=TW address=2a07:54c1:8c68::/45 } on-error={}
 :do { add list=TW address=2a07:54c1:c200::/40 } on-error={}
 :do { add list=TW address=2a07:d887:e200::/40 } on-error={}
-:do { add list=TW address=2a09:3f00:3c03::/48 } on-error={}
 :do { add list=TW address=2a09:a702:2::/47 } on-error={}
 :do { add list=TW address=2a09:bac0:80::/48 } on-error={}
 :do { add list=TW address=2a09:bac0:574::/48 } on-error={}

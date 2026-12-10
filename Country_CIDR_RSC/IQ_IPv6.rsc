@@ -849,7 +849,6 @@
 :do { add list=IQ address=2a10:24c4:2140::/43 } on-error={}
 :do { add list=IQ address=2a10:24c4:6100::/42 } on-error={}
 :do { add list=IQ address=2a10:24c4:6140::/43 } on-error={}
-:do { add list=IQ address=2a10:6340::/29 } on-error={}
 :do { add list=IQ address=2a10:b380::/29 } on-error={}
 :do { add list=IQ address=2a10:e880::/48 } on-error={}
 :do { add list=IQ address=2a10:e880:1::/48 } on-error={}
@@ -1152,7 +1151,6 @@
 :do { add list=IQ address=2a12:f684::/30 } on-error={}
 :do { add list=IQ address=2a13:241:2300::/40 } on-error={}
 :do { add list=IQ address=2a13:d80::/29 } on-error={}
-:do { add list=IQ address=2a13:21c0::/29 } on-error={}
 :do { add list=IQ address=2a13:3680::/29 } on-error={}
 :do { add list=IQ address=2a13:4940::/29 } on-error={}
 :do { add list=IQ address=2a13:4e00::/29 } on-error={}

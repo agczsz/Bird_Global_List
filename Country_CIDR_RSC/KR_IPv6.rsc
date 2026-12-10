@@ -530,7 +530,6 @@
 :do { add list=KR address=2001:470:24:669::/64 } on-error={}
 :do { add list=KR address=2001:470:24:670::/63 } on-error={}
 :do { add list=KR address=2001:470:24:679::/64 } on-error={}
-:do { add list=KR address=2001:470:24:682::/64 } on-error={}
 :do { add list=KR address=2001:470:24:687::/64 } on-error={}
 :do { add list=KR address=2001:470:24:68b::/64 } on-error={}
 :do { add list=KR address=2001:470:24:69e::/64 } on-error={}
@@ -568,7 +567,7 @@
 :do { add list=KR address=2001:470:24:8ed::/64 } on-error={}
 :do { add list=KR address=2001:470:24:906::/64 } on-error={}
 :do { add list=KR address=2001:470:24:91b::/64 } on-error={}
-:do { add list=KR address=2001:470:24:922::/63 } on-error={}
+:do { add list=KR address=2001:470:24:922::/64 } on-error={}
 :do { add list=KR address=2001:470:24:93f::/64 } on-error={}
 :do { add list=KR address=2001:470:24:94b::/64 } on-error={}
 :do { add list=KR address=2001:470:24:977::/64 } on-error={}
@@ -3611,7 +3610,6 @@
 :do { add list=KR address=2a09:3f00:2018::/46 } on-error={}
 :do { add list=KR address=2a09:3f00:201c::/47 } on-error={}
 :do { add list=KR address=2a09:3f00:201e::/47 } on-error={}
-:do { add list=KR address=2a09:3f00:3c0e::/48 } on-error={}
 :do { add list=KR address=2a09:a702:24::/47 } on-error={}
 :do { add list=KR address=2a09:a702:ac:1::/64 } on-error={}
 :do { add list=KR address=2a09:a702:ac:2::/63 } on-error={}
@@ -3695,6 +3693,7 @@
 :do { add list=KR address=2a09:bac0:1000:1b88::/64 } on-error={}
 :do { add list=KR address=2a09:bac0:1000:1c70::/64 } on-error={}
 :do { add list=KR address=2a09:bac0:1000:1c87::/64 } on-error={}
+:do { add list=KR address=2a09:bac0:1000:1d01::/64 } on-error={}
 :do { add list=KR address=2a09:bac0:1001:5e::/64 } on-error={}
 :do { add list=KR address=2a09:bac0:1001:1ba::/64 } on-error={}
 :do { add list=KR address=2a09:bac0:1001:28a::/64 } on-error={}

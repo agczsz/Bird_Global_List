@@ -3729,7 +3729,6 @@
 :do { add list=TH address=240d:c010:1a3::/61 } on-error={}
 :do { add list=TH address=240d:c010:1a4::/61 } on-error={}
 :do { add list=TH address=240d:c010:1fd::/48 } on-error={}
-:do { add list=TH address=2427:2000:ffa0:200::/64 } on-error={}
 :do { add list=TH address=2600:1417:4f::/48 } on-error={}
 :do { add list=TH address=2600:1417:5f::/48 } on-error={}
 :do { add list=TH address=2600:1417:2000::/48 } on-error={}
@@ -3741,7 +3740,6 @@
 :do { add list=TH address=2600:1ffd:1f07:424b::/64 } on-error={}
 :do { add list=TH address=2600:1ffd:1f2d:424b::/64 } on-error={}
 :do { add list=TH address=2600:70ff:a436::/48 } on-error={}
-:do { add list=TH address=2600:70ff:a43d::/48 } on-error={}
 :do { add list=TH address=2600:70ff:a445::/48 } on-error={}
 :do { add list=TH address=2600:70ff:a457::/48 } on-error={}
 :do { add list=TH address=2600:70ff:a484::/48 } on-error={}

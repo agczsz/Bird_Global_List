@@ -68,7 +68,7 @@
 :do { add list=AX address=185.98.228.0/22 } on-error={}
 :do { add list=AX address=185.112.132.1/32 } on-error={}
 :do { add list=AX address=192.89.240.79/32 } on-error={}
-:do { add list=AX address=192.121.243.128/25 } on-error={}
+:do { add list=AX address=192.121.243.0/24 } on-error={}
 :do { add list=AX address=193.9.64.0/19 } on-error={}
 :do { add list=AX address=193.9.96.0/20 } on-error={}
 :do { add list=AX address=193.181.196.0/23 } on-error={}

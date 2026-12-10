@@ -367,8 +367,7 @@
 :do { add list=UG address=102.36.217.88/29 } on-error={}
 :do { add list=UG address=102.36.217.96/27 } on-error={}
 :do { add list=UG address=102.36.217.128/25 } on-error={}
-:do { add list=UG address=102.36.218.0/24 } on-error={}
-:do { add list=UG address=102.36.219.0/24 } on-error={}
+:do { add list=UG address=102.36.218.0/23 } on-error={}
 :do { add list=UG address=102.36.220.0/23 } on-error={}
 :do { add list=UG address=102.36.222.0/24 } on-error={}
 :do { add list=UG address=102.36.223.0/24 } on-error={}

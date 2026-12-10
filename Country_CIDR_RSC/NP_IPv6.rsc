@@ -99,6 +99,7 @@
 :do { add list=NP address=2001:df7:ef80::/48 } on-error={}
 :do { add list=NP address=2001:df7:f4c0::/48 } on-error={}
 :do { add list=NP address=2001:df7:fb80::/48 } on-error={}
+:do { add list=NP address=2001:df7:fcc0::/48 } on-error={}
 :do { add list=NP address=2001:4860:7:40a::/64 } on-error={}
 :do { add list=NP address=2001:4860:7:50a::/64 } on-error={}
 :do { add list=NP address=2001:4860:7:80a::/64 } on-error={}

@@ -49433,6 +49433,7 @@
 :do { add list=FI address=2a0c:9a40:81fc::/48 } on-error={}
 :do { add list=FI address=2a0c:9a40:81fd::/48 } on-error={}
 :do { add list=FI address=2a0c:9a40:8c8a::/48 } on-error={}
+:do { add list=FI address=2a0c:9a40:e0a9::/48 } on-error={}
 :do { add list=FI address=2a0c:9f40::/32 } on-error={}
 :do { add list=FI address=2a0c:9f41::/32 } on-error={}
 :do { add list=FI address=2a0c:9f42::/31 } on-error={}
@@ -53009,7 +53010,11 @@
 :do { add list=FI address=2a13:5941:8::/45 } on-error={}
 :do { add list=FI address=2a13:5941:1b::/48 } on-error={}
 :do { add list=FI address=2a13:5941:1c::/46 } on-error={}
-:do { add list=FI address=2a13:5941:20::/43 } on-error={}
+:do { add list=FI address=2a13:5941:21::/48 } on-error={}
+:do { add list=FI address=2a13:5941:22::/47 } on-error={}
+:do { add list=FI address=2a13:5941:24::/46 } on-error={}
+:do { add list=FI address=2a13:5941:28::/45 } on-error={}
+:do { add list=FI address=2a13:5941:30::/44 } on-error={}
 :do { add list=FI address=2a13:5941:40::/42 } on-error={}
 :do { add list=FI address=2a13:5941:80::/41 } on-error={}
 :do { add list=FI address=2a13:5941:100::/40 } on-error={}

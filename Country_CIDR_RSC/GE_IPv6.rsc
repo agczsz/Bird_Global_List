@@ -499,7 +499,6 @@
 :do { add list=GE address=2a09:bac6:38a0::/45 } on-error={}
 :do { add list=GE address=2a09:cd00::/29 } on-error={}
 :do { add list=GE address=2a0a:11c5:101::/48 } on-error={}
-:do { add list=GE address=2a0a:11c5:103::/48 } on-error={}
 :do { add list=GE address=2a0a:11c5:104::/46 } on-error={}
 :do { add list=GE address=2a0a:11c5:108::/45 } on-error={}
 :do { add list=GE address=2a0a:11c5:110::/44 } on-error={}

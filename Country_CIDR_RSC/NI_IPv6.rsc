@@ -32,6 +32,7 @@
 :do { add list=NI address=2803:2410::/32 } on-error={}
 :do { add list=NI address=2803:2d60::/32 } on-error={}
 :do { add list=NI address=2803:3fd0::/32 } on-error={}
+:do { add list=NI address=2803:4600:1015:b600::/56 } on-error={}
 :do { add list=NI address=2803:6a80::/32 } on-error={}
 :do { add list=NI address=2803:8610::/32 } on-error={}
 :do { add list=NI address=2803:8880::/32 } on-error={}

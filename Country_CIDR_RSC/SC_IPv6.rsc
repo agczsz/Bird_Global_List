@@ -896,6 +896,7 @@
 :do { add list=SC address=2a0f:3047:fe60::/43 } on-error={}
 :do { add list=SC address=2a0f:3047:fe80::/41 } on-error={}
 :do { add list=SC address=2a0f:3047:ff00::/40 } on-error={}
+:do { add list=SC address=2a0f:ac00::/29 } on-error={}
 :do { add list=SC address=2a0f:ca83::/40 } on-error={}
 :do { add list=SC address=2a0f:ca85::/40 } on-error={}
 :do { add list=SC address=2a0f:e1c7:55::/48 } on-error={}

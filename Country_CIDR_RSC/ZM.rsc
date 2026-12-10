@@ -28,17 +28,6 @@
 :do { add list=ZM address=41.60.136.159/32 } on-error={}
 :do { add list=ZM address=41.60.136.169/32 } on-error={}
 :do { add list=ZM address=41.60.137.43/32 } on-error={}
-:do { add list=ZM address=41.60.142.32/32 } on-error={}
-:do { add list=ZM address=41.60.142.34/32 } on-error={}
-:do { add list=ZM address=41.60.142.36/32 } on-error={}
-:do { add list=ZM address=41.60.142.38/32 } on-error={}
-:do { add list=ZM address=41.60.142.40/32 } on-error={}
-:do { add list=ZM address=41.60.142.60/32 } on-error={}
-:do { add list=ZM address=41.60.142.62/32 } on-error={}
-:do { add list=ZM address=41.60.142.64/32 } on-error={}
-:do { add list=ZM address=41.60.142.68/32 } on-error={}
-:do { add list=ZM address=41.60.142.72/32 } on-error={}
-:do { add list=ZM address=41.60.142.105/32 } on-error={}
 :do { add list=ZM address=41.60.143.64/31 } on-error={}
 :do { add list=ZM address=41.60.143.84/32 } on-error={}
 :do { add list=ZM address=41.60.143.216/32 } on-error={}

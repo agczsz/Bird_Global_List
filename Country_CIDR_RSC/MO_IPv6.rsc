@@ -102,7 +102,6 @@
 :do { add list=MO address=2001:470:19:690::/64 } on-error={}
 :do { add list=MO address=2001:470:19:6a1::/64 } on-error={}
 :do { add list=MO address=2001:470:19:6b9::/64 } on-error={}
-:do { add list=MO address=2001:470:19:6da::/64 } on-error={}
 :do { add list=MO address=2001:470:19:6de::/63 } on-error={}
 :do { add list=MO address=2001:470:19:6e1::/64 } on-error={}
 :do { add list=MO address=2001:470:19:6e8::/64 } on-error={}
@@ -393,7 +392,6 @@
 :do { add list=MO address=2001:470:fb9f::/48 } on-error={}
 :do { add list=MO address=2001:470:fba7::/48 } on-error={}
 :do { add list=MO address=2001:470:fbab::/48 } on-error={}
-:do { add list=MO address=2001:470:fbb3::/48 } on-error={}
 :do { add list=MO address=2001:470:fbb9::/48 } on-error={}
 :do { add list=MO address=2001:470:fbc3::/48 } on-error={}
 :do { add list=MO address=2001:470:fbc7::/48 } on-error={}
@@ -708,11 +706,11 @@
 :do { add list=MO address=2402:e940:8000::/33 } on-error={}
 :do { add list=MO address=2403:300:1c20::/47 } on-error={}
 :do { add list=MO address=2406:840:9666::/48 } on-error={}
-:do { add list=MO address=240c::/48 } on-error={}
 :do { add list=MO address=2600:70ff:98b9::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a446::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a448::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a456::/48 } on-error={}
+:do { add list=MO address=2600:70ff:a485::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a5d6::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a615::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a690::/48 } on-error={}
@@ -798,7 +796,6 @@
 :do { add list=MO address=2a06:a005:190::/44 } on-error={}
 :do { add list=MO address=2a07:d887:9300::/40 } on-error={}
 :do { add list=MO address=2a09:3f00:3901::/48 } on-error={}
-:do { add list=MO address=2a09:3f00:3c02::/48 } on-error={}
 :do { add list=MO address=2a09:a702:2e::/47 } on-error={}
 :do { add list=MO address=2a09:a702:74::/47 } on-error={}
 :do { add list=MO address=2a09:bac0:1000:809::/64 } on-error={}

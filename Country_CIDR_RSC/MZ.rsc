@@ -38,7 +38,7 @@
 :do { add list=MZ address=63.220.198.130/31 } on-error={}
 :do { add list=MZ address=63.220.201.48/29 } on-error={}
 :do { add list=MZ address=63.220.203.156/30 } on-error={}
-:do { add list=MZ address=63.222.6.136/30 } on-error={}
+:do { add list=MZ address=63.222.6.136/29 } on-error={}
 :do { add list=MZ address=63.222.37.4/30 } on-error={}
 :do { add list=MZ address=63.222.37.232/29 } on-error={}
 :do { add list=MZ address=63.222.62.28/30 } on-error={}

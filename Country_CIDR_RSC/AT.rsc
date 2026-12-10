@@ -1341,7 +1341,9 @@
 :do { add list=AT address=62.116.0.0/19 } on-error={}
 :do { add list=AT address=62.116.32.0/19 } on-error={}
 :do { add list=AT address=62.116.64.0/18 } on-error={}
-:do { add list=AT address=62.117.128.0/22 } on-error={}
+:do { add list=AT address=62.117.128.0/24 } on-error={}
+:do { add list=AT address=62.117.129.0/24 } on-error={}
+:do { add list=AT address=62.117.130.0/23 } on-error={}
 :do { add list=AT address=62.117.132.0/22 } on-error={}
 :do { add list=AT address=62.117.136.0/21 } on-error={}
 :do { add list=AT address=62.117.144.0/20 } on-error={}
@@ -2935,10 +2937,8 @@
 :do { add list=AT address=89.37.99.0/24 } on-error={}
 :do { add list=AT address=89.39.64.0/23 } on-error={}
 :do { add list=AT address=89.39.144.192/28 } on-error={}
-:do { add list=AT address=89.39.145.93/32 } on-error={}
-:do { add list=AT address=89.39.145.95/32 } on-error={}
-:do { add list=AT address=89.39.145.97/32 } on-error={}
-:do { add list=AT address=89.39.145.99/32 } on-error={}
+:do { add list=AT address=89.39.145.92/30 } on-error={}
+:do { add list=AT address=89.39.145.96/30 } on-error={}
 :do { add list=AT address=89.39.145.252/32 } on-error={}
 :do { add list=AT address=89.41.128.0/21 } on-error={}
 :do { add list=AT address=89.42.12.64/30 } on-error={}
@@ -4485,6 +4485,7 @@
 :do { add list=AT address=147.125.245.0/24 } on-error={}
 :do { add list=AT address=147.125.246.0/23 } on-error={}
 :do { add list=AT address=147.125.248.0/23 } on-error={}
+:do { add list=AT address=147.153.249.0/24 } on-error={}
 :do { add list=AT address=147.161.130.0/23 } on-error={}
 :do { add list=AT address=147.243.4.128/26 } on-error={}
 :do { add list=AT address=147.243.7.32/27 } on-error={}
@@ -5325,7 +5326,6 @@
 :do { add list=AT address=178.22.31.0/24 } on-error={}
 :do { add list=AT address=178.23.80.0/21 } on-error={}
 :do { add list=AT address=178.83.28.0/24 } on-error={}
-:do { add list=AT address=178.83.208.0/24 } on-error={}
 :do { add list=AT address=178.83.238.0/23 } on-error={}
 :do { add list=AT address=178.112.0.0/16 } on-error={}
 :do { add list=AT address=178.113.0.0/17 } on-error={}
@@ -6759,6 +6759,7 @@
 :do { add list=AT address=188.220.20.0/24 } on-error={}
 :do { add list=AT address=188.241.124.0/23 } on-error={}
 :do { add list=AT address=189.12.159.0/24 } on-error={}
+:do { add list=AT address=189.25.126.159/32 } on-error={}
 :do { add list=AT address=192.5.162.0/24 } on-error={}
 :do { add list=AT address=192.26.237.0/24 } on-error={}
 :do { add list=AT address=192.26.238.0/24 } on-error={}

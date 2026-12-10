@@ -4292,7 +4292,6 @@
 :do { add list=NO address=2a09:1840:8000::/33 } on-error={}
 :do { add list=NO address=2a09:3540::/29 } on-error={}
 :do { add list=NO address=2a09:3f00:3518::/48 } on-error={}
-:do { add list=NO address=2a09:3f00:3c0b::/48 } on-error={}
 :do { add list=NO address=2a09:78c0::/29 } on-error={}
 :do { add list=NO address=2a09:a300::/32 } on-error={}
 :do { add list=NO address=2a09:a380:3::/48 } on-error={}
@@ -4516,6 +4515,7 @@
 :do { add list=NO address=2a0a:6040:d207::/48 } on-error={}
 :do { add list=NO address=2a0a:6040:f2c4::/48 } on-error={}
 :do { add list=NO address=2a0a:6040:f2e4::/48 } on-error={}
+:do { add list=NO address=2a0a:6044:ab05::/48 } on-error={}
 :do { add list=NO address=2a0a:79c0:1206::/48 } on-error={}
 :do { add list=NO address=2a0a:8740::/29 } on-error={}
 :do { add list=NO address=2a0a:8f00::/29 } on-error={}
@@ -5228,7 +5228,10 @@
 :do { add list=NO address=2a13:ea80:5000::/36 } on-error={}
 :do { add list=NO address=2a13:ea80:6000::/35 } on-error={}
 :do { add list=NO address=2a13:ea80:8000::/33 } on-error={}
-:do { add list=NO address=2a14:500::/29 } on-error={}
+:do { add list=NO address=2a14:500::/32 } on-error={}
+:do { add list=NO address=2a14:501::/32 } on-error={}
+:do { add list=NO address=2a14:502::/31 } on-error={}
+:do { add list=NO address=2a14:504::/30 } on-error={}
 :do { add list=NO address=2a14:880::/29 } on-error={}
 :do { add list=NO address=2a14:1ec7:f201::/48 } on-error={}
 :do { add list=NO address=2a14:1ec7:f305::/48 } on-error={}

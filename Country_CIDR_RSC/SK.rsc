@@ -788,6 +788,8 @@
 :do { add list=SK address=151.186.151.166/32 } on-error={}
 :do { add list=SK address=151.186.151.203/32 } on-error={}
 :do { add list=SK address=151.186.151.204/32 } on-error={}
+:do { add list=SK address=151.186.151.235/32 } on-error={}
+:do { add list=SK address=151.186.151.236/32 } on-error={}
 :do { add list=SK address=151.186.187.57/32 } on-error={}
 :do { add list=SK address=151.186.187.58/32 } on-error={}
 :do { add list=SK address=151.186.187.120/31 } on-error={}
@@ -900,7 +902,8 @@
 :do { add list=SK address=159.253.104.0/21 } on-error={}
 :do { add list=SK address=160.25.104.102/32 } on-error={}
 :do { add list=SK address=160.25.105.102/32 } on-error={}
-:do { add list=SK address=160.79.122.0/23 } on-error={}
+:do { add list=SK address=160.79.122.0/24 } on-error={}
+:do { add list=SK address=160.79.123.0/24 } on-error={}
 :do { add list=SK address=162.120.136.31/32 } on-error={}
 :do { add list=SK address=162.120.136.151/32 } on-error={}
 :do { add list=SK address=162.120.136.152/31 } on-error={}
@@ -1864,7 +1867,6 @@
 :do { add list=SK address=217.145.192.0/20 } on-error={}
 :do { add list=SK address=217.156.171.80/28 } on-error={}
 :do { add list=SK address=217.156.173.0/30 } on-error={}
-:do { add list=SK address=217.156.183.136/29 } on-error={}
 :do { add list=SK address=217.172.144.0/20 } on-error={}
 :do { add list=SK address=217.239.55.185/32 } on-error={}
 :do { add list=SK address=217.239.55.189/32 } on-error={}

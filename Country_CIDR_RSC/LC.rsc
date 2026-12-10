@@ -132,6 +132,7 @@
 :do { add list=LC address=199.38.197.56/29 } on-error={}
 :do { add list=LC address=199.38.197.64/26 } on-error={}
 :do { add list=LC address=199.38.197.128/25 } on-error={}
+:do { add list=LC address=199.127.199.0/26 } on-error={}
 :do { add list=LC address=199.127.199.64/28 } on-error={}
 :do { add list=LC address=199.127.199.80/31 } on-error={}
 :do { add list=LC address=199.127.199.83/32 } on-error={}

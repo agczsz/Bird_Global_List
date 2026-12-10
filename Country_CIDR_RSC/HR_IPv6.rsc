@@ -1292,8 +1292,6 @@
 :do { add list=HR address=2a0e:bfc7:1800::/37 } on-error={}
 :do { add list=HR address=2a0e:bfc7:2400::/38 } on-error={}
 :do { add list=HR address=2a0e:bfc7:2800::/37 } on-error={}
-:do { add list=HR address=2a0e:bfc7:3400::/38 } on-error={}
-:do { add list=HR address=2a0e:bfc7:3800::/39 } on-error={}
 :do { add list=HR address=2a0e:bfc7:3a00::/39 } on-error={}
 :do { add list=HR address=2a0e:bfc7:3c00::/38 } on-error={}
 :do { add list=HR address=2a0e:bfc7:4000::/34 } on-error={}
