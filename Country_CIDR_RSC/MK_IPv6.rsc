@@ -8,6 +8,7 @@
 :do { add list=MK address=2001:470:522:1::/64 } on-error={}
 :do { add list=MK address=2001:470:21ea::/48 } on-error={}
 :do { add list=MK address=2001:470:2221::/48 } on-error={}
+:do { add list=MK address=2001:470:5812::/48 } on-error={}
 :do { add list=MK address=2001:470:59e3::/48 } on-error={}
 :do { add list=MK address=2001:470:6acf::/48 } on-error={}
 :do { add list=MK address=2001:550:0:1000::8275:132/128 } on-error={}

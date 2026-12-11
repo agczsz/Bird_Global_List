@@ -3409,7 +3409,12 @@
 :do { add list=MU address=2c0f:1ec8::/29 } on-error={}
 :do { add list=MU address=2c0f:1ed0::/28 } on-error={}
 :do { add list=MU address=2c0f:1ee0::/27 } on-error={}
-:do { add list=MU address=2c0f:1f00::/26 } on-error={}
+:do { add list=MU address=2c0f:1f00::/27 } on-error={}
+:do { add list=MU address=2c0f:1f21::/32 } on-error={}
+:do { add list=MU address=2c0f:1f22::/31 } on-error={}
+:do { add list=MU address=2c0f:1f24::/30 } on-error={}
+:do { add list=MU address=2c0f:1f28::/29 } on-error={}
+:do { add list=MU address=2c0f:1f30::/28 } on-error={}
 :do { add list=MU address=2c0f:1f41::/32 } on-error={}
 :do { add list=MU address=2c0f:1f42::/31 } on-error={}
 :do { add list=MU address=2c0f:1f44::/30 } on-error={}

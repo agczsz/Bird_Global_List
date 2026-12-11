@@ -1,9 +1,7 @@
 /log info "Loading CR IPv4 Address List"
 /ip firewall address-list
-:do { add list=CR address=4.1.63.237/32 } on-error={}
 :do { add list=CR address=5.62.56.68/30 } on-error={}
 :do { add list=CR address=5.62.58.64/30 } on-error={}
-:do { add list=CR address=8.23.28.42/32 } on-error={}
 :do { add list=CR address=8.29.109.25/32 } on-error={}
 :do { add list=CR address=8.29.228.23/32 } on-error={}
 :do { add list=CR address=8.242.196.0/27 } on-error={}
@@ -16,7 +14,6 @@
 :do { add list=CR address=8.242.196.128/25 } on-error={}
 :do { add list=CR address=8.242.197.0/24 } on-error={}
 :do { add list=CR address=8.242.198.0/23 } on-error={}
-:do { add list=CR address=8.242.242.102/32 } on-error={}
 :do { add list=CR address=8.243.238.18/32 } on-error={}
 :do { add list=CR address=8.243.240.0/22 } on-error={}
 :do { add list=CR address=8.243.244.0/29 } on-error={}
@@ -77,8 +74,6 @@
 :do { add list=CR address=34.99.116.0/23 } on-error={}
 :do { add list=CR address=34.99.126.0/24 } on-error={}
 :do { add list=CR address=38.3.135.0/24 } on-error={}
-:do { add list=CR address=38.87.253.38/32 } on-error={}
-:do { add list=CR address=38.87.253.50/32 } on-error={}
 :do { add list=CR address=38.188.192.0/21 } on-error={}
 :do { add list=CR address=38.196.150.0/23 } on-error={}
 :do { add list=CR address=38.199.224.0/21 } on-error={}
@@ -126,7 +121,6 @@
 :do { add list=CR address=62.115.201.98/31 } on-error={}
 :do { add list=CR address=62.115.201.100/31 } on-error={}
 :do { add list=CR address=62.115.203.143/32 } on-error={}
-:do { add list=CR address=63.127.233.9/32 } on-error={}
 :do { add list=CR address=63.245.5.92/32 } on-error={}
 :do { add list=CR address=63.245.106.33/32 } on-error={}
 :do { add list=CR address=63.245.106.34/32 } on-error={}
@@ -153,7 +147,6 @@
 :do { add list=CR address=69.195.182.222/31 } on-error={}
 :do { add list=CR address=69.195.182.224/28 } on-error={}
 :do { add list=CR address=70.35.148.0/24 } on-error={}
-:do { add list=CR address=74.101.129.153/32 } on-error={}
 :do { add list=CR address=74.244.144.0/23 } on-error={}
 :do { add list=CR address=75.125.189.0/24 } on-error={}
 :do { add list=CR address=75.125.239.128/28 } on-error={}
@@ -418,12 +411,6 @@
 :do { add list=CR address=166.63.29.80/29 } on-error={}
 :do { add list=CR address=167.103.150.0/24 } on-error={}
 :do { add list=CR address=167.167.78.0/24 } on-error={}
-:do { add list=CR address=167.220.152.4/32 } on-error={}
-:do { add list=CR address=167.220.152.10/32 } on-error={}
-:do { add list=CR address=167.220.152.19/32 } on-error={}
-:do { add list=CR address=167.220.152.132/32 } on-error={}
-:do { add list=CR address=167.220.152.138/32 } on-error={}
-:do { add list=CR address=167.220.152.160/32 } on-error={}
 :do { add list=CR address=167.250.192.0/22 } on-error={}
 :do { add list=CR address=168.181.160.0/22 } on-error={}
 :do { add list=CR address=168.195.124.0/22 } on-error={}
@@ -613,7 +600,6 @@
 :do { add list=CR address=186.179.64.0/20 } on-error={}
 :do { add list=CR address=187.49.248.0/21 } on-error={}
 :do { add list=CR address=187.251.13.113/32 } on-error={}
-:do { add list=CR address=187.251.13.114/32 } on-error={}
 :do { add list=CR address=187.251.21.0/26 } on-error={}
 :do { add list=CR address=187.251.21.64/32 } on-error={}
 :do { add list=CR address=187.251.21.66/31 } on-error={}
@@ -691,12 +677,7 @@
 :do { add list=CR address=190.10.122.0/23 } on-error={}
 :do { add list=CR address=190.10.124.0/22 } on-error={}
 :do { add list=CR address=190.14.152.0/22 } on-error={}
-:do { add list=CR address=190.52.111.2/32 } on-error={}
-:do { add list=CR address=190.52.111.62/32 } on-error={}
-:do { add list=CR address=190.52.111.75/32 } on-error={}
-:do { add list=CR address=190.52.111.194/32 } on-error={}
-:do { add list=CR address=190.52.111.218/32 } on-error={}
-:do { add list=CR address=190.52.111.238/32 } on-error={}
+:do { add list=CR address=190.52.111.0/24 } on-error={}
 :do { add list=CR address=190.57.48.0/23 } on-error={}
 :do { add list=CR address=190.57.50.0/23 } on-error={}
 :do { add list=CR address=190.57.52.0/23 } on-error={}
@@ -869,13 +850,6 @@
 :do { add list=CR address=191.102.36.0/22 } on-error={}
 :do { add list=CR address=191.102.56.0/22 } on-error={}
 :do { add list=CR address=192.55.35.0/24 } on-error={}
-:do { add list=CR address=192.55.60.0/31 } on-error={}
-:do { add list=CR address=192.55.60.2/32 } on-error={}
-:do { add list=CR address=192.55.60.4/32 } on-error={}
-:do { add list=CR address=192.55.60.6/31 } on-error={}
-:do { add list=CR address=192.55.60.8/29 } on-error={}
-:do { add list=CR address=192.55.60.36/31 } on-error={}
-:do { add list=CR address=192.55.60.41/32 } on-error={}
 :do { add list=CR address=192.56.54.0/24 } on-error={}
 :do { add list=CR address=192.100.182.0/24 } on-error={}
 :do { add list=CR address=192.153.167.0/24 } on-error={}
@@ -901,8 +875,6 @@
 :do { add list=CR address=199.60.215.0/24 } on-error={}
 :do { add list=CR address=199.100.34.0/24 } on-error={}
 :do { add list=CR address=199.184.169.0/24 } on-error={}
-:do { add list=CR address=199.244.10.50/32 } on-error={}
-:do { add list=CR address=199.244.10.52/32 } on-error={}
 :do { add list=CR address=200.0.129.0/24 } on-error={}
 :do { add list=CR address=200.5.48.0/20 } on-error={}
 :do { add list=CR address=200.9.32.0/19 } on-error={}
@@ -1001,7 +973,6 @@
 :do { add list=CR address=208.127.189.248/30 } on-error={}
 :do { add list=CR address=208.127.189.252/31 } on-error={}
 :do { add list=CR address=208.127.189.254/32 } on-error={}
-:do { add list=CR address=208.244.0.50/32 } on-error={}
 :do { add list=CR address=209.14.253.0/24 } on-error={}
 :do { add list=CR address=209.51.185.0/24 } on-error={}
 :do { add list=CR address=209.120.175.240/30 } on-error={}

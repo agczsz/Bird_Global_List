@@ -46,10 +46,8 @@
 :do { add list=AI address=104.29.200.148/32 } on-error={}
 :do { add list=AI address=104.193.196.0/23 } on-error={}
 :do { add list=AI address=104.193.198.1/32 } on-error={}
-:do { add list=AI address=104.193.198.13/32 } on-error={}
 :do { add list=AI address=104.193.198.146/32 } on-error={}
 :do { add list=AI address=104.193.198.196/32 } on-error={}
-:do { add list=AI address=104.255.178.185/32 } on-error={}
 :do { add list=AI address=136.23.17.2/32 } on-error={}
 :do { add list=AI address=136.23.45.92/32 } on-error={}
 :do { add list=AI address=140.248.44.4/31 } on-error={}

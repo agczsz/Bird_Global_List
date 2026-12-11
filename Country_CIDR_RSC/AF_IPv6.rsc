@@ -26,8 +26,7 @@
 :do { add list=AF address=2400:e500:30::/46 } on-error={}
 :do { add list=AF address=2400:e500:34::/48 } on-error={}
 :do { add list=AF address=2400:e500:35::/48 } on-error={}
-:do { add list=AF address=2400:e500:36::/48 } on-error={}
-:do { add list=AF address=2400:e500:37::/48 } on-error={}
+:do { add list=AF address=2400:e500:36::/47 } on-error={}
 :do { add list=AF address=2400:e500:38::/47 } on-error={}
 :do { add list=AF address=2400:e500:3a::/48 } on-error={}
 :do { add list=AF address=2400:e500:3b::/48 } on-error={}

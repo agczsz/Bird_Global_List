@@ -2,7 +2,6 @@
 /ip firewall address-list
 :do { add list=CF address=5.62.62.76/30 } on-error={}
 :do { add list=CF address=41.78.120.0/22 } on-error={}
-:do { add list=CF address=41.138.248.182/32 } on-error={}
 :do { add list=CF address=41.194.3.0/27 } on-error={}
 :do { add list=CF address=41.194.3.32/28 } on-error={}
 :do { add list=CF address=41.194.3.48/31 } on-error={}

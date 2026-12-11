@@ -664,6 +664,15 @@
 :do { add list=BW address=196.61.214.114/31 } on-error={}
 :do { add list=BW address=196.61.214.116/30 } on-error={}
 :do { add list=BW address=196.61.214.120/29 } on-error={}
+:do { add list=BW address=196.61.215.0/26 } on-error={}
+:do { add list=BW address=196.61.215.64/31 } on-error={}
+:do { add list=BW address=196.61.215.68/30 } on-error={}
+:do { add list=BW address=196.61.215.72/29 } on-error={}
+:do { add list=BW address=196.61.215.80/30 } on-error={}
+:do { add list=BW address=196.61.215.84/32 } on-error={}
+:do { add list=BW address=196.61.215.86/31 } on-error={}
+:do { add list=BW address=196.61.215.88/29 } on-error={}
+:do { add list=BW address=196.61.215.96/27 } on-error={}
 :do { add list=BW address=196.61.215.128/25 } on-error={}
 :do { add list=BW address=196.201.133.0/24 } on-error={}
 :do { add list=BW address=196.201.155.0/25 } on-error={}

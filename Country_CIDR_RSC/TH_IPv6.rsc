@@ -334,6 +334,7 @@
 :do { add list=TH address=2001:470:efa8::/48 } on-error={}
 :do { add list=TH address=2001:470:eff9::/48 } on-error={}
 :do { add list=TH address=2001:470:effc::/48 } on-error={}
+:do { add list=TH address=2001:470:f0d9::/48 } on-error={}
 :do { add list=TH address=2001:470:f332:660::/64 } on-error={}
 :do { add list=TH address=2001:470:f873:660::/64 } on-error={}
 :do { add list=TH address=2001:470:f8ad::/48 } on-error={}

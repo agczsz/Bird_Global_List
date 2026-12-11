@@ -5437,6 +5437,8 @@
 :do { add list=AR address=2a09:bac0:1000:1bd4::/64 } on-error={}
 :do { add list=AR address=2a09:bac0:1000:1c25::/64 } on-error={}
 :do { add list=AR address=2a09:bac0:1000:1cde::/64 } on-error={}
+:do { add list=AR address=2a09:bac0:1000:1d33::/64 } on-error={}
+:do { add list=AR address=2a09:bac0:1000:1d34::/64 } on-error={}
 :do { add list=AR address=2a09:bac0:1001:7b::/64 } on-error={}
 :do { add list=AR address=2a09:bac0:1001:1c0::/64 } on-error={}
 :do { add list=AR address=2a09:bac0:1001:207::/64 } on-error={}

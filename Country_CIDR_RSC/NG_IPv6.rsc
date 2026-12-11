@@ -563,7 +563,6 @@
 :do { add list=NG address=2a09:bac0:1000:c41::/64 } on-error={}
 :do { add list=NG address=2a09:bac0:1000:11a4::/64 } on-error={}
 :do { add list=NG address=2a09:bac0:1000:16c4::/64 } on-error={}
-:do { add list=NG address=2a09:bac0:1000:1c0b::/64 } on-error={}
 :do { add list=NG address=2a09:bac0:1001:ed4::/64 } on-error={}
 :do { add list=NG address=2a09:bac1:5400::/64 } on-error={}
 :do { add list=NG address=2a09:bac1:5400:8::/64 } on-error={}

@@ -97,7 +97,6 @@
 :do { add list=MR address=172.225.243.16/28 } on-error={}
 :do { add list=MR address=179.64.102.0/23 } on-error={}
 :do { add list=MR address=185.112.135.22/32 } on-error={}
-:do { add list=MR address=193.146.150.220/31 } on-error={}
 :do { add list=MR address=193.251.248.172/32 } on-error={}
 :do { add list=MR address=196.49.18.0/24 } on-error={}
 :do { add list=MR address=196.223.45.0/24 } on-error={}

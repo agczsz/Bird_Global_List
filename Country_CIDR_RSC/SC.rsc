@@ -90,7 +90,6 @@
 :do { add list=SC address=45.195.204.0/24 } on-error={}
 :do { add list=SC address=45.195.248.0/24 } on-error={}
 :do { add list=SC address=45.201.44.0/24 } on-error={}
-:do { add list=SC address=45.201.46.0/24 } on-error={}
 :do { add list=SC address=45.201.49.0/24 } on-error={}
 :do { add list=SC address=45.201.50.0/23 } on-error={}
 :do { add list=SC address=45.201.52.0/22 } on-error={}

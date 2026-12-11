@@ -16,7 +16,6 @@
 :do { add list=RW address=41.173.182.96/27 } on-error={}
 :do { add list=RW address=41.173.248.1/32 } on-error={}
 :do { add list=RW address=41.173.248.77/32 } on-error={}
-:do { add list=RW address=41.173.248.122/32 } on-error={}
 :do { add list=RW address=41.173.248.189/32 } on-error={}
 :do { add list=RW address=41.173.249.0/24 } on-error={}
 :do { add list=RW address=41.173.250.105/32 } on-error={}
@@ -34,7 +33,6 @@
 :do { add list=RW address=41.173.251.103/32 } on-error={}
 :do { add list=RW address=41.173.251.121/32 } on-error={}
 :do { add list=RW address=41.173.251.158/32 } on-error={}
-:do { add list=RW address=41.173.251.163/32 } on-error={}
 :do { add list=RW address=41.173.251.168/32 } on-error={}
 :do { add list=RW address=41.173.251.170/32 } on-error={}
 :do { add list=RW address=41.173.251.182/32 } on-error={}
@@ -263,7 +261,6 @@
 :do { add list=RW address=196.32.210.50/32 } on-error={}
 :do { add list=RW address=196.44.240.0/20 } on-error={}
 :do { add list=RW address=196.49.7.0/24 } on-error={}
-:do { add list=RW address=196.216.80.6/32 } on-error={}
 :do { add list=RW address=196.216.80.28/32 } on-error={}
 :do { add list=RW address=196.216.81.0/25 } on-error={}
 :do { add list=RW address=196.216.81.128/29 } on-error={}

@@ -219,10 +219,7 @@
 :do { add list=QA address=66.103.17.2/31 } on-error={}
 :do { add list=QA address=66.103.17.4/30 } on-error={}
 :do { add list=QA address=66.103.17.8/29 } on-error={}
-:do { add list=QA address=66.103.17.16/29 } on-error={}
-:do { add list=QA address=66.103.17.24/30 } on-error={}
-:do { add list=QA address=66.103.17.29/32 } on-error={}
-:do { add list=QA address=66.103.17.30/31 } on-error={}
+:do { add list=QA address=66.103.17.16/28 } on-error={}
 :do { add list=QA address=66.103.17.32/27 } on-error={}
 :do { add list=QA address=66.103.17.64/27 } on-error={}
 :do { add list=QA address=66.103.17.96/28 } on-error={}
@@ -533,10 +530,7 @@
 :do { add list=QA address=92.4.44.0/24 } on-error={}
 :do { add list=QA address=92.4.47.0/24 } on-error={}
 :do { add list=QA address=92.4.48.0/21 } on-error={}
-:do { add list=QA address=92.38.183.70/32 } on-error={}
-:do { add list=QA address=92.38.183.72/32 } on-error={}
 :do { add list=QA address=92.42.103.0/24 } on-error={}
-:do { add list=QA address=92.223.85.204/32 } on-error={}
 :do { add list=QA address=94.125.224.0/21 } on-error={}
 :do { add list=QA address=94.207.232.66/32 } on-error={}
 :do { add list=QA address=95.133.224.0/22 } on-error={}
@@ -889,7 +883,6 @@
 :do { add list=QA address=151.186.132.89/32 } on-error={}
 :do { add list=QA address=151.186.134.74/32 } on-error={}
 :do { add list=QA address=151.186.134.77/32 } on-error={}
-:do { add list=QA address=152.65.218.0/24 } on-error={}
 :do { add list=QA address=153.72.38.64/26 } on-error={}
 :do { add list=QA address=153.72.38.128/26 } on-error={}
 :do { add list=QA address=153.72.140.0/25 } on-error={}
@@ -937,6 +930,7 @@
 :do { add list=QA address=159.234.44.0/25 } on-error={}
 :do { add list=QA address=159.234.66.96/28 } on-error={}
 :do { add list=QA address=159.234.142.128/25 } on-error={}
+:do { add list=QA address=159.234.209.0/25 } on-error={}
 :do { add list=QA address=162.10.8.101/32 } on-error={}
 :do { add list=QA address=162.10.8.102/32 } on-error={}
 :do { add list=QA address=162.10.42.0/24 } on-error={}

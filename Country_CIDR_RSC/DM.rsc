@@ -93,12 +93,7 @@
 :do { add list=DM address=199.16.58.0/24 } on-error={}
 :do { add list=DM address=199.127.196.0/24 } on-error={}
 :do { add list=DM address=199.127.198.0/24 } on-error={}
-:do { add list=DM address=199.189.112.128/28 } on-error={}
-:do { add list=DM address=199.189.112.144/29 } on-error={}
-:do { add list=DM address=199.189.112.152/31 } on-error={}
-:do { add list=DM address=199.189.112.155/32 } on-error={}
-:do { add list=DM address=199.189.112.156/30 } on-error={}
-:do { add list=DM address=199.189.112.160/27 } on-error={}
+:do { add list=DM address=199.189.112.128/26 } on-error={}
 :do { add list=DM address=199.189.112.192/31 } on-error={}
 :do { add list=DM address=199.189.112.195/32 } on-error={}
 :do { add list=DM address=199.189.112.196/30 } on-error={}

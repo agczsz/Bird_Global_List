@@ -1,6 +1,5 @@
 /log info "Loading MC IPv4 Address List"
 /ip firewall address-list
-:do { add list=MC address=2.15.172.80/32 } on-error={}
 :do { add list=MC address=5.62.63.16/30 } on-error={}
 :do { add list=MC address=9.246.88.0/23 } on-error={}
 :do { add list=MC address=34.99.172.0/23 } on-error={}
@@ -18,7 +17,6 @@
 :do { add list=MC address=69.84.203.0/26 } on-error={}
 :do { add list=MC address=69.195.191.8/31 } on-error={}
 :do { add list=MC address=75.125.125.0/24 } on-error={}
-:do { add list=MC address=80.15.114.183/32 } on-error={}
 :do { add list=MC address=80.94.96.0/20 } on-error={}
 :do { add list=MC address=82.113.0.0/20 } on-error={}
 :do { add list=MC address=82.113.16.0/26 } on-error={}
@@ -56,12 +54,10 @@
 :do { add list=MC address=82.149.81.0/24 } on-error={}
 :do { add list=MC address=87.254.224.0/19 } on-error={}
 :do { add list=MC address=88.209.64.0/18 } on-error={}
-:do { add list=MC address=90.85.104.138/32 } on-error={}
 :do { add list=MC address=90.96.191.132/32 } on-error={}
 :do { add list=MC address=91.198.207.0/24 } on-error={}
 :do { add list=MC address=91.199.109.0/24 } on-error={}
 :do { add list=MC address=91.230.188.0/24 } on-error={}
-:do { add list=MC address=92.151.211.30/32 } on-error={}
 :do { add list=MC address=104.28.11.195/32 } on-error={}
 :do { add list=MC address=104.28.11.196/31 } on-error={}
 :do { add list=MC address=104.28.34.79/32 } on-error={}
@@ -84,7 +80,6 @@
 :do { add list=MC address=104.28.254.170/32 } on-error={}
 :do { add list=MC address=104.29.207.89/32 } on-error={}
 :do { add list=MC address=104.29.207.90/31 } on-error={}
-:do { add list=MC address=109.210.80.232/32 } on-error={}
 :do { add list=MC address=128.77.119.128/27 } on-error={}
 :do { add list=MC address=130.41.27.128/25 } on-error={}
 :do { add list=MC address=130.41.77.192/26 } on-error={}
@@ -131,6 +126,7 @@
 :do { add list=MC address=146.75.166.110/31 } on-error={}
 :do { add list=MC address=153.72.28.128/26 } on-error={}
 :do { add list=MC address=157.167.106.0/24 } on-error={}
+:do { add list=MC address=159.234.199.192/26 } on-error={}
 :do { add list=MC address=162.120.213.8/32 } on-error={}
 :do { add list=MC address=162.120.215.2/32 } on-error={}
 :do { add list=MC address=163.116.174.139/32 } on-error={}

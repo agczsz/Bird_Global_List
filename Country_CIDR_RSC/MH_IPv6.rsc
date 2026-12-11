@@ -32,6 +32,7 @@
 :do { add list=MH address=2a05:dfc1:8c38::/48 } on-error={}
 :do { add list=MH address=2a07:d887:8e00::/40 } on-error={}
 :do { add list=MH address=2a07:e000:45::/48 } on-error={}
+:do { add list=MH address=2a07:e000:46::/48 } on-error={}
 :do { add list=MH address=2a09:bac1:4980::/64 } on-error={}
 :do { add list=MH address=2a09:bac1:49a0::/64 } on-error={}
 :do { add list=MH address=2a09:bac1:49c0::/64 } on-error={}

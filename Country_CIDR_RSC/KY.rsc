@@ -139,8 +139,7 @@
 :do { add list=KY address=204.237.230.40/29 } on-error={}
 :do { add list=KY address=205.217.244.224/29 } on-error={}
 :do { add list=KY address=206.191.134.0/24 } on-error={}
-:do { add list=KY address=207.211.224.0/22 } on-error={}
-:do { add list=KY address=207.211.231.0/24 } on-error={}
+:do { add list=KY address=207.211.224.0/21 } on-error={}
 :do { add list=KY address=207.228.128.0/23 } on-error={}
 :do { add list=KY address=208.26.64.0/19 } on-error={}
 :do { add list=KY address=208.82.216.0/22 } on-error={}
@@ -152,7 +151,6 @@
 :do { add list=KY address=208.131.172.80/28 } on-error={}
 :do { add list=KY address=208.131.172.96/27 } on-error={}
 :do { add list=KY address=208.131.172.128/25 } on-error={}
-:do { add list=KY address=208.131.178.10/32 } on-error={}
 :do { add list=KY address=208.157.144.0/21 } on-error={}
 :do { add list=KY address=208.168.224.0/19 } on-error={}
 :do { add list=KY address=208.169.64.0/23 } on-error={}

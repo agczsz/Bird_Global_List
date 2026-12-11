@@ -43,7 +43,6 @@
 :do { add list=MS address=172.226.86.0/28 } on-error={}
 :do { add list=MS address=172.226.143.64/27 } on-error={}
 :do { add list=MS address=199.7.90.0/24 } on-error={}
-:do { add list=MS address=199.189.112.154/32 } on-error={}
 :do { add list=MS address=205.217.234.0/24 } on-error={}
 :do { add list=MS address=205.217.236.0/32 } on-error={}
 :do { add list=MS address=205.217.236.2/31 } on-error={}

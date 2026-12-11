@@ -795,8 +795,6 @@
 :do { add list=PY address=2a09:bac0:1000:13c5::/64 } on-error={}
 :do { add list=PY address=2a09:bac0:1000:1c11::/64 } on-error={}
 :do { add list=PY address=2a09:bac0:1000:1c12::/64 } on-error={}
-:do { add list=PY address=2a09:bac0:1000:1c3b::/64 } on-error={}
-:do { add list=PY address=2a09:bac0:1000:1c3d::/64 } on-error={}
 :do { add list=PY address=2a09:bac0:1001:529::/64 } on-error={}
 :do { add list=PY address=2a09:bac1:5f00::/64 } on-error={}
 :do { add list=PY address=2a09:bac1:5f00:8::/64 } on-error={}

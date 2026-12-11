@@ -1174,6 +1174,7 @@
 :do { add list=KE address=2c0f:1e00::/32 } on-error={}
 :do { add list=KE address=2c0f:1ea0::/32 } on-error={}
 :do { add list=KE address=2c0f:1ec0::/32 } on-error={}
+:do { add list=KE address=2c0f:1f20::/32 } on-error={}
 :do { add list=KE address=2c0f:1fc0::/32 } on-error={}
 :do { add list=KE address=2c0f:2380::/32 } on-error={}
 :do { add list=KE address=2c0f:23c0::/32 } on-error={}

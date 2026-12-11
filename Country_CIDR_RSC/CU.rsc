@@ -2,7 +2,6 @@
 /ip firewall address-list
 :do { add list=CU address=5.62.56.72/30 } on-error={}
 :do { add list=CU address=5.62.58.68/30 } on-error={}
-:do { add list=CU address=8.17.107.85/32 } on-error={}
 :do { add list=CU address=41.194.23.160/28 } on-error={}
 :do { add list=CU address=57.74.110.0/23 } on-error={}
 :do { add list=CU address=63.245.90.205/32 } on-error={}

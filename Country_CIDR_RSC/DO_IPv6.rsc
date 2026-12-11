@@ -510,6 +510,7 @@
 :do { add list=DO address=2803:aad0::/32 } on-error={}
 :do { add list=DO address=2803:ab00::/32 } on-error={}
 :do { add list=DO address=2803:ab50::/32 } on-error={}
+:do { add list=DO address=2803:acb0::/32 } on-error={}
 :do { add list=DO address=2803:ace0::/32 } on-error={}
 :do { add list=DO address=2803:ad50::/32 } on-error={}
 :do { add list=DO address=2803:ae50::/32 } on-error={}

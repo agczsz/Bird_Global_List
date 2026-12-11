@@ -2865,6 +2865,7 @@
 :do { add list=AE address=2a09:bac0:1000:1c00::/62 } on-error={}
 :do { add list=AE address=2a09:bac0:1000:1c04::/63 } on-error={}
 :do { add list=AE address=2a09:bac0:1000:1c06::/64 } on-error={}
+:do { add list=AE address=2a09:bac0:1000:1d20::/64 } on-error={}
 :do { add list=AE address=2a09:bac0:1001:161::/64 } on-error={}
 :do { add list=AE address=2a09:bac0:1001:231::/64 } on-error={}
 :do { add list=AE address=2a09:bac0:1001:2bc::/64 } on-error={}
