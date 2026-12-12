@@ -2040,7 +2040,6 @@
 :do { add list=KE address=2c0f:ffa0:0:4000::/50 } on-error={}
 :do { add list=KE address=2c0f:ffa0:0:8000::/49 } on-error={}
 :do { add list=KE address=2c0f:ffa0:1::/48 } on-error={}
-:do { add list=KE address=2c0f:ffa0:2::9/128 } on-error={}
 :do { add list=KE address=2c0f:ffa0:4::/126 } on-error={}
 :do { add list=KE address=2c0f:ffa0:4::4/128 } on-error={}
 :do { add list=KE address=2c0f:ffa0:4::7/128 } on-error={}

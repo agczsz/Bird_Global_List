@@ -15,7 +15,6 @@
 :do { add list=PA address=2001:550:0:1000::9a36:58f6/128 } on-error={}
 :do { add list=PA address=2001:550:0:1000::9a36:a242/128 } on-error={}
 :do { add list=PA address=2001:550:1:332::/64 } on-error={}
-:do { add list=PA address=2001:550:2:19::118:0/112 } on-error={}
 :do { add list=PA address=2001:13b3:4000::/34 } on-error={}
 :do { add list=PA address=2001:13b4:1400::/64 } on-error={}
 :do { add list=PA address=2001:13b4:1800:4::4/128 } on-error={}

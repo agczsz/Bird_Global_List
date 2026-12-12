@@ -11,7 +11,7 @@
 :do { add list=HR address=2001:470:24:3a::/64 } on-error={}
 :do { add list=HR address=2001:470:2c9::/64 } on-error={}
 :do { add list=HR address=2001:470:311::/64 } on-error={}
-:do { add list=HR address=2001:470:65a::/48 } on-error={}
+:do { add list=HR address=2001:470:65a:1::/64 } on-error={}
 :do { add list=HR address=2001:470:1888::/48 } on-error={}
 :do { add list=HR address=2001:470:1f1f:4::/64 } on-error={}
 :do { add list=HR address=2001:470:1f29:285::/64 } on-error={}

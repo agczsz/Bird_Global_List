@@ -561,7 +561,6 @@
 :do { add list=VN address=51.10.62.116/32 } on-error={}
 :do { add list=VN address=51.10.62.118/32 } on-error={}
 :do { add list=VN address=52.46.57.0/24 } on-error={}
-:do { add list=VN address=52.107.222.8/32 } on-error={}
 :do { add list=VN address=52.123.202.243/32 } on-error={}
 :do { add list=VN address=52.123.202.244/32 } on-error={}
 :do { add list=VN address=57.72.68.0/22 } on-error={}

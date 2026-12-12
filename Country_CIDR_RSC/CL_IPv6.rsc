@@ -72,6 +72,7 @@
 :do { add list=CL address=2001:5a0:3800::5a/128 } on-error={}
 :do { add list=CL address=2001:668:1f:fed2::/64 } on-error={}
 :do { add list=CL address=2001:668:1f:fef9::/64 } on-error={}
+:do { add list=CL address=2001:df7:d8c0:5900::/64 } on-error={}
 :do { add list=CL address=2001:1310::/35 } on-error={}
 :do { add list=CL address=2001:1310:2000::/36 } on-error={}
 :do { add list=CL address=2001:1310:3000::/40 } on-error={}

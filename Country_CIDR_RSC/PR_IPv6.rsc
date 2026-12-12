@@ -17,8 +17,6 @@
 :do { add list=PR address=2001:504:1d::/48 } on-error={}
 :do { add list=PR address=2001:550:0:1000::9a36:2a46/128 } on-error={}
 :do { add list=PR address=2001:550:2:6e::f:3/128 } on-error={}
-:do { add list=PR address=2001:550:2:146::/127 } on-error={}
-:do { add list=PR address=2001:550:2:146::4/127 } on-error={}
 :do { add list=PR address=2001:668:0:3:ffff:0:4c4a:39b2/128 } on-error={}
 :do { add list=PR address=2001:1890:1370:ae00::/56 } on-error={}
 :do { add list=PR address=2001:1890:1401:8800::/56 } on-error={}

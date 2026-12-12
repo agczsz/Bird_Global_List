@@ -2,7 +2,6 @@
 /ipv6 firewall address-list
 :do { add list=KP address=2401:b60:12d0::/44 } on-error={}
 :do { add list=KP address=2401:b60:1780::/44 } on-error={}
-:do { add list=KP address=2602:f7c1:2::/48 } on-error={}
 :do { add list=KP address=2602:faa8:445::/48 } on-error={}
 :do { add list=KP address=2605:59c7:a000:8af::/64 } on-error={}
 :do { add list=KP address=2606:54c1:1:c4::/64 } on-error={}

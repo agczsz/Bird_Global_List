@@ -69,13 +69,6 @@
 :do { add list=QA address=34.127.213.224/28 } on-error={}
 :do { add list=QA address=34.127.217.0/28 } on-error={}
 :do { add list=QA address=34.127.226.64/26 } on-error={}
-:do { add list=QA address=34.128.8.4/32 } on-error={}
-:do { add list=QA address=34.128.8.8/30 } on-error={}
-:do { add list=QA address=34.128.8.12/31 } on-error={}
-:do { add list=QA address=34.128.8.16/28 } on-error={}
-:do { add list=QA address=34.128.8.38/31 } on-error={}
-:do { add list=QA address=34.128.8.40/29 } on-error={}
-:do { add list=QA address=34.128.8.48/28 } on-error={}
 :do { add list=QA address=34.144.155.0/24 } on-error={}
 :do { add list=QA address=34.153.64.0/24 } on-error={}
 :do { add list=QA address=34.153.65.0/25 } on-error={}

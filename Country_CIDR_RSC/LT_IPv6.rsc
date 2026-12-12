@@ -60,7 +60,7 @@
 :do { add list=LT address=2001:550:0:1000::8275:32a2/128 } on-error={}
 :do { add list=LT address=2001:550:0:1000::9a36:2782/128 } on-error={}
 :do { add list=LT address=2001:550:0:1000::9a36:49c2/128 } on-error={}
-:do { add list=LT address=2001:550:2:15b::/127 } on-error={}
+:do { add list=LT address=2001:550:2:15b::1/128 } on-error={}
 :do { add list=LT address=2001:678:6::/48 } on-error={}
 :do { add list=LT address=2001:678:19::/48 } on-error={}
 :do { add list=LT address=2001:678:88::/48 } on-error={}

@@ -3564,6 +3564,13 @@
 :do { add list=EC address=2a12:f382:ba00::/40 } on-error={}
 :do { add list=EC address=2a13:241:1400::/40 } on-error={}
 :do { add list=EC address=2a14:1580:3000::/36 } on-error={}
-:do { add list=EC address=2a14:1581:b200::/40 } on-error={}
+:do { add list=EC address=2a14:1581:b200::/47 } on-error={}
+:do { add list=EC address=2a14:1581:b202::/47 } on-error={}
+:do { add list=EC address=2a14:1581:b204::/46 } on-error={}
+:do { add list=EC address=2a14:1581:b208::/45 } on-error={}
+:do { add list=EC address=2a14:1581:b210::/44 } on-error={}
+:do { add list=EC address=2a14:1581:b220::/43 } on-error={}
+:do { add list=EC address=2a14:1581:b240::/42 } on-error={}
+:do { add list=EC address=2a14:1581:b280::/41 } on-error={}
 :do { add list=EC address=2a14:2d45:3e00::/40 } on-error={}
 :do { add list=EC address=2a14:67c2:8ce::/48 } on-error={}

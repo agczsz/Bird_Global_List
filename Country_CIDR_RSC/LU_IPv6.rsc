@@ -1961,8 +1961,6 @@
 :do { add list=LU address=2a0d:2684:86::/48 } on-error={}
 :do { add list=LU address=2a0d:3341:e600::/40 } on-error={}
 :do { add list=LU address=2a0d:9b00::/32 } on-error={}
-:do { add list=LU address=2a0d:d904:53::/48 } on-error={}
-:do { add list=LU address=2a0d:d904:c100::/44 } on-error={}
 :do { add list=LU address=2a0d:d904:c1f0::/48 } on-error={}
 :do { add list=LU address=2a0d:d940:56c::/48 } on-error={}
 :do { add list=LU address=2a0d:dc00::/29 } on-error={}

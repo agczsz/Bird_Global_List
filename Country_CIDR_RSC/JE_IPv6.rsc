@@ -41,7 +41,11 @@
 :do { add list=JE address=2a00:f180::/32 } on-error={}
 :do { add list=JE address=2a01:a400::/29 } on-error={}
 :do { add list=JE address=2a01:e281:aa00::/41 } on-error={}
-:do { add list=JE address=2a01:e281:aa80::/43 } on-error={}
+:do { add list=JE address=2a01:e281:aa80::/46 } on-error={}
+:do { add list=JE address=2a01:e281:aa84::/47 } on-error={}
+:do { add list=JE address=2a01:e281:aa86::/48 } on-error={}
+:do { add list=JE address=2a01:e281:aa88::/45 } on-error={}
+:do { add list=JE address=2a01:e281:aa90::/44 } on-error={}
 :do { add list=JE address=2a01:e281:aaa0::/44 } on-error={}
 :do { add list=JE address=2a01:e281:aab0::/48 } on-error={}
 :do { add list=JE address=2a01:e281:aab5::/48 } on-error={}

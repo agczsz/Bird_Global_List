@@ -147,12 +147,7 @@
 :do { add list=VI address=2a0d:d904:8::/45 } on-error={}
 :do { add list=VI address=2a0d:d904:10::/44 } on-error={}
 :do { add list=VI address=2a0d:d904:20::/43 } on-error={}
-:do { add list=VI address=2a0d:d904:40::/44 } on-error={}
-:do { add list=VI address=2a0d:d904:50::/47 } on-error={}
-:do { add list=VI address=2a0d:d904:52::/48 } on-error={}
-:do { add list=VI address=2a0d:d904:54::/46 } on-error={}
-:do { add list=VI address=2a0d:d904:58::/45 } on-error={}
-:do { add list=VI address=2a0d:d904:60::/43 } on-error={}
+:do { add list=VI address=2a0d:d904:40::/42 } on-error={}
 :do { add list=VI address=2a0d:d904:80::/41 } on-error={}
 :do { add list=VI address=2a0d:d904:100::/40 } on-error={}
 :do { add list=VI address=2a0d:d904:200::/39 } on-error={}
@@ -163,9 +158,7 @@
 :do { add list=VI address=2a0d:d904:4000::/34 } on-error={}
 :do { add list=VI address=2a0d:d904:8000::/34 } on-error={}
 :do { add list=VI address=2a0d:d904:c000::/40 } on-error={}
-:do { add list=VI address=2a0d:d904:c110::/44 } on-error={}
-:do { add list=VI address=2a0d:d904:c120::/43 } on-error={}
-:do { add list=VI address=2a0d:d904:c140::/42 } on-error={}
+:do { add list=VI address=2a0d:d904:c100::/41 } on-error={}
 :do { add list=VI address=2a0d:d904:c180::/42 } on-error={}
 :do { add list=VI address=2a0d:d904:c1c0::/43 } on-error={}
 :do { add list=VI address=2a0d:d904:c1e0::/44 } on-error={}

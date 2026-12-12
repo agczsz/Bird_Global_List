@@ -907,7 +907,9 @@
 :do { add list=QA address=2001:1a11:432::/48 } on-error={}
 :do { add list=QA address=2001:1a11:433::/48 } on-error={}
 :do { add list=QA address=2001:1a11:434::/46 } on-error={}
-:do { add list=QA address=2001:1a11:438::/46 } on-error={}
+:do { add list=QA address=2001:1a11:438::/47 } on-error={}
+:do { add list=QA address=2001:1a11:43a::/48 } on-error={}
+:do { add list=QA address=2001:1a11:43b::/48 } on-error={}
 :do { add list=QA address=2001:1a11:43c::/48 } on-error={}
 :do { add list=QA address=2001:1a11:43d::/48 } on-error={}
 :do { add list=QA address=2001:1a11:43e::/47 } on-error={}

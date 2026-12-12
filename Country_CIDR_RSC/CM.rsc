@@ -122,7 +122,6 @@
 :do { add list=CM address=102.220.19.0/24 } on-error={}
 :do { add list=CM address=102.220.222.0/24 } on-error={}
 :do { add list=CM address=102.223.6.0/24 } on-error={}
-:do { add list=CM address=102.223.53.78/31 } on-error={}
 :do { add list=CM address=102.223.53.80/32 } on-error={}
 :do { add list=CM address=102.244.0.0/14 } on-error={}
 :do { add list=CM address=104.22.164.0/24 } on-error={}

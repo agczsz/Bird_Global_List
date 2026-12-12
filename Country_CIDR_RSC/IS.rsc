@@ -673,7 +673,6 @@
 :do { add list=IS address=193.109.24.0/21 } on-error={}
 :do { add list=IS address=193.181.194.0/24 } on-error={}
 :do { add list=IS address=193.186.4.80/32 } on-error={}
-:do { add list=IS address=193.240.238.192/28 } on-error={}
 :do { add list=IS address=193.243.188.0/24 } on-error={}
 :do { add list=IS address=194.31.61.0/24 } on-error={}
 :do { add list=IS address=194.68.14.0/24 } on-error={}

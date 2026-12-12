@@ -33,6 +33,7 @@
 :do { add list=MO address=65.49.109.200/32 } on-error={}
 :do { add list=MO address=65.49.109.203/32 } on-error={}
 :do { add list=MO address=74.119.64.0/21 } on-error={}
+:do { add list=MO address=82.152.142.0/24 } on-error={}
 :do { add list=MO address=103.5.218.0/23 } on-error={}
 :do { add list=MO address=103.43.108.28/32 } on-error={}
 :do { add list=MO address=103.88.176.0/22 } on-error={}

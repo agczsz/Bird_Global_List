@@ -119,7 +119,6 @@
 :do { add list=AD address=2a0a:6040:f18::/48 } on-error={}
 :do { add list=AD address=2a0a:6040:5616::/48 } on-error={}
 :do { add list=AD address=2a0a:8f40:8::/48 } on-error={}
-:do { add list=AD address=2a0b:4e07:2a6::/48 } on-error={}
 :do { add list=AD address=2a0c:9a40:8c8c::/48 } on-error={}
 :do { add list=AD address=2a0d:2684::/48 } on-error={}
 :do { add list=AD address=2a0d:3344:3f00::/40 } on-error={}

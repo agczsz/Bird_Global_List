@@ -645,6 +645,7 @@
 :do { add list=KZ address=2600:70ff:b3d9::/48 } on-error={}
 :do { add list=KZ address=2600:70ff:b3f0::/48 } on-error={}
 :do { add list=KZ address=2600:70ff:b425::/48 } on-error={}
+:do { add list=KZ address=2600:70ff:b42f::/48 } on-error={}
 :do { add list=KZ address=2600:70ff:ca30::/48 } on-error={}
 :do { add list=KZ address=2600:70ff:d005::/48 } on-error={}
 :do { add list=KZ address=2600:70ff:d065::/48 } on-error={}

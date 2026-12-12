@@ -188,6 +188,7 @@
 :do { add list=KH address=78.138.14.0/23 } on-error={}
 :do { add list=KH address=79.109.224.0/21 } on-error={}
 :do { add list=KH address=79.109.248.0/21 } on-error={}
+:do { add list=KH address=82.29.88.0/24 } on-error={}
 :do { add list=KH address=87.247.160.0/21 } on-error={}
 :do { add list=KH address=90.96.190.146/32 } on-error={}
 :do { add list=KH address=96.9.64.0/19 } on-error={}

@@ -160,7 +160,14 @@
 :do { add list=GR address=2001:648:2c34::/46 } on-error={}
 :do { add list=GR address=2001:648:2c38::/45 } on-error={}
 :do { add list=GR address=2001:648:2c40::/42 } on-error={}
-:do { add list=GR address=2001:648:2c80::/41 } on-error={}
+:do { add list=GR address=2001:648:2c80::/42 } on-error={}
+:do { add list=GR address=2001:648:2cc0::/43 } on-error={}
+:do { add list=GR address=2001:648:2ce0::/45 } on-error={}
+:do { add list=GR address=2001:648:2ce8::/46 } on-error={}
+:do { add list=GR address=2001:648:2cec::/47 } on-error={}
+:do { add list=GR address=2001:648:2cee::/48 } on-error={}
+:do { add list=GR address=2001:648:2cef::/48 } on-error={}
+:do { add list=GR address=2001:648:2cf0::/44 } on-error={}
 :do { add list=GR address=2001:648:2d00::/40 } on-error={}
 :do { add list=GR address=2001:648:2e00::/48 } on-error={}
 :do { add list=GR address=2001:648:2e01::/48 } on-error={}

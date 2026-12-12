@@ -499,7 +499,6 @@
 :do { add list=CY address=2a07:347::/32 } on-error={}
 :do { add list=CY address=2a07:34c0::/29 } on-error={}
 :do { add list=CY address=2a07:8200::/29 } on-error={}
-:do { add list=CY address=2a07:bdc5::/32 } on-error={}
 :do { add list=CY address=2a07:cac0::/29 } on-error={}
 :do { add list=CY address=2a07:d887:3600::/40 } on-error={}
 :do { add list=CY address=2a09:1141::/32 } on-error={}

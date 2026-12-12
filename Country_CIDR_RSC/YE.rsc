@@ -27,12 +27,7 @@
 :do { add list=YE address=82.114.176.0/21 } on-error={}
 :do { add list=YE address=82.114.184.0/21 } on-error={}
 :do { add list=YE address=84.235.109.16/31 } on-error={}
-:do { add list=YE address=87.251.25.0/25 } on-error={}
-:do { add list=YE address=87.251.25.128/26 } on-error={}
-:do { add list=YE address=87.251.25.192/28 } on-error={}
-:do { add list=YE address=87.251.25.208/29 } on-error={}
-:do { add list=YE address=87.251.25.216/30 } on-error={}
-:do { add list=YE address=87.251.25.224/27 } on-error={}
+:do { add list=YE address=87.251.25.0/24 } on-error={}
 :do { add list=YE address=89.189.64.0/19 } on-error={}
 :do { add list=YE address=90.96.179.151/32 } on-error={}
 :do { add list=YE address=90.96.185.40/32 } on-error={}

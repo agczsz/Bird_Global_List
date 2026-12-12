@@ -1073,7 +1073,6 @@
 :do { add list=AL address=2a0a:79c7:fde0::/44 } on-error={}
 :do { add list=AL address=2a0a:a0c0::/29 } on-error={}
 :do { add list=AL address=2a0a:bac0::/29 } on-error={}
-:do { add list=AL address=2a0b:4e07:2a2::/48 } on-error={}
 :do { add list=AL address=2a0b:96c0::/29 } on-error={}
 :do { add list=AL address=2a0c:2380::/29 } on-error={}
 :do { add list=AL address=2a0c:b600::/29 } on-error={}

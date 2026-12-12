@@ -749,7 +749,6 @@
 :do { add list=PY address=2803:fb30::/32 } on-error={}
 :do { add list=PY address=2803:fc00::/32 } on-error={}
 :do { add list=PY address=2804:4afc:8521:c100::/56 } on-error={}
-:do { add list=PY address=2804:4afc:8545:f600::/56 } on-error={}
 :do { add list=PY address=2804:9220:f008:1000::/52 } on-error={}
 :do { add list=PY address=2804:9220:f008:2000::/51 } on-error={}
 :do { add list=PY address=2804:9220:f008:4000::/50 } on-error={}

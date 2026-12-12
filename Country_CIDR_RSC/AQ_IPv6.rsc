@@ -4,7 +4,6 @@
 :do { add list=AQ address=2401:b60:1a10::/44 } on-error={}
 :do { add list=AQ address=2602:2a3:366::/48 } on-error={}
 :do { add list=AQ address=2602:f72e:26::/48 } on-error={}
-:do { add list=AQ address=2602:f7c1:3::/48 } on-error={}
 :do { add list=AQ address=2602:fb26:800::/44 } on-error={}
 :do { add list=AQ address=2605:59c7:a000:2e6::/64 } on-error={}
 :do { add list=AQ address=2606:40:2:ec00::/54 } on-error={}

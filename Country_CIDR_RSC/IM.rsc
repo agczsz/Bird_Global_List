@@ -89,7 +89,6 @@
 :do { add list=IM address=45.95.241.0/28 } on-error={}
 :do { add list=IM address=45.95.241.24/29 } on-error={}
 :do { add list=IM address=45.95.241.32/29 } on-error={}
-:do { add list=IM address=45.95.241.40/30 } on-error={}
 :do { add list=IM address=45.95.241.52/30 } on-error={}
 :do { add list=IM address=45.95.241.56/29 } on-error={}
 :do { add list=IM address=45.95.241.64/29 } on-error={}
@@ -104,7 +103,7 @@
 :do { add list=IM address=45.95.241.160/30 } on-error={}
 :do { add list=IM address=45.95.241.180/30 } on-error={}
 :do { add list=IM address=45.95.241.184/30 } on-error={}
-:do { add list=IM address=45.95.241.192/28 } on-error={}
+:do { add list=IM address=45.95.241.192/29 } on-error={}
 :do { add list=IM address=45.95.241.208/29 } on-error={}
 :do { add list=IM address=45.95.241.220/30 } on-error={}
 :do { add list=IM address=45.95.241.224/27 } on-error={}
@@ -491,9 +490,14 @@
 :do { add list=IM address=185.64.144.0/22 } on-error={}
 :do { add list=IM address=185.70.158.0/23 } on-error={}
 :do { add list=IM address=185.74.56.0/23 } on-error={}
-:do { add list=IM address=185.74.58.178/32 } on-error={}
-:do { add list=IM address=185.74.58.242/32 } on-error={}
-:do { add list=IM address=185.74.58.246/32 } on-error={}
+:do { add list=IM address=185.74.58.0/25 } on-error={}
+:do { add list=IM address=185.74.58.128/27 } on-error={}
+:do { add list=IM address=185.74.58.160/28 } on-error={}
+:do { add list=IM address=185.74.58.176/32 } on-error={}
+:do { add list=IM address=185.74.58.178/31 } on-error={}
+:do { add list=IM address=185.74.58.180/30 } on-error={}
+:do { add list=IM address=185.74.58.184/29 } on-error={}
+:do { add list=IM address=185.74.58.192/26 } on-error={}
 :do { add list=IM address=185.74.59.0/24 } on-error={}
 :do { add list=IM address=185.86.47.0/24 } on-error={}
 :do { add list=IM address=185.112.132.23/32 } on-error={}

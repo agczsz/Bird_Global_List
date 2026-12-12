@@ -496,9 +496,6 @@
 :do { add list=CD address=102.221.97.160/27 } on-error={}
 :do { add list=CD address=102.221.97.192/26 } on-error={}
 :do { add list=CD address=102.222.228.0/22 } on-error={}
-:do { add list=CD address=102.223.53.94/32 } on-error={}
-:do { add list=CD address=102.223.53.96/31 } on-error={}
-:do { add list=CD address=102.223.53.200/31 } on-error={}
 :do { add list=CD address=102.223.128.0/22 } on-error={}
 :do { add list=CD address=102.223.176.0/22 } on-error={}
 :do { add list=CD address=102.223.208.0/23 } on-error={}
