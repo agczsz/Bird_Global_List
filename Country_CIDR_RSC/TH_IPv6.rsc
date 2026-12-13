@@ -5129,9 +5129,7 @@
 :do { add list=TH address=2a05:dfc3:f722::/47 } on-error={}
 :do { add list=TH address=2a05:dfc3:f724::/46 } on-error={}
 :do { add list=TH address=2a05:dfc3:f728::/45 } on-error={}
-:do { add list=TH address=2a05:dfc3:f740::/44 } on-error={}
-:do { add list=TH address=2a05:dfc3:f750::/44 } on-error={}
-:do { add list=TH address=2a05:dfc3:f760::/43 } on-error={}
+:do { add list=TH address=2a05:dfc3:f740::/42 } on-error={}
 :do { add list=TH address=2a05:dfc3:f780::/41 } on-error={}
 :do { add list=TH address=2a06:1281:80::/44 } on-error={}
 :do { add list=TH address=2a06:3b80:23::/48 } on-error={}

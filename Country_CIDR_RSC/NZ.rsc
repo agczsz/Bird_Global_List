@@ -2068,7 +2068,11 @@
 :do { add list=NZ address=121.98.72.0/22 } on-error={}
 :do { add list=NZ address=121.98.76.0/22 } on-error={}
 :do { add list=NZ address=121.98.80.0/20 } on-error={}
-:do { add list=NZ address=121.98.96.0/20 } on-error={}
+:do { add list=NZ address=121.98.96.0/21 } on-error={}
+:do { add list=NZ address=121.98.104.0/22 } on-error={}
+:do { add list=NZ address=121.98.108.0/24 } on-error={}
+:do { add list=NZ address=121.98.109.0/24 } on-error={}
+:do { add list=NZ address=121.98.110.0/23 } on-error={}
 :do { add list=NZ address=121.98.112.0/21 } on-error={}
 :do { add list=NZ address=121.98.120.0/22 } on-error={}
 :do { add list=NZ address=121.98.124.0/23 } on-error={}

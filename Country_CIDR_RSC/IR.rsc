@@ -3903,8 +3903,7 @@
 :do { add list=IR address=188.208.144.0/20 } on-error={}
 :do { add list=IR address=188.208.160.0/19 } on-error={}
 :do { add list=IR address=188.208.200.0/22 } on-error={}
-:do { add list=IR address=188.208.208.0/22 } on-error={}
-:do { add list=IR address=188.208.212.0/22 } on-error={}
+:do { add list=IR address=188.208.208.0/21 } on-error={}
 :do { add list=IR address=188.208.224.0/19 } on-error={}
 :do { add list=IR address=188.209.0.0/19 } on-error={}
 :do { add list=IR address=188.209.32.0/20 } on-error={}

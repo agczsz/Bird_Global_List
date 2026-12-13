@@ -29793,7 +29793,8 @@
 :do { add list=FR address=140.93.0.0/16 } on-error={}
 :do { add list=FR address=140.94.0.0/16 } on-error={}
 :do { add list=FR address=140.99.44.0/24 } on-error={}
-:do { add list=FR address=140.99.46.0/23 } on-error={}
+:do { add list=FR address=140.99.46.0/24 } on-error={}
+:do { add list=FR address=140.99.47.0/24 } on-error={}
 :do { add list=FR address=140.99.189.0/24 } on-error={}
 :do { add list=FR address=140.99.191.0/24 } on-error={}
 :do { add list=FR address=140.99.193.0/24 } on-error={}

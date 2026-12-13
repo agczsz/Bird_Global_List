@@ -18733,8 +18733,7 @@
 :do { add list=RU address=2a11:4ac4::/30 } on-error={}
 :do { add list=RU address=2a11:4b40::/32 } on-error={}
 :do { add list=RU address=2a11:4b41::/32 } on-error={}
-:do { add list=RU address=2a11:4b42::/32 } on-error={}
-:do { add list=RU address=2a11:4b43::/32 } on-error={}
+:do { add list=RU address=2a11:4b42::/31 } on-error={}
 :do { add list=RU address=2a11:4b44::/30 } on-error={}
 :do { add list=RU address=2a11:4e80::/29 } on-error={}
 :do { add list=RU address=2a11:5180::/31 } on-error={}

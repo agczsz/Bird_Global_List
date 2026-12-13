@@ -2601,7 +2601,9 @@
 :do { add list=NL address=2001:678:916::/47 } on-error={}
 :do { add list=NL address=2001:678:919::/48 } on-error={}
 :do { add list=NL address=2001:678:91a::/47 } on-error={}
-:do { add list=NL address=2001:678:91c::/46 } on-error={}
+:do { add list=NL address=2001:678:91c::/48 } on-error={}
+:do { add list=NL address=2001:678:91d::/48 } on-error={}
+:do { add list=NL address=2001:678:91e::/47 } on-error={}
 :do { add list=NL address=2001:678:921::/48 } on-error={}
 :do { add list=NL address=2001:678:922::/47 } on-error={}
 :do { add list=NL address=2001:678:925::/48 } on-error={}

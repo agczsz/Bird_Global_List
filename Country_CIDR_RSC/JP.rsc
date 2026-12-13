@@ -16015,8 +16015,7 @@
 :do { add list=JP address=138.113.213.0/24 } on-error={}
 :do { add list=JP address=138.133.169.0/24 } on-error={}
 :do { add list=JP address=138.136.13.0/24 } on-error={}
-:do { add list=JP address=138.136.58.0/24 } on-error={}
-:do { add list=JP address=138.136.59.0/24 } on-error={}
+:do { add list=JP address=138.136.58.0/23 } on-error={}
 :do { add list=JP address=138.136.232.0/24 } on-error={}
 :do { add list=JP address=138.137.72.0/21 } on-error={}
 :do { add list=JP address=138.137.100.0/23 } on-error={}

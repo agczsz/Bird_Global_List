@@ -12342,7 +12342,8 @@
 :do { add list=KR address=142.251.240.5/32 } on-error={}
 :do { add list=KR address=142.251.242.255/32 } on-error={}
 :do { add list=KR address=143.13.104.0/24 } on-error={}
-:do { add list=KR address=143.14.82.0/23 } on-error={}
+:do { add list=KR address=143.14.82.0/24 } on-error={}
+:do { add list=KR address=143.14.83.0/24 } on-error={}
 :do { add list=KR address=143.14.137.0/24 } on-error={}
 :do { add list=KR address=143.14.143.0/24 } on-error={}
 :do { add list=KR address=143.14.227.0/24 } on-error={}
@@ -20176,7 +20177,9 @@
 :do { add list=KR address=211.175.82.0/24 } on-error={}
 :do { add list=KR address=211.175.83.0/24 } on-error={}
 :do { add list=KR address=211.175.84.0/22 } on-error={}
-:do { add list=KR address=211.175.88.0/21 } on-error={}
+:do { add list=KR address=211.175.88.0/22 } on-error={}
+:do { add list=KR address=211.175.92.0/23 } on-error={}
+:do { add list=KR address=211.175.94.0/23 } on-error={}
 :do { add list=KR address=211.175.96.0/20 } on-error={}
 :do { add list=KR address=211.175.112.0/22 } on-error={}
 :do { add list=KR address=211.175.116.0/23 } on-error={}
@@ -22660,8 +22663,7 @@
 :do { add list=KR address=220.69.248.0/23 } on-error={}
 :do { add list=KR address=220.69.250.0/23 } on-error={}
 :do { add list=KR address=220.69.252.0/23 } on-error={}
-:do { add list=KR address=220.69.254.0/24 } on-error={}
-:do { add list=KR address=220.69.255.0/24 } on-error={}
+:do { add list=KR address=220.69.254.0/23 } on-error={}
 :do { add list=KR address=220.70.0.0/16 } on-error={}
 :do { add list=KR address=220.71.0.0/18 } on-error={}
 :do { add list=KR address=220.71.64.0/21 } on-error={}

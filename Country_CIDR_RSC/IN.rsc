@@ -8042,9 +8042,7 @@
 :do { add list=IN address=103.11.86.0/24 } on-error={}
 :do { add list=IN address=103.11.87.0/24 } on-error={}
 :do { add list=IN address=103.11.116.0/22 } on-error={}
-:do { add list=IN address=103.11.152.0/23 } on-error={}
-:do { add list=IN address=103.11.154.0/24 } on-error={}
-:do { add list=IN address=103.11.155.0/24 } on-error={}
+:do { add list=IN address=103.11.152.0/22 } on-error={}
 :do { add list=IN address=103.11.166.0/23 } on-error={}
 :do { add list=IN address=103.11.224.0/22 } on-error={}
 :do { add list=IN address=103.11.232.0/22 } on-error={}
