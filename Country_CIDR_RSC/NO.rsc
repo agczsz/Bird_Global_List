@@ -623,7 +623,8 @@
 :do { add list=NO address=46.148.127.0/24 } on-error={}
 :do { add list=NO address=46.156.0.0/15 } on-error={}
 :do { add list=NO address=46.183.168.0/21 } on-error={}
-:do { add list=NO address=46.202.40.0/23 } on-error={}
+:do { add list=NO address=46.202.40.0/24 } on-error={}
+:do { add list=NO address=46.202.41.0/24 } on-error={}
 :do { add list=NO address=46.202.45.0/24 } on-error={}
 :do { add list=NO address=46.202.49.0/24 } on-error={}
 :do { add list=NO address=46.202.51.0/24 } on-error={}

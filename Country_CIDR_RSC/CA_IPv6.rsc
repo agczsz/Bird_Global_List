@@ -8517,8 +8517,7 @@
 :do { add list=CA address=2602:f32a:a4::/46 } on-error={}
 :do { add list=CA address=2602:f32a:a8::/45 } on-error={}
 :do { add list=CA address=2602:f32a:b0::/44 } on-error={}
-:do { add list=CA address=2602:f32a:c0::/44 } on-error={}
-:do { add list=CA address=2602:f32a:d0::/44 } on-error={}
+:do { add list=CA address=2602:f32a:c0::/43 } on-error={}
 :do { add list=CA address=2602:f32a:e0::/43 } on-error={}
 :do { add list=CA address=2602:f332::/40 } on-error={}
 :do { add list=CA address=2602:f350:1::/48 } on-error={}

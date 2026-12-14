@@ -657,7 +657,8 @@
 :do { add list=TW address=45.206.66.0/24 } on-error={}
 :do { add list=TW address=45.207.4.0/23 } on-error={}
 :do { add list=TW address=45.207.158.0/23 } on-error={}
-:do { add list=TW address=45.221.104.0/21 } on-error={}
+:do { add list=TW address=45.221.104.0/22 } on-error={}
+:do { add list=TW address=45.221.108.0/22 } on-error={}
 :do { add list=TW address=45.221.116.0/23 } on-error={}
 :do { add list=TW address=45.221.119.0/24 } on-error={}
 :do { add list=TW address=45.223.205.0/24 } on-error={}

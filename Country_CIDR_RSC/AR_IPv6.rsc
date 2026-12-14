@@ -2747,7 +2747,8 @@
 :do { add list=AR address=2800:ba0:108::/46 } on-error={}
 :do { add list=AR address=2800:ba0:10c::/48 } on-error={}
 :do { add list=AR address=2800:ba0:10d::/48 } on-error={}
-:do { add list=AR address=2800:ba0:10e::/47 } on-error={}
+:do { add list=AR address=2800:ba0:10e::/48 } on-error={}
+:do { add list=AR address=2800:ba0:10f::/48 } on-error={}
 :do { add list=AR address=2800:ba0:110::/44 } on-error={}
 :do { add list=AR address=2800:ba0:120::/43 } on-error={}
 :do { add list=AR address=2800:ba0:140::/43 } on-error={}

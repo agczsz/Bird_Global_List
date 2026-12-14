@@ -484,7 +484,8 @@
 :do { add list=PK address=103.27.21.0/24 } on-error={}
 :do { add list=PK address=103.27.22.0/24 } on-error={}
 :do { add list=PK address=103.27.23.0/24 } on-error={}
-:do { add list=PK address=103.28.150.0/23 } on-error={}
+:do { add list=PK address=103.28.150.0/24 } on-error={}
+:do { add list=PK address=103.28.151.0/24 } on-error={}
 :do { add list=PK address=103.28.152.0/24 } on-error={}
 :do { add list=PK address=103.28.153.0/24 } on-error={}
 :do { add list=PK address=103.28.154.0/23 } on-error={}

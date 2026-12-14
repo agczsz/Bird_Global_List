@@ -3709,9 +3709,7 @@
 :do { add list=CH address=85.8.128.136/29 } on-error={}
 :do { add list=CH address=85.8.128.204/30 } on-error={}
 :do { add list=CH address=85.8.128.208/28 } on-error={}
-:do { add list=CH address=85.8.144.0/24 } on-error={}
-:do { add list=CH address=85.8.145.0/24 } on-error={}
-:do { add list=CH address=85.8.146.0/23 } on-error={}
+:do { add list=CH address=85.8.144.0/22 } on-error={}
 :do { add list=CH address=85.14.244.178/32 } on-error={}
 :do { add list=CH address=85.14.244.183/32 } on-error={}
 :do { add list=CH address=85.14.244.200/32 } on-error={}

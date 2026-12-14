@@ -77979,7 +77979,9 @@
 :do { add list=GB address=2a06:9801:356f::/48 } on-error={}
 :do { add list=GB address=2a06:9801:3570::/44 } on-error={}
 :do { add list=GB address=2a06:9801:35b0::/44 } on-error={}
-:do { add list=GB address=2a06:9801:35c0::/42 } on-error={}
+:do { add list=GB address=2a06:9801:35c0::/44 } on-error={}
+:do { add list=GB address=2a06:9801:35d0::/44 } on-error={}
+:do { add list=GB address=2a06:9801:35e0::/43 } on-error={}
 :do { add list=GB address=2a06:9801:3600::/40 } on-error={}
 :do { add list=GB address=2a06:9801:3900::/42 } on-error={}
 :do { add list=GB address=2a06:9801:3940::/43 } on-error={}

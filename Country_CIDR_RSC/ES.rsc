@@ -21308,8 +21308,7 @@
 :do { add list=ES address=213.0.24.0/21 } on-error={}
 :do { add list=ES address=213.0.32.0/21 } on-error={}
 :do { add list=ES address=213.0.40.0/22 } on-error={}
-:do { add list=ES address=213.0.44.0/24 } on-error={}
-:do { add list=ES address=213.0.45.0/24 } on-error={}
+:do { add list=ES address=213.0.44.0/23 } on-error={}
 :do { add list=ES address=213.0.46.0/23 } on-error={}
 :do { add list=ES address=213.0.48.0/22 } on-error={}
 :do { add list=ES address=213.0.52.0/24 } on-error={}

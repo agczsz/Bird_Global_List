@@ -78432,8 +78432,7 @@
 :do { add list=NL address=2a09:7c10::/28 } on-error={}
 :do { add list=NL address=2a09:7c20::/27 } on-error={}
 :do { add list=NL address=2a09:7c40::/30 } on-error={}
-:do { add list=NL address=2a09:7c44::/32 } on-error={}
-:do { add list=NL address=2a09:7c45::/32 } on-error={}
+:do { add list=NL address=2a09:7c44::/31 } on-error={}
 :do { add list=NL address=2a09:7c46::/32 } on-error={}
 :do { add list=NL address=2a09:7c48::/29 } on-error={}
 :do { add list=NL address=2a09:7c50::/28 } on-error={}
@@ -105977,7 +105976,9 @@
 :do { add list=NL address=2a10:2048::/29 } on-error={}
 :do { add list=NL address=2a10:2050::/28 } on-error={}
 :do { add list=NL address=2a10:2060::/27 } on-error={}
-:do { add list=NL address=2a10:2080::/46 } on-error={}
+:do { add list=NL address=2a10:2080::/47 } on-error={}
+:do { add list=NL address=2a10:2080:2::/48 } on-error={}
+:do { add list=NL address=2a10:2080:3::/48 } on-error={}
 :do { add list=NL address=2a10:2080:4::/46 } on-error={}
 :do { add list=NL address=2a10:2080:8::/45 } on-error={}
 :do { add list=NL address=2a10:2080:10::/44 } on-error={}

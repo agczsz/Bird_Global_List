@@ -7429,7 +7429,9 @@
 :do { add list=TR address=185.86.83.0/24 } on-error={}
 :do { add list=TR address=185.86.152.0/24 } on-error={}
 :do { add list=TR address=185.86.153.0/24 } on-error={}
-:do { add list=TR address=185.86.164.0/22 } on-error={}
+:do { add list=TR address=185.86.164.0/23 } on-error={}
+:do { add list=TR address=185.86.166.0/24 } on-error={}
+:do { add list=TR address=185.86.167.0/24 } on-error={}
 :do { add list=TR address=185.86.244.0/22 } on-error={}
 :do { add list=TR address=185.87.25.0/24 } on-error={}
 :do { add list=TR address=185.87.120.0/24 } on-error={}

@@ -45143,8 +45143,7 @@
 :do { add list=FR address=2a09:be40:3600::/40 } on-error={}
 :do { add list=FR address=2a09:be40:b200::/40 } on-error={}
 :do { add list=FR address=2a09:c6c0::/29 } on-error={}
-:do { add list=FR address=2a09:ca00::/48 } on-error={}
-:do { add list=FR address=2a09:ca00:1::/48 } on-error={}
+:do { add list=FR address=2a09:ca00::/47 } on-error={}
 :do { add list=FR address=2a09:ca00:2::/47 } on-error={}
 :do { add list=FR address=2a09:ca00:4::/46 } on-error={}
 :do { add list=FR address=2a09:ca00:8::/45 } on-error={}

@@ -4865,8 +4865,11 @@
 :do { add list=NZ address=2a0a:6044:6bf4::/48 } on-error={}
 :do { add list=NZ address=2a0a:6044:ae04::/48 } on-error={}
 :do { add list=NZ address=2a0a:6045::/48 } on-error={}
-:do { add list=NZ address=2a0a:6045:2::/47 } on-error={}
-:do { add list=NZ address=2a0a:6045:4::/46 } on-error={}
+:do { add list=NZ address=2a0a:6045:2::/48 } on-error={}
+:do { add list=NZ address=2a0a:6045:3::/48 } on-error={}
+:do { add list=NZ address=2a0a:6045:4::/48 } on-error={}
+:do { add list=NZ address=2a0a:6045:5::/48 } on-error={}
+:do { add list=NZ address=2a0a:6045:6::/47 } on-error={}
 :do { add list=NZ address=2a0a:6045:8::/45 } on-error={}
 :do { add list=NZ address=2a0a:6045:10::/44 } on-error={}
 :do { add list=NZ address=2a0a:6045:20::/43 } on-error={}

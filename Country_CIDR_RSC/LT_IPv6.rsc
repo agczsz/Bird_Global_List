@@ -1430,7 +1430,12 @@
 :do { add list=LT address=2a0d:1580:38::/45 } on-error={}
 :do { add list=LT address=2a0d:1580:40::/44 } on-error={}
 :do { add list=LT address=2a0d:1580:50::/44 } on-error={}
-:do { add list=LT address=2a0d:1580:60::/43 } on-error={}
+:do { add list=LT address=2a0d:1580:60::/44 } on-error={}
+:do { add list=LT address=2a0d:1580:70::/48 } on-error={}
+:do { add list=LT address=2a0d:1580:71::/48 } on-error={}
+:do { add list=LT address=2a0d:1580:72::/47 } on-error={}
+:do { add list=LT address=2a0d:1580:74::/46 } on-error={}
+:do { add list=LT address=2a0d:1580:78::/45 } on-error={}
 :do { add list=LT address=2a0d:1580:80::/41 } on-error={}
 :do { add list=LT address=2a0d:1580:100::/40 } on-error={}
 :do { add list=LT address=2a0d:1580:200::/39 } on-error={}

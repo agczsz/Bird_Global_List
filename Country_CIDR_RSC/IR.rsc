@@ -4397,7 +4397,11 @@
 :do { add list=IR address=213.207.192.0/20 } on-error={}
 :do { add list=IR address=213.207.208.0/20 } on-error={}
 :do { add list=IR address=213.207.224.0/20 } on-error={}
-:do { add list=IR address=213.207.240.0/20 } on-error={}
+:do { add list=IR address=213.207.240.0/24 } on-error={}
+:do { add list=IR address=213.207.241.0/24 } on-error={}
+:do { add list=IR address=213.207.242.0/23 } on-error={}
+:do { add list=IR address=213.207.244.0/22 } on-error={}
+:do { add list=IR address=213.207.248.0/21 } on-error={}
 :do { add list=IR address=213.232.124.0/22 } on-error={}
 :do { add list=IR address=213.233.160.0/19 } on-error={}
 :do { add list=IR address=217.11.16.0/20 } on-error={}
