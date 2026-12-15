@@ -19,6 +19,14 @@
 :do { add list=MH address=2a02:26f7:e3c8:4000::/64 } on-error={}
 :do { add list=MH address=2a02:26f7:e3c8:c500::/64 } on-error={}
 :do { add list=MH address=2a02:26f7:e3c9:4000::/64 } on-error={}
+:do { add list=MH address=2a04:4e41:80:9f00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:84:9f00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:88:9f00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:90:9b00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:92:9b00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:94:9b00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:98:9b00::/56 } on-error={}
+:do { add list=MH address=2a04:4e41:9c:9b00::/56 } on-error={}
 :do { add list=MH address=2a04:4e41:2402::/48 } on-error={}
 :do { add list=MH address=2a04:4e41:4028:e000::/52 } on-error={}
 :do { add list=MH address=2a04:4e41:4038:e000::/52 } on-error={}

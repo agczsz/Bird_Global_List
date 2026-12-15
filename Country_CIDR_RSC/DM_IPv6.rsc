@@ -31,6 +31,14 @@
 :do { add list=DM address=2a02:26f7:ea8c:4000::/64 } on-error={}
 :do { add list=DM address=2a02:26f7:ea8c:c1c0::/64 } on-error={}
 :do { add list=DM address=2a02:26f7:ea8d:4000::/64 } on-error={}
+:do { add list=DM address=2a04:4e41:80:6300::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:84:6300::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:88:6300::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:90:6100::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:92:6100::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:94:6100::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:98:6100::/56 } on-error={}
+:do { add list=DM address=2a04:4e41:9c:6100::/56 } on-error={}
 :do { add list=DM address=2a04:4e41:3618::/48 } on-error={}
 :do { add list=DM address=2a04:4e41:3a1c::/48 } on-error={}
 :do { add list=DM address=2a04:4e41:4023:b000::/52 } on-error={}

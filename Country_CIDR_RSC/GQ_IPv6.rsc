@@ -26,6 +26,14 @@
 :do { add list=GQ address=2a02:26f7:ee0c:cde0::/63 } on-error={}
 :do { add list=GQ address=2a02:26f7:ee0c:cde2::/64 } on-error={}
 :do { add list=GQ address=2a02:26f7:ee0d:4000::/64 } on-error={}
+:do { add list=GQ address=2a04:4e41:80:6800::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:84:6800::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:88:6800::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:90:6600::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:92:6600::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:94:6600::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:98:6600::/56 } on-error={}
+:do { add list=GQ address=2a04:4e41:9c:6600::/56 } on-error={}
 :do { add list=GQ address=2a04:4e41:1311::/48 } on-error={}
 :do { add list=GQ address=2a04:4e41:4025:7000::/52 } on-error={}
 :do { add list=GQ address=2a04:4e41:4035:7000::/52 } on-error={}
@@ -79,9 +87,7 @@
 :do { add list=GQ address=2c0f:f8c0:0:1::60/127 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::63/128 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::64/126 } on-error={}
-:do { add list=GQ address=2c0f:f8c0:0:1::69/128 } on-error={}
-:do { add list=GQ address=2c0f:f8c0:0:1::6a/127 } on-error={}
-:do { add list=GQ address=2c0f:f8c0:0:1::6c/126 } on-error={}
+:do { add list=GQ address=2c0f:f8c0:0:1::68/125 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::71/128 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::72/127 } on-error={}
 :do { add list=GQ address=2c0f:f8c0:0:1::74/126 } on-error={}

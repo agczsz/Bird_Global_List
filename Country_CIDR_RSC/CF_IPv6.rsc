@@ -19,6 +19,14 @@
 :do { add list=CF address=2a02:26f7:f048:4000::/64 } on-error={}
 :do { add list=CF address=2a02:26f7:f048:c140::/64 } on-error={}
 :do { add list=CF address=2a02:26f7:f049:4000::/64 } on-error={}
+:do { add list=CF address=2a04:4e41:80:5300::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:84:5300::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:88:5300::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:90:5200::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:92:5200::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:94:5200::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:98:5200::/56 } on-error={}
+:do { add list=CF address=2a04:4e41:9c:5200::/56 } on-error={}
 :do { add list=CF address=2a04:4e41:1309::/48 } on-error={}
 :do { add list=CF address=2a04:4e41:160a::/48 } on-error={}
 :do { add list=CF address=2a04:4e41:4022:8000::/52 } on-error={}

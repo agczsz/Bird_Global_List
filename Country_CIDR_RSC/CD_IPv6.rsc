@@ -75,6 +75,18 @@
 :do { add list=CD address=2a03:31c0:100::/40 } on-error={}
 :do { add list=CD address=2a03:31c0:200::/39 } on-error={}
 :do { add list=CD address=2a03:31c0:500::/40 } on-error={}
+:do { add list=CD address=2a04:4e41:64:b000::/55 } on-error={}
+:do { add list=CD address=2a04:4e41:68:b000::/55 } on-error={}
+:do { add list=CD address=2a04:4e41:6c:b000::/55 } on-error={}
+:do { add list=CD address=2a04:4e41:74:b000::/55 } on-error={}
+:do { add list=CD address=2a04:4e41:80:5a00::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:84:5a00::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:88:5a00::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:90:5900::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:92:5900::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:94:5900::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:98:5900::/56 } on-error={}
+:do { add list=CD address=2a04:4e41:9c:5900::/56 } on-error={}
 :do { add list=CD address=2a04:4e41:1e6::/48 } on-error={}
 :do { add list=CD address=2a04:4e41:805::/48 } on-error={}
 :do { add list=CD address=2a04:4e41:12c4::/48 } on-error={}
@@ -187,5 +199,6 @@
 :do { add list=CD address=2c0f:ee08:8000::/33 } on-error={}
 :do { add list=CD address=2c0f:ef78:a::/48 } on-error={}
 :do { add list=CD address=2c0f:f558::/32 } on-error={}
+:do { add list=CD address=2c0f:f830:8042::/64 } on-error={}
 :do { add list=CD address=2c0f:f978::/32 } on-error={}
 :do { add list=CD address=2c0f:ff10::/32 } on-error={}

@@ -30,6 +30,14 @@
 :do { add list=SZ address=2a02:26f7:c490:4000::/64 } on-error={}
 :do { add list=SZ address=2a02:26f7:c490:cc80::/63 } on-error={}
 :do { add list=SZ address=2a02:26f7:c491:4000::/64 } on-error={}
+:do { add list=SZ address=2a04:4e41:80:6b00::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:84:6b00::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:88:6b00::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:90:6900::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:92:6900::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:94:6900::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:98:6900::/56 } on-error={}
+:do { add list=SZ address=2a04:4e41:9c:6900::/56 } on-error={}
 :do { add list=SZ address=2a04:4e41:1f0::/48 } on-error={}
 :do { add list=SZ address=2a04:4e41:12ce::/48 } on-error={}
 :do { add list=SZ address=2a04:4e41:132b::/48 } on-error={}

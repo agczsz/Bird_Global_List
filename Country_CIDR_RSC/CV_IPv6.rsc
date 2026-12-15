@@ -17,6 +17,7 @@
 :do { add list=CV address=2606:54c0:2730::/45 } on-error={}
 :do { add list=CV address=2606:54c1:1:1ca::/64 } on-error={}
 :do { add list=CV address=2606:54c3:0:e8f::/64 } on-error={}
+:do { add list=CV address=2804:3674::400:cf/128 } on-error={}
 :do { add list=CV address=2a02:26f7:cc40:4000::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc40:c180::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc41:4000::/64 } on-error={}
@@ -35,6 +36,14 @@
 :do { add list=CV address=2a02:26f7:cc54:4000::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc54:c180::/64 } on-error={}
 :do { add list=CV address=2a02:26f7:cc55:4000::/64 } on-error={}
+:do { add list=CV address=2a04:4e41:80:5000::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:84:5000::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:88:5000::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:90:4f00::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:92:4f00::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:94:4f00::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:98:4f00::/56 } on-error={}
+:do { add list=CV address=2a04:4e41:9c:4f00::/56 } on-error={}
 :do { add list=CV address=2a04:4e41:130c::/48 } on-error={}
 :do { add list=CV address=2a04:4e41:160d::/48 } on-error={}
 :do { add list=CV address=2a04:4e41:4023:3000::/52 } on-error={}

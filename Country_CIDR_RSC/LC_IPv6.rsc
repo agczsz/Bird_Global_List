@@ -151,6 +151,14 @@
 :do { add list=LC address=2a02:26f7:b505:4000::/64 } on-error={}
 :do { add list=LC address=2a02:26f7:b50c:4000::/64 } on-error={}
 :do { add list=LC address=2a02:26f7:b50d:4000::/64 } on-error={}
+:do { add list=LC address=2a04:4e41:80:c400::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:84:c400::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:88:c400::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:90:bf00::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:92:bf00::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:94:bf00::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:98:bf00::/56 } on-error={}
+:do { add list=LC address=2a04:4e41:9c:bf00::/56 } on-error={}
 :do { add list=LC address=2a04:4e41:21b::/48 } on-error={}
 :do { add list=LC address=2a04:4e41:3017::/48 } on-error={}
 :do { add list=LC address=2a04:4e41:3418::/48 } on-error={}

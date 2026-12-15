@@ -30,6 +30,7 @@
 :do { add list=KP address=2a06:de06:387::/48 } on-error={}
 :do { add list=KP address=2a07:54c1:8906::/48 } on-error={}
 :do { add list=KP address=2a07:d887:7800::/40 } on-error={}
+:do { add list=KP address=2a09:bac3:4678::/51 } on-error={}
 :do { add list=KP address=2a09:bac6:4720::/45 } on-error={}
 :do { add list=KP address=2a0a:6040:fcf::/48 } on-error={}
 :do { add list=KP address=2a0a:6040:ff1::/48 } on-error={}
@@ -46,6 +47,22 @@
 :do { add list=KP address=2a0e:b107:1a64::/48 } on-error={}
 :do { add list=KP address=2a0f:1cc5:670::/44 } on-error={}
 :do { add list=KP address=2a0f:1cc5:730::/44 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:1::/64 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:2::/63 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:4::/62 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:8::/61 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:10::/60 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:20::/59 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:40::/58 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:80::/57 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:100::/56 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:200::/55 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:400::/54 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:800::/53 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:1000::/52 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:2000::/51 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:4000::/50 } on-error={}
+:do { add list=KP address=2a0f:1cc5:7d0:8000::/49 } on-error={}
 :do { add list=KP address=2a0f:1cc5:7d1::/48 } on-error={}
 :do { add list=KP address=2a0f:1cc5:7d2::/47 } on-error={}
 :do { add list=KP address=2a0f:1cc5:7d4::/46 } on-error={}
@@ -70,6 +87,7 @@
 :do { add list=KP address=2a0f:1cc5:3103:4000::/50 } on-error={}
 :do { add list=KP address=2a0f:1cc5:3103:8000::/49 } on-error={}
 :do { add list=KP address=2a0f:1cc6:bab9::/48 } on-error={}
+:do { add list=KP address=2a0f:6280:1005::/48 } on-error={}
 :do { add list=KP address=2a0f:6284:e::/48 } on-error={}
 :do { add list=KP address=2a0f:85c1:863::/48 } on-error={}
 :do { add list=KP address=2a0f:9400:6169::/48 } on-error={}
@@ -102,6 +120,8 @@
 :do { add list=KP address=2a14:67c1:a064::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:a100::/44 } on-error={}
 :do { add list=KP address=2a14:67c1:a123::/48 } on-error={}
+:do { add list=KP address=2a14:67c1:b563::/48 } on-error={}
+:do { add list=KP address=2a14:67c1:b5e0::/44 } on-error={}
 :do { add list=KP address=2a14:67c1:b677::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:c702::/48 } on-error={}
 :do { add list=KP address=2a14:67c1:d3f8::/48 } on-error={}

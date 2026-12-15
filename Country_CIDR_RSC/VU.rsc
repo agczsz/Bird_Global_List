@@ -7,7 +7,15 @@
 :do { add list=VU address=57.71.80.0/20 } on-error={}
 :do { add list=VU address=66.96.121.192/26 } on-error={}
 :do { add list=VU address=69.195.186.150/31 } on-error={}
+:do { add list=VU address=87.81.255.230/31 } on-error={}
 :do { add list=VU address=90.96.189.75/32 } on-error={}
+:do { add list=VU address=94.192.65.230/31 } on-error={}
+:do { add list=VU address=94.192.67.230/31 } on-error={}
+:do { add list=VU address=94.192.69.230/31 } on-error={}
+:do { add list=VU address=94.192.71.230/31 } on-error={}
+:do { add list=VU address=94.192.73.242/31 } on-error={}
+:do { add list=VU address=94.192.75.242/31 } on-error={}
+:do { add list=VU address=94.192.77.242/31 } on-error={}
 :do { add list=VU address=103.7.197.0/24 } on-error={}
 :do { add list=VU address=103.16.15.0/24 } on-error={}
 :do { add list=VU address=103.20.232.0/23 } on-error={}

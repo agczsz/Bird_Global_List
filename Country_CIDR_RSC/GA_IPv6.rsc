@@ -26,6 +26,14 @@
 :do { add list=GA address=2a02:26f7:ee8c:4000::/64 } on-error={}
 :do { add list=GA address=2a02:26f7:ee8c:c240::/64 } on-error={}
 :do { add list=GA address=2a02:26f7:ee8d:4000::/64 } on-error={}
+:do { add list=GA address=2a04:4e41:80:7000::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:84:7000::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:88:7000::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:90:6e00::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:92:6e00::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:94:6e00::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:98:6e00::/56 } on-error={}
+:do { add list=GA address=2a04:4e41:9c:6e00::/56 } on-error={}
 :do { add list=GA address=2a04:4e41:20a::/48 } on-error={}
 :do { add list=GA address=2a04:4e41:806::/48 } on-error={}
 :do { add list=GA address=2a04:4e41:181b::/48 } on-error={}
@@ -65,7 +73,6 @@
 :do { add list=GA address=2a14:2d45:4b00::/40 } on-error={}
 :do { add list=GA address=2a14:67c2:821::/48 } on-error={}
 :do { add list=GA address=2c0f:3800::/32 } on-error={}
-:do { add list=GA address=2c0f:4e00:f61:7::591/128 } on-error={}
 :do { add list=GA address=2c0f:4e00:87f0:981b::/64 } on-error={}
 :do { add list=GA address=2c0f:4e00:c000::/35 } on-error={}
 :do { add list=GA address=2c0f:5c80::/32 } on-error={}

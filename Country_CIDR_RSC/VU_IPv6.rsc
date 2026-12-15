@@ -171,6 +171,14 @@
 :do { add list=VU address=2a02:26f7:f208:4000::/64 } on-error={}
 :do { add list=VU address=2a02:26f7:f208:c940::/64 } on-error={}
 :do { add list=VU address=2a02:26f7:f209:4000::/64 } on-error={}
+:do { add list=VU address=2a04:4e41:80:ed00::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:84:ed00::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:88:ed00::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:90:e700::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:92:e700::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:94:e700::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:98:e700::/56 } on-error={}
+:do { add list=VU address=2a04:4e41:9c:e700::/56 } on-error={}
 :do { add list=VU address=2a04:4e41:303::/48 } on-error={}
 :do { add list=VU address=2a04:4e41:402f:1000::/52 } on-error={}
 :do { add list=VU address=2a04:4e41:403f:1000::/52 } on-error={}

@@ -2,12 +2,19 @@
 /ip firewall address-list
 :do { add list=ST address=5.62.63.100/30 } on-error={}
 :do { add list=ST address=69.195.161.228/31 } on-error={}
+:do { add list=ST address=87.81.255.158/31 } on-error={}
 :do { add list=ST address=90.96.176.242/32 } on-error={}
+:do { add list=ST address=94.192.65.158/31 } on-error={}
+:do { add list=ST address=94.192.67.158/31 } on-error={}
+:do { add list=ST address=94.192.69.158/31 } on-error={}
+:do { add list=ST address=94.192.71.158/31 } on-error={}
+:do { add list=ST address=94.192.73.168/31 } on-error={}
+:do { add list=ST address=94.192.75.168/31 } on-error={}
+:do { add list=ST address=94.192.77.168/31 } on-error={}
 :do { add list=ST address=102.201.20.0/22 } on-error={}
 :do { add list=ST address=102.202.92.0/22 } on-error={}
 :do { add list=ST address=102.206.44.0/22 } on-error={}
 :do { add list=ST address=102.211.178.71/32 } on-error={}
-:do { add list=ST address=102.220.216.149/32 } on-error={}
 :do { add list=ST address=102.223.54.165/32 } on-error={}
 :do { add list=ST address=104.28.13.46/31 } on-error={}
 :do { add list=ST address=104.28.13.48/32 } on-error={}
@@ -30,6 +37,7 @@
 :do { add list=ST address=104.29.192.246/31 } on-error={}
 :do { add list=ST address=136.22.16.194/32 } on-error={}
 :do { add list=ST address=136.23.0.134/32 } on-error={}
+:do { add list=ST address=136.23.2.63/32 } on-error={}
 :do { add list=ST address=140.248.40.190/31 } on-error={}
 :do { add list=ST address=140.248.57.208/32 } on-error={}
 :do { add list=ST address=140.248.58.208/32 } on-error={}
@@ -60,8 +68,6 @@
 :do { add list=ST address=184.104.231.124/32 } on-error={}
 :do { add list=ST address=184.104.231.127/32 } on-error={}
 :do { add list=ST address=185.10.167.93/32 } on-error={}
-:do { add list=ST address=185.35.140.67/32 } on-error={}
-:do { add list=ST address=185.35.140.83/32 } on-error={}
 :do { add list=ST address=195.8.8.28/32 } on-error={}
 :do { add list=ST address=197.159.160.0/19 } on-error={}
 :do { add list=ST address=216.66.84.56/32 } on-error={}

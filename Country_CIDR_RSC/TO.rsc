@@ -4,7 +4,15 @@
 :do { add list=TO address=5.62.58.208/30 } on-error={}
 :do { add list=TO address=43.255.148.0/22 } on-error={}
 :do { add list=TO address=69.195.187.54/31 } on-error={}
+:do { add list=TO address=87.81.255.206/31 } on-error={}
 :do { add list=TO address=90.96.189.155/32 } on-error={}
+:do { add list=TO address=94.192.65.206/31 } on-error={}
+:do { add list=TO address=94.192.67.206/31 } on-error={}
+:do { add list=TO address=94.192.69.206/31 } on-error={}
+:do { add list=TO address=94.192.71.206/31 } on-error={}
+:do { add list=TO address=94.192.73.218/31 } on-error={}
+:do { add list=TO address=94.192.75.218/31 } on-error={}
+:do { add list=TO address=94.192.77.218/31 } on-error={}
 :do { add list=TO address=103.54.78.0/23 } on-error={}
 :do { add list=TO address=103.134.118.0/24 } on-error={}
 :do { add list=TO address=103.154.96.0/23 } on-error={}

@@ -9,6 +9,7 @@
 :do { add list=GW address=2606:40:22e1:8000::/54 } on-error={}
 :do { add list=GW address=2606:40:2385:9400::/54 } on-error={}
 :do { add list=GW address=2606:40:2971:f000::/54 } on-error={}
+:do { add list=GW address=2606:40:2978:d400::/54 } on-error={}
 :do { add list=GW address=2606:54c0:3900::/45 } on-error={}
 :do { add list=GW address=2606:54c1:1:2f7::/64 } on-error={}
 :do { add list=GW address=2606:54c3:0:7a6::/64 } on-error={}
@@ -29,6 +30,14 @@
 :do { add list=GW address=2a02:26f7:cbcc:4000::/64 } on-error={}
 :do { add list=GW address=2a02:26f7:cbcc:c340::/64 } on-error={}
 :do { add list=GW address=2a02:26f7:cbcd:4000::/64 } on-error={}
+:do { add list=GW address=2a04:4e41:80:7900::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:84:7900::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:88:7900::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:90:7700::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:92:7700::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:94:7700::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:98:7700::/56 } on-error={}
+:do { add list=GW address=2a04:4e41:9c:7700::/56 } on-error={}
 :do { add list=GW address=2a04:4e41:1313::/48 } on-error={}
 :do { add list=GW address=2a04:4e41:4025:c000::/52 } on-error={}
 :do { add list=GW address=2a04:4e41:4035:c000::/52 } on-error={}

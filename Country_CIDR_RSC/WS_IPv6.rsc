@@ -66,6 +66,14 @@
 :do { add list=WS address=2a02:26f7:f188:4000::/64 } on-error={}
 :do { add list=WS address=2a02:26f7:f188:c980::/64 } on-error={}
 :do { add list=WS address=2a02:26f7:f189:4000::/64 } on-error={}
+:do { add list=WS address=2a04:4e41:80:c600::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:84:c600::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:88:c600::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:90:c100::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:92:c100::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:94:c100::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:98:c100::/56 } on-error={}
+:do { add list=WS address=2a04:4e41:9c:c100::/56 } on-error={}
 :do { add list=WS address=2a04:4e41:2612::/48 } on-error={}
 :do { add list=WS address=2a04:4e41:402f:3000::/52 } on-error={}
 :do { add list=WS address=2a04:4e41:403f:3000::/52 } on-error={}

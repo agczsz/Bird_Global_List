@@ -26,6 +26,14 @@
 :do { add list=SS address=2a02:26f7:db10:4000::/64 } on-error={}
 :do { add list=SS address=2a02:26f7:db10:c7c0::/64 } on-error={}
 :do { add list=SS address=2a02:26f7:db11:4000::/64 } on-error={}
+:do { add list=SS address=2a04:4e41:80:d400::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:84:d400::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:88:d400::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:90:cf00::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:92:cf00::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:94:cf00::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:98:cf00::/56 } on-error={}
+:do { add list=SS address=2a04:4e41:9c:cf00::/56 } on-error={}
 :do { add list=SS address=2a04:4e41:1329::/48 } on-error={}
 :do { add list=SS address=2a04:4e41:402c:f000::/52 } on-error={}
 :do { add list=SS address=2a04:4e41:403c:f000::/52 } on-error={}

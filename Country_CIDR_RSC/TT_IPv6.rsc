@@ -38,7 +38,7 @@
 :do { add list=TT address=2803:c1d0::/32 } on-error={}
 :do { add list=TT address=2803:cd80::/33 } on-error={}
 :do { add list=TT address=2803:cd80:8000::/33 } on-error={}
-:do { add list=TT address=2803:f950:0:502:190:242:180:45/128 } on-error={}
+:do { add list=TT address=2803:f950:0:502::/64 } on-error={}
 :do { add list=TT address=2a02:26f7:f700:4000::/64 } on-error={}
 :do { add list=TT address=2a02:26f7:f700:4d80::/62 } on-error={}
 :do { add list=TT address=2a02:26f7:f700:4d84::/63 } on-error={}
@@ -55,6 +55,14 @@
 :do { add list=TT address=2a02:26f7:f710:4d80::/62 } on-error={}
 :do { add list=TT address=2a02:26f7:f710:4d84::/63 } on-error={}
 :do { add list=TT address=2a02:26f7:f711:4000::/64 } on-error={}
+:do { add list=TT address=2a04:4e41:80:e200::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:84:e200::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:88:e200::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:90:dc00::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:92:dc00::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:94:dc00::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:98:dc00::/56 } on-error={}
+:do { add list=TT address=2a04:4e41:9c:dc00::/56 } on-error={}
 :do { add list=TT address=2a04:4e41:3600:9000::/52 } on-error={}
 :do { add list=TT address=2a04:4e41:3624::/48 } on-error={}
 :do { add list=TT address=2a04:4e41:3a00:e000::/52 } on-error={}

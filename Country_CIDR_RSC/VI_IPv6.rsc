@@ -110,6 +110,15 @@
 :do { add list=VI address=2a04:4e41:721d::/48 } on-error={}
 :do { add list=VI address=2a05:dfc1:8c2e::/48 } on-error={}
 :do { add list=VI address=2a07:d887:ee00::/40 } on-error={}
+:do { add list=VI address=2a09:3f00:3c00::/46 } on-error={}
+:do { add list=VI address=2a09:3f00:3c04::/48 } on-error={}
+:do { add list=VI address=2a09:3f00:3c07::/48 } on-error={}
+:do { add list=VI address=2a09:3f00:3c08::/47 } on-error={}
+:do { add list=VI address=2a09:3f00:3c0b::/48 } on-error={}
+:do { add list=VI address=2a09:3f00:3c0d::/48 } on-error={}
+:do { add list=VI address=2a09:3f00:3c0e::/48 } on-error={}
+:do { add list=VI address=2a09:3f00:3c1f:f600::/55 } on-error={}
+:do { add list=VI address=2a09:3f00:3c1f:f800::/55 } on-error={}
 :do { add list=VI address=2a09:3f00:3c34::/47 } on-error={}
 :do { add list=VI address=2a09:3f00:3c38::/45 } on-error={}
 :do { add list=VI address=2a09:3f00:3c40::/47 } on-error={}
@@ -198,7 +207,8 @@
 :do { add list=VI address=2a14:2d45:ee00::/40 } on-error={}
 :do { add list=VI address=2a14:67c1:b6ee::/48 } on-error={}
 :do { add list=VI address=2a14:67c2:83e::/48 } on-error={}
-:do { add list=VI address=2a14:7581:3b00::/40 } on-error={}
+:do { add list=VI address=2a14:7581:3b60::/43 } on-error={}
+:do { add list=VI address=2a14:7581:3b80::/41 } on-error={}
 :do { add list=VI address=2a14:7581:9f60:1::/64 } on-error={}
 :do { add list=VI address=2a14:7581:9f60:2::/63 } on-error={}
 :do { add list=VI address=2a14:7581:9f60:4::/62 } on-error={}
@@ -218,5 +228,4 @@
 :do { add list=VI address=2a14:7581:9f61::/48 } on-error={}
 :do { add list=VI address=2a14:7581:9f62::/47 } on-error={}
 :do { add list=VI address=2a14:7581:9f64::/46 } on-error={}
-:do { add list=VI address=2a14:c380:27::/48 } on-error={}
-:do { add list=VI address=2a14:c380:28::/47 } on-error={}
+:do { add list=VI address=2a14:c380:29::/48 } on-error={}

@@ -25,6 +25,14 @@
 :do { add list=CG address=2a02:26f7:f00c:caa0::/63 } on-error={}
 :do { add list=CG address=2a02:26f7:f00d:4000::/64 } on-error={}
 :do { add list=CG address=2a03:31c0:400::/40 } on-error={}
+:do { add list=CG address=2a04:4e41:80:5900::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:84:5900::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:88:5900::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:90:5800::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:92:5800::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:94:5800::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:98:5800::/56 } on-error={}
+:do { add list=CG address=2a04:4e41:9c:5800::/56 } on-error={}
 :do { add list=CG address=2a04:4e41:1e7::/48 } on-error={}
 :do { add list=CG address=2a04:4e41:12c5::/48 } on-error={}
 :do { add list=CG address=2a04:4e41:130a::/48 } on-error={}

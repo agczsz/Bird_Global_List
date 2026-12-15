@@ -6,7 +6,15 @@
 :do { add list=SB address=14.137.36.0/24 } on-error={}
 :do { add list=SB address=57.71.32.0/20 } on-error={}
 :do { add list=SB address=69.195.172.46/31 } on-error={}
+:do { add list=SB address=87.81.255.176/31 } on-error={}
 :do { add list=SB address=90.96.182.23/32 } on-error={}
+:do { add list=SB address=94.192.65.176/31 } on-error={}
+:do { add list=SB address=94.192.67.176/31 } on-error={}
+:do { add list=SB address=94.192.69.176/31 } on-error={}
+:do { add list=SB address=94.192.71.176/31 } on-error={}
+:do { add list=SB address=94.192.73.186/31 } on-error={}
+:do { add list=SB address=94.192.75.186/31 } on-error={}
+:do { add list=SB address=94.192.77.186/31 } on-error={}
 :do { add list=SB address=103.2.88.0/22 } on-error={}
 :do { add list=SB address=103.9.50.0/24 } on-error={}
 :do { add list=SB address=103.21.230.0/23 } on-error={}

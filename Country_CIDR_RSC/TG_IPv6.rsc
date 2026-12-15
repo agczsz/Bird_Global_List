@@ -30,6 +30,14 @@
 :do { add list=TG address=2a02:26f7:c44c:4000::/64 } on-error={}
 :do { add list=TG address=2a02:26f7:c44c:c860::/64 } on-error={}
 :do { add list=TG address=2a02:26f7:c44d:4000::/64 } on-error={}
+:do { add list=TG address=2a04:4e41:80:e000::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:84:e000::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:88:e000::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:90:da00::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:92:da00::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:94:da00::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:98:da00::/56 } on-error={}
+:do { add list=TG address=2a04:4e41:9c:da00::/56 } on-error={}
 :do { add list=TG address=2a04:4e41:813::/48 } on-error={}
 :do { add list=TG address=2a04:4e41:132c::/48 } on-error={}
 :do { add list=TG address=2a04:4e41:1622::/48 } on-error={}

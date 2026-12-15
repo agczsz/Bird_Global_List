@@ -112,6 +112,14 @@
 :do { add list=FJ address=2a02:26f7:f60c:4000::/64 } on-error={}
 :do { add list=FJ address=2a02:26f7:f60c:c220::/64 } on-error={}
 :do { add list=FJ address=2a02:26f7:f60d:4000::/64 } on-error={}
+:do { add list=FJ address=2a04:4e41:80:6d00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:84:6d00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:88:6d00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:90:6b00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:92:6b00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:94:6b00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:98:6b00::/56 } on-error={}
+:do { add list=FJ address=2a04:4e41:9c:6b00::/56 } on-error={}
 :do { add list=FJ address=2a04:4e41:260a::/48 } on-error={}
 :do { add list=FJ address=2a04:4e41:4024:6000::/52 } on-error={}
 :do { add list=FJ address=2a04:4e41:4034:6000::/52 } on-error={}

@@ -6,10 +6,7 @@
 :do { add list=CU address=57.74.110.0/23 } on-error={}
 :do { add list=CU address=63.245.90.205/32 } on-error={}
 :do { add list=CU address=81.52.186.186/32 } on-error={}
-:do { add list=CU address=89.221.37.132/31 } on-error={}
-:do { add list=CU address=89.221.37.139/32 } on-error={}
 :do { add list=CU address=89.221.37.162/32 } on-error={}
-:do { add list=CU address=89.221.37.164/30 } on-error={}
 :do { add list=CU address=89.221.37.181/32 } on-error={}
 :do { add list=CU address=89.221.37.183/32 } on-error={}
 :do { add list=CU address=104.28.9.57/32 } on-error={}
@@ -79,6 +76,8 @@
 :do { add list=CU address=185.112.133.12/32 } on-error={}
 :do { add list=CU address=190.6.64.0/19 } on-error={}
 :do { add list=CU address=190.15.144.0/20 } on-error={}
+:do { add list=CU address=190.92.53.128/32 } on-error={}
+:do { add list=CU address=190.92.53.130/31 } on-error={}
 :do { add list=CU address=190.92.112.0/20 } on-error={}
 :do { add list=CU address=190.98.157.40/29 } on-error={}
 :do { add list=CU address=190.98.157.48/28 } on-error={}
@@ -101,9 +100,11 @@
 :do { add list=CU address=200.123.198.224/27 } on-error={}
 :do { add list=CU address=201.220.192.0/19 } on-error={}
 :do { add list=CU address=204.110.58.25/32 } on-error={}
+:do { add list=CU address=204.110.58.29/32 } on-error={}
 :do { add list=CU address=204.110.58.33/32 } on-error={}
 :do { add list=CU address=204.110.58.37/32 } on-error={}
 :do { add list=CU address=204.110.58.41/32 } on-error={}
+:do { add list=CU address=204.110.58.45/32 } on-error={}
 :do { add list=CU address=204.110.58.49/32 } on-error={}
 :do { add list=CU address=204.110.58.57/32 } on-error={}
 :do { add list=CU address=204.110.58.65/32 } on-error={}
@@ -117,7 +118,3 @@
 :do { add list=CU address=204.110.58.117/32 } on-error={}
 :do { add list=CU address=204.110.58.121/32 } on-error={}
 :do { add list=CU address=204.110.58.145/32 } on-error={}
-:do { add list=CU address=204.110.58.193/32 } on-error={}
-:do { add list=CU address=204.110.58.209/32 } on-error={}
-:do { add list=CU address=204.110.58.233/32 } on-error={}
-:do { add list=CU address=204.110.58.249/32 } on-error={}

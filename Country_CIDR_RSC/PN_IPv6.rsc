@@ -21,6 +21,7 @@
 :do { add list=PN address=2a09:bac4:1598::/45 } on-error={}
 :do { add list=PN address=2a0d:2684:b5::/48 } on-error={}
 :do { add list=PN address=2a0e:4001:9ff:b0::/64 } on-error={}
+:do { add list=PN address=2a0e:4003:bb79:62f3::/64 } on-error={}
 :do { add list=PN address=2a0f:1cc1:fe20::/44 } on-error={}
 :do { add list=PN address=2a10:24c0:4444::/48 } on-error={}
 :do { add list=PN address=2a10:24c0:63c4::/48 } on-error={}

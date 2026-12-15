@@ -1,6 +1,7 @@
 /log info "Loading ET IPv4 Address List"
 /ip firewall address-list
 :do { add list=ET address=5.62.62.124/30 } on-error={}
+:do { add list=ET address=5.154.154.242/32 } on-error={}
 :do { add list=ET address=9.170.98.0/23 } on-error={}
 :do { add list=ET address=41.79.199.114/32 } on-error={}
 :do { add list=ET address=41.79.199.126/32 } on-error={}
@@ -17,7 +18,19 @@
 :do { add list=ET address=77.70.158.96/29 } on-error={}
 :do { add list=ET address=80.88.132.176/29 } on-error={}
 :do { add list=ET address=84.254.155.0/24 } on-error={}
+:do { add list=ET address=87.81.249.162/31 } on-error={}
+:do { add list=ET address=87.81.250.162/31 } on-error={}
+:do { add list=ET address=87.81.251.162/31 } on-error={}
+:do { add list=ET address=87.81.253.162/31 } on-error={}
+:do { add list=ET address=87.81.254.236/31 } on-error={}
 :do { add list=ET address=90.96.190.88/32 } on-error={}
+:do { add list=ET address=94.192.64.236/31 } on-error={}
+:do { add list=ET address=94.192.66.236/31 } on-error={}
+:do { add list=ET address=94.192.68.236/31 } on-error={}
+:do { add list=ET address=94.192.70.236/31 } on-error={}
+:do { add list=ET address=94.192.72.240/31 } on-error={}
+:do { add list=ET address=94.192.74.240/31 } on-error={}
+:do { add list=ET address=94.192.76.240/31 } on-error={}
 :do { add list=ET address=98.97.160.0/23 } on-error={}
 :do { add list=ET address=99.196.217.208/29 } on-error={}
 :do { add list=ET address=102.64.100.0/24 } on-error={}
@@ -65,9 +78,18 @@
 :do { add list=ET address=140.248.63.68/32 } on-error={}
 :do { add list=ET address=146.75.166.46/31 } on-error={}
 :do { add list=ET address=146.75.174.8/31 } on-error={}
-:do { add list=ET address=149.11.240.191/32 } on-error={}
-:do { add list=ET address=149.11.242.90/32 } on-error={}
-:do { add list=ET address=154.209.21.0/24 } on-error={}
+:do { add list=ET address=154.209.21.0/29 } on-error={}
+:do { add list=ET address=154.209.21.8/32 } on-error={}
+:do { add list=ET address=154.209.21.10/31 } on-error={}
+:do { add list=ET address=154.209.21.12/32 } on-error={}
+:do { add list=ET address=154.209.21.14/31 } on-error={}
+:do { add list=ET address=154.209.21.16/30 } on-error={}
+:do { add list=ET address=154.209.21.20/32 } on-error={}
+:do { add list=ET address=154.209.21.22/31 } on-error={}
+:do { add list=ET address=154.209.21.24/29 } on-error={}
+:do { add list=ET address=154.209.21.32/27 } on-error={}
+:do { add list=ET address=154.209.21.64/26 } on-error={}
+:do { add list=ET address=154.209.21.128/25 } on-error={}
 :do { add list=ET address=157.167.99.0/24 } on-error={}
 :do { add list=ET address=159.26.127.44/30 } on-error={}
 :do { add list=ET address=162.120.135.3/32 } on-error={}
@@ -87,6 +109,7 @@
 :do { add list=ET address=164.137.228.0/24 } on-error={}
 :do { add list=ET address=164.160.184.0/22 } on-error={}
 :do { add list=ET address=165.220.244.144/29 } on-error={}
+:do { add list=ET address=169.159.194.130/32 } on-error={}
 :do { add list=ET address=172.224.230.80/28 } on-error={}
 :do { add list=ET address=172.224.230.96/31 } on-error={}
 :do { add list=ET address=172.225.116.160/31 } on-error={}
@@ -115,7 +138,6 @@
 :do { add list=ET address=197.156.64.0/18 } on-error={}
 :do { add list=ET address=197.234.95.0/24 } on-error={}
 :do { add list=ET address=198.45.246.16/29 } on-error={}
-:do { add list=ET address=206.224.70.254/32 } on-error={}
 :do { add list=ET address=212.165.241.0/31 } on-error={}
 :do { add list=ET address=212.165.241.3/32 } on-error={}
 :do { add list=ET address=212.165.241.4/30 } on-error={}
@@ -140,8 +162,8 @@
 :do { add list=ET address=212.165.241.208/28 } on-error={}
 :do { add list=ET address=212.165.241.224/28 } on-error={}
 :do { add list=ET address=212.165.241.240/29 } on-error={}
-:do { add list=ET address=212.165.241.248/30 } on-error={}
+:do { add list=ET address=212.165.241.248/32 } on-error={}
+:do { add list=ET address=212.165.241.250/31 } on-error={}
 :do { add list=ET address=212.165.241.252/32 } on-error={}
 :do { add list=ET address=212.165.241.254/32 } on-error={}
 :do { add list=ET address=213.55.64.0/18 } on-error={}
-:do { add list=ET address=217.28.40.0/23 } on-error={}

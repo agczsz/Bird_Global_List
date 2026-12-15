@@ -114,6 +114,14 @@
 :do { add list=MV address=2a02:26f7:ba88:4000::/64 } on-error={}
 :do { add list=MV address=2a02:26f7:ba88:c5c0::/64 } on-error={}
 :do { add list=MV address=2a02:26f7:ba89:4000::/64 } on-error={}
+:do { add list=MV address=2a04:4e41:80:9c00::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:84:9c00::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:88:9c00::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:90:9800::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:92:9800::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:94:9800::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:98:9800::/56 } on-error={}
+:do { add list=MV address=2a04:4e41:9c:9800::/56 } on-error={}
 :do { add list=MV address=2a04:4e41:280d::/48 } on-error={}
 :do { add list=MV address=2a04:4e41:4029:a000::/52 } on-error={}
 :do { add list=MV address=2a04:4e41:4039:a000::/52 } on-error={}

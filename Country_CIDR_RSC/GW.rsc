@@ -3,7 +3,15 @@
 :do { add list=GW address=5.62.62.160/30 } on-error={}
 :do { add list=GW address=69.195.183.28/31 } on-error={}
 :do { add list=GW address=84.254.160.0/24 } on-error={}
+:do { add list=GW address=87.81.255.6/31 } on-error={}
 :do { add list=GW address=90.96.187.142/32 } on-error={}
+:do { add list=GW address=94.192.65.6/31 } on-error={}
+:do { add list=GW address=94.192.67.6/31 } on-error={}
+:do { add list=GW address=94.192.69.6/31 } on-error={}
+:do { add list=GW address=94.192.71.6/31 } on-error={}
+:do { add list=GW address=94.192.73.10/31 } on-error={}
+:do { add list=GW address=94.192.75.10/31 } on-error={}
+:do { add list=GW address=94.192.77.10/31 } on-error={}
 :do { add list=GW address=102.201.160.0/22 } on-error={}
 :do { add list=GW address=102.219.174.0/23 } on-error={}
 :do { add list=GW address=104.28.10.110/31 } on-error={}
@@ -28,6 +36,7 @@
 :do { add list=GW address=104.29.203.127/32 } on-error={}
 :do { add list=GW address=104.29.203.128/31 } on-error={}
 :do { add list=GW address=136.23.0.124/32 } on-error={}
+:do { add list=GW address=136.23.2.53/32 } on-error={}
 :do { add list=GW address=136.23.5.101/32 } on-error={}
 :do { add list=GW address=136.23.26.90/32 } on-error={}
 :do { add list=GW address=140.248.40.128/31 } on-error={}
@@ -60,8 +69,9 @@
 :do { add list=GW address=197.214.88.0/24 } on-error={}
 :do { add list=GW address=197.214.89.9/32 } on-error={}
 :do { add list=GW address=197.214.89.12/32 } on-error={}
-:do { add list=GW address=197.214.89.14/31 } on-error={}
+:do { add list=GW address=197.214.89.15/32 } on-error={}
 :do { add list=GW address=197.214.89.17/32 } on-error={}
+:do { add list=GW address=197.214.89.18/32 } on-error={}
 :do { add list=GW address=197.214.89.26/32 } on-error={}
 :do { add list=GW address=197.214.89.28/32 } on-error={}
 :do { add list=GW address=197.214.89.31/32 } on-error={}
@@ -77,6 +87,7 @@
 :do { add list=GW address=197.214.89.78/31 } on-error={}
 :do { add list=GW address=197.214.89.80/30 } on-error={}
 :do { add list=GW address=197.214.89.85/32 } on-error={}
+:do { add list=GW address=197.214.89.93/32 } on-error={}
 :do { add list=GW address=197.214.89.97/32 } on-error={}
 :do { add list=GW address=197.214.89.99/32 } on-error={}
 :do { add list=GW address=197.214.89.101/32 } on-error={}

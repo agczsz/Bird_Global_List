@@ -1,6 +1,5 @@
 /log info "Loading NI IPv4 Address List"
 /ip firewall address-list
-:do { add list=NI address=4.59.88.98/32 } on-error={}
 :do { add list=NI address=5.62.56.148/30 } on-error={}
 :do { add list=NI address=5.62.58.140/30 } on-error={}
 :do { add list=NI address=38.226.160.0/20 } on-error={}
@@ -34,9 +33,17 @@
 :do { add list=NI address=69.195.163.154/31 } on-error={}
 :do { add list=NI address=69.195.163.156/31 } on-error={}
 :do { add list=NI address=70.35.150.192/26 } on-error={}
+:do { add list=NI address=87.81.255.112/31 } on-error={}
 :do { add list=NI address=87.120.108.0/32 } on-error={}
 :do { add list=NI address=90.96.177.205/32 } on-error={}
 :do { add list=NI address=90.96.177.206/32 } on-error={}
+:do { add list=NI address=94.192.65.112/31 } on-error={}
+:do { add list=NI address=94.192.67.112/31 } on-error={}
+:do { add list=NI address=94.192.69.112/31 } on-error={}
+:do { add list=NI address=94.192.71.112/31 } on-error={}
+:do { add list=NI address=94.192.73.120/31 } on-error={}
+:do { add list=NI address=94.192.75.120/31 } on-error={}
+:do { add list=NI address=94.192.77.120/31 } on-error={}
 :do { add list=NI address=98.97.50.0/23 } on-error={}
 :do { add list=NI address=104.28.12.27/32 } on-error={}
 :do { add list=NI address=104.28.12.28/31 } on-error={}
@@ -273,7 +280,6 @@
 :do { add list=NI address=190.181.160.0/19 } on-error={}
 :do { add list=NI address=190.184.0.0/17 } on-error={}
 :do { add list=NI address=190.212.0.0/16 } on-error={}
-:do { add list=NI address=190.242.173.87/32 } on-error={}
 :do { add list=NI address=190.242.176.36/30 } on-error={}
 :do { add list=NI address=190.242.176.40/29 } on-error={}
 :do { add list=NI address=190.242.176.48/28 } on-error={}

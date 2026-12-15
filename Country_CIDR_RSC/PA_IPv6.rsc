@@ -4,6 +4,7 @@
 :do { add list=PA address=2001:470:24:31a::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:144::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:15a::/64 } on-error={}
+:do { add list=PA address=2001:470:1f2f:153::/64 } on-error={}
 :do { add list=PA address=2001:470:6222::/48 } on-error={}
 :do { add list=PA address=2001:470:62a4::/48 } on-error={}
 :do { add list=PA address=2001:470:b808::/48 } on-error={}
@@ -16,7 +17,7 @@
 :do { add list=PA address=2001:550:0:1000::9a36:a242/128 } on-error={}
 :do { add list=PA address=2001:550:1:332::/64 } on-error={}
 :do { add list=PA address=2001:13b3:4000::/34 } on-error={}
-:do { add list=PA address=2001:13b4:1400::/64 } on-error={}
+:do { add list=PA address=2001:13b4:1400::/63 } on-error={}
 :do { add list=PA address=2001:13b4:1800:4::4/128 } on-error={}
 :do { add list=PA address=2001:1498:1::32:137/128 } on-error={}
 :do { add list=PA address=2001:1498:1::100:51/128 } on-error={}
@@ -81,6 +82,7 @@
 :do { add list=PA address=2607:f438:0:1:63:245:5:70/128 } on-error={}
 :do { add list=PA address=2607:f438:0:1:63:245:79:67/128 } on-error={}
 :do { add list=PA address=2607:f438:0:1:69:79:100:29/128 } on-error={}
+:do { add list=PA address=2607:f438:0:1:69:79:100:99/128 } on-error={}
 :do { add list=PA address=2607:f438:0:3403:190:242:140:122/127 } on-error={}
 :do { add list=PA address=2607:f438:0:3403:190:242:140:151/128 } on-error={}
 :do { add list=PA address=2620:171:c6::/48 } on-error={}
@@ -281,6 +283,7 @@
 :do { add list=PA address=2803:fb00::/32 } on-error={}
 :do { add list=PA address=2804:5330:2:b::/64 } on-error={}
 :do { add list=PA address=2804:5330:405::/48 } on-error={}
+:do { add list=PA address=2806:281:8000:1::e/128 } on-error={}
 :do { add list=PA address=2a02:26f7:e800:4000::/64 } on-error={}
 :do { add list=PA address=2a02:26f7:e800:4ac0::/61 } on-error={}
 :do { add list=PA address=2a02:26f7:e801:4000::/64 } on-error={}
@@ -298,6 +301,14 @@
 :do { add list=PA address=2a02:26f7:e811:4000::/64 } on-error={}
 :do { add list=PA address=2a02:29b8:abcd:3718::/64 } on-error={}
 :do { add list=PA address=2a03:90c0:5c0::/44 } on-error={}
+:do { add list=PA address=2a04:4e41:80:b800::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:84:b800::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:88:b800::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:90:b400::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:92:b400::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:94:b400::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:98:b400::/56 } on-error={}
+:do { add list=PA address=2a04:4e41:9c:b400::/56 } on-error={}
 :do { add list=PA address=2a04:4e41:3600:7000::/52 } on-error={}
 :do { add list=PA address=2a04:4e41:3621::/48 } on-error={}
 :do { add list=PA address=2a04:4e41:3a00:a000::/52 } on-error={}
@@ -341,6 +352,7 @@
 :do { add list=PA address=2a07:e000:41::/48 } on-error={}
 :do { add list=PA address=2a09:4ac0::/29 } on-error={}
 :do { add list=PA address=2a09:a700::/31 } on-error={}
+:do { add list=PA address=2a09:a702:b::/48 } on-error={}
 :do { add list=PA address=2a09:a702:c::/47 } on-error={}
 :do { add list=PA address=2a09:a702:f::/48 } on-error={}
 :do { add list=PA address=2a09:a702:18::/47 } on-error={}

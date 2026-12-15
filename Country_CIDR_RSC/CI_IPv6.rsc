@@ -48,6 +48,18 @@
 :do { add list=CI address=2a02:26f7:c248:4000::/64 } on-error={}
 :do { add list=CI address=2a02:26f7:c248:cac0::/63 } on-error={}
 :do { add list=CI address=2a02:26f7:c249:4000::/64 } on-error={}
+:do { add list=CI address=2a04:4e41:64:c200::/55 } on-error={}
+:do { add list=CI address=2a04:4e41:68:c200::/55 } on-error={}
+:do { add list=CI address=2a04:4e41:6c:c200::/55 } on-error={}
+:do { add list=CI address=2a04:4e41:74:c200::/55 } on-error={}
+:do { add list=CI address=2a04:4e41:80:5c00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:84:5c00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:88:5c00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:90:5b00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:92:5b00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:94:5b00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:98:5b00::/56 } on-error={}
+:do { add list=CI address=2a04:4e41:9c:5b00::/56 } on-error={}
 :do { add list=CI address=2a04:4e41:1300:1000::/52 } on-error={}
 :do { add list=CI address=2a04:4e41:130b::/48 } on-error={}
 :do { add list=CI address=2a04:4e41:1600:2000::/52 } on-error={}
@@ -81,7 +93,6 @@
 :do { add list=CI address=2a09:bac5:d618::/45 } on-error={}
 :do { add list=CI address=2a09:bac6:1e90::/45 } on-error={}
 :do { add list=CI address=2a09:bac6:d618::/45 } on-error={}
-:do { add list=CI address=2a0b:2080:109::/48 } on-error={}
 :do { add list=CI address=2a0b:2080:1a7::/48 } on-error={}
 :do { add list=CI address=2a0d:2684:2b::/48 } on-error={}
 :do { add list=CI address=2a0d:4900:0:225::/64 } on-error={}
@@ -101,7 +112,6 @@
 :do { add list=CI address=2a12:f381:a900::/40 } on-error={}
 :do { add list=CI address=2a12:f382:a900::/40 } on-error={}
 :do { add list=CI address=2a13:241:1200::/40 } on-error={}
-:do { add list=CI address=2a13:9500:1e4:22a::/64 } on-error={}
 :do { add list=CI address=2a14:2d45:2b00::/40 } on-error={}
 :do { add list=CI address=2a14:67c2:86c::/48 } on-error={}
 :do { add list=CI address=2c0e:7f80::/27 } on-error={}
@@ -162,6 +172,7 @@
 :do { add list=CI address=2c0f:ee00::96:3/128 } on-error={}
 :do { add list=CI address=2c0f:ee00::96:23/128 } on-error={}
 :do { add list=CI address=2c0f:ee00::96:25/128 } on-error={}
+:do { add list=CI address=2c0f:ee00::96:26/128 } on-error={}
 :do { add list=CI address=2c0f:ee00::96:36/128 } on-error={}
 :do { add list=CI address=2c0f:ee00::96:46/128 } on-error={}
 :do { add list=CI address=2c0f:ee00::96:244/128 } on-error={}

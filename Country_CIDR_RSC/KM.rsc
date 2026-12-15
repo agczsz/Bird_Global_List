@@ -21,7 +21,16 @@
 :do { add list=KM address=80.84.16.25/32 } on-error={}
 :do { add list=KM address=80.88.136.136/29 } on-error={}
 :do { add list=KM address=80.231.195.0/24 } on-error={}
+:do { add list=KM address=87.81.254.198/31 } on-error={}
 :do { add list=KM address=90.96.190.184/32 } on-error={}
+:do { add list=KM address=94.118.53.0/24 } on-error={}
+:do { add list=KM address=94.192.64.198/31 } on-error={}
+:do { add list=KM address=94.192.66.198/31 } on-error={}
+:do { add list=KM address=94.192.68.198/31 } on-error={}
+:do { add list=KM address=94.192.70.198/31 } on-error={}
+:do { add list=KM address=94.192.72.200/31 } on-error={}
+:do { add list=KM address=94.192.74.200/31 } on-error={}
+:do { add list=KM address=94.192.76.200/31 } on-error={}
 :do { add list=KM address=102.134.23.131/32 } on-error={}
 :do { add list=KM address=102.202.32.0/22 } on-error={}
 :do { add list=KM address=102.204.47.0/24 } on-error={}

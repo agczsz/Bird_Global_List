@@ -37,10 +37,12 @@
 :do { add list=BS address=2607:fe68:0:59::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:5a::/63 } on-error={}
 :do { add list=BS address=2607:fe68:0:5c::/63 } on-error={}
+:do { add list=BS address=2607:fe68:0:5e::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:61::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:62::/63 } on-error={}
 :do { add list=BS address=2607:fe68:0:64::/62 } on-error={}
 :do { add list=BS address=2607:fe68:0:68::/63 } on-error={}
+:do { add list=BS address=2607:fe68:0:6a::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:6c::/62 } on-error={}
 :do { add list=BS address=2607:fe68:0:70::/61 } on-error={}
 :do { add list=BS address=2607:fe68:0:78::/63 } on-error={}
@@ -125,6 +127,14 @@
 :do { add list=BS address=2a02:26f7:f818:41c0::/63 } on-error={}
 :do { add list=BS address=2a02:26f7:f818:41c2::/64 } on-error={}
 :do { add list=BS address=2a02:26f7:f819:4000::/64 } on-error={}
+:do { add list=BS address=2a04:4e41:80:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:84:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:88:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:90:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:92:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:94:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:98:3f00::/56 } on-error={}
+:do { add list=BS address=2a04:4e41:9c:3f00::/56 } on-error={}
 :do { add list=BS address=2a04:4e41:3400::/52 } on-error={}
 :do { add list=BS address=2a04:4e41:3413::/48 } on-error={}
 :do { add list=BS address=2a04:4e41:3a00::/52 } on-error={}

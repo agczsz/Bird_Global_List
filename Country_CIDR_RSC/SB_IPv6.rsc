@@ -6,6 +6,7 @@
 :do { add list=SB address=2001:df7:eb80::/48 } on-error={}
 :do { add list=SB address=2001:3786:5000:100::/56 } on-error={}
 :do { add list=SB address=2401:b60:1d20::/44 } on-error={}
+:do { add list=SB address=2403:e800:105:100::3e/128 } on-error={}
 :do { add list=SB address=2405:1cc0::/32 } on-error={}
 :do { add list=SB address=2405:4cc1:c00::/40 } on-error={}
 :do { add list=SB address=2405:8300::/32 } on-error={}
@@ -34,6 +35,14 @@
 :do { add list=SB address=2a02:26f7:f308:4000::/64 } on-error={}
 :do { add list=SB address=2a02:26f7:f308:c720::/64 } on-error={}
 :do { add list=SB address=2a02:26f7:f309:4000::/64 } on-error={}
+:do { add list=SB address=2a04:4e41:80:d100::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:84:d100::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:88:d100::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:90:cc00::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:92:cc00::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:94:cc00::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:98:cc00::/56 } on-error={}
+:do { add list=SB address=2a04:4e41:9c:cc00::/56 } on-error={}
 :do { add list=SB address=2a04:4e41:280f::/48 } on-error={}
 :do { add list=SB address=2a04:4e41:402c:1000::/52 } on-error={}
 :do { add list=SB address=2a04:4e41:403c:1000::/52 } on-error={}

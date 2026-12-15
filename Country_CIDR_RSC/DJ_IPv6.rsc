@@ -1,7 +1,6 @@
 /log info "Loading DJ IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=DJ address=2001:470:0:164::/64 } on-error={}
-:do { add list=DJ address=2001:470:0:281::2/128 } on-error={}
 :do { add list=DJ address=2001:470:0:43d::2/128 } on-error={}
 :do { add list=DJ address=2001:470:0:764::2/128 } on-error={}
 :do { add list=DJ address=2001:7f8:36::790e:0:1/128 } on-error={}
@@ -20,6 +19,7 @@
 :do { add list=DJ address=2606:40:230e::/54 } on-error={}
 :do { add list=DJ address=2606:40:294f:ec00::/54 } on-error={}
 :do { add list=DJ address=2606:40:2971:d400::/54 } on-error={}
+:do { add list=DJ address=2606:40:2978:b800::/54 } on-error={}
 :do { add list=DJ address=2606:40:2980:400::/54 } on-error={}
 :do { add list=DJ address=2606:54c0:2fd8::/45 } on-error={}
 :do { add list=DJ address=2606:54c1:1:ef::/64 } on-error={}
@@ -34,6 +34,14 @@
 :do { add list=DJ address=2a02:26f7:c84c:4000::/64 } on-error={}
 :do { add list=DJ address=2a02:26f7:c84c:c1a0::/64 } on-error={}
 :do { add list=DJ address=2a02:26f7:c84d:4000::/64 } on-error={}
+:do { add list=DJ address=2a04:4e41:80:6200::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:84:6200::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:88:6200::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:90:6000::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:92:6000::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:94:6000::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:98:6000::/56 } on-error={}
+:do { add list=DJ address=2a04:4e41:9c:6000::/56 } on-error={}
 :do { add list=DJ address=2a04:4e41:140f::/48 } on-error={}
 :do { add list=DJ address=2a04:4e41:1814::/48 } on-error={}
 :do { add list=DJ address=2a04:4e41:4023:9000::/52 } on-error={}

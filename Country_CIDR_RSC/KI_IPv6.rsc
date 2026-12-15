@@ -53,6 +53,14 @@
 :do { add list=KI address=2a02:26f7:f5c7:4000::/64 } on-error={}
 :do { add list=KI address=2a02:26f7:f5c8:4000::/64 } on-error={}
 :do { add list=KI address=2a02:26f7:f5c9:4000::/64 } on-error={}
+:do { add list=KI address=2a04:4e41:80:8b00::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:84:8b00::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:88:8b00::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:90:8800::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:92:8800::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:94:8800::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:98:8800::/56 } on-error={}
+:do { add list=KI address=2a04:4e41:9c:8800::/56 } on-error={}
 :do { add list=KI address=2a04:4e41:280b::/48 } on-error={}
 :do { add list=KI address=2a04:4e41:4027:5000::/52 } on-error={}
 :do { add list=KI address=2a04:4e41:4037:5000::/52 } on-error={}

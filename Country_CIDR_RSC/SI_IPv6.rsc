@@ -1,7 +1,5 @@
 /log info "Loading SI IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=SI address=2001:470:0:577::/64 } on-error={}
-:do { add list=SI address=2001:470:0:578::2/128 } on-error={}
 :do { add list=SI address=2001:470:1:5be::/64 } on-error={}
 :do { add list=SI address=2001:470:24:826::/64 } on-error={}
 :do { add list=SI address=2001:470:435:1::/64 } on-error={}
@@ -886,6 +884,19 @@
 :do { add list=SI address=2a03:e180::/29 } on-error={}
 :do { add list=SI address=2a03:f800::/32 } on-error={}
 :do { add list=SI address=2a04:2e43::/32 } on-error={}
+:do { add list=SI address=2a04:4e41:54:ca00::/55 } on-error={}
+:do { add list=SI address=2a04:4e41:58:ca00::/55 } on-error={}
+:do { add list=SI address=2a04:4e41:5c:ca00::/55 } on-error={}
+:do { add list=SI address=2a04:4e41:60:ca00::/55 } on-error={}
+:do { add list=SI address=2a04:4e41:70:ca00::/55 } on-error={}
+:do { add list=SI address=2a04:4e41:80:d000::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:84:d000::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:88:d000::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:90:cb00::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:92:cb00::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:94:cb00::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:98:cb00::/56 } on-error={}
+:do { add list=SI address=2a04:4e41:9c:cb00::/56 } on-error={}
 :do { add list=SI address=2a04:4e41:1805:6000::/52 } on-error={}
 :do { add list=SI address=2a04:4e41:183c::/48 } on-error={}
 :do { add list=SI address=2a04:4e41:402c:7000::/52 } on-error={}
@@ -937,6 +948,7 @@
 :do { add list=SI address=2a06:ab40::/29 } on-error={}
 :do { add list=SI address=2a06:c180::/29 } on-error={}
 :do { add list=SI address=2a06:f940::/48 } on-error={}
+:do { add list=SI address=2a06:f940:1::/48 } on-error={}
 :do { add list=SI address=2a06:f940:4::/46 } on-error={}
 :do { add list=SI address=2a06:f940:8::/45 } on-error={}
 :do { add list=SI address=2a06:f940:10::/44 } on-error={}

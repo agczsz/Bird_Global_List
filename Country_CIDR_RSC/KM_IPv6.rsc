@@ -16,6 +16,14 @@
 :do { add list=KM address=2a02:26f7:d60c:4000::/64 } on-error={}
 :do { add list=KM address=2a02:26f7:d60c:c400::/64 } on-error={}
 :do { add list=KM address=2a02:26f7:d60d:4000::/64 } on-error={}
+:do { add list=KM address=2a04:4e41:80:5800::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:84:5800::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:88:5800::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:90:5700::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:92:5700::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:94:5700::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:98:5700::/56 } on-error={}
+:do { add list=KM address=2a04:4e41:9c:5700::/56 } on-error={}
 :do { add list=KM address=2a04:4e41:20d::/48 } on-error={}
 :do { add list=KM address=2a04:4e41:131a::/48 } on-error={}
 :do { add list=KM address=2a04:4e41:1612::/48 } on-error={}

@@ -1,7 +1,7 @@
 /log info "Loading MK IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=MK address=2001:470:0:70d::2/128 } on-error={}
-:do { add list=MK address=2001:470:0:728::/64 } on-error={}
+:do { add list=MK address=2001:470:0:728::2/128 } on-error={}
 :do { add list=MK address=2001:470:1f0::/64 } on-error={}
 :do { add list=MK address=2001:470:1f5:1::/64 } on-error={}
 :do { add list=MK address=2001:470:51e:1::/64 } on-error={}
@@ -22,12 +22,11 @@
 :do { add list=MK address=2001:978:2:a8::/64 } on-error={}
 :do { add list=MK address=2001:978:9701::/48 } on-error={}
 :do { add list=MK address=2001:2035:0:1ee0::2/128 } on-error={}
-:do { add list=MK address=2001:2035:0:1f2d::/64 } on-error={}
+:do { add list=MK address=2001:2035:0:1f2d::2/128 } on-error={}
 :do { add list=MK address=2001:3786:2999::/48 } on-error={}
 :do { add list=MK address=2001:3786:4833::/48 } on-error={}
 :do { add list=MK address=2001:3786:4848:300::/56 } on-error={}
 :do { add list=MK address=2001:4860:1:1::1a5f/128 } on-error={}
-:do { add list=MK address=2001:4860:1:1::1a69/128 } on-error={}
 :do { add list=MK address=2001:4b50:740::/42 } on-error={}
 :do { add list=MK address=2400:cb00:705::/48 } on-error={}
 :do { add list=MK address=2401:b60:1870::/44 } on-error={}
@@ -59,6 +58,8 @@
 :do { add list=MK address=2a01:a180::/32 } on-error={}
 :do { add list=MK address=2a01:b780::/32 } on-error={}
 :do { add list=MK address=2a02:e48::/32 } on-error={}
+:do { add list=MK address=2a02:ff0:3400::/64 } on-error={}
+:do { add list=MK address=2a02:ff0:3400:2::/64 } on-error={}
 :do { add list=MK address=2a02:26f7:dd40:4000::/64 } on-error={}
 :do { add list=MK address=2a02:26f7:dd40:d3a0::/60 } on-error={}
 :do { add list=MK address=2a02:26f7:dd40:d3b0::/62 } on-error={}
@@ -83,6 +84,19 @@
 :do { add list=MK address=2a03:af40::/32 } on-error={}
 :do { add list=MK address=2a03:bfc0:7400::/40 } on-error={}
 :do { add list=MK address=2a03:e380::/32 } on-error={}
+:do { add list=MK address=2a04:4e41:54:b800::/55 } on-error={}
+:do { add list=MK address=2a04:4e41:58:b800::/55 } on-error={}
+:do { add list=MK address=2a04:4e41:5c:b800::/55 } on-error={}
+:do { add list=MK address=2a04:4e41:60:b800::/55 } on-error={}
+:do { add list=MK address=2a04:4e41:70:b800::/55 } on-error={}
+:do { add list=MK address=2a04:4e41:80:b300::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:84:b300::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:88:b300::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:90:af00::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:92:af00::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:94:af00::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:98:af00::/56 } on-error={}
+:do { add list=MK address=2a04:4e41:9c:af00::/56 } on-error={}
 :do { add list=MK address=2a04:4e41:141f::/48 } on-error={}
 :do { add list=MK address=2a04:4e41:1830::/48 } on-error={}
 :do { add list=MK address=2a04:4e41:4028:f000::/52 } on-error={}

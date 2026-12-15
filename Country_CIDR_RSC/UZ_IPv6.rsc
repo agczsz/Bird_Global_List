@@ -13,7 +13,6 @@
 :do { add list=UZ address=2001:4860:7:1635::/64 } on-error={}
 :do { add list=UZ address=2001:4860:7:1735::/64 } on-error={}
 :do { add list=UZ address=2401:b60:1f60::/44 } on-error={}
-:do { add list=UZ address=2404:2280:2ad::/48 } on-error={}
 :do { add list=UZ address=2404:2280:2ae::/48 } on-error={}
 :do { add list=UZ address=2406:2d40:5800::/40 } on-error={}
 :do { add list=UZ address=2602:814:ffa8::/46 } on-error={}
@@ -111,6 +110,18 @@
 :do { add list=UZ address=2a03:46e0::/32 } on-error={}
 :do { add list=UZ address=2a03:8ee0::/32 } on-error={}
 :do { add list=UZ address=2a04:1b80::/32 } on-error={}
+:do { add list=UZ address=2a04:4e41:64:b800::/55 } on-error={}
+:do { add list=UZ address=2a04:4e41:68:b800::/55 } on-error={}
+:do { add list=UZ address=2a04:4e41:6c:b800::/55 } on-error={}
+:do { add list=UZ address=2a04:4e41:74:b800::/55 } on-error={}
+:do { add list=UZ address=2a04:4e41:80:ec00::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:84:ec00::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:88:ec00::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:90:e600::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:92:e600::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:94:e600::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:98:e600::/56 } on-error={}
+:do { add list=UZ address=2a04:4e41:9c:e600::/56 } on-error={}
 :do { add list=UZ address=2a04:4e41:1405::/52 } on-error={}
 :do { add list=UZ address=2a04:4e41:1428::/48 } on-error={}
 :do { add list=UZ address=2a04:4e41:1806:1000::/52 } on-error={}

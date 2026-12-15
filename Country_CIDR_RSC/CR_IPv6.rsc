@@ -1,5 +1,6 @@
 /log info "Loading CR IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=CR address=2001:550:0:1000::9a36:58f5/128 } on-error={}
 :do { add list=CR address=2001:550:0:1000::9a36:a8ed/128 } on-error={}
 :do { add list=CR address=2001:550:0:1000::9a36:ad89/128 } on-error={}
 :do { add list=CR address=2001:550:1:333::/64 } on-error={}
@@ -50,7 +51,6 @@
 :do { add list=CR address=2620:0:876:2800::/56 } on-error={}
 :do { add list=CR address=2620:171:3d::/48 } on-error={}
 :do { add list=CR address=2800:f0::/32 } on-error={}
-:do { add list=CR address=2800:3d0:c80:2a::/64 } on-error={}
 :do { add list=CR address=2800:3d0:c80:53::/64 } on-error={}
 :do { add list=CR address=2800:3d0:c80:1009::/64 } on-error={}
 :do { add list=CR address=2800:3d0:c80:1c21::/64 } on-error={}
@@ -558,6 +558,14 @@
 :do { add list=CR address=2a02:26f7:becc:42ce::/64 } on-error={}
 :do { add list=CR address=2a02:26f7:becd:4000::/64 } on-error={}
 :do { add list=CR address=2a03:2887:ff27::/64 } on-error={}
+:do { add list=CR address=2a04:4e41:80:5b00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:84:5b00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:88:5b00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:90:5a00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:92:5a00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:94:5a00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:98:5a00::/56 } on-error={}
+:do { add list=CR address=2a04:4e41:9c:5a00::/56 } on-error={}
 :do { add list=CR address=2a04:4e41:180::/51 } on-error={}
 :do { add list=CR address=2a04:4e41:180:2000::/52 } on-error={}
 :do { add list=CR address=2a04:4e41:183::/48 } on-error={}

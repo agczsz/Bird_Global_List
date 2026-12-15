@@ -14,7 +14,6 @@
 :do { add list=KW address=2001:470:79bb::/48 } on-error={}
 :do { add list=KW address=2001:470:efa7::/48 } on-error={}
 :do { add list=KW address=2001:470:fae1::/48 } on-error={}
-:do { add list=KW address=2001:5a0:1600:100::/64 } on-error={}
 :do { add list=KW address=2001:67c:7f4::/48 } on-error={}
 :do { add list=KW address=2400:cb00:53::/48 } on-error={}
 :do { add list=KW address=2400:cb00:245::/48 } on-error={}
@@ -117,6 +116,14 @@
 :do { add list=KW address=2a03:5780:4000::/34 } on-error={}
 :do { add list=KW address=2a03:5780:8000::/33 } on-error={}
 :do { add list=KW address=2a03:6700::/29 } on-error={}
+:do { add list=KW address=2a04:4e41:80:8e00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:84:8e00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:88:8e00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:90:8a00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:92:8a00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:94:8a00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:98:8a00::/56 } on-error={}
+:do { add list=KW address=2a04:4e41:9c:8a00::/56 } on-error={}
 :do { add list=KW address=2a04:4e41:200:9000::/52 } on-error={}
 :do { add list=KW address=2a04:4e41:20e::/48 } on-error={}
 :do { add list=KW address=2a04:4e41:1802:e000::/52 } on-error={}

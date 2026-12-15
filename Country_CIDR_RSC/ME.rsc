@@ -28,6 +28,12 @@
 :do { add list=ME address=81.28.249.152/32 } on-error={}
 :do { add list=ME address=81.28.250.0/23 } on-error={}
 :do { add list=ME address=85.94.96.0/19 } on-error={}
+:do { add list=ME address=87.81.245.182/31 } on-error={}
+:do { add list=ME address=87.81.246.182/31 } on-error={}
+:do { add list=ME address=87.81.247.182/31 } on-error={}
+:do { add list=ME address=87.81.248.182/31 } on-error={}
+:do { add list=ME address=87.81.252.182/31 } on-error={}
+:do { add list=ME address=87.81.255.94/31 } on-error={}
 :do { add list=ME address=89.188.32.0/19 } on-error={}
 :do { add list=ME address=89.207.192.0/23 } on-error={}
 :do { add list=ME address=89.207.194.0/30 } on-error={}
@@ -43,6 +49,13 @@
 :do { add list=ME address=91.217.138.0/24 } on-error={}
 :do { add list=ME address=91.220.187.0/24 } on-error={}
 :do { add list=ME address=94.102.224.0/20 } on-error={}
+:do { add list=ME address=94.192.65.94/31 } on-error={}
+:do { add list=ME address=94.192.67.94/31 } on-error={}
+:do { add list=ME address=94.192.69.94/31 } on-error={}
+:do { add list=ME address=94.192.71.94/31 } on-error={}
+:do { add list=ME address=94.192.73.102/31 } on-error={}
+:do { add list=ME address=94.192.75.102/31 } on-error={}
+:do { add list=ME address=94.192.77.102/31 } on-error={}
 :do { add list=ME address=95.155.0.0/18 } on-error={}
 :do { add list=ME address=95.210.215.0/24 } on-error={}
 :do { add list=ME address=104.28.11.201/32 } on-error={}
@@ -107,7 +120,6 @@
 :do { add list=ME address=172.225.41.32/27 } on-error={}
 :do { add list=ME address=172.225.99.160/27 } on-error={}
 :do { add list=ME address=172.225.227.80/28 } on-error={}
-:do { add list=ME address=174.140.226.0/24 } on-error={}
 :do { add list=ME address=178.254.171.0/24 } on-error={}
 :do { add list=ME address=178.254.179.0/24 } on-error={}
 :do { add list=ME address=185.1.44.0/24 } on-error={}
@@ -138,7 +150,6 @@
 :do { add list=ME address=188.255.237.0/24 } on-error={}
 :do { add list=ME address=193.32.112.0/24 } on-error={}
 :do { add list=ME address=193.32.113.0/24 } on-error={}
-:do { add list=ME address=195.29.144.50/32 } on-error={}
 :do { add list=ME address=195.66.160.0/19 } on-error={}
 :do { add list=ME address=195.140.164.0/22 } on-error={}
 :do { add list=ME address=195.242.169.0/24 } on-error={}

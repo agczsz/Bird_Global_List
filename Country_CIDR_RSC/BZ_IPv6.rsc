@@ -68,6 +68,14 @@
 :do { add list=BZ address=2a02:26f7:c050:cfc0::/62 } on-error={}
 :do { add list=BZ address=2a02:26f7:c050:cfc4::/63 } on-error={}
 :do { add list=BZ address=2a02:26f7:c051:4000::/64 } on-error={}
+:do { add list=BZ address=2a04:4e41:80:4500::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:84:4500::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:88:4500::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:90:4400::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:92:4400::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:94:4400::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:98:4400::/56 } on-error={}
+:do { add list=BZ address=2a04:4e41:9c:4400::/56 } on-error={}
 :do { add list=BZ address=2a04:4e41:3614::/48 } on-error={}
 :do { add list=BZ address=2a04:4e41:3a19::/48 } on-error={}
 :do { add list=BZ address=2a04:4e41:3e13::/48 } on-error={}

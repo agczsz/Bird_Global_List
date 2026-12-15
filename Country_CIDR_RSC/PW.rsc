@@ -4,7 +4,15 @@
 :do { add list=PW address=38.150.36.0/23 } on-error={}
 :do { add list=PW address=64.86.255.0/27 } on-error={}
 :do { add list=PW address=69.195.184.240/31 } on-error={}
+:do { add list=PW address=87.81.255.126/31 } on-error={}
 :do { add list=PW address=90.96.188.120/32 } on-error={}
+:do { add list=PW address=94.192.65.126/31 } on-error={}
+:do { add list=PW address=94.192.67.126/31 } on-error={}
+:do { add list=PW address=94.192.69.126/31 } on-error={}
+:do { add list=PW address=94.192.71.126/31 } on-error={}
+:do { add list=PW address=94.192.73.134/31 } on-error={}
+:do { add list=PW address=94.192.75.134/31 } on-error={}
+:do { add list=PW address=94.192.77.134/31 } on-error={}
 :do { add list=PW address=103.30.248.0/23 } on-error={}
 :do { add list=PW address=103.30.250.0/24 } on-error={}
 :do { add list=PW address=103.30.251.0/28 } on-error={}
@@ -64,3 +72,4 @@
 :do { add list=PW address=179.65.130.0/23 } on-error={}
 :do { add list=PW address=179.65.152.0/23 } on-error={}
 :do { add list=PW address=202.124.224.0/20 } on-error={}
+:do { add list=PW address=202.128.10.198/32 } on-error={}

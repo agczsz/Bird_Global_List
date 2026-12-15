@@ -1,6 +1,5 @@
 /log info "Loading BW IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BW address=2001:4328:0:16::/64 } on-error={}
 :do { add list=BW address=2001:4328:0:29::/64 } on-error={}
 :do { add list=BW address=2001:43f8:2a0::/48 } on-error={}
 :do { add list=BW address=2001:43f8:17c0::/48 } on-error={}
@@ -37,6 +36,14 @@
 :do { add list=BW address=2a02:26f7:d78c:4000::/64 } on-error={}
 :do { add list=BW address=2a02:26f7:d78c:ca80::/63 } on-error={}
 :do { add list=BW address=2a02:26f7:d78d:4000::/64 } on-error={}
+:do { add list=BW address=2a04:4e41:80:4a00::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:84:4a00::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:88:4a00::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:90:4900::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:92:4900::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:94:4900::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:98:4900::/56 } on-error={}
+:do { add list=BW address=2a04:4e41:9c:4900::/56 } on-error={}
 :do { add list=BW address=2a04:4e41:1e5::/48 } on-error={}
 :do { add list=BW address=2a04:4e41:12c3::/48 } on-error={}
 :do { add list=BW address=2a04:4e41:1307::/48 } on-error={}

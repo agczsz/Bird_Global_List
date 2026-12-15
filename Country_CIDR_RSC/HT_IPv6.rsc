@@ -65,6 +65,14 @@
 :do { add list=HT address=2a02:26f7:f798:4000::/64 } on-error={}
 :do { add list=HT address=2a02:26f7:f798:4640::/64 } on-error={}
 :do { add list=HT address=2a02:26f7:f799:4000::/64 } on-error={}
+:do { add list=HT address=2a04:4e41:80:7b00::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:84:7b00::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:88:7b00::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:90:7900::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:92:7900::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:94:7900::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:98:7900::/56 } on-error={}
+:do { add list=HT address=2a04:4e41:9c:7900::/56 } on-error={}
 :do { add list=HT address=2a04:4e41:3014::/48 } on-error={}
 :do { add list=HT address=2a04:4e41:361e::/48 } on-error={}
 :do { add list=HT address=2a04:4e41:3a25::/48 } on-error={}

@@ -48,6 +48,7 @@
 :do { add list=IO address=2a0a:6040:fe9::/48 } on-error={}
 :do { add list=IO address=2a0d:2684:6a::/48 } on-error={}
 :do { add list=IO address=2a0e:4001:9ff:20::/64 } on-error={}
+:do { add list=IO address=2a0e:4003:bb2d:7667::/64 } on-error={}
 :do { add list=IO address=2a0f:1cc1:98a0::/44 } on-error={}
 :do { add list=IO address=2a0f:1cc5:1fe9::/48 } on-error={}
 :do { add list=IO address=2a10:fa81:1869::/48 } on-error={}

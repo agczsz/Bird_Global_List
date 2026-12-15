@@ -95,6 +95,14 @@
 :do { add list=PG address=2a02:26f7:fb49:4000::/64 } on-error={}
 :do { add list=PG address=2a02:26f7:fb4c:4000::/64 } on-error={}
 :do { add list=PG address=2a02:26f7:fb4d:4000::/64 } on-error={}
+:do { add list=PG address=2a04:4e41:80:b900::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:84:b900::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:88:b900::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:90:b500::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:92:b500::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:94:b500::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:98:b500::/56 } on-error={}
+:do { add list=PG address=2a04:4e41:9c:b500::/56 } on-error={}
 :do { add list=PG address=2a04:4e41:302::/48 } on-error={}
 :do { add list=PG address=2a04:4e41:260f::/48 } on-error={}
 :do { add list=PG address=2a04:4e41:402a:f000::/52 } on-error={}

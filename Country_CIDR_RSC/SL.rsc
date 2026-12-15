@@ -2,12 +2,22 @@
 /ip firewall address-list
 :do { add list=SL address=5.62.63.116/30 } on-error={}
 :do { add list=SL address=41.78.84.0/22 } on-error={}
+:do { add list=SL address=41.191.249.0/24 } on-error={}
 :do { add list=SL address=41.191.251.0/24 } on-error={}
 :do { add list=SL address=41.205.234.0/24 } on-error={}
 :do { add list=SL address=41.223.132.0/22 } on-error={}
 :do { add list=SL address=57.84.176.0/20 } on-error={}
 :do { add list=SL address=69.195.179.184/31 } on-error={}
+:do { add list=SL address=87.81.255.168/31 } on-error={}
 :do { add list=SL address=90.96.185.220/32 } on-error={}
+:do { add list=SL address=94.118.74.0/24 } on-error={}
+:do { add list=SL address=94.192.65.168/31 } on-error={}
+:do { add list=SL address=94.192.67.168/31 } on-error={}
+:do { add list=SL address=94.192.69.168/31 } on-error={}
+:do { add list=SL address=94.192.71.168/31 } on-error={}
+:do { add list=SL address=94.192.73.178/31 } on-error={}
+:do { add list=SL address=94.192.75.178/31 } on-error={}
+:do { add list=SL address=94.192.77.178/31 } on-error={}
 :do { add list=SL address=102.22.104.0/23 } on-error={}
 :do { add list=SL address=102.22.106.0/24 } on-error={}
 :do { add list=SL address=102.23.140.0/22 } on-error={}
@@ -47,6 +57,7 @@
 :do { add list=SL address=129.224.204.0/23 } on-error={}
 :do { add list=SL address=136.22.16.193/32 } on-error={}
 :do { add list=SL address=136.23.0.132/32 } on-error={}
+:do { add list=SL address=136.23.2.61/32 } on-error={}
 :do { add list=SL address=136.23.5.108/32 } on-error={}
 :do { add list=SL address=140.248.40.184/31 } on-error={}
 :do { add list=SL address=140.248.57.202/32 } on-error={}
@@ -111,7 +122,10 @@
 :do { add list=SL address=196.223.10.0/24 } on-error={}
 :do { add list=SL address=197.157.232.0/22 } on-error={}
 :do { add list=SL address=197.215.0.0/18 } on-error={}
-:do { add list=SL address=197.215.66.0/23 } on-error={}
+:do { add list=SL address=197.215.67.0/24 } on-error={}
+:do { add list=SL address=197.215.69.0/24 } on-error={}
 :do { add list=SL address=197.215.100.0/24 } on-error={}
+:do { add list=SL address=197.215.105.0/24 } on-error={}
+:do { add list=SL address=197.215.106.0/23 } on-error={}
 :do { add list=SL address=197.215.109.0/24 } on-error={}
 :do { add list=SL address=217.113.76.96/28 } on-error={}

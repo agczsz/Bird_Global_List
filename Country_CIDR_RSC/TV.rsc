@@ -5,7 +5,15 @@
 :do { add list=TV address=14.137.42.0/24 } on-error={}
 :do { add list=TV address=66.96.121.64/26 } on-error={}
 :do { add list=TV address=69.195.189.80/31 } on-error={}
+:do { add list=TV address=87.81.255.216/31 } on-error={}
 :do { add list=TV address=90.96.190.168/32 } on-error={}
+:do { add list=TV address=94.192.65.216/31 } on-error={}
+:do { add list=TV address=94.192.67.216/31 } on-error={}
+:do { add list=TV address=94.192.69.216/31 } on-error={}
+:do { add list=TV address=94.192.71.216/31 } on-error={}
+:do { add list=TV address=94.192.73.228/31 } on-error={}
+:do { add list=TV address=94.192.75.228/31 } on-error={}
+:do { add list=TV address=94.192.77.228/31 } on-error={}
 :do { add list=TV address=104.28.13.128/31 } on-error={}
 :do { add list=TV address=104.28.13.130/32 } on-error={}
 :do { add list=TV address=104.28.29.83/32 } on-error={}

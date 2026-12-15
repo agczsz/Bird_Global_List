@@ -49,6 +49,7 @@
 :do { add list=NF address=2a09:bac6:4d70::/45 } on-error={}
 :do { add list=NF address=2a0d:2684:a3::/48 } on-error={}
 :do { add list=NF address=2a0f:1cc1:fde0::/44 } on-error={}
+:do { add list=NF address=2a0f:6280:1004::/48 } on-error={}
 :do { add list=NF address=2a10:24c0:82bb::/48 } on-error={}
 :do { add list=NF address=2a10:24c0:a583::/48 } on-error={}
 :do { add list=NF address=2a10:24c4:b400::/44 } on-error={}

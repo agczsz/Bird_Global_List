@@ -12,7 +12,6 @@
 :do { add list=GY address=2606:54c0:3908::/45 } on-error={}
 :do { add list=GY address=2606:54c1:1:370::/64 } on-error={}
 :do { add list=GY address=2606:54c3:0:4ab::/64 } on-error={}
-:do { add list=GY address=2607:f438:0:1:69:79:100:232/128 } on-error={}
 :do { add list=GY address=2800:3c0::/32 } on-error={}
 :do { add list=GY address=2801:16:e0::/48 } on-error={}
 :do { add list=GY address=2803:d00::/32 } on-error={}
@@ -38,6 +37,14 @@
 :do { add list=GY address=2a02:26f7:e914:4000::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e914:c360::/64 } on-error={}
 :do { add list=GY address=2a02:26f7:e915:4000::/64 } on-error={}
+:do { add list=GY address=2a04:4e41:80:7a00::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:84:7a00::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:88:7a00::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:90:7800::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:92:7800::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:94:7800::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:98:7800::/56 } on-error={}
+:do { add list=GY address=2a04:4e41:9c:7800::/56 } on-error={}
 :do { add list=GY address=2a04:4e41:612::/48 } on-error={}
 :do { add list=GY address=2a04:4e41:361c::/48 } on-error={}
 :do { add list=GY address=2a04:4e41:3a23::/48 } on-error={}

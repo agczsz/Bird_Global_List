@@ -52,7 +52,6 @@
 :do { add list=DO address=2606:40:2140:2400::/54 } on-error={}
 :do { add list=DO address=2606:40:214a::/54 } on-error={}
 :do { add list=DO address=2606:40:2393:2c00::/54 } on-error={}
-:do { add list=DO address=2606:1d40::17/128 } on-error={}
 :do { add list=DO address=2606:54c0:3000::/44 } on-error={}
 :do { add list=DO address=2606:54c0:d490::/45 } on-error={}
 :do { add list=DO address=2606:54c1:1:12f::/64 } on-error={}
@@ -594,6 +593,7 @@
 :do { add list=DO address=2803:f780::/32 } on-error={}
 :do { add list=DO address=2803:f790::/32 } on-error={}
 :do { add list=DO address=2803:f8c0::/32 } on-error={}
+:do { add list=DO address=2803:f950:0:102::/64 } on-error={}
 :do { add list=DO address=2803:f990::/32 } on-error={}
 :do { add list=DO address=2803:fa90::/32 } on-error={}
 :do { add list=DO address=2803:fad0::/32 } on-error={}
@@ -628,6 +628,18 @@
 :do { add list=DO address=2a02:26f7:be90:43d8::/62 } on-error={}
 :do { add list=DO address=2a02:26f7:be91:4000::/64 } on-error={}
 :do { add list=DO address=2a03:2887:ff06::/64 } on-error={}
+:do { add list=DO address=2a04:4e41:64:ec00::/55 } on-error={}
+:do { add list=DO address=2a04:4e41:68:ec00::/55 } on-error={}
+:do { add list=DO address=2a04:4e41:6c:ec00::/55 } on-error={}
+:do { add list=DO address=2a04:4e41:74:ec00::/55 } on-error={}
+:do { add list=DO address=2a04:4e41:80:6400::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:84:6400::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:88:6400::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:90:6200::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:92:6200::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:94:6200::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:98:6200::/56 } on-error={}
+:do { add list=DO address=2a04:4e41:9c:6200::/56 } on-error={}
 :do { add list=DO address=2a04:4e41:3a00:4000::/52 } on-error={}
 :do { add list=DO address=2a04:4e41:3a1d::/48 } on-error={}
 :do { add list=DO address=2a04:4e41:3e00:1000::/52 } on-error={}
@@ -881,5 +893,6 @@
 :do { add list=DO address=2a12:f382:b800::/40 } on-error={}
 :do { add list=DO address=2a13:241:1300::/40 } on-error={}
 :do { add list=DO address=2a13:9500:1e4:14a::/64 } on-error={}
+:do { add list=DO address=2a13:9500:1e4:3e5::/64 } on-error={}
 :do { add list=DO address=2a14:2d45:3c00::/40 } on-error={}
 :do { add list=DO address=2a14:67c2:8b7::/48 } on-error={}

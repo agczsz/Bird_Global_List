@@ -2,6 +2,8 @@
 /ip firewall address-list
 :do { add list=CF address=5.62.62.76/30 } on-error={}
 :do { add list=CF address=41.78.120.0/22 } on-error={}
+:do { add list=CF address=41.181.189.194/31 } on-error={}
+:do { add list=CF address=41.181.199.135/32 } on-error={}
 :do { add list=CF address=41.194.3.0/27 } on-error={}
 :do { add list=CF address=41.194.3.32/28 } on-error={}
 :do { add list=CF address=41.194.3.48/31 } on-error={}
@@ -14,9 +16,17 @@
 :do { add list=CF address=57.82.56.0/23 } on-error={}
 :do { add list=CF address=69.195.187.52/31 } on-error={}
 :do { add list=CF address=77.70.135.104/29 } on-error={}
+:do { add list=CF address=87.81.254.188/31 } on-error={}
 :do { add list=CF address=87.255.97.203/32 } on-error={}
 :do { add list=CF address=87.255.98.203/32 } on-error={}
 :do { add list=CF address=90.96.189.154/32 } on-error={}
+:do { add list=CF address=94.192.64.188/31 } on-error={}
+:do { add list=CF address=94.192.66.188/31 } on-error={}
+:do { add list=CF address=94.192.68.188/31 } on-error={}
+:do { add list=CF address=94.192.70.188/31 } on-error={}
+:do { add list=CF address=94.192.72.190/31 } on-error={}
+:do { add list=CF address=94.192.74.190/31 } on-error={}
+:do { add list=CF address=94.192.76.190/31 } on-error={}
 :do { add list=CF address=102.201.32.0/22 } on-error={}
 :do { add list=CF address=102.205.60.0/23 } on-error={}
 :do { add list=CF address=104.28.9.18/31 } on-error={}

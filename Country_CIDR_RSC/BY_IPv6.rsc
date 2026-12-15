@@ -55,7 +55,6 @@
 :do { add list=BY address=2a02:128:1400::/38 } on-error={}
 :do { add list=BY address=2a02:128:1800::/37 } on-error={}
 :do { add list=BY address=2a02:2d8::57f5:e061/128 } on-error={}
-:do { add list=BY address=2a02:2d8:2:c001:232a::1/128 } on-error={}
 :do { add list=BY address=2a02:2d9::8b2d:f279/128 } on-error={}
 :do { add list=BY address=2a02:6b8:0:1e00::/56 } on-error={}
 :do { add list=BY address=2a02:6bf:8040::/48 } on-error={}

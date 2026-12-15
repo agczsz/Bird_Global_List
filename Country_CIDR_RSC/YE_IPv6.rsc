@@ -46,6 +46,18 @@
 :do { add list=YE address=2a02:e281::/32 } on-error={}
 :do { add list=YE address=2a02:e282::/31 } on-error={}
 :do { add list=YE address=2a02:e284::/30 } on-error={}
+:do { add list=YE address=2a04:4e41:64:c400::/55 } on-error={}
+:do { add list=YE address=2a04:4e41:68:c400::/55 } on-error={}
+:do { add list=YE address=2a04:4e41:6c:c400::/55 } on-error={}
+:do { add list=YE address=2a04:4e41:74:c400::/55 } on-error={}
+:do { add list=YE address=2a04:4e41:80:f000::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:84:f000::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:88:f000::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:90:e900::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:92:e900::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:94:e900::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:98:e900::/56 } on-error={}
+:do { add list=YE address=2a04:4e41:9c:e900::/56 } on-error={}
 :do { add list=YE address=2a04:4e41:1848::/48 } on-error={}
 :do { add list=YE address=2a04:4e41:402f:4000::/52 } on-error={}
 :do { add list=YE address=2a04:4e41:403f:4000::/52 } on-error={}
@@ -110,7 +122,6 @@
 :do { add list=YE address=2a12:f381:a00::/40 } on-error={}
 :do { add list=YE address=2a12:f382:a00::/40 } on-error={}
 :do { add list=YE address=2a13:241:5b00::/40 } on-error={}
-:do { add list=YE address=2a13:9500:1e4:ec::/64 } on-error={}
 :do { add list=YE address=2a13:9500:1e4:279::/64 } on-error={}
 :do { add list=YE address=2a13:a5c3:d4cc::/46 } on-error={}
 :do { add list=YE address=2a13:b487:5023::/48 } on-error={}

@@ -57,6 +57,7 @@
 :do { add list=GH address=2606:40:2240:e000::/54 } on-error={}
 :do { add list=GH address=2606:40:22e1:2000::/54 } on-error={}
 :do { add list=GH address=2606:40:2971:e400::/54 } on-error={}
+:do { add list=GH address=2606:40:2978:c800::/54 } on-error={}
 :do { add list=GH address=2606:54c0:3850::/44 } on-error={}
 :do { add list=GH address=2606:54c0:3860::/45 } on-error={}
 :do { add list=GH address=2606:54c1:1:e7::/64 } on-error={}
@@ -114,6 +115,18 @@
 :do { add list=GH address=2a02:f402:fdb3:a000::/52 } on-error={}
 :do { add list=GH address=2a03:bb80:4::/48 } on-error={}
 :do { add list=GH address=2a04:4e40:9000::/48 } on-error={}
+:do { add list=GH address=2a04:4e41:64:be00::/55 } on-error={}
+:do { add list=GH address=2a04:4e41:68:be00::/55 } on-error={}
+:do { add list=GH address=2a04:4e41:6c:be00::/55 } on-error={}
+:do { add list=GH address=2a04:4e41:74:be00::/55 } on-error={}
+:do { add list=GH address=2a04:4e41:80:7400::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:84:7400::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:88:7400::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:90:7200::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:92:7200::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:94:7200::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:98:7200::/56 } on-error={}
+:do { add list=GH address=2a04:4e41:9c:7200::/56 } on-error={}
 :do { add list=GH address=2a04:4e41:100::/52 } on-error={}
 :do { add list=GH address=2a04:4e41:101::/48 } on-error={}
 :do { add list=GH address=2a04:4e41:1302:d000::/52 } on-error={}
@@ -173,6 +186,7 @@
 :do { add list=GH address=2a09:bac6:38b8::/45 } on-error={}
 :do { add list=GH address=2a09:bac6:38c0::/44 } on-error={}
 :do { add list=GH address=2a0b:2080:107::/64 } on-error={}
+:do { add list=GH address=2a0b:2080:109::/64 } on-error={}
 :do { add list=GH address=2a0b:4343:4802::/48 } on-error={}
 :do { add list=GH address=2a0d:2684:52::/48 } on-error={}
 :do { add list=GH address=2a0f:1cc1:c700::/40 } on-error={}
@@ -251,7 +265,6 @@
 :do { add list=GH address=2c0f:ee00::97:224/128 } on-error={}
 :do { add list=GH address=2c0f:ee00::97:252/128 } on-error={}
 :do { add list=GH address=2c0f:ee00::99:139/128 } on-error={}
-:do { add list=GH address=2c0f:ee00::99:156/128 } on-error={}
 :do { add list=GH address=2c0f:eea0::/32 } on-error={}
 :do { add list=GH address=2c0f:eeb8::/32 } on-error={}
 :do { add list=GH address=2c0f:ef78:9::/48 } on-error={}
@@ -360,11 +373,10 @@
 :do { add list=GH address=2c0f:f7c0::/32 } on-error={}
 :do { add list=GH address=2c0f:f828:2::2f/128 } on-error={}
 :do { add list=GH address=2c0f:f828:2::488/128 } on-error={}
-:do { add list=GH address=2c0f:f828:2::499/128 } on-error={}
 :do { add list=GH address=2c0f:f8e8::/32 } on-error={}
 :do { add list=GH address=2c0f:fa00::/32 } on-error={}
 :do { add list=GH address=2c0f:fa90:0:e::/64 } on-error={}
-:do { add list=GH address=2c0f:fa90:200:c::/64 } on-error={}
+:do { add list=GH address=2c0f:fa90:200:25::/64 } on-error={}
 :do { add list=GH address=2c0f:fa90:200:27::/64 } on-error={}
 :do { add list=GH address=2c0f:fa90:200:4c::/64 } on-error={}
 :do { add list=GH address=2c0f:fa90:300:2::/64 } on-error={}

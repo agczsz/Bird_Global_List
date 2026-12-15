@@ -41,6 +41,14 @@
 :do { add list=TO address=2a02:26f7:f288:4000::/64 } on-error={}
 :do { add list=TO address=2a02:26f7:f288:c8c0::/64 } on-error={}
 :do { add list=TO address=2a02:26f7:f289:4000::/64 } on-error={}
+:do { add list=TO address=2a04:4e41:80:e100::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:84:e100::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:88:e100::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:90:db00::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:92:db00::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:94:db00::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:98:db00::/56 } on-error={}
+:do { add list=TO address=2a04:4e41:9c:db00::/56 } on-error={}
 :do { add list=TO address=2a04:4e41:2610::/48 } on-error={}
 :do { add list=TO address=2a04:4e41:402d:f000::/52 } on-error={}
 :do { add list=TO address=2a04:4e41:403d:f000::/52 } on-error={}

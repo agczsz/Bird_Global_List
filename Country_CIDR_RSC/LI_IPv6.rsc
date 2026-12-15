@@ -68,7 +68,6 @@
 :do { add list=LI address=2a00:ec0:7400::/38 } on-error={}
 :do { add list=LI address=2a00:ec0:7800::/37 } on-error={}
 :do { add list=LI address=2a00:ec0:8000::/33 } on-error={}
-:do { add list=LI address=2a00:10c0:2000::/48 } on-error={}
 :do { add list=LI address=2a00:abc0::/32 } on-error={}
 :do { add list=LI address=2a00:da60::/63 } on-error={}
 :do { add list=LI address=2a00:da60:0:2::/64 } on-error={}
@@ -313,6 +312,19 @@
 :do { add list=LI address=2a03:5260::/32 } on-error={}
 :do { add list=LI address=2a03:5360::/32 } on-error={}
 :do { add list=LI address=2a03:5480::/29 } on-error={}
+:do { add list=LI address=2a04:4e41:54:aa00::/55 } on-error={}
+:do { add list=LI address=2a04:4e41:58:aa00::/55 } on-error={}
+:do { add list=LI address=2a04:4e41:5c:aa00::/55 } on-error={}
+:do { add list=LI address=2a04:4e41:60:aa00::/55 } on-error={}
+:do { add list=LI address=2a04:4e41:70:aa00::/55 } on-error={}
+:do { add list=LI address=2a04:4e41:80:9600::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:84:9600::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:88:9600::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:90:9200::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:92:9200::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:94:9200::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:98:9200::/56 } on-error={}
+:do { add list=LI address=2a04:4e41:9c:9200::/56 } on-error={}
 :do { add list=LI address=2a04:4e41:1829::/48 } on-error={}
 :do { add list=LI address=2a04:4e41:4028::/52 } on-error={}
 :do { add list=LI address=2a04:4e41:4038::/52 } on-error={}

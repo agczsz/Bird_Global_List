@@ -35,6 +35,14 @@
 :do { add list=RW address=2a02:26f7:db8c:4000::/64 } on-error={}
 :do { add list=RW address=2a02:26f7:db8c:c700::/64 } on-error={}
 :do { add list=RW address=2a02:26f7:db8d:4000::/64 } on-error={}
+:do { add list=RW address=2a04:4e41:80:c200::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:84:c200::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:88:c200::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:90:bd00::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:92:bd00::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:94:bd00::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:98:bd00::/56 } on-error={}
+:do { add list=RW address=2a04:4e41:9c:bd00::/56 } on-error={}
 :do { add list=RW address=2a04:4e41:1ee::/48 } on-error={}
 :do { add list=RW address=2a04:4e41:12cc::/48 } on-error={}
 :do { add list=RW address=2a04:4e41:1325::/48 } on-error={}

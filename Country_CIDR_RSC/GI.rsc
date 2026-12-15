@@ -10,7 +10,6 @@
 :do { add list=GI address=45.89.212.0/22 } on-error={}
 :do { add list=GI address=45.94.8.0/22 } on-error={}
 :do { add list=GI address=64.124.102.79/32 } on-error={}
-:do { add list=GI address=64.125.30.217/32 } on-error={}
 :do { add list=GI address=66.84.77.241/32 } on-error={}
 :do { add list=GI address=69.195.185.20/31 } on-error={}
 :do { add list=GI address=85.115.128.0/21 } on-error={}

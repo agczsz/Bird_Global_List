@@ -14,6 +14,7 @@
 :do { add list=ST address=2606:40:21c2:8000::/54 } on-error={}
 :do { add list=ST address=2606:40:294e:1400::/54 } on-error={}
 :do { add list=ST address=2606:40:2972:1800::/54 } on-error={}
+:do { add list=ST address=2606:40:2978:fc00::/54 } on-error={}
 :do { add list=ST address=2606:54c0:5558::/45 } on-error={}
 :do { add list=ST address=2606:54c1:1:3c::/64 } on-error={}
 :do { add list=ST address=2606:54c3:0:192e::/64 } on-error={}
@@ -29,6 +30,14 @@
 :do { add list=ST address=2a02:26f7:eccc:4000::/64 } on-error={}
 :do { add list=ST address=2a02:26f7:eccc:c7e0::/64 } on-error={}
 :do { add list=ST address=2a02:26f7:eccd:4000::/64 } on-error={}
+:do { add list=ST address=2a04:4e41:80:c800::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:84:c800::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:88:c800::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:90:c300::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:92:c300::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:94:c300::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:98:c300::/56 } on-error={}
+:do { add list=ST address=2a04:4e41:9c:c300::/56 } on-error={}
 :do { add list=ST address=2a04:4e41:132a::/48 } on-error={}
 :do { add list=ST address=2a04:4e41:1620::/48 } on-error={}
 :do { add list=ST address=2a04:4e41:402d::/52 } on-error={}

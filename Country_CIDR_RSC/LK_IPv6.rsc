@@ -337,7 +337,7 @@
 :do { add list=LK address=2404:f000::/63 } on-error={}
 :do { add list=LK address=2404:f000:0:2::/120 } on-error={}
 :do { add list=LK address=2404:f000:0:2::100/128 } on-error={}
-:do { add list=LK address=2404:f000:0:2::103/128 } on-error={}
+:do { add list=LK address=2404:f000:0:2::102/127 } on-error={}
 :do { add list=LK address=2404:f000:0:2::104/126 } on-error={}
 :do { add list=LK address=2404:f000:0:2::108/125 } on-error={}
 :do { add list=LK address=2404:f000:0:2::110/124 } on-error={}
@@ -573,6 +573,18 @@
 :do { add list=LK address=2a02:26f7:d5c9:ce60::/62 } on-error={}
 :do { add list=LK address=2a02:26f7:d5ca:4000::/64 } on-error={}
 :do { add list=LK address=2a02:26f7:d5cb:4000::/64 } on-error={}
+:do { add list=LK address=2a04:4e41:64:cc00::/55 } on-error={}
+:do { add list=LK address=2a04:4e41:68:cc00::/55 } on-error={}
+:do { add list=LK address=2a04:4e41:6c:cc00::/55 } on-error={}
+:do { add list=LK address=2a04:4e41:74:cc00::/55 } on-error={}
+:do { add list=LK address=2a04:4e41:80:d600::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:84:d600::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:88:d600::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:90:d100::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:92:d100::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:94:d100::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:98:d100::/56 } on-error={}
+:do { add list=LK address=2a04:4e41:9c:d100::/56 } on-error={}
 :do { add list=LK address=2a04:4e41:500:f000::/52 } on-error={}
 :do { add list=LK address=2a04:4e41:503::/48 } on-error={}
 :do { add list=LK address=2a04:4e41:1e00:f000::/52 } on-error={}

@@ -27,6 +27,14 @@
 :do { add list=TV address=2a02:26f7:f248:4000::/64 } on-error={}
 :do { add list=TV address=2a02:26f7:f248:c8e0::/64 } on-error={}
 :do { add list=TV address=2a02:26f7:f249:4000::/64 } on-error={}
+:do { add list=TV address=2a04:4e41:80:e600::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:84:e600::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:88:e600::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:90:e000::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:92:e000::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:94:e000::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:98:e000::/56 } on-error={}
+:do { add list=TV address=2a04:4e41:9c:e000::/56 } on-error={}
 :do { add list=TV address=2a04:4e41:2611::/48 } on-error={}
 :do { add list=TV address=2a04:4e41:402e:2000::/52 } on-error={}
 :do { add list=TV address=2a04:4e41:403e:2000::/52 } on-error={}

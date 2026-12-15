@@ -19,6 +19,14 @@
 :do { add list=PW address=2a02:26f7:b8c8:4000::/64 } on-error={}
 :do { add list=PW address=2a02:26f7:b8c8:cbe0::/63 } on-error={}
 :do { add list=PW address=2a02:26f7:b8c9:4000::/64 } on-error={}
+:do { add list=PW address=2a04:4e41:80:b700::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:84:b700::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:88:b700::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:90:b300::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:92:b300::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:94:b300::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:98:b300::/56 } on-error={}
+:do { add list=PW address=2a04:4e41:9c:b300::/56 } on-error={}
 :do { add list=PW address=2a04:4e41:402b:8000::/52 } on-error={}
 :do { add list=PW address=2a04:4e41:403b:8000::/52 } on-error={}
 :do { add list=PW address=2a04:4e41:404b:8000::/52 } on-error={}
