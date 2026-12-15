@@ -9996,11 +9996,7 @@
 :do { add list=Global address=2402:34e4::/30 } on-error={}
 :do { add list=Global address=2402:34e2::/31 } on-error={}
 :do { add list=Global address=2402:34e1::/32 } on-error={}
-:do { add list=Global address=2402:33f0::/28 } on-error={}
-:do { add list=Global address=2402:33e8::/29 } on-error={}
-:do { add list=Global address=2402:33e4::/30 } on-error={}
-:do { add list=Global address=2402:33e2::/31 } on-error={}
-:do { add list=Global address=2402:33e1::/32 } on-error={}
+:do { add list=Global address=2402:33e0::/27 } on-error={}
 :do { add list=Global address=2402:33d0::/28 } on-error={}
 :do { add list=Global address=2402:33c8::/29 } on-error={}
 :do { add list=Global address=2402:33c4::/30 } on-error={}

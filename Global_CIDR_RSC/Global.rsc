@@ -8530,12 +8530,10 @@
 :do { add list=Global address=138.252.164.0/22 } on-error={}
 :do { add list=Global address=138.252.160.0/23 } on-error={}
 :do { add list=Global address=138.252.0.0/18 } on-error={}
+:do { add list=Global address=138.252.96.0/20 } on-error={}
 :do { add list=Global address=138.252.120.0/21 } on-error={}
 :do { add list=Global address=138.252.112.0/22 } on-error={}
 :do { add list=Global address=138.252.116.0/23 } on-error={}
-:do { add list=Global address=138.252.104.0/21 } on-error={}
-:do { add list=Global address=138.252.100.0/22 } on-error={}
-:do { add list=Global address=138.252.98.0/23 } on-error={}
 :do { add list=Global address=138.252.80.0/20 } on-error={}
 :do { add list=Global address=138.252.64.0/21 } on-error={}
 :do { add list=Global address=138.252.76.0/23 } on-error={}
