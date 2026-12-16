@@ -18815,7 +18815,8 @@
 :do { add list=FR address=82.39.149.168/29 } on-error={}
 :do { add list=FR address=82.39.149.176/28 } on-error={}
 :do { add list=FR address=82.39.149.192/26 } on-error={}
-:do { add list=FR address=82.39.156.0/22 } on-error={}
+:do { add list=FR address=82.39.156.0/23 } on-error={}
+:do { add list=FR address=82.39.158.0/23 } on-error={}
 :do { add list=FR address=82.39.176.0/23 } on-error={}
 :do { add list=FR address=82.39.180.0/23 } on-error={}
 :do { add list=FR address=82.39.182.0/23 } on-error={}

@@ -5460,8 +5460,11 @@
 :do { add list=UA address=178.95.45.0/24 } on-error={}
 :do { add list=UA address=178.95.48.0/24 } on-error={}
 :do { add list=UA address=178.95.49.0/24 } on-error={}
-:do { add list=UA address=178.95.58.0/23 } on-error={}
-:do { add list=UA address=178.95.68.0/22 } on-error={}
+:do { add list=UA address=178.95.58.0/24 } on-error={}
+:do { add list=UA address=178.95.59.0/24 } on-error={}
+:do { add list=UA address=178.95.68.0/23 } on-error={}
+:do { add list=UA address=178.95.70.0/24 } on-error={}
+:do { add list=UA address=178.95.71.0/24 } on-error={}
 :do { add list=UA address=178.95.74.0/24 } on-error={}
 :do { add list=UA address=178.95.80.0/24 } on-error={}
 :do { add list=UA address=178.95.81.0/24 } on-error={}

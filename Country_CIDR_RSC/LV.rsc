@@ -300,7 +300,8 @@
 :do { add list=LV address=80.77.167.255/32 } on-error={}
 :do { add list=LV address=80.81.32.0/22 } on-error={}
 :do { add list=LV address=80.81.36.0/23 } on-error={}
-:do { add list=LV address=80.81.38.0/23 } on-error={}
+:do { add list=LV address=80.81.38.0/24 } on-error={}
+:do { add list=LV address=80.81.39.0/24 } on-error={}
 :do { add list=LV address=80.81.42.0/23 } on-error={}
 :do { add list=LV address=80.81.44.0/24 } on-error={}
 :do { add list=LV address=80.81.45.0/24 } on-error={}

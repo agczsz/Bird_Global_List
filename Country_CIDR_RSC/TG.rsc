@@ -97,7 +97,9 @@
 :do { add list=TG address=160.242.202.0/23 } on-error={}
 :do { add list=TG address=160.242.204.0/23 } on-error={}
 :do { add list=TG address=160.242.206.0/23 } on-error={}
-:do { add list=TG address=160.242.208.0/20 } on-error={}
+:do { add list=TG address=160.242.208.0/22 } on-error={}
+:do { add list=TG address=160.242.212.0/22 } on-error={}
+:do { add list=TG address=160.242.216.0/21 } on-error={}
 :do { add list=TG address=160.242.224.0/19 } on-error={}
 :do { add list=TG address=162.120.131.71/32 } on-error={}
 :do { add list=TG address=162.120.204.82/32 } on-error={}

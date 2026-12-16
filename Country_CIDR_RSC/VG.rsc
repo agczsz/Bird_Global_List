@@ -21,7 +21,8 @@
 :do { add list=VG address=45.94.170.128/28 } on-error={}
 :do { add list=VG address=45.94.170.232/30 } on-error={}
 :do { add list=VG address=45.136.185.0/24 } on-error={}
-:do { add list=VG address=45.136.186.0/23 } on-error={}
+:do { add list=VG address=45.136.186.0/24 } on-error={}
+:do { add list=VG address=45.136.187.0/24 } on-error={}
 :do { add list=VG address=63.143.79.0/24 } on-error={}
 :do { add list=VG address=63.143.103.0/24 } on-error={}
 :do { add list=VG address=63.143.106.0/24 } on-error={}

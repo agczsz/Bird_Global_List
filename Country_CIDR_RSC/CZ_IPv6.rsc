@@ -8946,7 +8946,8 @@
 :do { add list=CZ address=2a12:b44::/30 } on-error={}
 :do { add list=CZ address=2a12:1a02::/35 } on-error={}
 :do { add list=CZ address=2a12:1a02:2000::/36 } on-error={}
-:do { add list=CZ address=2a12:5842:2000::/39 } on-error={}
+:do { add list=CZ address=2a12:5842:2000::/40 } on-error={}
+:do { add list=CZ address=2a12:5842:2100::/40 } on-error={}
 :do { add list=CZ address=2a12:5842:2200::/42 } on-error={}
 :do { add list=CZ address=2a12:5842:2290::/44 } on-error={}
 :do { add list=CZ address=2a12:5842:22a0::/43 } on-error={}
@@ -9059,7 +9060,10 @@
 :do { add list=CZ address=2a13:3300::/32 } on-error={}
 :do { add list=CZ address=2a13:3301::/32 } on-error={}
 :do { add list=CZ address=2a13:3302::/31 } on-error={}
-:do { add list=CZ address=2a13:3304::/30 } on-error={}
+:do { add list=CZ address=2a13:3304::/32 } on-error={}
+:do { add list=CZ address=2a13:3305::/32 } on-error={}
+:do { add list=CZ address=2a13:3306::/32 } on-error={}
+:do { add list=CZ address=2a13:3307::/32 } on-error={}
 :do { add list=CZ address=2a13:50c0::/29 } on-error={}
 :do { add list=CZ address=2a13:5280::/29 } on-error={}
 :do { add list=CZ address=2a13:7705:ff00::/48 } on-error={}

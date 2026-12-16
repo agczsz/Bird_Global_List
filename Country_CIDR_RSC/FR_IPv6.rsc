@@ -39082,7 +39082,8 @@
 :do { add list=FR address=2a02:26f0:82::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:a5::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:a6::/47 } on-error={}
-:do { add list=FR address=2a02:26f0:124::/47 } on-error={}
+:do { add list=FR address=2a02:26f0:124::/48 } on-error={}
+:do { add list=FR address=2a02:26f0:125::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:680::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:c80::/64 } on-error={}
 :do { add list=FR address=2a02:26f0:d80:200::/64 } on-error={}
@@ -41077,7 +41078,9 @@
 :do { add list=FR address=2a03:5840:3a7::/48 } on-error={}
 :do { add list=FR address=2a03:5840:3a8::/47 } on-error={}
 :do { add list=FR address=2a03:5840:3ab::/48 } on-error={}
-:do { add list=FR address=2a03:5840:3ac::/46 } on-error={}
+:do { add list=FR address=2a03:5840:3ac::/48 } on-error={}
+:do { add list=FR address=2a03:5840:3ad::/48 } on-error={}
+:do { add list=FR address=2a03:5840:3ae::/47 } on-error={}
 :do { add list=FR address=2a03:5840:3b0::/44 } on-error={}
 :do { add list=FR address=2a03:5840:3c0::/42 } on-error={}
 :do { add list=FR address=2a03:5840:400::/38 } on-error={}
@@ -47353,8 +47356,7 @@
 :do { add list=FR address=2a0f:9241::/32 } on-error={}
 :do { add list=FR address=2a0f:9242::/31 } on-error={}
 :do { add list=FR address=2a0f:9244::/30 } on-error={}
-:do { add list=FR address=2a0f:9400:6016::/48 } on-error={}
-:do { add list=FR address=2a0f:9400:6017::/48 } on-error={}
+:do { add list=FR address=2a0f:9400:6016::/47 } on-error={}
 :do { add list=FR address=2a0f:9400:6938:1::/64 } on-error={}
 :do { add list=FR address=2a0f:9400:738b::/48 } on-error={}
 :do { add list=FR address=2a0f:9400:7504::/48 } on-error={}
@@ -47930,10 +47932,7 @@
 :do { add list=FR address=2a10:4647::/32 } on-error={}
 :do { add list=FR address=2a10:4880::/29 } on-error={}
 :do { add list=FR address=2a10:49c0:6::/48 } on-error={}
-:do { add list=FR address=2a10:5140::/32 } on-error={}
-:do { add list=FR address=2a10:5141::/32 } on-error={}
-:do { add list=FR address=2a10:5142::/31 } on-error={}
-:do { add list=FR address=2a10:5144::/30 } on-error={}
+:do { add list=FR address=2a10:5140::/29 } on-error={}
 :do { add list=FR address=2a10:56c0::/29 } on-error={}
 :do { add list=FR address=2a10:5ac0::/29 } on-error={}
 :do { add list=FR address=2a10:6540::/30 } on-error={}

@@ -15,7 +15,9 @@
 :do { add list=SD address=41.95.176.0/23 } on-error={}
 :do { add list=SD address=41.95.178.0/23 } on-error={}
 :do { add list=SD address=41.95.180.0/22 } on-error={}
-:do { add list=SD address=41.95.184.0/21 } on-error={}
+:do { add list=SD address=41.95.184.0/23 } on-error={}
+:do { add list=SD address=41.95.186.0/23 } on-error={}
+:do { add list=SD address=41.95.188.0/22 } on-error={}
 :do { add list=SD address=41.95.192.0/23 } on-error={}
 :do { add list=SD address=41.95.194.0/23 } on-error={}
 :do { add list=SD address=41.95.196.0/24 } on-error={}
@@ -387,7 +389,9 @@
 :do { add list=SD address=154.100.85.0/24 } on-error={}
 :do { add list=SD address=154.100.86.0/23 } on-error={}
 :do { add list=SD address=154.100.88.0/21 } on-error={}
-:do { add list=SD address=154.100.96.0/19 } on-error={}
+:do { add list=SD address=154.100.96.0/21 } on-error={}
+:do { add list=SD address=154.100.104.0/21 } on-error={}
+:do { add list=SD address=154.100.112.0/20 } on-error={}
 :do { add list=SD address=154.100.128.0/17 } on-error={}
 :do { add list=SD address=154.101.0.0/16 } on-error={}
 :do { add list=SD address=154.102.0.0/15 } on-error={}

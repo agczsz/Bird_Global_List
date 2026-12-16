@@ -435,7 +435,9 @@
 :do { add list=QA address=2001:1a11:125::/48 } on-error={}
 :do { add list=QA address=2001:1a11:126::/48 } on-error={}
 :do { add list=QA address=2001:1a11:127::/48 } on-error={}
-:do { add list=QA address=2001:1a11:128::/46 } on-error={}
+:do { add list=QA address=2001:1a11:128::/48 } on-error={}
+:do { add list=QA address=2001:1a11:129::/48 } on-error={}
+:do { add list=QA address=2001:1a11:12a::/47 } on-error={}
 :do { add list=QA address=2001:1a11:12c::/48 } on-error={}
 :do { add list=QA address=2001:1a11:12d::/48 } on-error={}
 :do { add list=QA address=2001:1a11:12e::/48 } on-error={}
@@ -658,9 +660,7 @@
 :do { add list=QA address=2001:1a11:298::/47 } on-error={}
 :do { add list=QA address=2001:1a11:29a::/48 } on-error={}
 :do { add list=QA address=2001:1a11:29b::/48 } on-error={}
-:do { add list=QA address=2001:1a11:29c::/48 } on-error={}
-:do { add list=QA address=2001:1a11:29d::/48 } on-error={}
-:do { add list=QA address=2001:1a11:29e::/47 } on-error={}
+:do { add list=QA address=2001:1a11:29c::/46 } on-error={}
 :do { add list=QA address=2001:1a11:2a0::/46 } on-error={}
 :do { add list=QA address=2001:1a11:2a4::/47 } on-error={}
 :do { add list=QA address=2001:1a11:2a6::/48 } on-error={}
@@ -747,8 +747,7 @@
 :do { add list=QA address=2001:1a11:334::/48 } on-error={}
 :do { add list=QA address=2001:1a11:335::/48 } on-error={}
 :do { add list=QA address=2001:1a11:336::/47 } on-error={}
-:do { add list=QA address=2001:1a11:338::/48 } on-error={}
-:do { add list=QA address=2001:1a11:339::/48 } on-error={}
+:do { add list=QA address=2001:1a11:338::/47 } on-error={}
 :do { add list=QA address=2001:1a11:33a::/47 } on-error={}
 :do { add list=QA address=2001:1a11:33c::/46 } on-error={}
 :do { add list=QA address=2001:1a11:340::/45 } on-error={}

@@ -72,7 +72,9 @@
 :do { add list=PS address=46.60.48.0/20 } on-error={}
 :do { add list=PS address=46.60.64.0/18 } on-error={}
 :do { add list=PS address=46.244.64.0/19 } on-error={}
-:do { add list=PS address=46.253.80.0/22 } on-error={}
+:do { add list=PS address=46.253.80.0/23 } on-error={}
+:do { add list=PS address=46.253.82.0/24 } on-error={}
+:do { add list=PS address=46.253.83.0/24 } on-error={}
 :do { add list=PS address=46.253.84.0/24 } on-error={}
 :do { add list=PS address=46.253.85.0/24 } on-error={}
 :do { add list=PS address=46.253.86.0/23 } on-error={}

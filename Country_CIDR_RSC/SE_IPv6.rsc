@@ -51996,7 +51996,15 @@
 :do { add list=SE address=2a0d:bbc0:20::/43 } on-error={}
 :do { add list=SE address=2a0d:bbc0:40::/42 } on-error={}
 :do { add list=SE address=2a0d:bbc0:80::/41 } on-error={}
-:do { add list=SE address=2a0d:bbc0:100::/40 } on-error={}
+:do { add list=SE address=2a0d:bbc0:100::/48 } on-error={}
+:do { add list=SE address=2a0d:bbc0:101::/48 } on-error={}
+:do { add list=SE address=2a0d:bbc0:102::/47 } on-error={}
+:do { add list=SE address=2a0d:bbc0:104::/46 } on-error={}
+:do { add list=SE address=2a0d:bbc0:108::/45 } on-error={}
+:do { add list=SE address=2a0d:bbc0:110::/44 } on-error={}
+:do { add list=SE address=2a0d:bbc0:120::/43 } on-error={}
+:do { add list=SE address=2a0d:bbc0:140::/42 } on-error={}
+:do { add list=SE address=2a0d:bbc0:180::/41 } on-error={}
 :do { add list=SE address=2a0d:bbc0:200::/39 } on-error={}
 :do { add list=SE address=2a0d:bbc0:400::/38 } on-error={}
 :do { add list=SE address=2a0d:bbc0:800::/37 } on-error={}

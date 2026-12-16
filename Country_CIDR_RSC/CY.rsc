@@ -21,9 +21,7 @@
 :do { add list=CY address=16.5.101.0/24 } on-error={}
 :do { add list=CY address=16.5.102.0/23 } on-error={}
 :do { add list=CY address=16.5.117.0/24 } on-error={}
-:do { add list=CY address=16.5.132.0/24 } on-error={}
-:do { add list=CY address=16.5.133.0/24 } on-error={}
-:do { add list=CY address=16.5.134.0/23 } on-error={}
+:do { add list=CY address=16.5.132.0/22 } on-error={}
 :do { add list=CY address=16.5.172.0/22 } on-error={}
 :do { add list=CY address=16.5.176.0/22 } on-error={}
 :do { add list=CY address=16.5.184.0/22 } on-error={}

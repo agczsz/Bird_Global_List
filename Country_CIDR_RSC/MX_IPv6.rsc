@@ -383,7 +383,11 @@
 :do { add list=MX address=2001:1248:3800::/40 } on-error={}
 :do { add list=MX address=2001:1248:3900::/40 } on-error={}
 :do { add list=MX address=2001:1248:3a00::/39 } on-error={}
-:do { add list=MX address=2001:1248:3c00::/38 } on-error={}
+:do { add list=MX address=2001:1248:3c00::/40 } on-error={}
+:do { add list=MX address=2001:1248:3d00::/42 } on-error={}
+:do { add list=MX address=2001:1248:3d40::/42 } on-error={}
+:do { add list=MX address=2001:1248:3d80::/41 } on-error={}
+:do { add list=MX address=2001:1248:3e00::/39 } on-error={}
 :do { add list=MX address=2001:1248:4000::/40 } on-error={}
 :do { add list=MX address=2001:1248:4100::/40 } on-error={}
 :do { add list=MX address=2001:1248:4200::/39 } on-error={}
@@ -13145,11 +13149,7 @@
 :do { add list=MX address=2806:310:440::/42 } on-error={}
 :do { add list=MX address=2806:310:480::/41 } on-error={}
 :do { add list=MX address=2806:310:500::/40 } on-error={}
-:do { add list=MX address=2806:310:600::/48 } on-error={}
-:do { add list=MX address=2806:310:601::/48 } on-error={}
-:do { add list=MX address=2806:310:602::/47 } on-error={}
-:do { add list=MX address=2806:310:604::/46 } on-error={}
-:do { add list=MX address=2806:310:608::/45 } on-error={}
+:do { add list=MX address=2806:310:600::/44 } on-error={}
 :do { add list=MX address=2806:310:610::/48 } on-error={}
 :do { add list=MX address=2806:310:611::/48 } on-error={}
 :do { add list=MX address=2806:310:612::/47 } on-error={}

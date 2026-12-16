@@ -11723,7 +11723,9 @@
 :do { add list=BR address=2804:1688:e000::/38 } on-error={}
 :do { add list=BR address=2804:1688:e400::/39 } on-error={}
 :do { add list=BR address=2804:1688:e600::/39 } on-error={}
-:do { add list=BR address=2804:1688:e800::/37 } on-error={}
+:do { add list=BR address=2804:1688:e800::/39 } on-error={}
+:do { add list=BR address=2804:1688:ea00::/39 } on-error={}
+:do { add list=BR address=2804:1688:ec00::/38 } on-error={}
 :do { add list=BR address=2804:1688:f000::/36 } on-error={}
 :do { add list=BR address=2804:168c::/32 } on-error={}
 :do { add list=BR address=2804:1690::/32 } on-error={}
@@ -13407,7 +13409,9 @@
 :do { add list=BR address=2804:269c:18::/46 } on-error={}
 :do { add list=BR address=2804:269c:1c::/46 } on-error={}
 :do { add list=BR address=2804:269c:20::/46 } on-error={}
-:do { add list=BR address=2804:269c:24::/46 } on-error={}
+:do { add list=BR address=2804:269c:24::/47 } on-error={}
+:do { add list=BR address=2804:269c:26::/48 } on-error={}
+:do { add list=BR address=2804:269c:27::/48 } on-error={}
 :do { add list=BR address=2804:269c:28::/45 } on-error={}
 :do { add list=BR address=2804:269c:30::/45 } on-error={}
 :do { add list=BR address=2804:269c:38::/48 } on-error={}
@@ -16077,8 +16081,7 @@
 :do { add list=BR address=2804:3d74:20::/43 } on-error={}
 :do { add list=BR address=2804:3d74:40::/42 } on-error={}
 :do { add list=BR address=2804:3d74:80::/41 } on-error={}
-:do { add list=BR address=2804:3d74:100::/48 } on-error={}
-:do { add list=BR address=2804:3d74:101::/48 } on-error={}
+:do { add list=BR address=2804:3d74:100::/47 } on-error={}
 :do { add list=BR address=2804:3d74:102::/48 } on-error={}
 :do { add list=BR address=2804:3d74:103::/48 } on-error={}
 :do { add list=BR address=2804:3d74:104::/46 } on-error={}
@@ -19826,8 +19829,7 @@
 :do { add list=BR address=2804:6158::/32 } on-error={}
 :do { add list=BR address=2804:615c::/32 } on-error={}
 :do { add list=BR address=2804:6160::/32 } on-error={}
-:do { add list=BR address=2804:6164::/35 } on-error={}
-:do { add list=BR address=2804:6164:2000::/35 } on-error={}
+:do { add list=BR address=2804:6164::/34 } on-error={}
 :do { add list=BR address=2804:6164:4000::/41 } on-error={}
 :do { add list=BR address=2804:6164:4080::/42 } on-error={}
 :do { add list=BR address=2804:6164:40c0::/42 } on-error={}

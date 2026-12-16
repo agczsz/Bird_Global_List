@@ -37,14 +37,7 @@
 :do { add list=NP address=45.139.188.0/22 } on-error={}
 :do { add list=NP address=49.126.0.0/16 } on-error={}
 :do { add list=NP address=49.236.212.0/22 } on-error={}
-:do { add list=NP address=49.244.0.0/17 } on-error={}
-:do { add list=NP address=49.244.128.0/18 } on-error={}
-:do { add list=NP address=49.244.192.0/19 } on-error={}
-:do { add list=NP address=49.244.224.0/21 } on-error={}
-:do { add list=NP address=49.244.232.0/22 } on-error={}
-:do { add list=NP address=49.244.236.0/22 } on-error={}
-:do { add list=NP address=49.244.240.0/21 } on-error={}
-:do { add list=NP address=49.244.248.0/21 } on-error={}
+:do { add list=NP address=49.244.0.0/16 } on-error={}
 :do { add list=NP address=57.73.208.0/23 } on-error={}
 :do { add list=NP address=61.95.165.142/32 } on-error={}
 :do { add list=NP address=69.43.228.192/27 } on-error={}

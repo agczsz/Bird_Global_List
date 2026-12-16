@@ -4498,7 +4498,8 @@
 :do { add list=SG address=2001:df7:2b40::/48 } on-error={}
 :do { add list=SG address=2001:df7:2c40::/48 } on-error={}
 :do { add list=SG address=2001:df7:3701::/48 } on-error={}
-:do { add list=SG address=2001:df7:3702::/47 } on-error={}
+:do { add list=SG address=2001:df7:3702::/48 } on-error={}
+:do { add list=SG address=2001:df7:3703::/48 } on-error={}
 :do { add list=SG address=2001:df7:6e80::/47 } on-error={}
 :do { add list=SG address=2001:df7:8840::/48 } on-error={}
 :do { add list=SG address=2001:df7:a400::/48 } on-error={}

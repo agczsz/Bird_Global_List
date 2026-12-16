@@ -529,7 +529,8 @@
 :do { add list=MK address=212.30.86.250/32 } on-error={}
 :do { add list=MK address=212.30.86.253/32 } on-error={}
 :do { add list=MK address=212.110.64.0/23 } on-error={}
-:do { add list=MK address=212.110.68.0/22 } on-error={}
+:do { add list=MK address=212.110.68.0/23 } on-error={}
+:do { add list=MK address=212.110.70.0/23 } on-error={}
 :do { add list=MK address=212.110.72.0/23 } on-error={}
 :do { add list=MK address=212.110.76.0/22 } on-error={}
 :do { add list=MK address=212.110.80.0/21 } on-error={}

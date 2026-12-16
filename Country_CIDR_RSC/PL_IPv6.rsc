@@ -9531,10 +9531,7 @@
 :do { add list=PL address=2a06:1e00:41::/48 } on-error={}
 :do { add list=PL address=2a06:1e00:42::/47 } on-error={}
 :do { add list=PL address=2a06:1e00:44::/46 } on-error={}
-:do { add list=PL address=2a06:1e00:48::/48 } on-error={}
-:do { add list=PL address=2a06:1e00:49::/48 } on-error={}
-:do { add list=PL address=2a06:1e00:4a::/47 } on-error={}
-:do { add list=PL address=2a06:1e00:4c::/46 } on-error={}
+:do { add list=PL address=2a06:1e00:48::/45 } on-error={}
 :do { add list=PL address=2a06:1e00:50::/48 } on-error={}
 :do { add list=PL address=2a06:1e00:51::/48 } on-error={}
 :do { add list=PL address=2a06:1e00:52::/47 } on-error={}

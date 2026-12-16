@@ -4623,7 +4623,8 @@
 :do { add list=TR address=2a0f:4340::/29 } on-error={}
 :do { add list=TR address=2a0f:4580::/29 } on-error={}
 :do { add list=TR address=2a0f:5581::/32 } on-error={}
-:do { add list=TR address=2a0f:5582::/31 } on-error={}
+:do { add list=TR address=2a0f:5582::/32 } on-error={}
+:do { add list=TR address=2a0f:5583::/32 } on-error={}
 :do { add list=TR address=2a0f:5584::/32 } on-error={}
 :do { add list=TR address=2a0f:5585:100::/40 } on-error={}
 :do { add list=TR address=2a0f:5585:200::/39 } on-error={}

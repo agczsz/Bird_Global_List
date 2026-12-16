@@ -1887,7 +1887,8 @@
 :do { add list=KZ address=193.254.250.0/23 } on-error={}
 :do { add list=KZ address=194.0.60.0/24 } on-error={}
 :do { add list=KZ address=194.0.108.0/24 } on-error={}
-:do { add list=KZ address=194.0.110.0/23 } on-error={}
+:do { add list=KZ address=194.0.110.0/24 } on-error={}
+:do { add list=KZ address=194.0.111.0/24 } on-error={}
 :do { add list=KZ address=194.0.124.0/22 } on-error={}
 :do { add list=KZ address=194.0.188.0/23 } on-error={}
 :do { add list=KZ address=194.0.244.0/23 } on-error={}

@@ -54,12 +54,10 @@
 :do { add list=MM address=37.111.125.64/26 } on-error={}
 :do { add list=MM address=37.111.125.128/25 } on-error={}
 :do { add list=MM address=37.111.126.0/23 } on-error={}
-:do { add list=MM address=38.21.40.0/22 } on-error={}
-:do { add list=MM address=38.21.44.0/22 } on-error={}
+:do { add list=MM address=38.21.40.0/21 } on-error={}
 :do { add list=MM address=38.47.40.0/22 } on-error={}
 :do { add list=MM address=38.47.44.0/23 } on-error={}
-:do { add list=MM address=38.47.46.0/24 } on-error={}
-:do { add list=MM address=38.47.47.0/24 } on-error={}
+:do { add list=MM address=38.47.46.0/23 } on-error={}
 :do { add list=MM address=38.51.128.0/22 } on-error={}
 :do { add list=MM address=38.56.204.0/24 } on-error={}
 :do { add list=MM address=38.60.244.0/24 } on-error={}

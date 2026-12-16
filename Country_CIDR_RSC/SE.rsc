@@ -11240,9 +11240,12 @@
 :do { add list=SE address=82.38.63.0/24 } on-error={}
 :do { add list=SE address=82.39.155.0/24 } on-error={}
 :do { add list=SE address=82.39.228.0/24 } on-error={}
-:do { add list=SE address=82.41.148.0/22 } on-error={}
-:do { add list=SE address=82.41.152.0/22 } on-error={}
-:do { add list=SE address=82.41.164.0/22 } on-error={}
+:do { add list=SE address=82.41.148.0/23 } on-error={}
+:do { add list=SE address=82.41.150.0/23 } on-error={}
+:do { add list=SE address=82.41.152.0/23 } on-error={}
+:do { add list=SE address=82.41.154.0/23 } on-error={}
+:do { add list=SE address=82.41.164.0/23 } on-error={}
+:do { add list=SE address=82.41.166.0/23 } on-error={}
 :do { add list=SE address=82.41.208.0/24 } on-error={}
 :do { add list=SE address=82.41.255.0/24 } on-error={}
 :do { add list=SE address=82.70.0.0/19 } on-error={}

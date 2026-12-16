@@ -2360,7 +2360,8 @@
 :do { add list=AE address=151.241.69.0/24 } on-error={}
 :do { add list=AE address=151.241.91.0/24 } on-error={}
 :do { add list=AE address=151.241.94.0/24 } on-error={}
-:do { add list=AE address=151.241.96.0/23 } on-error={}
+:do { add list=AE address=151.241.96.0/24 } on-error={}
+:do { add list=AE address=151.241.97.0/24 } on-error={}
 :do { add list=AE address=151.241.102.0/24 } on-error={}
 :do { add list=AE address=151.241.104.0/24 } on-error={}
 :do { add list=AE address=151.241.111.0/24 } on-error={}

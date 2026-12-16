@@ -6593,7 +6593,9 @@
 :do { add list=RO address=193.226.29.0/24 } on-error={}
 :do { add list=RO address=193.226.30.0/24 } on-error={}
 :do { add list=RO address=193.226.31.0/24 } on-error={}
-:do { add list=RO address=193.226.32.0/22 } on-error={}
+:do { add list=RO address=193.226.32.0/23 } on-error={}
+:do { add list=RO address=193.226.34.0/24 } on-error={}
+:do { add list=RO address=193.226.35.0/24 } on-error={}
 :do { add list=RO address=193.226.36.0/24 } on-error={}
 :do { add list=RO address=193.226.37.0/24 } on-error={}
 :do { add list=RO address=193.226.38.0/24 } on-error={}
