@@ -11,6 +11,7 @@
 :do { add list=TG address=2606:40:f1:1c00::/54 } on-error={}
 :do { add list=TG address=2606:40:22e2:4000::/54 } on-error={}
 :do { add list=TG address=2606:40:2385:b800::/54 } on-error={}
+:do { add list=TG address=2606:40:238e:f800::/54 } on-error={}
 :do { add list=TG address=2606:40:294d:9000::/54 } on-error={}
 :do { add list=TG address=2606:54c0:55b8::/45 } on-error={}
 :do { add list=TG address=2606:54c1:1:32::/64 } on-error={}

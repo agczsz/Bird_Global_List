@@ -1,5 +1,7 @@
 /log info "Loading MU IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=MU address=2001:470:36:2::/64 } on-error={}
+:do { add list=MU address=2001:470:36:4a1::/64 } on-error={}
 :do { add list=MU address=2001:470:1f13:72::/64 } on-error={}
 :do { add list=MU address=2001:470:1f13:eed::/64 } on-error={}
 :do { add list=MU address=2001:470:2205::/48 } on-error={}
@@ -7,7 +9,6 @@
 :do { add list=MU address=2001:470:723e::/48 } on-error={}
 :do { add list=MU address=2001:470:cb11::/48 } on-error={}
 :do { add list=MU address=2001:470:df66::/48 } on-error={}
-:do { add list=MU address=2001:470:eed9::/48 } on-error={}
 :do { add list=MU address=2001:470:f2c6::/48 } on-error={}
 :do { add list=MU address=2001:470:f328::/48 } on-error={}
 :do { add list=MU address=2001:4201::/32 } on-error={}
@@ -9146,7 +9147,7 @@
 :do { add list=MU address=2c0f:feb0:8000::/33 } on-error={}
 :do { add list=MU address=2c0f:feb1:10::/47 } on-error={}
 :do { add list=MU address=2c0f:feb1:12::/48 } on-error={}
-:do { add list=MU address=2c0f:feb1:16::/48 } on-error={}
+:do { add list=MU address=2c0f:feb1:16::/47 } on-error={}
 :do { add list=MU address=2c0f:feb1:18::/47 } on-error={}
 :do { add list=MU address=2c0f:feb1:1e::/47 } on-error={}
 :do { add list=MU address=2c0f:feb1:20::/45 } on-error={}

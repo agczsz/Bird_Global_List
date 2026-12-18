@@ -54,7 +54,14 @@
 :do { add list=SZ address=69.63.69.48/28 } on-error={}
 :do { add list=SZ address=69.63.69.64/26 } on-error={}
 :do { add list=SZ address=69.63.69.128/25 } on-error={}
-:do { add list=SZ address=69.63.70.0/23 } on-error={}
+:do { add list=SZ address=69.63.70.0/24 } on-error={}
+:do { add list=SZ address=69.63.71.0/25 } on-error={}
+:do { add list=SZ address=69.63.71.128/26 } on-error={}
+:do { add list=SZ address=69.63.71.194/31 } on-error={}
+:do { add list=SZ address=69.63.71.196/30 } on-error={}
+:do { add list=SZ address=69.63.71.200/29 } on-error={}
+:do { add list=SZ address=69.63.71.208/28 } on-error={}
+:do { add list=SZ address=69.63.71.224/27 } on-error={}
 :do { add list=SZ address=69.63.72.0/23 } on-error={}
 :do { add list=SZ address=69.63.74.0/25 } on-error={}
 :do { add list=SZ address=69.63.74.128/26 } on-error={}

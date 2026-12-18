@@ -11,9 +11,13 @@
 :do { add list=SS address=41.79.26.0/24 } on-error={}
 :do { add list=SS address=41.79.27.4/30 } on-error={}
 :do { add list=SS address=41.79.27.9/32 } on-error={}
+:do { add list=SS address=41.79.27.10/32 } on-error={}
 :do { add list=SS address=41.79.27.13/32 } on-error={}
+:do { add list=SS address=41.79.27.14/31 } on-error={}
 :do { add list=SS address=41.79.27.17/32 } on-error={}
+:do { add list=SS address=41.79.27.18/32 } on-error={}
 :do { add list=SS address=41.79.27.21/32 } on-error={}
+:do { add list=SS address=41.79.27.22/32 } on-error={}
 :do { add list=SS address=41.79.27.129/32 } on-error={}
 :do { add list=SS address=41.79.27.130/31 } on-error={}
 :do { add list=SS address=41.79.27.132/30 } on-error={}

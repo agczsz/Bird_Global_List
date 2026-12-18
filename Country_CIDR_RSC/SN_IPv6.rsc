@@ -26,6 +26,7 @@
 :do { add list=SN address=2606:40:2241:e000::/54 } on-error={}
 :do { add list=SN address=2606:40:22e2:2000::/54 } on-error={}
 :do { add list=SN address=2606:40:2385:b400::/54 } on-error={}
+:do { add list=SN address=2606:40:238e:f400::/54 } on-error={}
 :do { add list=SN address=2606:40:2972:1400::/54 } on-error={}
 :do { add list=SN address=2606:40:2978:f800::/54 } on-error={}
 :do { add list=SN address=2606:54c0:5530::/45 } on-error={}

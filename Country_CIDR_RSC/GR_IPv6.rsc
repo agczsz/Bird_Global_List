@@ -2083,6 +2083,7 @@
 :do { add list=GR address=2a10:2f00:18b:4000::/50 } on-error={}
 :do { add list=GR address=2a10:2f00:18b:8000::/49 } on-error={}
 :do { add list=GR address=2a10:2f00:19f::/48 } on-error={}
+:do { add list=GR address=2a10:4e80::/29 } on-error={}
 :do { add list=GR address=2a10:5040::/29 } on-error={}
 :do { add list=GR address=2a10:9300::/29 } on-error={}
 :do { add list=GR address=2a10:b980::/29 } on-error={}

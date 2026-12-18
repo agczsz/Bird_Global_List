@@ -22,6 +22,9 @@
 :do { add list=BL address=2620:122:a080:100::/56 } on-error={}
 :do { add list=BL address=2620:139:7000::/40 } on-error={}
 :do { add list=BL address=2620:171:8a::/48 } on-error={}
+:do { add list=BL address=2a01:cb20:c001:aa00::/64 } on-error={}
+:do { add list=BL address=2a01:cb20:c009::/48 } on-error={}
+:do { add list=BL address=2a01:cb20:c012::/48 } on-error={}
 :do { add list=BL address=2a01:cb20:c014::/48 } on-error={}
 :do { add list=BL address=2a01:cb20:c01c::/48 } on-error={}
 :do { add list=BL address=2a01:cde0:108:3b00::/56 } on-error={}

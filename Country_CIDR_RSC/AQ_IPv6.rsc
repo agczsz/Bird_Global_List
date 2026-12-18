@@ -136,6 +136,7 @@
 :do { add list=AQ address=2a0a:6040:a920::/43 } on-error={}
 :do { add list=AQ address=2a0a:6040:a940::/42 } on-error={}
 :do { add list=AQ address=2a0a:6040:a980::/41 } on-error={}
+:do { add list=AQ address=2a0a:6044:aca4::/48 } on-error={}
 :do { add list=AQ address=2a0a:6044:acaf::/48 } on-error={}
 :do { add list=AQ address=2a0a:6044:b0be::/48 } on-error={}
 :do { add list=AQ address=2a0a:d685:1d0::/63 } on-error={}

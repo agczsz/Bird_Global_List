@@ -545,6 +545,7 @@
 :do { add list=LU address=2606:40:21c1:2000::/54 } on-error={}
 :do { add list=LU address=2606:40:2207:2800::/54 } on-error={}
 :do { add list=LU address=2606:40:2385:a800::/54 } on-error={}
+:do { add list=LU address=2606:40:238e:e800::/54 } on-error={}
 :do { add list=LU address=2606:40:2972::/54 } on-error={}
 :do { add list=LU address=2606:40:2978:e400::/54 } on-error={}
 :do { add list=LU address=2606:54c0:47e0::/44 } on-error={}

@@ -23,6 +23,7 @@
 :do { add list=CI address=2606:40:2240:6000::/54 } on-error={}
 :do { add list=CI address=2606:40:22e0:6000::/54 } on-error={}
 :do { add list=CI address=2606:40:2385:8000::/54 } on-error={}
+:do { add list=CI address=2606:40:238e:c000::/54 } on-error={}
 :do { add list=CI address=2606:54c0:1e60::/45 } on-error={}
 :do { add list=CI address=2606:54c1:1:1f5::/64 } on-error={}
 :do { add list=CI address=2606:54c1:1:1969::/64 } on-error={}

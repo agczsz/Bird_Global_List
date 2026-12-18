@@ -48,6 +48,7 @@
 :do { add list=GA address=104.29.197.176/31 } on-error={}
 :do { add list=GA address=136.22.16.175/32 } on-error={}
 :do { add list=GA address=136.23.5.99/32 } on-error={}
+:do { add list=GA address=136.23.7.179/32 } on-error={}
 :do { add list=GA address=140.248.24.46/31 } on-error={}
 :do { add list=GA address=140.248.36.116/31 } on-error={}
 :do { add list=GA address=140.248.41.46/31 } on-error={}

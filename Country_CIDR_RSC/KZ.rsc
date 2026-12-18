@@ -93,8 +93,7 @@
 :do { add list=KZ address=31.43.179.176/28 } on-error={}
 :do { add list=KZ address=31.43.179.192/30 } on-error={}
 :do { add list=KZ address=31.43.179.224/28 } on-error={}
-:do { add list=KZ address=31.43.179.240/30 } on-error={}
-:do { add list=KZ address=31.43.179.246/31 } on-error={}
+:do { add list=KZ address=31.43.179.240/29 } on-error={}
 :do { add list=KZ address=31.56.82.0/24 } on-error={}
 :do { add list=KZ address=31.56.240.0/24 } on-error={}
 :do { add list=KZ address=31.130.136.0/24 } on-error={}
@@ -770,7 +769,9 @@
 :do { add list=KZ address=92.38.48.0/23 } on-error={}
 :do { add list=KZ address=92.46.0.0/17 } on-error={}
 :do { add list=KZ address=92.46.128.0/18 } on-error={}
-:do { add list=KZ address=92.46.192.0/21 } on-error={}
+:do { add list=KZ address=92.46.192.0/23 } on-error={}
+:do { add list=KZ address=92.46.194.0/23 } on-error={}
+:do { add list=KZ address=92.46.196.0/22 } on-error={}
 :do { add list=KZ address=92.46.200.0/23 } on-error={}
 :do { add list=KZ address=92.46.202.0/23 } on-error={}
 :do { add list=KZ address=92.46.204.0/22 } on-error={}
@@ -785,7 +786,8 @@
 :do { add list=KZ address=92.46.236.0/23 } on-error={}
 :do { add list=KZ address=92.46.238.0/24 } on-error={}
 :do { add list=KZ address=92.46.239.0/24 } on-error={}
-:do { add list=KZ address=92.46.240.0/21 } on-error={}
+:do { add list=KZ address=92.46.240.0/22 } on-error={}
+:do { add list=KZ address=92.46.244.0/22 } on-error={}
 :do { add list=KZ address=92.46.248.0/22 } on-error={}
 :do { add list=KZ address=92.46.252.0/23 } on-error={}
 :do { add list=KZ address=92.46.254.0/23 } on-error={}
@@ -1561,6 +1563,7 @@
 :do { add list=KZ address=178.210.33.91/32 } on-error={}
 :do { add list=KZ address=178.210.33.139/32 } on-error={}
 :do { add list=KZ address=178.210.56.2/31 } on-error={}
+:do { add list=KZ address=178.210.56.5/32 } on-error={}
 :do { add list=KZ address=178.210.56.43/32 } on-error={}
 :do { add list=KZ address=178.210.56.44/31 } on-error={}
 :do { add list=KZ address=178.212.0.0/21 } on-error={}

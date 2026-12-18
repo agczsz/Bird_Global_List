@@ -69,8 +69,7 @@
 :do { add list=AZ address=31.171.96.0/23 } on-error={}
 :do { add list=AZ address=31.171.98.0/24 } on-error={}
 :do { add list=AZ address=31.171.99.0/24 } on-error={}
-:do { add list=AZ address=31.171.100.254/32 } on-error={}
-:do { add list=AZ address=31.171.102.0/23 } on-error={}
+:do { add list=AZ address=31.171.100.0/22 } on-error={}
 :do { add list=AZ address=31.171.104.0/22 } on-error={}
 :do { add list=AZ address=31.171.108.0/23 } on-error={}
 :do { add list=AZ address=31.171.110.0/24 } on-error={}
@@ -249,8 +248,13 @@
 :do { add list=AZ address=81.30.97.0/24 } on-error={}
 :do { add list=AZ address=82.38.0.0/24 } on-error={}
 :do { add list=AZ address=82.38.6.0/24 } on-error={}
+:do { add list=AZ address=82.38.19.0/24 } on-error={}
+:do { add list=AZ address=82.38.22.0/24 } on-error={}
 :do { add list=AZ address=82.38.61.0/24 } on-error={}
+:do { add list=AZ address=82.38.105.0/24 } on-error={}
 :do { add list=AZ address=82.38.114.0/23 } on-error={}
+:do { add list=AZ address=82.38.122.0/24 } on-error={}
+:do { add list=AZ address=82.38.147.0/24 } on-error={}
 :do { add list=AZ address=82.194.0.0/21 } on-error={}
 :do { add list=AZ address=82.194.8.0/22 } on-error={}
 :do { add list=AZ address=82.194.12.0/23 } on-error={}
@@ -697,11 +701,13 @@
 :do { add list=AZ address=104.28.131.2/32 } on-error={}
 :do { add list=AZ address=104.28.136.216/32 } on-error={}
 :do { add list=AZ address=104.28.137.104/32 } on-error={}
+:do { add list=AZ address=104.28.142.20/32 } on-error={}
 :do { add list=AZ address=104.28.147.78/31 } on-error={}
 :do { add list=AZ address=104.28.147.80/31 } on-error={}
 :do { add list=AZ address=104.28.147.236/32 } on-error={}
 :do { add list=AZ address=104.28.155.78/31 } on-error={}
 :do { add list=AZ address=104.28.155.80/31 } on-error={}
+:do { add list=AZ address=104.28.156.149/32 } on-error={}
 :do { add list=AZ address=104.28.163.238/32 } on-error={}
 :do { add list=AZ address=104.28.166.102/32 } on-error={}
 :do { add list=AZ address=104.28.166.244/32 } on-error={}

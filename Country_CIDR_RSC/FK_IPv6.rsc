@@ -7,6 +7,7 @@
 :do { add list=FK address=2606:40:82:c00::/54 } on-error={}
 :do { add list=FK address=2606:40:22c0:2000::/54 } on-error={}
 :do { add list=FK address=2606:40:2385:8400::/54 } on-error={}
+:do { add list=FK address=2606:40:238e:c400::/54 } on-error={}
 :do { add list=FK address=2606:40:294c:4800::/54 } on-error={}
 :do { add list=FK address=2606:40:2988:4000::/54 } on-error={}
 :do { add list=FK address=2606:54c0:3180::/45 } on-error={}

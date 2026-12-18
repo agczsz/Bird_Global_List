@@ -1063,8 +1063,7 @@
 :do { add list=IQ address=2a10:fa44:8000::/33 } on-error={}
 :do { add list=IQ address=2a10:fa45::/32 } on-error={}
 :do { add list=IQ address=2a10:fa46::/31 } on-error={}
-:do { add list=IQ address=2a11:fc0:0:8::/64 } on-error={}
-:do { add list=IQ address=2a11:fc0:0:a::/63 } on-error={}
+:do { add list=IQ address=2a11:fc0:0:8::1/128 } on-error={}
 :do { add list=IQ address=2a11:8d00::/29 } on-error={}
 :do { add list=IQ address=2a11:9c80::/29 } on-error={}
 :do { add list=IQ address=2a12:100::/44 } on-error={}

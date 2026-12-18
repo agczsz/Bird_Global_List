@@ -3,6 +3,7 @@
 :do { add list=SC address=2001:470:19:762::/64 } on-error={}
 :do { add list=SC address=2001:470:24:15c::/64 } on-error={}
 :do { add list=SC address=2001:470:24:8af::/64 } on-error={}
+:do { add list=SC address=2001:470:36:7fb::/64 } on-error={}
 :do { add list=SC address=2001:470:fb41::/48 } on-error={}
 :do { add list=SC address=2001:470:fd16::/48 } on-error={}
 :do { add list=SC address=2001:470:fe91::/48 } on-error={}

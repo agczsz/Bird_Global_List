@@ -17,6 +17,7 @@
 :do { add list=CY address=2001:470:6822::/48 } on-error={}
 :do { add list=CY address=2001:470:702f::/48 } on-error={}
 :do { add list=CY address=2001:470:786a::/48 } on-error={}
+:do { add list=CY address=2001:470:7b0f::/48 } on-error={}
 :do { add list=CY address=2001:470:7b2a::/48 } on-error={}
 :do { add list=CY address=2001:470:c9cb::/48 } on-error={}
 :do { add list=CY address=2001:470:c9e1::/48 } on-error={}

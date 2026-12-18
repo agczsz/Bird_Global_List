@@ -8,6 +8,7 @@
 :do { add list=SH address=2606:40:2207:3000::/54 } on-error={}
 :do { add list=SH address=2606:40:22c1:c000::/54 } on-error={}
 :do { add list=SH address=2606:40:2385:ac00::/54 } on-error={}
+:do { add list=SH address=2606:40:238e:ec00::/54 } on-error={}
 :do { add list=SH address=2a04:4e41:402c:6000::/52 } on-error={}
 :do { add list=SH address=2a04:4e41:403c:6000::/52 } on-error={}
 :do { add list=SH address=2a04:4e41:404c:6000::/52 } on-error={}

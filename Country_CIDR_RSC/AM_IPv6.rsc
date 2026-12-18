@@ -29,6 +29,9 @@
 :do { add list=AM address=2001:470:24:1260::/64 } on-error={}
 :do { add list=AM address=2001:470:24:1377::/64 } on-error={}
 :do { add list=AM address=2001:470:24:1380::/64 } on-error={}
+:do { add list=AM address=2001:470:36:43d::/64 } on-error={}
+:do { add list=AM address=2001:470:36:564::/64 } on-error={}
+:do { add list=AM address=2001:470:36:7e7::/64 } on-error={}
 :do { add list=AM address=2001:470:1f13:b8::/64 } on-error={}
 :do { add list=AM address=2001:470:1f13:14e::/64 } on-error={}
 :do { add list=AM address=2001:470:1f13:2bf::/64 } on-error={}
@@ -474,6 +477,14 @@
 :do { add list=AM address=2a0e:fd87:a020::/48 } on-error={}
 :do { add list=AM address=2a0e:fd87:a030::/48 } on-error={}
 :do { add list=AM address=2a0e:fd87:a060::/48 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:100::/56 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:200::/55 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:400::/54 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:800::/53 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:1000::/52 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:2000::/51 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:4000::/50 } on-error={}
+:do { add list=AM address=2a0e:fd87:a081:8000::/49 } on-error={}
 :do { add list=AM address=2a0f:1cc1:9810::/44 } on-error={}
 :do { add list=AM address=2a0f:1cc5:1f98::/48 } on-error={}
 :do { add list=AM address=2a0f:b000::/29 } on-error={}

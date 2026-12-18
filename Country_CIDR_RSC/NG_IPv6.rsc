@@ -12,6 +12,9 @@
 :do { add list=NG address=2001:470:24:35d::/64 } on-error={}
 :do { add list=NG address=2001:470:24:395::/64 } on-error={}
 :do { add list=NG address=2001:470:24:567::/64 } on-error={}
+:do { add list=NG address=2001:470:36:1ad::/64 } on-error={}
+:do { add list=NG address=2001:470:36:34f::/64 } on-error={}
+:do { add list=NG address=2001:470:36:1307::/64 } on-error={}
 :do { add list=NG address=2001:470:1880::/48 } on-error={}
 :do { add list=NG address=2001:470:1894::/48 } on-error={}
 :do { add list=NG address=2001:470:1dab::/48 } on-error={}
@@ -31,8 +34,6 @@
 :do { add list=NG address=2001:470:7992::/48 } on-error={}
 :do { add list=NG address=2001:470:c948::/48 } on-error={}
 :do { add list=NG address=2001:470:dd96::/48 } on-error={}
-:do { add list=NG address=2001:470:ed8c::/48 } on-error={}
-:do { add list=NG address=2001:470:edc2::/48 } on-error={}
 :do { add list=NG address=2001:470:f414::/48 } on-error={}
 :do { add list=NG address=2001:470:f4a2::/48 } on-error={}
 :do { add list=NG address=2001:470:f4a8::/48 } on-error={}

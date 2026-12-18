@@ -1,5 +1,6 @@
 /log info "Loading LI IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=LI address=2001:470:36:10c::/64 } on-error={}
 :do { add list=LI address=2001:470:1f0b:b7::/64 } on-error={}
 :do { add list=LI address=2001:470:730b::/48 } on-error={}
 :do { add list=LI address=2001:470:768e::/48 } on-error={}

@@ -54,8 +54,10 @@
 :do { add list=IS address=2606:40:2226:3400::/54 } on-error={}
 :do { add list=IS address=2606:40:2302:4000::/54 } on-error={}
 :do { add list=IS address=2606:40:2302:c000::/54 } on-error={}
+:do { add list=IS address=2606:40:232a:7c00::/54 } on-error={}
 :do { add list=IS address=2606:40:2385:a000::/54 } on-error={}
 :do { add list=IS address=2606:40:2389:3c00::/54 } on-error={}
+:do { add list=IS address=2606:40:238e:e000::/54 } on-error={}
 :do { add list=IS address=2606:54c0:4148::/45 } on-error={}
 :do { add list=IS address=2606:54c0:4150::/44 } on-error={}
 :do { add list=IS address=2606:54c1:1:53::/64 } on-error={}

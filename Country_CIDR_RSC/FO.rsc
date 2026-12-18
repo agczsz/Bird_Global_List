@@ -40,6 +40,7 @@
 :do { add list=FO address=104.29.199.120/31 } on-error={}
 :do { add list=FO address=135.126.93.0/24 } on-error={}
 :do { add list=FO address=136.23.5.98/32 } on-error={}
+:do { add list=FO address=136.23.7.178/32 } on-error={}
 :do { add list=FO address=140.248.40.22/31 } on-error={}
 :do { add list=FO address=140.248.57.73/32 } on-error={}
 :do { add list=FO address=140.248.58.73/32 } on-error={}

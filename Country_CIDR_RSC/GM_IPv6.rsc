@@ -3,7 +3,6 @@
 :do { add list=GM address=2001:43f8:970::/48 } on-error={}
 :do { add list=GM address=2401:b60:14f0::/44 } on-error={}
 :do { add list=GM address=2602:814:fd50::/46 } on-error={}
-:do { add list=GM address=2605:59c0:4a08:300::/56 } on-error={}
 :do { add list=GM address=2605:59c0:4a37:1500::/56 } on-error={}
 :do { add list=GM address=2605:59c0:8600::/40 } on-error={}
 :do { add list=GM address=2605:59c7:a000:411::/64 } on-error={}

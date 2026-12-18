@@ -1,7 +1,5 @@
 /log info "Loading MF IPv4 Address List"
 /ip firewall address-list
-:do { add list=MF address=5.102.77.96/28 } on-error={}
-:do { add list=MF address=5.102.77.120/29 } on-error={}
 :do { add list=MF address=5.187.103.62/32 } on-error={}
 :do { add list=MF address=5.187.103.90/32 } on-error={}
 :do { add list=MF address=5.187.105.14/32 } on-error={}
@@ -67,6 +65,7 @@
 :do { add list=MF address=104.28.244.96/30 } on-error={}
 :do { add list=MF address=104.29.202.90/31 } on-error={}
 :do { add list=MF address=104.29.202.92/32 } on-error={}
+:do { add list=MF address=104.245.113.18/32 } on-error={}
 :do { add list=MF address=104.250.0.0/22 } on-error={}
 :do { add list=MF address=104.250.4.0/23 } on-error={}
 :do { add list=MF address=104.250.6.0/24 } on-error={}
@@ -112,14 +111,7 @@
 :do { add list=MF address=172.225.118.128/27 } on-error={}
 :do { add list=MF address=172.225.171.96/27 } on-error={}
 :do { add list=MF address=192.139.192.0/24 } on-error={}
-:do { add list=MF address=193.248.1.0/25 } on-error={}
-:do { add list=MF address=193.248.1.128/28 } on-error={}
-:do { add list=MF address=193.248.1.144/29 } on-error={}
-:do { add list=MF address=193.248.1.152/30 } on-error={}
-:do { add list=MF address=193.248.1.156/32 } on-error={}
-:do { add list=MF address=193.248.1.158/31 } on-error={}
-:do { add list=MF address=193.248.1.160/27 } on-error={}
-:do { add list=MF address=193.248.1.192/26 } on-error={}
+:do { add list=MF address=193.248.1.0/24 } on-error={}
 :do { add list=MF address=193.248.80.188/32 } on-error={}
 :do { add list=MF address=193.248.88.59/32 } on-error={}
 :do { add list=MF address=193.248.92.174/32 } on-error={}

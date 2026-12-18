@@ -1,6 +1,7 @@
 /log info "Loading PE IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=PE address=2001:418:0:5000::65d/128 } on-error={}
+:do { add list=PE address=2001:470:36:12fd::/64 } on-error={}
 :do { add list=PE address=2001:470:1f2b:5::/64 } on-error={}
 :do { add list=PE address=2001:470:1f2b:8::/64 } on-error={}
 :do { add list=PE address=2001:470:1f2b:25::/64 } on-error={}
@@ -26,7 +27,6 @@
 :do { add list=PE address=2001:470:1f2b:2d0::/64 } on-error={}
 :do { add list=PE address=2001:470:1f2b:44c::/64 } on-error={}
 :do { add list=PE address=2001:470:1f2b:469::/64 } on-error={}
-:do { add list=PE address=2001:470:416f::/48 } on-error={}
 :do { add list=PE address=2001:470:52a9::/48 } on-error={}
 :do { add list=PE address=2001:470:b85d::/48 } on-error={}
 :do { add list=PE address=2001:470:d801::/48 } on-error={}

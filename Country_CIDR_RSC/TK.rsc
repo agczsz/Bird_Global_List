@@ -42,5 +42,3 @@
 :do { add list=TK address=172.225.245.0/28 } on-error={}
 :do { add list=TK address=194.0.38.0/23 } on-error={}
 :do { add list=TK address=194.0.40.0/23 } on-error={}
-:do { add list=TK address=202.72.109.0/28 } on-error={}
-:do { add list=TK address=202.72.109.32/28 } on-error={}

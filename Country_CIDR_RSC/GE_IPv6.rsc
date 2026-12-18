@@ -2,6 +2,8 @@
 /ipv6 firewall address-list
 :do { add list=GE address=2001:470:24:e::/64 } on-error={}
 :do { add list=GE address=2001:470:24:737::/64 } on-error={}
+:do { add list=GE address=2001:470:36:64b::/64 } on-error={}
+:do { add list=GE address=2001:470:36:776::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:4fd::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:558::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:570::/64 } on-error={}
@@ -28,7 +30,6 @@
 :do { add list=GE address=2001:470:c8c7::/48 } on-error={}
 :do { add list=GE address=2001:470:c8d9::/48 } on-error={}
 :do { add list=GE address=2001:470:ca11::/48 } on-error={}
-:do { add list=GE address=2001:470:ef64::/48 } on-error={}
 :do { add list=GE address=2001:67c:f64::/48 } on-error={}
 :do { add list=GE address=2001:7f8:11e::/48 } on-error={}
 :do { add list=GE address=2001:7f8:14c::/48 } on-error={}

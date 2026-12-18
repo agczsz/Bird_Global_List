@@ -11,6 +11,7 @@
 :do { add list=CO address=2001:470:0:760::2/128 } on-error={}
 :do { add list=CO address=2001:470:1d:3e::/64 } on-error={}
 :do { add list=CO address=2001:470:1d:29f::/64 } on-error={}
+:do { add list=CO address=2001:470:36:1325::/64 } on-error={}
 :do { add list=CO address=2001:470:1f13:19b::/64 } on-error={}
 :do { add list=CO address=2001:470:1f17:182::/63 } on-error={}
 :do { add list=CO address=2001:470:1f2a:1::/64 } on-error={}
@@ -236,9 +237,6 @@
 :do { add list=CO address=2001:470:1f2f:157::/64 } on-error={}
 :do { add list=CO address=2001:470:30f1::/48 } on-error={}
 :do { add list=CO address=2001:470:30f2::/48 } on-error={}
-:do { add list=CO address=2001:470:4164::/48 } on-error={}
-:do { add list=CO address=2001:470:416b::/48 } on-error={}
-:do { add list=CO address=2001:470:416e::/48 } on-error={}
 :do { add list=CO address=2001:470:52b7::/48 } on-error={}
 :do { add list=CO address=2001:470:b055::/48 } on-error={}
 :do { add list=CO address=2001:470:b116::/48 } on-error={}
@@ -917,6 +915,7 @@
 :do { add list=CO address=2605:4c40:4::/48 } on-error={}
 :do { add list=CO address=2605:59c0:500e::/48 } on-error={}
 :do { add list=CO address=2605:59c7:9012::/64 } on-error={}
+:do { add list=CO address=2605:59c7:9012:100::/56 } on-error={}
 :do { add list=CO address=2605:59c7:a000:1::/64 } on-error={}
 :do { add list=CO address=2605:59c7:a000:68::/64 } on-error={}
 :do { add list=CO address=2605:59c7:a000:79::/64 } on-error={}

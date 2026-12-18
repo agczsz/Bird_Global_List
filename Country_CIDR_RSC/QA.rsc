@@ -988,7 +988,7 @@
 :do { add list=QA address=165.85.188.128/25 } on-error={}
 :do { add list=QA address=165.124.188.0/24 } on-error={}
 :do { add list=QA address=165.124.190.0/24 } on-error={}
-:do { add list=QA address=165.124.236.0/22 } on-error={}
+:do { add list=QA address=165.124.236.0/24 } on-error={}
 :do { add list=QA address=166.63.7.208/29 } on-error={}
 :do { add list=QA address=172.68.59.0/24 } on-error={}
 :do { add list=QA address=172.217.108.128/26 } on-error={}

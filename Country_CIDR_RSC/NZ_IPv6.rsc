@@ -9,6 +9,11 @@
 :do { add list=NZ address=2001:470:19:1220::/64 } on-error={}
 :do { add list=NZ address=2001:470:1d:19d::/64 } on-error={}
 :do { add list=NZ address=2001:470:24:94d:c5::/80 } on-error={}
+:do { add list=NZ address=2001:470:36:49c::/64 } on-error={}
+:do { add list=NZ address=2001:470:36:4a0::/64 } on-error={}
+:do { add list=NZ address=2001:470:36:656::/64 } on-error={}
+:do { add list=NZ address=2001:470:36:6f5::/64 } on-error={}
+:do { add list=NZ address=2001:470:36:778::/64 } on-error={}
 :do { add list=NZ address=2001:470:1d9::/64 } on-error={}
 :do { add list=NZ address=2001:470:214::/64 } on-error={}
 :do { add list=NZ address=2001:470:2af::/64 } on-error={}
@@ -73,9 +78,7 @@
 :do { add list=NZ address=2001:470:305e::/48 } on-error={}
 :do { add list=NZ address=2001:470:52c6::/48 } on-error={}
 :do { add list=NZ address=2001:470:6821::/48 } on-error={}
-:do { add list=NZ address=2001:470:ee99::/48 } on-error={}
-:do { add list=NZ address=2001:470:eed5::/48 } on-error={}
-:do { add list=NZ address=2001:470:ef60::/48 } on-error={}
+:do { add list=NZ address=2001:470:8786::/48 } on-error={}
 :do { add list=NZ address=2001:470:f012::/48 } on-error={}
 :do { add list=NZ address=2001:470:f2d2::/48 } on-error={}
 :do { add list=NZ address=2001:470:f394::/48 } on-error={}
@@ -729,8 +732,7 @@
 :do { add list=NZ address=2001:4428:f:8000::/49 } on-error={}
 :do { add list=NZ address=2001:4428:10::/44 } on-error={}
 :do { add list=NZ address=2001:4428:20::/45 } on-error={}
-:do { add list=NZ address=2001:4428:28::/48 } on-error={}
-:do { add list=NZ address=2001:4428:2a::/48 } on-error={}
+:do { add list=NZ address=2001:4428:28::/46 } on-error={}
 :do { add list=NZ address=2001:4428:2c:1::/64 } on-error={}
 :do { add list=NZ address=2001:4428:2c:2::/63 } on-error={}
 :do { add list=NZ address=2001:4428:2c:4::/62 } on-error={}
@@ -985,6 +987,7 @@
 :do { add list=NZ address=2400:7820::/32 } on-error={}
 :do { add list=NZ address=2400:7880::/32 } on-error={}
 :do { add list=NZ address=2400:7aa0:1200::/40 } on-error={}
+:do { add list=NZ address=2400:7aa0:270f::/48 } on-error={}
 :do { add list=NZ address=2400:8280:6::/62 } on-error={}
 :do { add list=NZ address=2400:8280:6:7::/64 } on-error={}
 :do { add list=NZ address=2400:8280:6:8::/61 } on-error={}
@@ -1469,7 +1472,7 @@
 :do { add list=NZ address=2402:5e0:3::/64 } on-error={}
 :do { add list=NZ address=2402:5e0:3:8000::/49 } on-error={}
 :do { add list=NZ address=2402:7c0::/32 } on-error={}
-:do { add list=NZ address=2402:1b80:8000::/40 } on-error={}
+:do { add list=NZ address=2402:1b80:8000::/36 } on-error={}
 :do { add list=NZ address=2402:1c00::/32 } on-error={}
 :do { add list=NZ address=2402:1f00:8400::/48 } on-error={}
 :do { add list=NZ address=2402:1f20::/32 } on-error={}
@@ -3681,7 +3684,7 @@
 :do { add list=NZ address=2604:e700:17::/48 } on-error={}
 :do { add list=NZ address=2605:59c0:5019::/48 } on-error={}
 :do { add list=NZ address=2605:59c0:5030::/48 } on-error={}
-:do { add list=NZ address=2605:59c7:9030::/64 } on-error={}
+:do { add list=NZ address=2605:59c7:9030::/55 } on-error={}
 :do { add list=NZ address=2605:59c7:9030:8000::/56 } on-error={}
 :do { add list=NZ address=2605:59c7:a000:33::/64 } on-error={}
 :do { add list=NZ address=2605:59c7:a000:148::/64 } on-error={}
@@ -4916,7 +4919,6 @@
 :do { add list=NZ address=2a0a:6045::/48 } on-error={}
 :do { add list=NZ address=2a0a:6045:2::/48 } on-error={}
 :do { add list=NZ address=2a0a:6045:4::/48 } on-error={}
-:do { add list=NZ address=2a0a:6045:6::/47 } on-error={}
 :do { add list=NZ address=2a0a:6045:8::/45 } on-error={}
 :do { add list=NZ address=2a0a:6045:10::/44 } on-error={}
 :do { add list=NZ address=2a0a:6045:20::/43 } on-error={}
@@ -5255,7 +5257,6 @@
 :do { add list=NZ address=2a11:6c7:3100::/40 } on-error={}
 :do { add list=NZ address=2a12:3fc6:5::/48 } on-error={}
 :do { add list=NZ address=2a12:cb41:b11::/48 } on-error={}
-:do { add list=NZ address=2a12:cb46:6500::/44 } on-error={}
 :do { add list=NZ address=2a12:f381:3300::/40 } on-error={}
 :do { add list=NZ address=2a12:f382:3300::/40 } on-error={}
 :do { add list=NZ address=2a13:240:4d00::/40 } on-error={}
@@ -5283,7 +5284,6 @@
 :do { add list=NZ address=2a13:a5c7:1611::/48 } on-error={}
 :do { add list=NZ address=2a13:a5c7:310c::/48 } on-error={}
 :do { add list=NZ address=2a13:a5c7:31b4::/48 } on-error={}
-:do { add list=NZ address=2a13:a5c7:3314::/48 } on-error={}
 :do { add list=NZ address=2a13:c680:1::/48 } on-error={}
 :do { add list=NZ address=2a13:c680:2::/47 } on-error={}
 :do { add list=NZ address=2a13:c680:4::/46 } on-error={}
@@ -5308,6 +5308,5 @@
 :do { add list=NZ address=2a14:67c3:1102::/48 } on-error={}
 :do { add list=NZ address=2a14:7581:64::/48 } on-error={}
 :do { add list=NZ address=2a14:7583:fc64::/48 } on-error={}
-:do { add list=NZ address=2a14:7586:6223::/48 } on-error={}
 :do { add list=NZ address=2a14:c380:c10::/48 } on-error={}
 :do { add list=NZ address=2a14:c380:c15::/48 } on-error={}

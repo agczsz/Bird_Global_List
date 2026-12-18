@@ -1,6 +1,7 @@
 /log info "Loading ZW IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=ZW address=2001:470:1d:43d::/64 } on-error={}
+:do { add list=ZW address=2001:470:36:22c::/64 } on-error={}
 :do { add list=ZW address=2001:470:1f1f:56::/64 } on-error={}
 :do { add list=ZW address=2001:470:7551::/48 } on-error={}
 :do { add list=ZW address=2001:470:79b9::/48 } on-error={}

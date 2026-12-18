@@ -292,8 +292,8 @@
 :do { add list=LT address=2a00:800:1006::/61 } on-error={}
 :do { add list=LT address=2a00:800:1006:8::/62 } on-error={}
 :do { add list=LT address=2a00:800:1010:10::1/128 } on-error={}
-:do { add list=LT address=2a00:809::/47 } on-error={}
-:do { add list=LT address=2a00:809:10::/48 } on-error={}
+:do { add list=LT address=2a00:809:1::/48 } on-error={}
+:do { add list=LT address=2a00:809:10:1001::/64 } on-error={}
 :do { add list=LT address=2a00:809:200::/39 } on-error={}
 :do { add list=LT address=2a00:ca0:2054:d000::/52 } on-error={}
 :do { add list=LT address=2a00:ca0:2059:8000::/50 } on-error={}

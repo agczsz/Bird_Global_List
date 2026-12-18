@@ -74,6 +74,7 @@
 :do { add list=CL address=8.242.204.0/22 } on-error={}
 :do { add list=CL address=8.243.139.80/30 } on-error={}
 :do { add list=CL address=8.243.176.0/20 } on-error={}
+:do { add list=CL address=9.140.0.0/17 } on-error={}
 :do { add list=CL address=9.161.142.0/23 } on-error={}
 :do { add list=CL address=12.6.1.1/32 } on-error={}
 :do { add list=CL address=12.31.1.1/32 } on-error={}
@@ -1535,7 +1536,7 @@
 :do { add list=CL address=104.135.201.80/30 } on-error={}
 :do { add list=CL address=104.135.217.32/29 } on-error={}
 :do { add list=CL address=104.135.217.72/30 } on-error={}
-:do { add list=CL address=104.135.217.80/28 } on-error={}
+:do { add list=CL address=104.135.217.80/30 } on-error={}
 :do { add list=CL address=104.135.241.41/32 } on-error={}
 :do { add list=CL address=104.135.246.22/31 } on-error={}
 :do { add list=CL address=104.135.246.29/32 } on-error={}
@@ -2732,9 +2733,7 @@
 :do { add list=CL address=164.77.157.0/24 } on-error={}
 :do { add list=CL address=164.77.158.0/23 } on-error={}
 :do { add list=CL address=164.77.160.0/20 } on-error={}
-:do { add list=CL address=164.77.176.0/22 } on-error={}
-:do { add list=CL address=164.77.180.0/23 } on-error={}
-:do { add list=CL address=164.77.182.0/24 } on-error={}
+:do { add list=CL address=164.77.176.0/21 } on-error={}
 :do { add list=CL address=164.77.186.0/23 } on-error={}
 :do { add list=CL address=164.77.188.0/22 } on-error={}
 :do { add list=CL address=164.77.192.0/20 } on-error={}
@@ -5122,9 +5121,7 @@
 :do { add list=CL address=200.124.48.0/24 } on-error={}
 :do { add list=CL address=200.124.49.0/24 } on-error={}
 :do { add list=CL address=200.124.50.0/23 } on-error={}
-:do { add list=CL address=200.124.52.0/24 } on-error={}
-:do { add list=CL address=200.124.53.0/24 } on-error={}
-:do { add list=CL address=200.124.54.0/23 } on-error={}
+:do { add list=CL address=200.124.52.0/22 } on-error={}
 :do { add list=CL address=200.124.56.0/24 } on-error={}
 :do { add list=CL address=200.124.57.0/24 } on-error={}
 :do { add list=CL address=200.124.58.0/24 } on-error={}

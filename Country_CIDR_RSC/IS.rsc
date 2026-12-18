@@ -262,6 +262,7 @@
 :do { add list=IS address=134.82.75.184/29 } on-error={}
 :do { add list=IS address=136.23.5.104/32 } on-error={}
 :do { add list=IS address=136.23.6.79/32 } on-error={}
+:do { add list=IS address=136.23.7.184/32 } on-error={}
 :do { add list=IS address=139.28.147.0/24 } on-error={}
 :do { add list=IS address=140.248.40.138/31 } on-error={}
 :do { add list=IS address=140.248.40.140/31 } on-error={}
@@ -400,6 +401,7 @@
 :do { add list=IS address=162.120.205.135/32 } on-error={}
 :do { add list=IS address=162.120.216.82/32 } on-error={}
 :do { add list=IS address=162.120.216.86/32 } on-error={}
+:do { add list=IS address=162.120.230.159/32 } on-error={}
 :do { add list=IS address=163.116.165.72/31 } on-error={}
 :do { add list=IS address=163.116.168.156/31 } on-error={}
 :do { add list=IS address=164.37.40.0/24 } on-error={}

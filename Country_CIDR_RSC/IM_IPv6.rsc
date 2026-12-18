@@ -1,6 +1,7 @@
 /log info "Loading IM IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=IM address=2001:470:19:12fa::/64 } on-error={}
+:do { add list=IM address=2001:470:36:4cf::/64 } on-error={}
 :do { add list=IM address=2001:470:1825::/48 } on-error={}
 :do { add list=IM address=2001:470:1847::/48 } on-error={}
 :do { add list=IM address=2001:470:1865::/48 } on-error={}
@@ -15,6 +16,7 @@
 :do { add list=IM address=2001:470:2177::/48 } on-error={}
 :do { add list=IM address=2001:470:6033::/48 } on-error={}
 :do { add list=IM address=2001:470:6098::/48 } on-error={}
+:do { add list=IM address=2001:470:691e::/48 } on-error={}
 :do { add list=IM address=2001:470:69cd::/48 } on-error={}
 :do { add list=IM address=2001:470:6b85::/48 } on-error={}
 :do { add list=IM address=2001:470:707d::/48 } on-error={}
@@ -35,6 +37,7 @@
 :do { add list=IM address=2606:40:2207:1c00::/54 } on-error={}
 :do { add list=IM address=2606:40:22c1:4000::/54 } on-error={}
 :do { add list=IM address=2606:40:2385:9c00::/54 } on-error={}
+:do { add list=IM address=2606:40:238e:dc00::/54 } on-error={}
 :do { add list=IM address=2606:40:294d:1800::/54 } on-error={}
 :do { add list=IM address=2606:40:2971:f400::/54 } on-error={}
 :do { add list=IM address=2606:40:2978:d800::/54 } on-error={}

@@ -8,6 +8,7 @@
 :do { add list=GW address=2606:40:22c1::/54 } on-error={}
 :do { add list=GW address=2606:40:22e1:8000::/54 } on-error={}
 :do { add list=GW address=2606:40:2385:9400::/54 } on-error={}
+:do { add list=GW address=2606:40:238e:d400::/54 } on-error={}
 :do { add list=GW address=2606:40:2971:f000::/54 } on-error={}
 :do { add list=GW address=2606:40:2978:d400::/54 } on-error={}
 :do { add list=GW address=2606:54c0:3900::/45 } on-error={}

@@ -1,6 +1,7 @@
 /log info "Loading GG IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=GG address=2001:470:24:320::/64 } on-error={}
+:do { add list=GG address=2001:470:36:d4::/64 } on-error={}
 :do { add list=GG address=2001:470:36:7ad::/64 } on-error={}
 :do { add list=GG address=2001:470:1868::/48 } on-error={}
 :do { add list=GG address=2001:470:1f13:f1::/64 } on-error={}
@@ -20,6 +21,7 @@
 :do { add list=GG address=2606:40:2240:c000::/54 } on-error={}
 :do { add list=GG address=2606:40:22c0:8000::/54 } on-error={}
 :do { add list=GG address=2606:40:2385:9000::/54 } on-error={}
+:do { add list=GG address=2606:40:238e:d000::/54 } on-error={}
 :do { add list=GG address=2606:40:2971:e000::/54 } on-error={}
 :do { add list=GG address=2606:40:2978:c400::/54 } on-error={}
 :do { add list=GG address=2606:54c0:3848::/45 } on-error={}

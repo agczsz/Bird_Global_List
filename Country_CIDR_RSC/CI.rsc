@@ -226,6 +226,7 @@
 :do { add list=CI address=104.30.168.222/32 } on-error={}
 :do { add list=CI address=105.235.0.0/17 } on-error={}
 :do { add list=CI address=136.23.5.96/32 } on-error={}
+:do { add list=CI address=136.23.7.176/32 } on-error={}
 :do { add list=CI address=140.248.40.16/30 } on-error={}
 :do { add list=CI address=140.248.57.43/32 } on-error={}
 :do { add list=CI address=140.248.58.43/32 } on-error={}

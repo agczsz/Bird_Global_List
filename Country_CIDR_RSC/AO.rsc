@@ -654,15 +654,7 @@
 :do { add list=AO address=197.157.196.0/24 } on-error={}
 :do { add list=AO address=197.157.197.0/24 } on-error={}
 :do { add list=AO address=197.157.198.0/23 } on-error={}
-:do { add list=AO address=197.216.0.0/21 } on-error={}
-:do { add list=AO address=197.216.8.0/23 } on-error={}
-:do { add list=AO address=197.216.10.0/24 } on-error={}
-:do { add list=AO address=197.216.12.0/22 } on-error={}
-:do { add list=AO address=197.216.16.0/20 } on-error={}
-:do { add list=AO address=197.216.32.0/19 } on-error={}
-:do { add list=AO address=197.216.64.0/18 } on-error={}
-:do { add list=AO address=197.216.128.0/17 } on-error={}
-:do { add list=AO address=197.217.0.0/16 } on-error={}
+:do { add list=AO address=197.216.0.0/15 } on-error={}
 :do { add list=AO address=197.234.77.34/32 } on-error={}
 :do { add list=AO address=197.234.107.0/27 } on-error={}
 :do { add list=AO address=197.234.107.32/29 } on-error={}

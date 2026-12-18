@@ -79,9 +79,7 @@
 :do { add list=SC address=45.195.106.0/23 } on-error={}
 :do { add list=SC address=45.195.108.0/23 } on-error={}
 :do { add list=SC address=45.195.140.0/22 } on-error={}
-:do { add list=SC address=45.195.150.0/24 } on-error={}
 :do { add list=SC address=45.195.204.0/24 } on-error={}
-:do { add list=SC address=45.195.248.0/24 } on-error={}
 :do { add list=SC address=45.201.49.0/24 } on-error={}
 :do { add list=SC address=45.201.50.0/23 } on-error={}
 :do { add list=SC address=45.201.52.0/22 } on-error={}
@@ -177,8 +175,6 @@
 :do { add list=SC address=102.135.86.0/24 } on-error={}
 :do { add list=SC address=102.135.88.0/23 } on-error={}
 :do { add list=SC address=102.135.90.0/24 } on-error={}
-:do { add list=SC address=102.135.91.0/24 } on-error={}
-:do { add list=SC address=102.135.92.0/24 } on-error={}
 :do { add list=SC address=102.135.93.0/24 } on-error={}
 :do { add list=SC address=102.135.94.0/23 } on-error={}
 :do { add list=SC address=102.135.96.0/24 } on-error={}
@@ -1141,11 +1137,9 @@
 :do { add list=SC address=196.251.68.0/24 } on-error={}
 :do { add list=SC address=196.251.70.0/23 } on-error={}
 :do { add list=SC address=196.251.72.0/24 } on-error={}
-:do { add list=SC address=196.251.73.0/24 } on-error={}
 :do { add list=SC address=196.251.74.0/24 } on-error={}
 :do { add list=SC address=196.251.76.0/23 } on-error={}
 :do { add list=SC address=196.251.80.0/21 } on-error={}
-:do { add list=SC address=196.251.88.0/24 } on-error={}
 :do { add list=SC address=196.251.89.0/24 } on-error={}
 :do { add list=SC address=196.251.90.0/23 } on-error={}
 :do { add list=SC address=196.251.92.0/22 } on-error={}
@@ -1160,7 +1154,9 @@
 :do { add list=SC address=196.251.114.0/23 } on-error={}
 :do { add list=SC address=196.251.116.0/22 } on-error={}
 :do { add list=SC address=196.251.120.0/24 } on-error={}
-:do { add list=SC address=196.251.124.0/22 } on-error={}
+:do { add list=SC address=196.251.124.0/24 } on-error={}
+:do { add list=SC address=196.251.125.0/24 } on-error={}
+:do { add list=SC address=196.251.126.0/23 } on-error={}
 :do { add list=SC address=197.157.96.0/19 } on-error={}
 :do { add list=SC address=197.158.192.0/19 } on-error={}
 :do { add list=SC address=197.158.224.0/20 } on-error={}

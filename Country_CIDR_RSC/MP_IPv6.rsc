@@ -3,9 +3,12 @@
 :do { add list=MP address=2001:470:19:51e::/64 } on-error={}
 :do { add list=MP address=2001:470:24:126::/64 } on-error={}
 :do { add list=MP address=2001:470:24:31b::/64 } on-error={}
+:do { add list=MP address=2001:470:36:6d::/64 } on-error={}
+:do { add list=MP address=2001:470:36:138::/64 } on-error={}
+:do { add list=MP address=2001:470:36:148::/64 } on-error={}
 :do { add list=MP address=2001:470:36:7e1::/64 } on-error={}
+:do { add list=MP address=2001:470:3884::/48 } on-error={}
 :do { add list=MP address=2001:470:7615::/48 } on-error={}
-:do { add list=MP address=2001:470:ecd3::/48 } on-error={}
 :do { add list=MP address=2001:470:fab8::/48 } on-error={}
 :do { add list=MP address=2001:470:fc60::/48 } on-error={}
 :do { add list=MP address=2001:470:fe80::/48 } on-error={}

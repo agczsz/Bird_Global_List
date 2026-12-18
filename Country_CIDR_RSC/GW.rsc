@@ -38,6 +38,7 @@
 :do { add list=GW address=136.23.0.124/32 } on-error={}
 :do { add list=GW address=136.23.2.53/32 } on-error={}
 :do { add list=GW address=136.23.5.101/32 } on-error={}
+:do { add list=GW address=136.23.7.181/32 } on-error={}
 :do { add list=GW address=136.23.26.90/32 } on-error={}
 :do { add list=GW address=140.248.40.128/31 } on-error={}
 :do { add list=GW address=140.248.57.92/32 } on-error={}

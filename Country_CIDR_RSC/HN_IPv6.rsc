@@ -11,7 +11,6 @@
 :do { add list=HN address=2001:470:d936::/48 } on-error={}
 :do { add list=HN address=2001:470:d93a::/48 } on-error={}
 :do { add list=HN address=2001:470:da3f::/48 } on-error={}
-:do { add list=HN address=2001:470:ed51::/48 } on-error={}
 :do { add list=HN address=2001:470:fa98::/48 } on-error={}
 :do { add list=HN address=2001:3786:5004:200::/56 } on-error={}
 :do { add list=HN address=2400:cb00:239::/48 } on-error={}
@@ -133,7 +132,17 @@
 :do { add list=HN address=2803:4600:1061:f000::/52 } on-error={}
 :do { add list=HN address=2803:4600:1062::/47 } on-error={}
 :do { add list=HN address=2803:4600:1064::/46 } on-error={}
-:do { add list=HN address=2803:4600:1068::/45 } on-error={}
+:do { add list=HN address=2803:4600:1068::/46 } on-error={}
+:do { add list=HN address=2803:4600:106c::/49 } on-error={}
+:do { add list=HN address=2803:4600:106c:8000::/50 } on-error={}
+:do { add list=HN address=2803:4600:106c:c000::/51 } on-error={}
+:do { add list=HN address=2803:4600:106c:e000::/52 } on-error={}
+:do { add list=HN address=2803:4600:106c:f000::/53 } on-error={}
+:do { add list=HN address=2803:4600:106c:f900::/56 } on-error={}
+:do { add list=HN address=2803:4600:106c:fa00::/55 } on-error={}
+:do { add list=HN address=2803:4600:106c:fc00::/54 } on-error={}
+:do { add list=HN address=2803:4600:106d::/48 } on-error={}
+:do { add list=HN address=2803:4600:106e::/47 } on-error={}
 :do { add list=HN address=2803:4600:1070::/44 } on-error={}
 :do { add list=HN address=2803:4600:1080::/41 } on-error={}
 :do { add list=HN address=2803:4600:1100::/40 } on-error={}

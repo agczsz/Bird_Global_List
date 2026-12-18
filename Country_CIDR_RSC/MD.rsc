@@ -59,7 +59,6 @@
 :do { add list=MD address=45.67.116.0/24 } on-error={}
 :do { add list=MD address=45.67.118.0/23 } on-error={}
 :do { add list=MD address=45.67.208.0/24 } on-error={}
-:do { add list=MD address=45.67.229.0/24 } on-error={}
 :do { add list=MD address=45.83.176.0/22 } on-error={}
 :do { add list=MD address=45.86.86.0/24 } on-error={}
 :do { add list=MD address=45.93.9.0/24 } on-error={}
@@ -642,7 +641,6 @@
 :do { add list=MD address=185.232.108.0/22 } on-error={}
 :do { add list=MD address=185.233.33.0/24 } on-error={}
 :do { add list=MD address=185.247.156.0/22 } on-error={}
-:do { add list=MD address=185.250.148.0/24 } on-error={}
 :do { add list=MD address=188.0.224.0/20 } on-error={}
 :do { add list=MD address=188.130.180.0/23 } on-error={}
 :do { add list=MD address=188.131.0.0/17 } on-error={}
@@ -825,7 +823,6 @@
 :do { add list=MD address=212.56.192.0/19 } on-error={}
 :do { add list=MD address=213.111.160.0/22 } on-error={}
 :do { add list=MD address=213.111.164.0/22 } on-error={}
-:do { add list=MD address=213.159.78.0/24 } on-error={}
 :do { add list=MD address=213.232.235.0/24 } on-error={}
 :do { add list=MD address=213.248.100.169/32 } on-error={}
 :do { add list=MD address=216.66.82.40/32 } on-error={}

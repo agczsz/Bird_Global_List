@@ -318,7 +318,6 @@
 :do { add list=AM address=91.103.59.0/24 } on-error={}
 :do { add list=AM address=91.103.60.0/22 } on-error={}
 :do { add list=AM address=91.103.248.0/22 } on-error={}
-:do { add list=AM address=91.132.132.0/24 } on-error={}
 :do { add list=AM address=91.132.164.0/23 } on-error={}
 :do { add list=AM address=91.195.254.0/23 } on-error={}
 :do { add list=AM address=91.196.36.0/22 } on-error={}

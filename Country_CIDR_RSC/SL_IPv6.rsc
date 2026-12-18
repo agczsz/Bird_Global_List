@@ -12,6 +12,7 @@
 :do { add list=SL address=2606:40:21c2:4000::/54 } on-error={}
 :do { add list=SL address=2606:40:22e2::/54 } on-error={}
 :do { add list=SL address=2606:40:2385:b000::/54 } on-error={}
+:do { add list=SL address=2606:40:238e:f000::/54 } on-error={}
 :do { add list=SL address=2606:40:2972:1000::/54 } on-error={}
 :do { add list=SL address=2606:40:2978:f400::/54 } on-error={}
 :do { add list=SL address=2606:54c0:5520::/45 } on-error={}

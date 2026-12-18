@@ -5,6 +5,7 @@
 :do { add list=AG address=2001:470:24:53c::/64 } on-error={}
 :do { add list=AG address=2001:470:24:650::/64 } on-error={}
 :do { add list=AG address=2001:470:24:6af::/64 } on-error={}
+:do { add list=AG address=2001:470:36:8c::/64 } on-error={}
 :do { add list=AG address=2001:470:1f13:33c::/64 } on-error={}
 :do { add list=AG address=2001:470:1f2b:1b::/64 } on-error={}
 :do { add list=AG address=2001:470:1f2f:15f::/64 } on-error={}
@@ -2024,6 +2025,7 @@
 :do { add list=AG address=2a03:5f80:4:0:2000::/67 } on-error={}
 :do { add list=AG address=2a03:5f80:4:0:4000::/66 } on-error={}
 :do { add list=AG address=2a03:5f80:4:0:8000::/65 } on-error={}
+:do { add list=AG address=2a03:5f80:4:1::/64 } on-error={}
 :do { add list=AG address=2a03:5f80:4:2::/103 } on-error={}
 :do { add list=AG address=2a03:5f80:4:2::200:0/107 } on-error={}
 :do { add list=AG address=2a03:5f80:4:2::220:0/108 } on-error={}

@@ -3,13 +3,14 @@
 :do { add list=JE address=2001:470:19:59::/64 } on-error={}
 :do { add list=JE address=2001:470:24:383::/64 } on-error={}
 :do { add list=JE address=2001:470:24:3f2::/64 } on-error={}
+:do { add list=JE address=2001:470:36:f9::/64 } on-error={}
+:do { add list=JE address=2001:470:36:89c::/64 } on-error={}
 :do { add list=JE address=2001:470:18f3::/48 } on-error={}
 :do { add list=JE address=2001:470:1f13:122::/64 } on-error={}
 :do { add list=JE address=2001:470:4072::/48 } on-error={}
 :do { add list=JE address=2001:470:6892::/48 } on-error={}
 :do { add list=JE address=2001:470:68ea::/48 } on-error={}
 :do { add list=JE address=2001:470:c913::/48 } on-error={}
-:do { add list=JE address=2001:470:efea::/48 } on-error={}
 :do { add list=JE address=2001:470:f832::/48 } on-error={}
 :do { add list=JE address=2001:470:ff09:1::/64 } on-error={}
 :do { add list=JE address=2001:470:ff09:2::/63 } on-error={}
@@ -34,6 +35,7 @@
 :do { add list=JE address=2606:40:2241:6000::/54 } on-error={}
 :do { add list=JE address=2606:40:22c1:8000::/54 } on-error={}
 :do { add list=JE address=2606:40:2385:a400::/54 } on-error={}
+:do { add list=JE address=2606:40:238e:e400::/54 } on-error={}
 :do { add list=JE address=2606:40:2971:f800::/54 } on-error={}
 :do { add list=JE address=2606:40:2978:dc00::/54 } on-error={}
 :do { add list=JE address=2606:54c0:4228::/45 } on-error={}

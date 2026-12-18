@@ -13,6 +13,7 @@
 :do { add list=GU address=2001:470:19:5e2::/64 } on-error={}
 :do { add list=GU address=2001:470:19:ba8::/64 } on-error={}
 :do { add list=GU address=2001:470:24:8db::/64 } on-error={}
+:do { add list=GU address=2001:470:36:e3::/64 } on-error={}
 :do { add list=GU address=2001:470:36:855::/64 } on-error={}
 :do { add list=GU address=2001:470:1f2d:31::/64 } on-error={}
 :do { add list=GU address=2001:470:f814::/48 } on-error={}

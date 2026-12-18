@@ -11,6 +11,7 @@
 :do { add list=GA address=2606:40:22a0:a000::/54 } on-error={}
 :do { add list=GA address=2606:40:22e1::/54 } on-error={}
 :do { add list=GA address=2606:40:2385:8c00::/54 } on-error={}
+:do { add list=GA address=2606:40:238e:cc00::/54 } on-error={}
 :do { add list=GA address=2606:54c0:3648::/45 } on-error={}
 :do { add list=GA address=2606:54c1:1:167::/64 } on-error={}
 :do { add list=GA address=2606:54c3:0:115b::/64 } on-error={}

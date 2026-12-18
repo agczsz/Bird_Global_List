@@ -1,6 +1,8 @@
 /log info "Loading SA IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=SA address=2001:470:19:500::/64 } on-error={}
+:do { add list=SA address=2001:470:36:37e::/64 } on-error={}
+:do { add list=SA address=2001:470:36:42a::/64 } on-error={}
 :do { add list=SA address=2001:470:1f21:158::/64 } on-error={}
 :do { add list=SA address=2001:470:1f29:1::/64 } on-error={}
 :do { add list=SA address=2001:470:1f29:3e::/64 } on-error={}
@@ -25,6 +27,7 @@
 :do { add list=SA address=2001:470:1f29:3d4::/64 } on-error={}
 :do { add list=SA address=2001:470:1f29:44a::/64 } on-error={}
 :do { add list=SA address=2001:470:1f29:476::/64 } on-error={}
+:do { add list=SA address=2001:470:380c::/48 } on-error={}
 :do { add list=SA address=2001:470:51f7::/48 } on-error={}
 :do { add list=SA address=2001:470:5315::/48 } on-error={}
 :do { add list=SA address=2001:470:700e::/48 } on-error={}
@@ -35,8 +38,6 @@
 :do { add list=SA address=2001:470:7577::/48 } on-error={}
 :do { add list=SA address=2001:470:7919::/48 } on-error={}
 :do { add list=SA address=2001:470:e297::/48 } on-error={}
-:do { add list=SA address=2001:470:ed37::/48 } on-error={}
-:do { add list=SA address=2001:470:ee02::/48 } on-error={}
 :do { add list=SA address=2001:470:f4a0::/48 } on-error={}
 :do { add list=SA address=2001:5a0:1600::/64 } on-error={}
 :do { add list=SA address=2001:5a0:1600:100::/64 } on-error={}
@@ -609,7 +610,8 @@
 :do { add list=SA address=2001:16a3:1340::/43 } on-error={}
 :do { add list=SA address=2001:16a3:1360::/46 } on-error={}
 :do { add list=SA address=2001:16a3:1364::/47 } on-error={}
-:do { add list=SA address=2001:16a3:1366::/47 } on-error={}
+:do { add list=SA address=2001:16a3:1366::/48 } on-error={}
+:do { add list=SA address=2001:16a3:1367::/48 } on-error={}
 :do { add list=SA address=2001:16a3:1368::/45 } on-error={}
 :do { add list=SA address=2001:16a3:1370::/44 } on-error={}
 :do { add list=SA address=2001:16a3:1380::/41 } on-error={}
@@ -2170,8 +2172,7 @@
 :do { add list=SA address=2a06:8484::/30 } on-error={}
 :do { add list=SA address=2a06:8c00::/32 } on-error={}
 :do { add list=SA address=2a06:9801:74f::/48 } on-error={}
-:do { add list=SA address=2a06:9801:3800::/48 } on-error={}
-:do { add list=SA address=2a06:9801:3801::/48 } on-error={}
+:do { add list=SA address=2a06:9801:3800::/47 } on-error={}
 :do { add list=SA address=2a06:9801:3802::/48 } on-error={}
 :do { add list=SA address=2a06:9801:3803::/48 } on-error={}
 :do { add list=SA address=2a06:9801:3804::/46 } on-error={}
@@ -2180,7 +2181,6 @@
 :do { add list=SA address=2a06:9801:3820::/43 } on-error={}
 :do { add list=SA address=2a06:9801:3840::/42 } on-error={}
 :do { add list=SA address=2a06:9801:3880::/48 } on-error={}
-:do { add list=SA address=2a06:9801:3881::/48 } on-error={}
 :do { add list=SA address=2a06:9801:3882::/48 } on-error={}
 :do { add list=SA address=2a06:9801:3884::/46 } on-error={}
 :do { add list=SA address=2a06:9801:3888::/45 } on-error={}

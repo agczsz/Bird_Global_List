@@ -1,9 +1,10 @@
 /log info "Loading BA IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BA address=2001:470:19:37::/64 } on-error={}
 :do { add list=BA address=2001:470:19:a9::/64 } on-error={}
 :do { add list=BA address=2001:470:19:638::/64 } on-error={}
 :do { add list=BA address=2001:470:24:7ea::/64 } on-error={}
+:do { add list=BA address=2001:470:36:16a::/64 } on-error={}
+:do { add list=BA address=2001:470:36:79c::/64 } on-error={}
 :do { add list=BA address=2001:470:1f13:727::/64 } on-error={}
 :do { add list=BA address=2001:470:1f1b:1f8::/64 } on-error={}
 :do { add list=BA address=2001:470:207d::/48 } on-error={}
@@ -18,9 +19,7 @@
 :do { add list=BA address=2001:470:98be::/48 } on-error={}
 :do { add list=BA address=2001:470:b4fd::/48 } on-error={}
 :do { add list=BA address=2001:470:b711::/48 } on-error={}
-:do { add list=BA address=2001:470:efa1::/48 } on-error={}
 :do { add list=BA address=2001:470:f069::/48 } on-error={}
-:do { add list=BA address=2001:470:f81f::/48 } on-error={}
 :do { add list=BA address=2001:470:f877::/48 } on-error={}
 :do { add list=BA address=2001:668:1f:fe62::/64 } on-error={}
 :do { add list=BA address=2001:678:1108::/48 } on-error={}

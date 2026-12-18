@@ -359,10 +359,7 @@
 :do { add list=JM address=173.225.249.234/31 } on-error={}
 :do { add list=JM address=173.225.249.236/31 } on-error={}
 :do { add list=JM address=173.225.249.239/32 } on-error={}
-:do { add list=JM address=173.225.249.240/30 } on-error={}
-:do { add list=JM address=173.225.249.244/31 } on-error={}
-:do { add list=JM address=173.225.249.247/32 } on-error={}
-:do { add list=JM address=173.225.249.248/29 } on-error={}
+:do { add list=JM address=173.225.249.240/28 } on-error={}
 :do { add list=JM address=173.225.250.0/24 } on-error={}
 :do { add list=JM address=173.225.252.0/25 } on-error={}
 :do { add list=JM address=173.225.252.128/26 } on-error={}

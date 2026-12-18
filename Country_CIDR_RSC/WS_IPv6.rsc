@@ -1,6 +1,7 @@
 /log info "Loading WS IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=WS address=2001:470:19:360::/64 } on-error={}
+:do { add list=WS address=2001:470:36:1db::/64 } on-error={}
 :do { add list=WS address=2001:470:1f13:e42::/64 } on-error={}
 :do { add list=WS address=2001:470:f9b0::/48 } on-error={}
 :do { add list=WS address=2001:de8:8000::/48 } on-error={}

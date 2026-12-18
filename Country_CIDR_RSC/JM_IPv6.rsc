@@ -1,6 +1,7 @@
 /log info "Loading JM IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=JM address=2001:470:19:c1e::/64 } on-error={}
+:do { add list=JM address=2001:470:36:fc::/64 } on-error={}
 :do { add list=JM address=2001:470:18a6::/48 } on-error={}
 :do { add list=JM address=2001:470:1f29:75::/64 } on-error={}
 :do { add list=JM address=2001:470:1f2b:ea::/64 } on-error={}

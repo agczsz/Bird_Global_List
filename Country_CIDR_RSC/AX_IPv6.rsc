@@ -5,6 +5,9 @@
 :do { add list=AX address=2001:470:1d:1e9::/64 } on-error={}
 :do { add list=AX address=2001:470:1d:1f6::/64 } on-error={}
 :do { add list=AX address=2001:470:24:387::/64 } on-error={}
+:do { add list=AX address=2001:470:36:9a::/64 } on-error={}
+:do { add list=AX address=2001:470:36:1cb::/64 } on-error={}
+:do { add list=AX address=2001:470:36:994::/64 } on-error={}
 :do { add list=AX address=2001:470:67:1ec::/64 } on-error={}
 :do { add list=AX address=2001:470:1f13:3b3::/64 } on-error={}
 :do { add list=AX address=2001:470:1f13:571::/64 } on-error={}
@@ -46,7 +49,7 @@
 :do { add list=AX address=2a00:5500:2001::/48 } on-error={}
 :do { add list=AX address=2a00:5500:6000::/48 } on-error={}
 :do { add list=AX address=2a00:5500:80ed:5500::/56 } on-error={}
-:do { add list=AX address=2a00:5500:9000::/40 } on-error={}
+:do { add list=AX address=2a00:5500:90c0::/42 } on-error={}
 :do { add list=AX address=2a00:eca0::/32 } on-error={}
 :do { add list=AX address=2a02:26f7:d100:4000::/64 } on-error={}
 :do { add list=AX address=2a02:26f7:d101:4000::/64 } on-error={}

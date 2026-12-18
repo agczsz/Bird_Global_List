@@ -162,6 +162,7 @@
 :do { add list=VA address=212.77.30.172/30 } on-error={}
 :do { add list=VA address=212.77.30.188/32 } on-error={}
 :do { add list=VA address=212.77.30.190/32 } on-error={}
+:do { add list=VA address=212.77.30.238/31 } on-error={}
 :do { add list=VA address=217.147.168.0/32 } on-error={}
 :do { add list=VA address=217.147.168.5/32 } on-error={}
 :do { add list=VA address=217.147.168.6/31 } on-error={}

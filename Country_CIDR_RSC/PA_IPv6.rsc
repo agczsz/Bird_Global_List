@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=PA address=2001:470:19:552::/64 } on-error={}
 :do { add list=PA address=2001:470:24:31a::/64 } on-error={}
+:do { add list=PA address=2001:470:36:470::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:144::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:15a::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2f:153::/64 } on-error={}
@@ -11,7 +12,6 @@
 :do { add list=PA address=2001:470:d816::/48 } on-error={}
 :do { add list=PA address=2001:470:d8c8::/48 } on-error={}
 :do { add list=PA address=2001:470:da6f::/48 } on-error={}
-:do { add list=PA address=2001:470:ef6a::/48 } on-error={}
 :do { add list=PA address=2001:470:fad9::/48 } on-error={}
 :do { add list=PA address=2001:550:0:1000::9a36:58f6/128 } on-error={}
 :do { add list=PA address=2001:550:0:1000::9a36:a242/128 } on-error={}

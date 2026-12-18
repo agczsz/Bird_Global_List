@@ -53,7 +53,6 @@
 :do { add list=DZ address=94.192.74.132/31 } on-error={}
 :do { add list=DZ address=94.192.76.132/31 } on-error={}
 :do { add list=DZ address=94.198.171.0/24 } on-error={}
-:do { add list=DZ address=96.45.39.57/32 } on-error={}
 :do { add list=DZ address=99.82.15.51/32 } on-error={}
 :do { add list=DZ address=102.38.224.0/24 } on-error={}
 :do { add list=DZ address=102.38.246.0/24 } on-error={}
