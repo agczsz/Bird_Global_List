@@ -15095,6 +15095,7 @@
 :do { add list=Global address=2001:df0:2800::/38 } on-error={}
 :do { add list=Global address=2001:df0:2c00::/39 } on-error={}
 :do { add list=Global address=2001:df0:2f00::/40 } on-error={}
+:do { add list=Global address=2001:df0:2e00::/41 } on-error={}
 :do { add list=Global address=2001:df0:2ec0::/42 } on-error={}
 :do { add list=Global address=2001:df0:2ea0::/43 } on-error={}
 :do { add list=Global address=2001:df0:2e90::/44 } on-error={}
@@ -15102,13 +15103,6 @@
 :do { add list=Global address=2001:df0:2e84::/46 } on-error={}
 :do { add list=Global address=2001:df0:2e82::/47 } on-error={}
 :do { add list=Global address=2001:df0:2e81::/48 } on-error={}
-:do { add list=Global address=2001:df0:2e40::/42 } on-error={}
-:do { add list=Global address=2001:df0:2e20::/43 } on-error={}
-:do { add list=Global address=2001:df0:2e10::/44 } on-error={}
-:do { add list=Global address=2001:df0:2e08::/45 } on-error={}
-:do { add list=Global address=2001:df0:2e04::/46 } on-error={}
-:do { add list=Global address=2001:df0:2e02::/47 } on-error={}
-:do { add list=Global address=2001:df0:2e01::/48 } on-error={}
 :do { add list=Global address=2001:df0:2000::/38 } on-error={}
 :do { add list=Global address=2001:df0:2600::/39 } on-error={}
 :do { add list=Global address=2001:df0:2400::/40 } on-error={}
