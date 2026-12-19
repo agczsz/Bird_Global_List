@@ -2413,6 +2413,7 @@
 :do { add list=LU address=2a13:b487:5300::/48 } on-error={}
 :do { add list=LU address=2a14:7c0:5500::/40 } on-error={}
 :do { add list=LU address=2a14:2d45:8500::/40 } on-error={}
+:do { add list=LU address=2a14:2d87::/32 } on-error={}
 :do { add list=LU address=2a14:67c1:704::/48 } on-error={}
 :do { add list=LU address=2a14:67c2:87c::/48 } on-error={}
 :do { add list=LU address=2a14:7580:e4c0::/48 } on-error={}

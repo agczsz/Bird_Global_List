@@ -1507,6 +1507,7 @@
 :do { add list=SI address=2a13:f400::/29 } on-error={}
 :do { add list=SI address=2a14:7c0:1720::/44 } on-error={}
 :do { add list=SI address=2a14:2d45:c600::/40 } on-error={}
+:do { add list=SI address=2a14:2d83::/32 } on-error={}
 :do { add list=SI address=2a14:41c0::/29 } on-error={}
 :do { add list=SI address=2a14:67c2:82e::/48 } on-error={}
 :do { add list=SI address=2a14:f480::/29 } on-error={}

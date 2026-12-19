@@ -33,7 +33,7 @@
 :do { add list=MT address=46.202.30.4/30 } on-error={}
 :do { add list=MT address=46.202.30.8/29 } on-error={}
 :do { add list=MT address=46.202.30.16/28 } on-error={}
-:do { add list=MT address=46.202.30.36/31 } on-error={}
+:do { add list=MT address=46.202.30.36/30 } on-error={}
 :do { add list=MT address=46.202.30.40/29 } on-error={}
 :do { add list=MT address=46.202.30.48/29 } on-error={}
 :do { add list=MT address=46.202.30.56/30 } on-error={}

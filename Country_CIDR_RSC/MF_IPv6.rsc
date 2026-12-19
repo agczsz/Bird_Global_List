@@ -22,9 +22,13 @@
 :do { add list=MF address=2a01:cb20:c011:5a00::/64 } on-error={}
 :do { add list=MF address=2a01:cb20:c01a::/48 } on-error={}
 :do { add list=MF address=2a01:cb20:c01b:ca00::/56 } on-error={}
+:do { add list=MF address=2a01:cb20:c01d:2500::/64 } on-error={}
 :do { add list=MF address=2a01:cb20:c020::/48 } on-error={}
 :do { add list=MF address=2a01:cde0:108:ea00::/56 } on-error={}
 :do { add list=MF address=2a01:cde0:109:1500::/56 } on-error={}
+:do { add list=MF address=2a01:cde0:109:3300::/56 } on-error={}
+:do { add list=MF address=2a01:cde0:10a:4000::/56 } on-error={}
+:do { add list=MF address=2a01:cde0:10a:4200::/56 } on-error={}
 :do { add list=MF address=2a02:26f7:bd80:4000::/64 } on-error={}
 :do { add list=MF address=2a02:26f7:bd80:c4e0::/64 } on-error={}
 :do { add list=MF address=2a02:26f7:bd81:4000::/64 } on-error={}

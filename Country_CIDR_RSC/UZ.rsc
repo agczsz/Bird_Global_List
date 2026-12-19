@@ -314,6 +314,7 @@
 :do { add list=UZ address=95.182.117.0/24 } on-error={}
 :do { add list=UZ address=95.182.118.0/23 } on-error={}
 :do { add list=UZ address=95.214.208.0/22 } on-error={}
+:do { add list=UZ address=98.159.226.80/28 } on-error={}
 :do { add list=UZ address=101.237.232.0/24 } on-error={}
 :do { add list=UZ address=103.98.11.0/24 } on-error={}
 :do { add list=UZ address=104.28.15.66/31 } on-error={}

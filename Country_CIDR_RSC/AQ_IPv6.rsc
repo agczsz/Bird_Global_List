@@ -42,7 +42,6 @@
 :do { add list=AQ address=2a05:dfc1:8c02::/48 } on-error={}
 :do { add list=AQ address=2a06:1e86:5555::/48 } on-error={}
 :do { add list=AQ address=2a06:9801:27b::/48 } on-error={}
-:do { add list=AQ address=2a06:9801:1529::/48 } on-error={}
 :do { add list=AQ address=2a06:a005:26c0::/48 } on-error={}
 :do { add list=AQ address=2a06:a005:2720::/49 } on-error={}
 :do { add list=AQ address=2a06:a005:2720:8000::/50 } on-error={}

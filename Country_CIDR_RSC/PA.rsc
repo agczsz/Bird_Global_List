@@ -679,7 +679,6 @@
 :do { add list=PA address=185.203.219.0/24 } on-error={}
 :do { add list=PA address=185.205.12.0/23 } on-error={}
 :do { add list=PA address=185.205.245.0/24 } on-error={}
-:do { add list=PA address=185.211.34.0/24 } on-error={}
 :do { add list=PA address=185.213.221.0/24 } on-error={}
 :do { add list=PA address=185.214.97.0/24 } on-error={}
 :do { add list=PA address=185.214.98.0/24 } on-error={}

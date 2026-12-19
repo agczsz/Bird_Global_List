@@ -3162,10 +3162,7 @@
 :do { add list=EC address=2803:cf50:614::/48 } on-error={}
 :do { add list=EC address=2803:cf50:615::/48 } on-error={}
 :do { add list=EC address=2803:cf50:616::/47 } on-error={}
-:do { add list=EC address=2803:cf50:618::/47 } on-error={}
-:do { add list=EC address=2803:cf50:61a::/48 } on-error={}
-:do { add list=EC address=2803:cf50:61b::/48 } on-error={}
-:do { add list=EC address=2803:cf50:61c::/46 } on-error={}
+:do { add list=EC address=2803:cf50:618::/45 } on-error={}
 :do { add list=EC address=2803:cf50:620::/43 } on-error={}
 :do { add list=EC address=2803:cf50:640::/42 } on-error={}
 :do { add list=EC address=2803:cf50:680::/41 } on-error={}

@@ -142,6 +142,7 @@
 :do { add list=TJ address=172.225.200.176/28 } on-error={}
 :do { add list=TJ address=172.225.224.32/28 } on-error={}
 :do { add list=TJ address=176.113.128.0/20 } on-error={}
+:do { add list=TJ address=178.238.11.0/24 } on-error={}
 :do { add list=TJ address=179.65.124.0/23 } on-error={}
 :do { add list=TJ address=185.42.96.0/22 } on-error={}
 :do { add list=TJ address=185.60.222.0/24 } on-error={}

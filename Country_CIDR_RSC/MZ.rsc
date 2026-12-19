@@ -157,7 +157,14 @@
 :do { add list=MZ address=105.16.8.190/32 } on-error={}
 :do { add list=MZ address=105.16.8.193/32 } on-error={}
 :do { add list=MZ address=105.16.13.213/32 } on-error={}
-:do { add list=MZ address=105.16.24.0/23 } on-error={}
+:do { add list=MZ address=105.16.24.1/32 } on-error={}
+:do { add list=MZ address=105.16.24.2/32 } on-error={}
+:do { add list=MZ address=105.16.24.7/32 } on-error={}
+:do { add list=MZ address=105.16.24.9/32 } on-error={}
+:do { add list=MZ address=105.16.24.10/31 } on-error={}
+:do { add list=MZ address=105.16.24.12/31 } on-error={}
+:do { add list=MZ address=105.16.24.18/32 } on-error={}
+:do { add list=MZ address=105.16.25.0/24 } on-error={}
 :do { add list=MZ address=105.16.144.1/32 } on-error={}
 :do { add list=MZ address=105.16.144.2/32 } on-error={}
 :do { add list=MZ address=105.16.145.252/31 } on-error={}
@@ -179,6 +186,8 @@
 :do { add list=MZ address=105.18.52.216/29 } on-error={}
 :do { add list=MZ address=105.18.53.16/31 } on-error={}
 :do { add list=MZ address=105.18.53.32/30 } on-error={}
+:do { add list=MZ address=105.18.53.48/29 } on-error={}
+:do { add list=MZ address=105.18.53.108/30 } on-error={}
 :do { add list=MZ address=105.18.54.0/24 } on-error={}
 :do { add list=MZ address=105.18.55.8/29 } on-error={}
 :do { add list=MZ address=105.18.55.24/29 } on-error={}

@@ -485,6 +485,7 @@
 :do { add list=PR address=2606:6a40:40::/43 } on-error={}
 :do { add list=PR address=2606:6a40:60::/44 } on-error={}
 :do { add list=PR address=2606:6a40:75:c000::/56 } on-error={}
+:do { add list=PR address=2606:6a40:7a:cb00::/56 } on-error={}
 :do { add list=PR address=2606:6a40:80::/41 } on-error={}
 :do { add list=PR address=2606:6a40:100::/40 } on-error={}
 :do { add list=PR address=2606:6a40:200::/39 } on-error={}
@@ -604,6 +605,7 @@
 :do { add list=PR address=2a05:dfc1:7812::/48 } on-error={}
 :do { add list=PR address=2a07:d887:b400::/40 } on-error={}
 :do { add list=PR address=2a09:3f00:3c47::/48 } on-error={}
+:do { add list=PR address=2a09:bac0:1000:19c7::/64 } on-error={}
 :do { add list=PR address=2a09:bac1:5d00::/64 } on-error={}
 :do { add list=PR address=2a09:bac1:5d00:8::/64 } on-error={}
 :do { add list=PR address=2a09:bac1:5d20::/64 } on-error={}

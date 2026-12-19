@@ -171,6 +171,7 @@
 :do { add list=YT address=168.253.169.40/30 } on-error={}
 :do { add list=YT address=168.253.169.48/28 } on-error={}
 :do { add list=YT address=168.253.169.64/29 } on-error={}
+:do { add list=YT address=168.253.169.72/31 } on-error={}
 :do { add list=YT address=168.253.169.76/30 } on-error={}
 :do { add list=YT address=168.253.169.82/31 } on-error={}
 :do { add list=YT address=168.253.169.84/30 } on-error={}

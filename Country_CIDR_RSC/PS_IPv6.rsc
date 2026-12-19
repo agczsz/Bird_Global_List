@@ -245,6 +245,8 @@
 :do { add list=PS address=2a13:9500:1e4:a4::/64 } on-error={}
 :do { add list=PS address=2a13:9500:1e4:b25::/64 } on-error={}
 :do { add list=PS address=2a13:a5c3:d64c::/46 } on-error={}
+:do { add list=PS address=2a13:a5c7:3134::/48 } on-error={}
+:do { add list=PS address=2a13:a5c7:31cf::/48 } on-error={}
 :do { add list=PS address=2a13:b487:5036::/48 } on-error={}
 :do { add list=PS address=2a14:67c1:b6b5::/48 } on-error={}
 :do { add list=PS address=2a14:9f80::/29 } on-error={}

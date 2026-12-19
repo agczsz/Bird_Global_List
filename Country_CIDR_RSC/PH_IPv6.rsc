@@ -5575,7 +5575,6 @@
 :do { add list=PH address=240d:c010:119:4::/62 } on-error={}
 :do { add list=PH address=240d:c010:1e4::/63 } on-error={}
 :do { add list=PH address=240d:c010:1e4:4::/62 } on-error={}
-:do { add list=PH address=245f:2000:fff0:400::/64 } on-error={}
 :do { add list=PH address=2600:1417:4::/48 } on-error={}
 :do { add list=PH address=2600:1ffd:1f2b:4d4e::/64 } on-error={}
 :do { add list=PH address=2600:70ff:a477::/48 } on-error={}

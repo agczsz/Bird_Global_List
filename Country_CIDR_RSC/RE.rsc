@@ -533,7 +533,7 @@
 :do { add list=RE address=168.253.168.252/30 } on-error={}
 :do { add list=RE address=168.253.169.17/32 } on-error={}
 :do { add list=RE address=168.253.169.44/30 } on-error={}
-:do { add list=RE address=168.253.169.72/30 } on-error={}
+:do { add list=RE address=168.253.169.74/31 } on-error={}
 :do { add list=RE address=168.253.169.80/31 } on-error={}
 :do { add list=RE address=168.253.169.104/30 } on-error={}
 :do { add list=RE address=168.253.169.112/29 } on-error={}
@@ -831,5 +831,4 @@
 :do { add list=RE address=213.222.123.184/29 } on-error={}
 :do { add list=RE address=213.222.123.192/26 } on-error={}
 :do { add list=RE address=213.222.124.0/22 } on-error={}
-:do { add list=RE address=213.223.46.0/24 } on-error={}
 :do { add list=RE address=217.167.1.114/32 } on-error={}

@@ -622,7 +622,8 @@
 :do { add list=EC address=153.72.9.160/27 } on-error={}
 :do { add list=EC address=153.72.9.192/27 } on-error={}
 :do { add list=EC address=153.72.132.128/26 } on-error={}
-:do { add list=EC address=154.3.228.0/23 } on-error={}
+:do { add list=EC address=154.3.228.0/24 } on-error={}
+:do { add list=EC address=154.3.229.0/24 } on-error={}
 :do { add list=EC address=154.41.86.0/23 } on-error={}
 :do { add list=EC address=154.50.102.0/24 } on-error={}
 :do { add list=EC address=154.198.172.0/24 } on-error={}
@@ -753,7 +754,6 @@
 :do { add list=EC address=170.82.156.0/23 } on-error={}
 :do { add list=EC address=170.82.158.0/24 } on-error={}
 :do { add list=EC address=170.82.159.0/24 } on-error={}
-:do { add list=EC address=170.82.225.0/24 } on-error={}
 :do { add list=EC address=170.83.216.0/22 } on-error={}
 :do { add list=EC address=170.238.0.0/22 } on-error={}
 :do { add list=EC address=170.238.170.0/23 } on-error={}

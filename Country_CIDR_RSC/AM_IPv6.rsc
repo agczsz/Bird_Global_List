@@ -592,5 +592,6 @@
 :do { add list=AM address=2a14:200::/29 } on-error={}
 :do { add list=AM address=2a14:ac0::/29 } on-error={}
 :do { add list=AM address=2a14:2d45:600::/40 } on-error={}
+:do { add list=AM address=2a14:2d85::/32 } on-error={}
 :do { add list=AM address=2a14:4800::/29 } on-error={}
 :do { add list=AM address=2a14:67c2:82c::/48 } on-error={}

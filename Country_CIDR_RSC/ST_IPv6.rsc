@@ -5,6 +5,7 @@
 :do { add list=ST address=2001:470:36:19e::/64 } on-error={}
 :do { add list=ST address=2001:470:36:2bd::/64 } on-error={}
 :do { add list=ST address=2001:470:48b1::/48 } on-error={}
+:do { add list=ST address=2001:470:4a0d::/48 } on-error={}
 :do { add list=ST address=2001:470:84b9::/48 } on-error={}
 :do { add list=ST address=2001:470:f117::/48 } on-error={}
 :do { add list=ST address=2001:470:f83b::/48 } on-error={}

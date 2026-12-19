@@ -246,7 +246,6 @@
 :do { add list=AZ address=81.17.80.0/20 } on-error={}
 :do { add list=AZ address=81.21.80.0/20 } on-error={}
 :do { add list=AZ address=81.30.97.0/24 } on-error={}
-:do { add list=AZ address=82.38.0.0/24 } on-error={}
 :do { add list=AZ address=82.38.6.0/24 } on-error={}
 :do { add list=AZ address=82.38.19.0/24 } on-error={}
 :do { add list=AZ address=82.38.22.0/24 } on-error={}

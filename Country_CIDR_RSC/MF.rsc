@@ -114,6 +114,7 @@
 :do { add list=MF address=193.248.1.0/24 } on-error={}
 :do { add list=MF address=193.248.80.188/32 } on-error={}
 :do { add list=MF address=193.248.88.59/32 } on-error={}
+:do { add list=MF address=193.248.88.242/32 } on-error={}
 :do { add list=MF address=193.248.92.174/32 } on-error={}
 :do { add list=MF address=193.248.92.177/32 } on-error={}
 :do { add list=MF address=193.248.93.0/32 } on-error={}

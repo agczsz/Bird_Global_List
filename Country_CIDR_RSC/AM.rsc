@@ -318,6 +318,7 @@
 :do { add list=AM address=91.103.59.0/24 } on-error={}
 :do { add list=AM address=91.103.60.0/22 } on-error={}
 :do { add list=AM address=91.103.248.0/22 } on-error={}
+:do { add list=AM address=91.132.132.0/24 } on-error={}
 :do { add list=AM address=91.132.164.0/23 } on-error={}
 :do { add list=AM address=91.195.254.0/23 } on-error={}
 :do { add list=AM address=91.196.36.0/22 } on-error={}
@@ -363,6 +364,8 @@
 :do { add list=AM address=94.192.76.142/31 } on-error={}
 :do { add list=AM address=95.140.192.0/20 } on-error={}
 :do { add list=AM address=95.174.122.0/24 } on-error={}
+:do { add list=AM address=98.159.226.48/28 } on-error={}
+:do { add list=AM address=103.115.19.0/24 } on-error={}
 :do { add list=AM address=104.28.8.19/32 } on-error={}
 :do { add list=AM address=104.28.8.20/31 } on-error={}
 :do { add list=AM address=104.28.8.22/32 } on-error={}
@@ -410,7 +413,6 @@
 :do { add list=AM address=130.193.120.0/21 } on-error={}
 :do { add list=AM address=130.248.84.0/23 } on-error={}
 :do { add list=AM address=131.162.72.0/21 } on-error={}
-:do { add list=AM address=135.126.81.0/24 } on-error={}
 :do { add list=AM address=137.44.168.0/21 } on-error={}
 :do { add list=AM address=137.44.176.0/20 } on-error={}
 :do { add list=AM address=137.44.192.0/19 } on-error={}
@@ -435,6 +437,7 @@
 :do { add list=AM address=146.185.248.0/24 } on-error={}
 :do { add list=AM address=148.52.128.0/19 } on-error={}
 :do { add list=AM address=149.117.136.0/24 } on-error={}
+:do { add list=AM address=149.154.184.0/24 } on-error={}
 :do { add list=AM address=150.228.52.0/23 } on-error={}
 :do { add list=AM address=150.251.46.0/23 } on-error={}
 :do { add list=AM address=153.52.128.0/24 } on-error={}
@@ -602,6 +605,7 @@
 :do { add list=AM address=185.193.14.0/24 } on-error={}
 :do { add list=AM address=185.215.52.0/22 } on-error={}
 :do { add list=AM address=185.223.124.0/22 } on-error={}
+:do { add list=AM address=185.234.57.0/24 } on-error={}
 :do { add list=AM address=185.238.153.0/24 } on-error={}
 :do { add list=AM address=185.238.154.0/23 } on-error={}
 :do { add list=AM address=185.247.0.0/23 } on-error={}
@@ -722,6 +726,7 @@
 :do { add list=AM address=212.73.72.0/21 } on-error={}
 :do { add list=AM address=212.73.80.0/20 } on-error={}
 :do { add list=AM address=213.109.197.0/24 } on-error={}
+:do { add list=AM address=213.159.76.0/24 } on-error={}
 :do { add list=AM address=217.76.0.0/20 } on-error={}
 :do { add list=AM address=217.113.0.0/21 } on-error={}
 :do { add list=AM address=217.113.8.0/24 } on-error={}

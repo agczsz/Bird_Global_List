@@ -283,6 +283,7 @@
 :do { add list=EG address=2a13:a5c3:d138::/46 } on-error={}
 :do { add list=EG address=2a13:a5c7:2001::/48 } on-error={}
 :do { add list=EG address=2a13:a5c7:3121::/48 } on-error={}
+:do { add list=EG address=2a13:a5c7:31b1::/48 } on-error={}
 :do { add list=EG address=2a13:b487:500b::/48 } on-error={}
 :do { add list=EG address=2a14:940::/29 } on-error={}
 :do { add list=EG address=2a14:2d45:4000::/40 } on-error={}

@@ -44,6 +44,7 @@
 :do { add list=PK address=2001:470:1f29:3e8::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:44d::/64 } on-error={}
 :do { add list=PK address=2001:470:1f29:472::/64 } on-error={}
+:do { add list=PK address=2001:470:1f2d:166::/64 } on-error={}
 :do { add list=PK address=2001:470:289f::/48 } on-error={}
 :do { add list=PK address=2001:470:49b8::/48 } on-error={}
 :do { add list=PK address=2001:470:52a0::/48 } on-error={}

@@ -284,7 +284,10 @@
 :do { add list=UG address=62.56.248.120/29 } on-error={}
 :do { add list=UG address=62.56.248.128/25 } on-error={}
 :do { add list=UG address=62.56.249.0/24 } on-error={}
-:do { add list=UG address=62.56.250.132/32 } on-error={}
+:do { add list=UG address=62.56.250.128/32 } on-error={}
+:do { add list=UG address=62.56.250.130/31 } on-error={}
+:do { add list=UG address=62.56.250.132/30 } on-error={}
+:do { add list=UG address=62.56.250.136/29 } on-error={}
 :do { add list=UG address=62.56.251.0/24 } on-error={}
 :do { add list=UG address=63.220.203.50/31 } on-error={}
 :do { add list=UG address=63.222.49.0/26 } on-error={}

@@ -95,7 +95,7 @@
 :do { add list=KH address=38.54.5.0/24 } on-error={}
 :do { add list=KH address=38.54.93.0/24 } on-error={}
 :do { add list=KH address=38.60.169.0/24 } on-error={}
-:do { add list=KH address=38.130.248.0/25 } on-error={}
+:do { add list=KH address=38.130.248.2/32 } on-error={}
 :do { add list=KH address=38.130.249.0/24 } on-error={}
 :do { add list=KH address=38.130.250.0/23 } on-error={}
 :do { add list=KH address=38.211.232.0/23 } on-error={}

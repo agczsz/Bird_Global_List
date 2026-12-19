@@ -269,6 +269,7 @@
 :do { add list=BA address=95.133.140.0/22 } on-error={}
 :do { add list=BA address=95.133.232.0/22 } on-error={}
 :do { add list=BA address=95.156.128.0/18 } on-error={}
+:do { add list=BA address=98.159.226.96/28 } on-error={}
 :do { add list=BA address=104.28.8.90/31 } on-error={}
 :do { add list=BA address=104.28.8.92/32 } on-error={}
 :do { add list=BA address=104.28.60.11/32 } on-error={}

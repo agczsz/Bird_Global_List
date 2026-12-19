@@ -95,9 +95,7 @@
 :do { add list=CD address=41.60.28.160/29 } on-error={}
 :do { add list=CD address=41.60.28.168/30 } on-error={}
 :do { add list=CD address=41.60.28.174/31 } on-error={}
-:do { add list=CD address=41.60.28.176/31 } on-error={}
-:do { add list=CD address=41.60.28.180/30 } on-error={}
-:do { add list=CD address=41.60.28.184/29 } on-error={}
+:do { add list=CD address=41.60.28.176/28 } on-error={}
 :do { add list=CD address=41.60.28.192/26 } on-error={}
 :do { add list=CD address=41.77.147.99/32 } on-error={}
 :do { add list=CD address=41.77.220.0/22 } on-error={}
@@ -224,11 +222,7 @@
 :do { add list=CD address=41.174.158.150/32 } on-error={}
 :do { add list=CD address=41.174.158.152/29 } on-error={}
 :do { add list=CD address=41.174.158.176/29 } on-error={}
-:do { add list=CD address=41.174.158.192/29 } on-error={}
-:do { add list=CD address=41.174.158.200/30 } on-error={}
-:do { add list=CD address=41.174.158.204/31 } on-error={}
-:do { add list=CD address=41.174.158.206/32 } on-error={}
-:do { add list=CD address=41.174.158.208/28 } on-error={}
+:do { add list=CD address=41.174.158.192/27 } on-error={}
 :do { add list=CD address=41.174.158.224/28 } on-error={}
 :do { add list=CD address=41.174.158.240/29 } on-error={}
 :do { add list=CD address=41.174.158.248/30 } on-error={}

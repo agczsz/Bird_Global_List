@@ -2050,8 +2050,6 @@
 :do { add list=CL address=2803:9810:3000::/40 } on-error={}
 :do { add list=CL address=2803:9810:3200::/40 } on-error={}
 :do { add list=CL address=2803:9810:3d00::/40 } on-error={}
-:do { add list=CL address=2803:9810:5700::/40 } on-error={}
-:do { add list=CL address=2803:9810:5800::/40 } on-error={}
 :do { add list=CL address=2803:9810:6200::/40 } on-error={}
 :do { add list=CL address=2803:9810:6600::/39 } on-error={}
 :do { add list=CL address=2803:9810:6900::/40 } on-error={}
@@ -2059,7 +2057,7 @@
 :do { add list=CL address=2803:9810:7100::/40 } on-error={}
 :do { add list=CL address=2803:9810:7300::/40 } on-error={}
 :do { add list=CL address=2803:9810:8500::/40 } on-error={}
-:do { add list=CL address=2803:9810:8800::/37 } on-error={}
+:do { add list=CL address=2803:9810:8c00::/38 } on-error={}
 :do { add list=CL address=2803:9810:9000::/36 } on-error={}
 :do { add list=CL address=2803:9810:a300::/40 } on-error={}
 :do { add list=CL address=2803:9810:a400::/40 } on-error={}
@@ -2533,9 +2531,6 @@
 :do { add list=CL address=2a01:111:2000:6::6125/128 } on-error={}
 :do { add list=CL address=2a01:111:2053:2100::/56 } on-error={}
 :do { add list=CL address=2a01:111:2053:9400::/56 } on-error={}
-:do { add list=CL address=2a01:111:f400:603e::/63 } on-error={}
-:do { add list=CL address=2a01:111:f400:6040::/63 } on-error={}
-:do { add list=CL address=2a01:111:f400:6099::/64 } on-error={}
 :do { add list=CL address=2a01:111:f402:f15f::/64 } on-error={}
 :do { add list=CL address=2a01:111:f402:f160::/64 } on-error={}
 :do { add list=CL address=2a01:111:f403:726c::/64 } on-error={}
@@ -3207,5 +3202,6 @@
 :do { add list=CL address=2a14:1580:4000::/36 } on-error={}
 :do { add list=CL address=2a14:1581:b300::/40 } on-error={}
 :do { add list=CL address=2a14:2d45:2d00::/40 } on-error={}
+:do { add list=CL address=2a14:3086::/32 } on-error={}
 :do { add list=CL address=2a14:67c2:80f::/48 } on-error={}
 :do { add list=CL address=2c0f:2cc0:50::/48 } on-error={}

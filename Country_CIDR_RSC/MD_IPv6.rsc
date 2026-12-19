@@ -9,6 +9,7 @@
 :do { add list=MD address=2001:470:1f13:448::/64 } on-error={}
 :do { add list=MD address=2001:470:1f21:b5::/64 } on-error={}
 :do { add list=MD address=2001:470:1f21:bc::/64 } on-error={}
+:do { add list=MD address=2001:470:1f29:24c::/64 } on-error={}
 :do { add list=MD address=2001:470:1f29:317::/64 } on-error={}
 :do { add list=MD address=2001:470:2003::/48 } on-error={}
 :do { add list=MD address=2001:470:213f::/48 } on-error={}
@@ -324,6 +325,7 @@
 :do { add list=MD address=2a07:d887:8a00::/40 } on-error={}
 :do { add list=MD address=2a09:25c0::/29 } on-error={}
 :do { add list=MD address=2a09:4440::/29 } on-error={}
+:do { add list=MD address=2a09:7c46::/32 } on-error={}
 :do { add list=MD address=2a09:bac0:166::/48 } on-error={}
 :do { add list=MD address=2a09:bac0:1000:28a::/63 } on-error={}
 :do { add list=MD address=2a09:bac0:1000:d19::/64 } on-error={}

@@ -5,8 +5,6 @@
 :do { add list=IM address=2001:470:1825::/48 } on-error={}
 :do { add list=IM address=2001:470:1847::/48 } on-error={}
 :do { add list=IM address=2001:470:1865::/48 } on-error={}
-:do { add list=IM address=2001:470:1f09:409::/64 } on-error={}
-:do { add list=IM address=2001:470:1f09:638::/64 } on-error={}
 :do { add list=IM address=2001:470:1f13:a9::/64 } on-error={}
 :do { add list=IM address=2001:470:1f13:734::/64 } on-error={}
 :do { add list=IM address=2001:470:1f29:35::/64 } on-error={}

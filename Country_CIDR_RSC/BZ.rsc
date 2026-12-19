@@ -14,7 +14,7 @@
 :do { add list=BZ address=45.94.170.112/28 } on-error={}
 :do { add list=BZ address=45.94.170.228/30 } on-error={}
 :do { add list=BZ address=45.131.4.0/28 } on-error={}
-:do { add list=BZ address=45.131.4.16/29 } on-error={}
+:do { add list=BZ address=45.131.4.16/30 } on-error={}
 :do { add list=BZ address=45.131.4.28/30 } on-error={}
 :do { add list=BZ address=45.131.4.34/31 } on-error={}
 :do { add list=BZ address=45.131.4.36/30 } on-error={}
@@ -25,13 +25,15 @@
 :do { add list=BZ address=45.131.4.104/29 } on-error={}
 :do { add list=BZ address=45.131.4.114/31 } on-error={}
 :do { add list=BZ address=45.131.4.118/31 } on-error={}
-:do { add list=BZ address=45.131.4.124/30 } on-error={}
+:do { add list=BZ address=45.131.4.120/29 } on-error={}
 :do { add list=BZ address=45.131.4.138/31 } on-error={}
 :do { add list=BZ address=45.131.4.140/31 } on-error={}
 :do { add list=BZ address=45.131.4.144/28 } on-error={}
-:do { add list=BZ address=45.131.4.160/27 } on-error={}
-:do { add list=BZ address=45.131.4.192/29 } on-error={}
-:do { add list=BZ address=45.131.4.204/30 } on-error={}
+:do { add list=BZ address=45.131.4.164/30 } on-error={}
+:do { add list=BZ address=45.131.4.168/29 } on-error={}
+:do { add list=BZ address=45.131.4.176/28 } on-error={}
+:do { add list=BZ address=45.131.4.196/30 } on-error={}
+:do { add list=BZ address=45.131.4.200/29 } on-error={}
 :do { add list=BZ address=45.131.4.208/28 } on-error={}
 :do { add list=BZ address=45.131.4.224/27 } on-error={}
 :do { add list=BZ address=45.131.5.0/28 } on-error={}
@@ -78,7 +80,7 @@
 :do { add list=BZ address=45.131.7.16/28 } on-error={}
 :do { add list=BZ address=45.131.7.34/31 } on-error={}
 :do { add list=BZ address=45.131.7.38/31 } on-error={}
-:do { add list=BZ address=45.131.7.44/31 } on-error={}
+:do { add list=BZ address=45.131.7.44/30 } on-error={}
 :do { add list=BZ address=45.131.7.48/28 } on-error={}
 :do { add list=BZ address=45.131.7.64/28 } on-error={}
 :do { add list=BZ address=45.131.7.80/31 } on-error={}
@@ -133,7 +135,7 @@
 :do { add list=BZ address=45.131.209.64/28 } on-error={}
 :do { add list=BZ address=45.131.209.80/31 } on-error={}
 :do { add list=BZ address=45.131.209.84/30 } on-error={}
-:do { add list=BZ address=45.131.209.88/29 } on-error={}
+:do { add list=BZ address=45.131.209.92/30 } on-error={}
 :do { add list=BZ address=45.131.209.98/31 } on-error={}
 :do { add list=BZ address=45.131.209.112/28 } on-error={}
 :do { add list=BZ address=45.131.209.128/28 } on-error={}
@@ -186,7 +188,7 @@
 :do { add list=BZ address=45.131.211.88/29 } on-error={}
 :do { add list=BZ address=45.131.211.96/27 } on-error={}
 :do { add list=BZ address=45.131.211.132/30 } on-error={}
-:do { add list=BZ address=45.131.211.136/29 } on-error={}
+:do { add list=BZ address=45.131.211.140/30 } on-error={}
 :do { add list=BZ address=45.131.211.144/28 } on-error={}
 :do { add list=BZ address=45.131.211.160/28 } on-error={}
 :do { add list=BZ address=45.131.211.176/29 } on-error={}

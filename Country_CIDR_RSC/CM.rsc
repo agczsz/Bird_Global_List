@@ -2,7 +2,6 @@
 /ip firewall address-list
 :do { add list=CM address=2.16.134.0/24 } on-error={}
 :do { add list=CM address=5.62.62.68/30 } on-error={}
-:do { add list=CM address=38.110.123.0/24 } on-error={}
 :do { add list=CM address=41.77.80.0/22 } on-error={}
 :do { add list=CM address=41.77.84.0/24 } on-error={}
 :do { add list=CM address=41.77.85.0/24 } on-error={}
@@ -214,7 +213,6 @@
 :do { add list=CM address=146.75.182.8/31 } on-error={}
 :do { add list=CM address=146.75.185.22/31 } on-error={}
 :do { add list=CM address=146.75.210.8/31 } on-error={}
-:do { add list=CM address=149.6.144.112/29 } on-error={}
 :do { add list=CM address=154.70.96.0/19 } on-error={}
 :do { add list=CM address=154.72.128.0/18 } on-error={}
 :do { add list=CM address=154.126.128.0/23 } on-error={}

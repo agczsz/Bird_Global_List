@@ -42,7 +42,7 @@
 :do { add list=ES address=2001:470:187d::/48 } on-error={}
 :do { add list=ES address=2001:470:1a02::/48 } on-error={}
 :do { add list=ES address=2001:470:1a23::/48 } on-error={}
-:do { add list=ES address=2001:470:1f09:495::/64 } on-error={}
+:do { add list=ES address=2001:470:1f09:495::101/128 } on-error={}
 :do { add list=ES address=2001:470:1f13:d::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:17::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:38::/64 } on-error={}
@@ -87,7 +87,7 @@
 :do { add list=ES address=2001:470:1f13:260::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:279::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:28d::/64 } on-error={}
-:do { add list=ES address=2001:470:1f13:295::/64 } on-error={}
+:do { add list=ES address=2001:470:1f13:294::/63 } on-error={}
 :do { add list=ES address=2001:470:1f13:2a4::/63 } on-error={}
 :do { add list=ES address=2001:470:1f13:2ac::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:2c4::/64 } on-error={}
@@ -156,6 +156,7 @@
 :do { add list=ES address=2001:470:1f13:5e4::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:602::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:612::/64 } on-error={}
+:do { add list=ES address=2001:470:1f13:61e::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:663::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:706::/64 } on-error={}
 :do { add list=ES address=2001:470:1f13:740::/64 } on-error={}
@@ -245,6 +246,7 @@
 :do { add list=ES address=2001:470:1f21:134::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:139::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:140::/63 } on-error={}
+:do { add list=ES address=2001:470:1f21:14e::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:155::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:157::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:159::/64 } on-error={}
@@ -274,7 +276,6 @@
 :do { add list=ES address=2001:470:1f21:444::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:476::/63 } on-error={}
 :do { add list=ES address=2001:470:1f21:479::/64 } on-error={}
-:do { add list=ES address=2001:470:1f21:47c::/64 } on-error={}
 :do { add list=ES address=2001:470:1f21:47f::/64 } on-error={}
 :do { add list=ES address=2001:470:1f29:26d::/64 } on-error={}
 :do { add list=ES address=2001:470:1f29:3f3::/64 } on-error={}
@@ -5542,7 +5543,22 @@
 :do { add list=ES address=2401:3cc0:10:50::1:1d0/128 } on-error={}
 :do { add list=ES address=2401:3cc0:10:50::1:202/128 } on-error={}
 :do { add list=ES address=2401:3cc0:25::/48 } on-error={}
-:do { add list=ES address=2401:af20:dfc6::/48 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:1::/64 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:2::/63 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:4::/62 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:8::/61 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:10::/60 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:20::/59 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:40::/58 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:80::/57 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:100::/56 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:200::/55 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:400::/54 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:800::/53 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:1000::/52 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:2000::/51 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:4000::/50 } on-error={}
+:do { add list=ES address=2401:af20:dfc6:8000::/49 } on-error={}
 :do { add list=ES address=2402:5ac0:ff08::/48 } on-error={}
 :do { add list=ES address=2402:e940:d0::/44 } on-error={}
 :do { add list=ES address=2404:2280:19d::/48 } on-error={}
@@ -5674,7 +5690,9 @@
 :do { add list=ES address=2603:1061:1008::/56 } on-error={}
 :do { add list=ES address=2603:1061:1008:100::/58 } on-error={}
 :do { add list=ES address=2603:1061:1008:140::/59 } on-error={}
-:do { add list=ES address=2603:1061:1008:160::/64 } on-error={}
+:do { add list=ES address=2603:1061:1008:160::/60 } on-error={}
+:do { add list=ES address=2603:1061:1008:170::/61 } on-error={}
+:do { add list=ES address=2603:1061:1008:178::/63 } on-error={}
 :do { add list=ES address=2603:1061:1301:3400::/54 } on-error={}
 :do { add list=ES address=2603:1061:1311:3400::/54 } on-error={}
 :do { add list=ES address=2603:1061:13f1:3400::/54 } on-error={}
@@ -7870,12 +7888,9 @@
 :do { add list=ES address=2a01:111:2056:1d8::/63 } on-error={}
 :do { add list=ES address=2a01:111:f402:f137::/64 } on-error={}
 :do { add list=ES address=2a01:111:f402:f13a::/64 } on-error={}
-:do { add list=ES address=2a01:111:f403:90::/62 } on-error={}
-:do { add list=ES address=2a01:111:f403:262e::/63 } on-error={}
+:do { add list=ES address=2a01:111:f403:92::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:2630::/63 } on-error={}
-:do { add list=ES address=2a01:111:f403:2e2e::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:2e30::/63 } on-error={}
-:do { add list=ES address=2a01:111:f403:362e::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:3630::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:7213::/64 } on-error={}
 :do { add list=ES address=2a01:111:f403:7214::/62 } on-error={}
@@ -7883,7 +7898,6 @@
 :do { add list=ES address=2a01:111:f403:721c::/64 } on-error={}
 :do { add list=ES address=2a01:111:f403:7275::/64 } on-error={}
 :do { add list=ES address=2a01:111:f403:7276::/64 } on-error={}
-:do { add list=ES address=2a01:111:f403:a62e::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:a630::/63 } on-error={}
 :do { add list=ES address=2a01:111:f403:aec0::/58 } on-error={}
 :do { add list=ES address=2a01:111:f403:c204::/64 } on-error={}
@@ -11566,6 +11580,7 @@
 :do { add list=ES address=2a10:3205::/32 } on-error={}
 :do { add list=ES address=2a10:3700::/29 } on-error={}
 :do { add list=ES address=2a10:4d00::/29 } on-error={}
+:do { add list=ES address=2a10:4e80::/29 } on-error={}
 :do { add list=ES address=2a10:5100::/29 } on-error={}
 :do { add list=ES address=2a10:5280::/29 } on-error={}
 :do { add list=ES address=2a10:5d80::/29 } on-error={}
@@ -11611,6 +11626,7 @@
 :do { add list=ES address=2a11:4141:4000::/47 } on-error={}
 :do { add list=ES address=2a11:4141:4002::/48 } on-error={}
 :do { add list=ES address=2a11:4141:4200::/39 } on-error={}
+:do { add list=ES address=2a11:4c00::/32 } on-error={}
 :do { add list=ES address=2a11:4f80::/29 } on-error={}
 :do { add list=ES address=2a11:53c6::/31 } on-error={}
 :do { add list=ES address=2a11:5c40::/29 } on-error={}
@@ -11721,6 +11737,7 @@
 :do { add list=ES address=2a12:a5c7:2ef0::/48 } on-error={}
 :do { add list=ES address=2a12:a640::/29 } on-error={}
 :do { add list=ES address=2a12:a6c4::/30 } on-error={}
+:do { add list=ES address=2a12:a744::/30 } on-error={}
 :do { add list=ES address=2a12:a800:3::/48 } on-error={}
 :do { add list=ES address=2a12:a800:4::/47 } on-error={}
 :do { add list=ES address=2a12:a800:6::/48 } on-error={}
@@ -11998,6 +12015,7 @@
 :do { add list=ES address=2a13:dc40::/29 } on-error={}
 :do { add list=ES address=2a13:eb40::/48 } on-error={}
 :do { add list=ES address=2a13:eb40:1::/48 } on-error={}
+:do { add list=ES address=2a13:eb40:2::/48 } on-error={}
 :do { add list=ES address=2a13:eb40:3::/48 } on-error={}
 :do { add list=ES address=2a13:eb40:4::/46 } on-error={}
 :do { add list=ES address=2a13:eb40:8::/45 } on-error={}

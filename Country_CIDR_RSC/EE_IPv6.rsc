@@ -1245,7 +1245,11 @@
 :do { add list=EE address=2a06:4701::/48 } on-error={}
 :do { add list=EE address=2a06:4701:2::/47 } on-error={}
 :do { add list=EE address=2a06:4701:4::/46 } on-error={}
-:do { add list=EE address=2a06:4701:8::/45 } on-error={}
+:do { add list=EE address=2a06:4701:8::/48 } on-error={}
+:do { add list=EE address=2a06:4701:9::/48 } on-error={}
+:do { add list=EE address=2a06:4701:a::/48 } on-error={}
+:do { add list=EE address=2a06:4701:b::/48 } on-error={}
+:do { add list=EE address=2a06:4701:c::/46 } on-error={}
 :do { add list=EE address=2a06:4701:20::/43 } on-error={}
 :do { add list=EE address=2a06:4701:40::/42 } on-error={}
 :do { add list=EE address=2a06:4701:80::/41 } on-error={}
@@ -1840,6 +1844,7 @@
 :do { add list=EE address=2a10:f040::/32 } on-error={}
 :do { add list=EE address=2a11:1400:5043::/48 } on-error={}
 :do { add list=EE address=2a11:2600::/29 } on-error={}
+:do { add list=EE address=2a11:3801::/32 } on-error={}
 :do { add list=EE address=2a11:6a00:1::/48 } on-error={}
 :do { add list=EE address=2a11:6a00:2::/47 } on-error={}
 :do { add list=EE address=2a11:6a00:4::/46 } on-error={}

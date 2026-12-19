@@ -89,7 +89,6 @@
 :do { add list=UA address=2001:470:18d0::/48 } on-error={}
 :do { add list=UA address=2001:470:1924::/48 } on-error={}
 :do { add list=UA address=2001:470:1933::/48 } on-error={}
-:do { add list=UA address=2001:470:1f09:3ae::/64 } on-error={}
 :do { add list=UA address=2001:470:1f13:3::/64 } on-error={}
 :do { add list=UA address=2001:470:1f13:db::/64 } on-error={}
 :do { add list=UA address=2001:470:1f13:194::/64 } on-error={}
@@ -221,6 +220,7 @@
 :do { add list=UA address=2001:470:5a63::/48 } on-error={}
 :do { add list=UA address=2001:470:5a64::/48 } on-error={}
 :do { add list=UA address=2001:470:5a7e::/48 } on-error={}
+:do { add list=UA address=2001:470:5aa5::/48 } on-error={}
 :do { add list=UA address=2001:470:5c2c::/48 } on-error={}
 :do { add list=UA address=2001:470:5c30::/48 } on-error={}
 :do { add list=UA address=2001:470:5c34::/48 } on-error={}
@@ -436,6 +436,7 @@
 :do { add list=UA address=2001:470:7650::/48 } on-error={}
 :do { add list=UA address=2001:470:765d::/48 } on-error={}
 :do { add list=UA address=2001:470:7673::/48 } on-error={}
+:do { add list=UA address=2001:470:76b3::/48 } on-error={}
 :do { add list=UA address=2001:470:76c5::/48 } on-error={}
 :do { add list=UA address=2001:470:7821::/48 } on-error={}
 :do { add list=UA address=2001:470:7856::/48 } on-error={}
@@ -2025,10 +2026,7 @@
 :do { add list=UA address=2a00:fc00:e002::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e003::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e004::/46 } on-error={}
-:do { add list=UA address=2a00:fc00:e008::/48 } on-error={}
-:do { add list=UA address=2a00:fc00:e009::/48 } on-error={}
-:do { add list=UA address=2a00:fc00:e00a::/47 } on-error={}
-:do { add list=UA address=2a00:fc00:e00c::/46 } on-error={}
+:do { add list=UA address=2a00:fc00:e008::/45 } on-error={}
 :do { add list=UA address=2a00:fc00:e010::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e011::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e012::/47 } on-error={}
@@ -5141,6 +5139,7 @@
 :do { add list=UA address=2a13:a5c3:4380::/42 } on-error={}
 :do { add list=UA address=2a13:a5c3:d0ac::/46 } on-error={}
 :do { add list=UA address=2a13:a5c7:312b::/48 } on-error={}
+:do { add list=UA address=2a13:a5c7:31c6::/48 } on-error={}
 :do { add list=UA address=2a13:a940::/29 } on-error={}
 :do { add list=UA address=2a13:aac7:60::/44 } on-error={}
 :do { add list=UA address=2a13:b000::/29 } on-error={}
