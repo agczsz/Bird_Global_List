@@ -28942,7 +28942,15 @@
 :do { add list=UY address=2804:262c:fe04:7000::/52 } on-error={}
 :do { add list=UY address=2804:262c:fe04:8000::/49 } on-error={}
 :do { add list=UY address=2804:262c:fe05::/48 } on-error={}
-:do { add list=UY address=2804:262c:fe06::/47 } on-error={}
+:do { add list=UY address=2804:262c:fe06::/51 } on-error={}
+:do { add list=UY address=2804:262c:fe06:2000::/53 } on-error={}
+:do { add list=UY address=2804:262c:fe06:2800::/54 } on-error={}
+:do { add list=UY address=2804:262c:fe06:2c00::/55 } on-error={}
+:do { add list=UY address=2804:262c:fe06:2f00::/56 } on-error={}
+:do { add list=UY address=2804:262c:fe06:3000::/52 } on-error={}
+:do { add list=UY address=2804:262c:fe06:4000::/50 } on-error={}
+:do { add list=UY address=2804:262c:fe06:8000::/49 } on-error={}
+:do { add list=UY address=2804:262c:fe07::/48 } on-error={}
 :do { add list=UY address=2804:262c:fe08::/46 } on-error={}
 :do { add list=UY address=2804:262c:fe0c::/47 } on-error={}
 :do { add list=UY address=2804:262c:fe0e::/48 } on-error={}

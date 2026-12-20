@@ -43,6 +43,7 @@
 :do { add list=CR address=32.59.104.208/28 } on-error={}
 :do { add list=CR address=32.59.104.224/28 } on-error={}
 :do { add list=CR address=32.59.104.240/30 } on-error={}
+:do { add list=CR address=32.59.105.50/32 } on-error={}
 :do { add list=CR address=32.59.106.0/28 } on-error={}
 :do { add list=CR address=32.59.106.16/30 } on-error={}
 :do { add list=CR address=32.101.40.0/21 } on-error={}

@@ -178,6 +178,7 @@
 :do { add list=GF address=193.251.108.10/32 } on-error={}
 :do { add list=GF address=193.251.163.160/28 } on-error={}
 :do { add list=GF address=193.251.163.176/31 } on-error={}
+:do { add list=GF address=193.251.163.184/29 } on-error={}
 :do { add list=GF address=193.251.163.192/28 } on-error={}
 :do { add list=GF address=193.251.163.208/29 } on-error={}
 :do { add list=GF address=193.251.231.0/24 } on-error={}
@@ -187,7 +188,10 @@
 :do { add list=GF address=193.253.84.118/32 } on-error={}
 :do { add list=GF address=193.253.84.121/32 } on-error={}
 :do { add list=GF address=193.253.95.178/32 } on-error={}
-:do { add list=GF address=194.3.220.0/24 } on-error={}
+:do { add list=GF address=194.3.220.38/32 } on-error={}
+:do { add list=GF address=194.3.220.81/32 } on-error={}
+:do { add list=GF address=194.3.220.126/32 } on-error={}
+:do { add list=GF address=194.3.220.206/32 } on-error={}
 :do { add list=GF address=194.3.221.105/32 } on-error={}
 :do { add list=GF address=194.3.221.108/30 } on-error={}
 :do { add list=GF address=194.3.221.177/32 } on-error={}

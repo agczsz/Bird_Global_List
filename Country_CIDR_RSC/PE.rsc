@@ -475,6 +475,7 @@
 :do { add list=PE address=45.5.59.32/28 } on-error={}
 :do { add list=PE address=45.5.59.48/31 } on-error={}
 :do { add list=PE address=45.5.59.50/32 } on-error={}
+:do { add list=PE address=45.5.59.54/31 } on-error={}
 :do { add list=PE address=45.5.59.64/26 } on-error={}
 :do { add list=PE address=45.5.59.128/25 } on-error={}
 :do { add list=PE address=45.5.68.0/22 } on-error={}
@@ -1866,7 +1867,6 @@
 :do { add list=PE address=187.40.245.0/24 } on-error={}
 :do { add list=PE address=187.86.164.0/22 } on-error={}
 :do { add list=PE address=187.102.208.0/22 } on-error={}
-:do { add list=PE address=187.251.19.10/32 } on-error={}
 :do { add list=PE address=188.45.175.1/32 } on-error={}
 :do { add list=PE address=188.172.252.0/24 } on-error={}
 :do { add list=PE address=190.1.64.0/20 } on-error={}
@@ -2129,18 +2129,7 @@
 :do { add list=PE address=190.216.163.0/24 } on-error={}
 :do { add list=PE address=190.216.164.0/22 } on-error={}
 :do { add list=PE address=190.216.168.0/21 } on-error={}
-:do { add list=PE address=190.216.176.0/25 } on-error={}
-:do { add list=PE address=190.216.176.128/28 } on-error={}
-:do { add list=PE address=190.216.176.144/30 } on-error={}
-:do { add list=PE address=190.216.176.149/32 } on-error={}
-:do { add list=PE address=190.216.176.150/31 } on-error={}
-:do { add list=PE address=190.216.176.152/29 } on-error={}
-:do { add list=PE address=190.216.176.160/27 } on-error={}
-:do { add list=PE address=190.216.176.192/26 } on-error={}
-:do { add list=PE address=190.216.177.0/24 } on-error={}
-:do { add list=PE address=190.216.178.0/23 } on-error={}
-:do { add list=PE address=190.216.180.0/22 } on-error={}
-:do { add list=PE address=190.216.184.0/21 } on-error={}
+:do { add list=PE address=190.216.176.0/20 } on-error={}
 :do { add list=PE address=190.222.0.0/15 } on-error={}
 :do { add list=PE address=190.232.0.0/13 } on-error={}
 :do { add list=PE address=190.242.170.0/24 } on-error={}
@@ -2549,9 +2538,7 @@
 :do { add list=PE address=206.85.2.0/24 } on-error={}
 :do { add list=PE address=206.138.104.0/21 } on-error={}
 :do { add list=PE address=206.214.225.96/27 } on-error={}
-:do { add list=PE address=206.214.238.196/30 } on-error={}
-:do { add list=PE address=206.214.238.200/29 } on-error={}
-:do { add list=PE address=206.214.238.208/28 } on-error={}
+:do { add list=PE address=206.214.238.192/27 } on-error={}
 :do { add list=PE address=206.223.130.0/24 } on-error={}
 :do { add list=PE address=206.224.71.198/31 } on-error={}
 :do { add list=PE address=206.224.71.200/29 } on-error={}

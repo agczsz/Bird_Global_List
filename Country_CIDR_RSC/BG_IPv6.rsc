@@ -1515,6 +1515,7 @@
 :do { add list=BG address=2605:59c7:a000:324::/64 } on-error={}
 :do { add list=BG address=2605:59c7:a000:369::/64 } on-error={}
 :do { add list=BG address=2605:59c7:a000:ed8::/64 } on-error={}
+:do { add list=BG address=2605:59ca:80c5::/48 } on-error={}
 :do { add list=BG address=2605:8340::92/127 } on-error={}
 :do { add list=BG address=2605:dd40:8216::/48 } on-error={}
 :do { add list=BG address=2605:e440:21::/48 } on-error={}
@@ -3111,6 +3112,7 @@
 :do { add list=BG address=2a06:fb02::/31 } on-error={}
 :do { add list=BG address=2a06:fb04::/30 } on-error={}
 :do { add list=BG address=2a07:5740::/31 } on-error={}
+:do { add list=BG address=2a07:5743::/32 } on-error={}
 :do { add list=BG address=2a07:5744::/30 } on-error={}
 :do { add list=BG address=2a07:5d80::/29 } on-error={}
 :do { add list=BG address=2a07:6740::/29 } on-error={}

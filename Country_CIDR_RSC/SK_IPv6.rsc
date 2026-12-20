@@ -90,6 +90,7 @@
 :do { add list=SK address=2001:470:5a8b::/48 } on-error={}
 :do { add list=SK address=2001:470:5a8d::/48 } on-error={}
 :do { add list=SK address=2001:470:5a9c::/48 } on-error={}
+:do { add list=SK address=2001:470:5aa7::/48 } on-error={}
 :do { add list=SK address=2001:470:5acd::/48 } on-error={}
 :do { add list=SK address=2001:470:5ae9::/48 } on-error={}
 :do { add list=SK address=2001:470:5b16::/48 } on-error={}

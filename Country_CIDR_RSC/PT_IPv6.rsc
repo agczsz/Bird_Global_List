@@ -2858,13 +2858,7 @@
 :do { add list=PT address=2a01:3e0:10:1000::50/124 } on-error={}
 :do { add list=PT address=2a01:3e0:10:1000::60/123 } on-error={}
 :do { add list=PT address=2a01:3e0:10:1000::80/121 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::100/125 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::108/126 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::10e/127 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::110/124 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::120/123 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::140/122 } on-error={}
-:do { add list=PT address=2a01:3e0:10:1000::180/121 } on-error={}
+:do { add list=PT address=2a01:3e0:10:1000::100/120 } on-error={}
 :do { add list=PT address=2a01:3e0:10:1000::200/119 } on-error={}
 :do { add list=PT address=2a01:3e0:10:1000::400/118 } on-error={}
 :do { add list=PT address=2a01:3e0:10:1000::800/117 } on-error={}
@@ -3634,7 +3628,6 @@
 :do { add list=PT address=2a0a:6040:aaac::/46 } on-error={}
 :do { add list=PT address=2a0a:6040:aab0::/44 } on-error={}
 :do { add list=PT address=2a0a:6040:aac0::/42 } on-error={}
-:do { add list=PT address=2a0a:6044:ab0a::/48 } on-error={}
 :do { add list=PT address=2a0a:9000::/29 } on-error={}
 :do { add list=PT address=2a0a:b901:4000::/34 } on-error={}
 :do { add list=PT address=2a0a:e3c0::/29 } on-error={}

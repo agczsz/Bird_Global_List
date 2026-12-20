@@ -67,6 +67,7 @@
 :do { add list=BD address=2001:470:b8b0::/48 } on-error={}
 :do { add list=BD address=2001:470:bef2::/48 } on-error={}
 :do { add list=BD address=2001:470:ca1a::/48 } on-error={}
+:do { add list=BD address=2001:470:e380::/48 } on-error={}
 :do { add list=BD address=2001:470:efcb::/48 } on-error={}
 :do { add list=BD address=2001:470:f4c0::/48 } on-error={}
 :do { add list=BD address=2001:470:f894::/48 } on-error={}

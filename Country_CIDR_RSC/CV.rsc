@@ -11,6 +11,16 @@
 :do { add list=CV address=62.115.204.145/32 } on-error={}
 :do { add list=CV address=69.195.174.188/31 } on-error={}
 :do { add list=CV address=80.81.195.91/32 } on-error={}
+:do { add list=CV address=80.247.130.128/26 } on-error={}
+:do { add list=CV address=80.247.130.192/29 } on-error={}
+:do { add list=CV address=80.247.130.200/30 } on-error={}
+:do { add list=CV address=80.247.130.204/31 } on-error={}
+:do { add list=CV address=80.247.130.206/32 } on-error={}
+:do { add list=CV address=80.247.130.208/29 } on-error={}
+:do { add list=CV address=80.247.130.216/32 } on-error={}
+:do { add list=CV address=80.247.130.218/31 } on-error={}
+:do { add list=CV address=80.247.130.220/30 } on-error={}
+:do { add list=CV address=80.247.130.224/27 } on-error={}
 :do { add list=CV address=87.81.254.182/31 } on-error={}
 :do { add list=CV address=90.96.183.94/32 } on-error={}
 :do { add list=CV address=94.118.43.0/24 } on-error={}

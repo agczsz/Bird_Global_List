@@ -907,8 +907,6 @@
 :do { add list=OM address=202.168.112.0/24 } on-error={}
 :do { add list=OM address=203.30.38.91/32 } on-error={}
 :do { add list=OM address=204.3.208.0/24 } on-error={}
-:do { add list=OM address=206.148.22.80/31 } on-error={}
-:do { add list=OM address=206.148.22.112/32 } on-error={}
 :do { add list=OM address=206.148.27.0/31 } on-error={}
 :do { add list=OM address=206.148.27.2/32 } on-error={}
 :do { add list=OM address=206.148.27.4/32 } on-error={}

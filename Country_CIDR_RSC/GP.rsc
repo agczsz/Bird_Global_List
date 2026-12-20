@@ -292,7 +292,6 @@
 :do { add list=GP address=81.52.81.226/32 } on-error={}
 :do { add list=GP address=81.52.81.230/32 } on-error={}
 :do { add list=GP address=81.52.81.234/32 } on-error={}
-:do { add list=GP address=81.52.81.241/32 } on-error={}
 :do { add list=GP address=81.52.81.250/32 } on-error={}
 :do { add list=GP address=81.52.81.254/32 } on-error={}
 :do { add list=GP address=81.52.208.0/22 } on-error={}
@@ -554,6 +553,7 @@
 :do { add list=GP address=90.15.142.0/24 } on-error={}
 :do { add list=GP address=90.15.152.0/24 } on-error={}
 :do { add list=GP address=90.15.158.0/24 } on-error={}
+:do { add list=GP address=90.15.165.0/24 } on-error={}
 :do { add list=GP address=90.15.171.0/24 } on-error={}
 :do { add list=GP address=90.15.175.0/24 } on-error={}
 :do { add list=GP address=90.15.193.0/24 } on-error={}
@@ -2405,7 +2405,8 @@
 :do { add list=GP address=95.138.92.0/23 } on-error={}
 :do { add list=GP address=95.138.94.0/24 } on-error={}
 :do { add list=GP address=95.138.96.0/23 } on-error={}
-:do { add list=GP address=95.138.100.0/22 } on-error={}
+:do { add list=GP address=95.138.101.0/24 } on-error={}
+:do { add list=GP address=95.138.102.0/23 } on-error={}
 :do { add list=GP address=95.138.104.0/24 } on-error={}
 :do { add list=GP address=95.138.107.0/24 } on-error={}
 :do { add list=GP address=95.138.108.0/23 } on-error={}

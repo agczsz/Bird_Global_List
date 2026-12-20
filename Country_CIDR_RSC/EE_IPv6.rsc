@@ -1242,12 +1242,9 @@
 :do { add list=EE address=2a06:4700:2000::/35 } on-error={}
 :do { add list=EE address=2a06:4700:4000::/34 } on-error={}
 :do { add list=EE address=2a06:4700:8000::/33 } on-error={}
-:do { add list=EE address=2a06:4701::/48 } on-error={}
 :do { add list=EE address=2a06:4701:2::/47 } on-error={}
 :do { add list=EE address=2a06:4701:4::/46 } on-error={}
-:do { add list=EE address=2a06:4701:8::/48 } on-error={}
 :do { add list=EE address=2a06:4701:9::/48 } on-error={}
-:do { add list=EE address=2a06:4701:a::/48 } on-error={}
 :do { add list=EE address=2a06:4701:b::/48 } on-error={}
 :do { add list=EE address=2a06:4701:c::/46 } on-error={}
 :do { add list=EE address=2a06:4701:20::/43 } on-error={}

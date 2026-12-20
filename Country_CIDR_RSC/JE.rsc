@@ -175,7 +175,6 @@
 :do { add list=JE address=104.29.197.40/31 } on-error={}
 :do { add list=JE address=104.29.197.42/32 } on-error={}
 :do { add list=JE address=104.204.191.164/32 } on-error={}
-:do { add list=JE address=109.68.192.0/25 } on-error={}
 :do { add list=JE address=109.68.192.168/29 } on-error={}
 :do { add list=JE address=109.68.192.176/28 } on-error={}
 :do { add list=JE address=109.68.193.0/27 } on-error={}
@@ -190,7 +189,9 @@
 :do { add list=JE address=109.68.194.104/30 } on-error={}
 :do { add list=JE address=109.68.194.110/31 } on-error={}
 :do { add list=JE address=109.68.194.112/28 } on-error={}
-:do { add list=JE address=109.68.194.128/25 } on-error={}
+:do { add list=JE address=109.68.194.128/26 } on-error={}
+:do { add list=JE address=109.68.194.192/28 } on-error={}
+:do { add list=JE address=109.68.194.224/27 } on-error={}
 :do { add list=JE address=109.68.195.0/24 } on-error={}
 :do { add list=JE address=136.23.0.126/32 } on-error={}
 :do { add list=JE address=136.23.2.55/32 } on-error={}
@@ -353,11 +354,6 @@
 :do { add list=JE address=195.226.144.48/28 } on-error={}
 :do { add list=JE address=195.226.144.64/27 } on-error={}
 :do { add list=JE address=195.226.144.96/28 } on-error={}
-:do { add list=JE address=195.226.144.128/29 } on-error={}
-:do { add list=JE address=195.226.144.136/30 } on-error={}
-:do { add list=JE address=195.226.144.142/31 } on-error={}
-:do { add list=JE address=195.226.144.144/28 } on-error={}
-:do { add list=JE address=195.226.144.160/27 } on-error={}
 :do { add list=JE address=195.226.144.192/28 } on-error={}
 :do { add list=JE address=195.226.144.208/30 } on-error={}
 :do { add list=JE address=195.226.144.213/32 } on-error={}
@@ -411,6 +407,8 @@
 :do { add list=JE address=195.226.150.128/25 } on-error={}
 :do { add list=JE address=195.226.152.0/24 } on-error={}
 :do { add list=JE address=195.226.154.0/26 } on-error={}
+:do { add list=JE address=195.226.154.73/32 } on-error={}
+:do { add list=JE address=195.226.154.94/32 } on-error={}
 :do { add list=JE address=195.226.154.128/25 } on-error={}
 :do { add list=JE address=195.226.155.0/25 } on-error={}
 :do { add list=JE address=195.226.155.128/26 } on-error={}

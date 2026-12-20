@@ -126,6 +126,7 @@
 :do { add list=TW address=2001:470:19:785::/64 } on-error={}
 :do { add list=TW address=2001:470:19:79f::/64 } on-error={}
 :do { add list=TW address=2001:470:19:7a1::/64 } on-error={}
+:do { add list=TW address=2001:470:19:7af::/64 } on-error={}
 :do { add list=TW address=2001:470:19:803::/64 } on-error={}
 :do { add list=TW address=2001:470:19:861::/64 } on-error={}
 :do { add list=TW address=2001:470:19:8c7::/64 } on-error={}
@@ -3642,7 +3643,6 @@
 :do { add list=TW address=2404:63c0:8000::/33 } on-error={}
 :do { add list=TW address=2404:6800:4002:80e::/64 } on-error={}
 :do { add list=TW address=2404:6800:4008::/48 } on-error={}
-:do { add list=TW address=2404:6800:4009:805::/64 } on-error={}
 :do { add list=TW address=2404:6800:4009:82f::/64 } on-error={}
 :do { add list=TW address=2404:6800:4009:831::/64 } on-error={}
 :do { add list=TW address=2404:6800:4012::/48 } on-error={}
@@ -5785,6 +5785,7 @@
 :do { add list=TW address=2606:c00:b04::/48 } on-error={}
 :do { add list=TW address=2606:c00:b2b::/48 } on-error={}
 :do { add list=TW address=2606:c00:ffff::/48 } on-error={}
+:do { add list=TW address=2606:4700:403d::/48 } on-error={}
 :do { add list=TW address=2606:4dc0:2200::/40 } on-error={}
 :do { add list=TW address=2606:54c0:57e8::/45 } on-error={}
 :do { add list=TW address=2606:54c0:57f0::/44 } on-error={}
@@ -7314,11 +7315,7 @@
 :do { add list=TW address=2a14:7581:6f20::/43 } on-error={}
 :do { add list=TW address=2a14:7581:6f40::/42 } on-error={}
 :do { add list=TW address=2a14:7581:6f80::/43 } on-error={}
-:do { add list=TW address=2a14:7581:6fa0::/45 } on-error={}
-:do { add list=TW address=2a14:7581:6fa8::/48 } on-error={}
-:do { add list=TW address=2a14:7581:6fa9::/48 } on-error={}
-:do { add list=TW address=2a14:7581:6faa::/47 } on-error={}
-:do { add list=TW address=2a14:7581:6fac::/46 } on-error={}
+:do { add list=TW address=2a14:7581:6fa0::/44 } on-error={}
 :do { add list=TW address=2a14:7581:6fb0::/44 } on-error={}
 :do { add list=TW address=2a14:7581:6fc0::/44 } on-error={}
 :do { add list=TW address=2a14:7581:6fd0::/44 } on-error={}

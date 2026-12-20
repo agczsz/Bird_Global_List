@@ -293,6 +293,7 @@
 :do { add list=HK address=2001:470:19:5e8::/64 } on-error={}
 :do { add list=HK address=2001:470:19:5f4::/64 } on-error={}
 :do { add list=HK address=2001:470:19:5f9::/64 } on-error={}
+:do { add list=HK address=2001:470:19:5fd::/64 } on-error={}
 :do { add list=HK address=2001:470:19:601::/64 } on-error={}
 :do { add list=HK address=2001:470:19:606::/64 } on-error={}
 :do { add list=HK address=2001:470:19:609::/64 } on-error={}
@@ -4357,7 +4358,7 @@
 :do { add list=HK address=2001:fe0:4775:158::/64 } on-error={}
 :do { add list=HK address=2001:fe0:4775:15d::/64 } on-error={}
 :do { add list=HK address=2001:fe0:4775:15e::/64 } on-error={}
-:do { add list=HK address=2001:fe0:4775:16e::1/128 } on-error={}
+:do { add list=HK address=2001:fe0:4775:16e::/64 } on-error={}
 :do { add list=HK address=2001:fe0:4775:170::1/128 } on-error={}
 :do { add list=HK address=2001:fe0:4775:17d::/64 } on-error={}
 :do { add list=HK address=2001:fe0:4775:17e::/63 } on-error={}
@@ -8764,9 +8765,7 @@
 :do { add list=HK address=2401:b60:8::/47 } on-error={}
 :do { add list=HK address=2401:b60:a::/48 } on-error={}
 :do { add list=HK address=2401:b60:b::/48 } on-error={}
-:do { add list=HK address=2401:b60:c::/47 } on-error={}
-:do { add list=HK address=2401:b60:e::/48 } on-error={}
-:do { add list=HK address=2401:b60:f::/48 } on-error={}
+:do { add list=HK address=2401:b60:c::/46 } on-error={}
 :do { add list=HK address=2401:b60:10::/47 } on-error={}
 :do { add list=HK address=2401:b60:12::/47 } on-error={}
 :do { add list=HK address=2401:b60:14::/48 } on-error={}
@@ -19951,6 +19950,7 @@
 :do { add list=HK address=240e:0:a::ca:7400/128 } on-error={}
 :do { add list=HK address=240e:0:a::ca:7404/128 } on-error={}
 :do { add list=HK address=240e:0:a::cb:5935/128 } on-error={}
+:do { add list=HK address=2431:2000:ffa0:200::/64 } on-error={}
 :do { add list=HK address=2600:140e:2::/63 } on-error={}
 :do { add list=HK address=2600:140e:2:3::/64 } on-error={}
 :do { add list=HK address=2600:140e:2:4::/64 } on-error={}
@@ -20345,6 +20345,7 @@
 :do { add list=HK address=2602:f7a5:50a::/48 } on-error={}
 :do { add list=HK address=2602:f7c1:3::/48 } on-error={}
 :do { add list=HK address=2602:f7c1:6::/48 } on-error={}
+:do { add list=HK address=2602:f7c1:8::/48 } on-error={}
 :do { add list=HK address=2602:f7dc::/47 } on-error={}
 :do { add list=HK address=2602:f7dc:2::/48 } on-error={}
 :do { add list=HK address=2602:f7dc:3::/48 } on-error={}
@@ -21496,6 +21497,7 @@
 :do { add list=HK address=2606:1980:15::/48 } on-error={}
 :do { add list=HK address=2606:1980:16::/48 } on-error={}
 :do { add list=HK address=2606:3dc0:8d::/48 } on-error={}
+:do { add list=HK address=2606:4700:4035::/64 } on-error={}
 :do { add list=HK address=2606:4dc0:2500::/40 } on-error={}
 :do { add list=HK address=2606:54c0:3910::/44 } on-error={}
 :do { add list=HK address=2606:54c1:1:307::/64 } on-error={}
@@ -22254,6 +22256,7 @@
 :do { add list=HK address=2a02:afc4::/30 } on-error={}
 :do { add list=HK address=2a02:c6c1:7::/48 } on-error={}
 :do { add list=HK address=2a02:c6c1:180::/41 } on-error={}
+:do { add list=HK address=2a02:e980:233::/48 } on-error={}
 :do { add list=HK address=2a03:f80:852::/48 } on-error={}
 :do { add list=HK address=2a03:2880:f01d::/48 } on-error={}
 :do { add list=HK address=2a03:2880:f05e::/48 } on-error={}
@@ -22889,7 +22892,6 @@
 :do { add list=HK address=2a0a:6040:ea80::/41 } on-error={}
 :do { add list=HK address=2a0a:6044:7302::/48 } on-error={}
 :do { add list=HK address=2a0a:6044:a107::/48 } on-error={}
-:do { add list=HK address=2a0a:6044:ab08::/48 } on-error={}
 :do { add list=HK address=2a0a:6045:7::/48 } on-error={}
 :do { add list=HK address=2a0a:79c7:fdfc::/48 } on-error={}
 :do { add list=HK address=2a0a:7cc0:1::/48 } on-error={}
@@ -24119,7 +24121,6 @@
 :do { add list=HK address=2a0f:1cc6:b226::/47 } on-error={}
 :do { add list=HK address=2a0f:1cc6:b228::/46 } on-error={}
 :do { add list=HK address=2a0f:1cc6:b22c::/47 } on-error={}
-:do { add list=HK address=2a0f:1cc6:b22e::/48 } on-error={}
 :do { add list=HK address=2a0f:1cc6:b22f::/48 } on-error={}
 :do { add list=HK address=2a0f:1cc6:b241::/48 } on-error={}
 :do { add list=HK address=2a0f:1cc6:b242::/47 } on-error={}
@@ -24200,7 +24201,6 @@
 :do { add list=HK address=2a0f:aec0::/29 } on-error={}
 :do { add list=HK address=2a0f:b240:1405::/48 } on-error={}
 :do { add list=HK address=2a0f:b240:1413::/48 } on-error={}
-:do { add list=HK address=2a0f:b240:7d00::/48 } on-error={}
 :do { add list=HK address=2a0f:ca80:1000::/48 } on-error={}
 :do { add list=HK address=2a0f:cf40::/29 } on-error={}
 :do { add list=HK address=2a0f:dfc0::/29 } on-error={}

@@ -563,6 +563,7 @@
 :do { add list=PH address=52.46.23.0/24 } on-error={}
 :do { add list=PH address=52.46.167.171/32 } on-error={}
 :do { add list=PH address=52.85.116.0/24 } on-error={}
+:do { add list=PH address=52.107.222.4/32 } on-error={}
 :do { add list=PH address=54.230.89.0/24 } on-error={}
 :do { add list=PH address=54.230.90.0/23 } on-error={}
 :do { add list=PH address=57.72.64.0/22 } on-error={}
@@ -780,7 +781,7 @@
 :do { add list=PH address=63.243.179.0/25 } on-error={}
 :do { add list=PH address=63.246.34.0/26 } on-error={}
 :do { add list=PH address=64.5.90.0/25 } on-error={}
-:do { add list=PH address=64.5.93.2/31 } on-error={}
+:do { add list=PH address=64.5.93.0/25 } on-error={}
 :do { add list=PH address=64.27.255.0/24 } on-error={}
 :do { add list=PH address=64.81.72.0/22 } on-error={}
 :do { add list=PH address=64.86.39.0/24 } on-error={}
@@ -1457,12 +1458,7 @@
 :do { add list=PH address=103.119.129.142/32 } on-error={}
 :do { add list=PH address=103.119.129.254/32 } on-error={}
 :do { add list=PH address=103.119.130.128/25 } on-error={}
-:do { add list=PH address=103.119.131.225/32 } on-error={}
-:do { add list=PH address=103.119.131.228/30 } on-error={}
-:do { add list=PH address=103.119.131.243/32 } on-error={}
-:do { add list=PH address=103.119.131.246/31 } on-error={}
-:do { add list=PH address=103.119.131.248/32 } on-error={}
-:do { add list=PH address=103.119.131.254/32 } on-error={}
+:do { add list=PH address=103.119.131.128/25 } on-error={}
 :do { add list=PH address=103.119.134.0/23 } on-error={}
 :do { add list=PH address=103.119.136.0/24 } on-error={}
 :do { add list=PH address=103.120.4.0/23 } on-error={}
@@ -1811,7 +1807,10 @@
 :do { add list=PH address=103.250.77.0/24 } on-error={}
 :do { add list=PH address=103.250.140.0/24 } on-error={}
 :do { add list=PH address=103.250.196.0/23 } on-error={}
-:do { add list=PH address=103.252.32.0/22 } on-error={}
+:do { add list=PH address=103.252.32.0/24 } on-error={}
+:do { add list=PH address=103.252.33.0/24 } on-error={}
+:do { add list=PH address=103.252.34.0/24 } on-error={}
+:do { add list=PH address=103.252.35.0/24 } on-error={}
 :do { add list=PH address=103.252.176.0/22 } on-error={}
 :do { add list=PH address=103.253.184.0/22 } on-error={}
 :do { add list=PH address=103.254.214.0/24 } on-error={}

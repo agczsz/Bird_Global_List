@@ -34,7 +34,6 @@
 :do { add list=NI address=69.195.163.156/31 } on-error={}
 :do { add list=NI address=70.35.150.192/26 } on-error={}
 :do { add list=NI address=87.81.255.112/31 } on-error={}
-:do { add list=NI address=87.120.108.0/32 } on-error={}
 :do { add list=NI address=90.96.177.205/32 } on-error={}
 :do { add list=NI address=90.96.177.206/32 } on-error={}
 :do { add list=NI address=94.192.65.112/31 } on-error={}

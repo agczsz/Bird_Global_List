@@ -846,7 +846,6 @@
 :do { add list=CZ address=2001:678:13b4::/48 } on-error={}
 :do { add list=CZ address=2001:678:13fc::/55 } on-error={}
 :do { add list=CZ address=2001:678:13fc:300::/56 } on-error={}
-:do { add list=CZ address=2001:678:13fc:400::/56 } on-error={}
 :do { add list=CZ address=2001:678:13fc:600::/55 } on-error={}
 :do { add list=CZ address=2001:678:13fc:800::/53 } on-error={}
 :do { add list=CZ address=2001:678:13fc:1000::/52 } on-error={}

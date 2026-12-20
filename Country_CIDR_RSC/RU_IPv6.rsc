@@ -620,7 +620,6 @@
 :do { add list=RU address=2001:470:1f29:a5::/64 } on-error={}
 :do { add list=RU address=2001:470:1f29:b3::/64 } on-error={}
 :do { add list=RU address=2001:470:1f29:b6::/64 } on-error={}
-:do { add list=RU address=2001:470:1f29:ba::/64 } on-error={}
 :do { add list=RU address=2001:470:1f29:c3::/64 } on-error={}
 :do { add list=RU address=2001:470:1f29:c5::/64 } on-error={}
 :do { add list=RU address=2001:470:1f29:cd::/64 } on-error={}
@@ -1873,6 +1872,7 @@
 :do { add list=RU address=2001:470:76ad::/48 } on-error={}
 :do { add list=RU address=2001:470:76af::/48 } on-error={}
 :do { add list=RU address=2001:470:76b1::/48 } on-error={}
+:do { add list=RU address=2001:470:76b8::/48 } on-error={}
 :do { add list=RU address=2001:470:76fa::/48 } on-error={}
 :do { add list=RU address=2001:470:771e::/48 } on-error={}
 :do { add list=RU address=2001:470:776c::/48 } on-error={}
@@ -2140,6 +2140,7 @@
 :do { add list=RU address=2001:470:7ee8::/48 } on-error={}
 :do { add list=RU address=2001:470:7f4c::/48 } on-error={}
 :do { add list=RU address=2001:470:8151::/48 } on-error={}
+:do { add list=RU address=2001:470:84d5::/48 } on-error={}
 :do { add list=RU address=2001:470:8523::/48 } on-error={}
 :do { add list=RU address=2001:470:88c3::/48 } on-error={}
 :do { add list=RU address=2001:470:88cc::/48 } on-error={}
@@ -4034,7 +4035,7 @@
 :do { add list=RU address=2600:70ff:b1e7::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b1e8::/46 } on-error={}
 :do { add list=RU address=2600:70ff:b1ec::/47 } on-error={}
-:do { add list=RU address=2600:70ff:b1f0::/47 } on-error={}
+:do { add list=RU address=2600:70ff:b1f0::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b1f3::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b1f5::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b1f6::/48 } on-error={}
@@ -4066,6 +4067,7 @@
 :do { add list=RU address=2600:70ff:b23c::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b23e::/47 } on-error={}
 :do { add list=RU address=2600:70ff:b240::/47 } on-error={}
+:do { add list=RU address=2600:70ff:b244::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b246::/47 } on-error={}
 :do { add list=RU address=2600:70ff:b249::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b24a::/47 } on-error={}
@@ -4237,6 +4239,7 @@
 :do { add list=RU address=2600:70ff:b42e::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b431::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b432::/47 } on-error={}
+:do { add list=RU address=2600:70ff:b434::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b844::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b899::/48 } on-error={}
 :do { add list=RU address=2600:70ff:b89f::/48 } on-error={}
@@ -4253,7 +4256,6 @@
 :do { add list=RU address=2600:70ff:d048::/47 } on-error={}
 :do { add list=RU address=2600:70ff:d04e::/48 } on-error={}
 :do { add list=RU address=2600:70ff:d050::/48 } on-error={}
-:do { add list=RU address=2600:70ff:d052::/48 } on-error={}
 :do { add list=RU address=2600:70ff:d060::/48 } on-error={}
 :do { add list=RU address=2600:70ff:d066::/47 } on-error={}
 :do { add list=RU address=2600:70ff:d07c::/48 } on-error={}
@@ -4361,6 +4363,7 @@
 :do { add list=RU address=2605:59c7:a000:1690::/64 } on-error={}
 :do { add list=RU address=2605:59c7:a000:1851::/64 } on-error={}
 :do { add list=RU address=2605:59c7:a000:18c9::/64 } on-error={}
+:do { add list=RU address=2606:4700:4038::/64 } on-error={}
 :do { add list=RU address=2606:54c0:5068::/45 } on-error={}
 :do { add list=RU address=2606:54c0:5070::/44 } on-error={}
 :do { add list=RU address=2606:54c0:5080::/41 } on-error={}
@@ -10491,7 +10494,19 @@
 :do { add list=RU address=2a03:70c1:3bf8::/45 } on-error={}
 :do { add list=RU address=2a03:70c1:3c00::/38 } on-error={}
 :do { add list=RU address=2a03:70c1:4000::/34 } on-error={}
-:do { add list=RU address=2a03:70c1:8000::/36 } on-error={}
+:do { add list=RU address=2a03:70c1:8000::/38 } on-error={}
+:do { add list=RU address=2a03:70c1:8400::/39 } on-error={}
+:do { add list=RU address=2a03:70c1:8600::/41 } on-error={}
+:do { add list=RU address=2a03:70c1:8680::/44 } on-error={}
+:do { add list=RU address=2a03:70c1:8690::/45 } on-error={}
+:do { add list=RU address=2a03:70c1:8698::/48 } on-error={}
+:do { add list=RU address=2a03:70c1:8699::/48 } on-error={}
+:do { add list=RU address=2a03:70c1:869a::/47 } on-error={}
+:do { add list=RU address=2a03:70c1:869c::/46 } on-error={}
+:do { add list=RU address=2a03:70c1:86a0::/43 } on-error={}
+:do { add list=RU address=2a03:70c1:86c0::/42 } on-error={}
+:do { add list=RU address=2a03:70c1:8700::/40 } on-error={}
+:do { add list=RU address=2a03:70c1:8800::/37 } on-error={}
 :do { add list=RU address=2a03:70c1:9000::/38 } on-error={}
 :do { add list=RU address=2a03:70c1:9400::/39 } on-error={}
 :do { add list=RU address=2a03:70c1:9600::/41 } on-error={}
@@ -18825,7 +18840,8 @@
 :do { add list=RU address=2a11:7e42:2000::/35 } on-error={}
 :do { add list=RU address=2a11:7e42:4000::/34 } on-error={}
 :do { add list=RU address=2a11:7e42:8000::/33 } on-error={}
-:do { add list=RU address=2a11:7e44::/31 } on-error={}
+:do { add list=RU address=2a11:7e44::/32 } on-error={}
+:do { add list=RU address=2a11:7e45::/32 } on-error={}
 :do { add list=RU address=2a11:7e46::/32 } on-error={}
 :do { add list=RU address=2a11:7e47::/33 } on-error={}
 :do { add list=RU address=2a11:7e47:8000::/35 } on-error={}
@@ -22241,7 +22257,8 @@
 :do { add list=RU address=2a12:b2c2::/31 } on-error={}
 :do { add list=RU address=2a12:b2c4::/30 } on-error={}
 :do { add list=RU address=2a12:b3c0:1::/48 } on-error={}
-:do { add list=RU address=2a12:b400::/31 } on-error={}
+:do { add list=RU address=2a12:b400::/32 } on-error={}
+:do { add list=RU address=2a12:b401::/32 } on-error={}
 :do { add list=RU address=2a12:b402::/32 } on-error={}
 :do { add list=RU address=2a12:b403::/32 } on-error={}
 :do { add list=RU address=2a12:b404::/32 } on-error={}

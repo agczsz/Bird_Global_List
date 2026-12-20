@@ -1175,7 +1175,7 @@
 :do { add list=IL address=2a00:c280::/29 } on-error={}
 :do { add list=IL address=2a00:dc20::/32 } on-error={}
 :do { add list=IL address=2a01:110:8000:2:ff::a2/128 } on-error={}
-:do { add list=IL address=2a01:110:8068::/48 } on-error={}
+:do { add list=IL address=2a01:110:8068::/56 } on-error={}
 :do { add list=IL address=2a01:111:223:1be::/63 } on-error={}
 :do { add list=IL address=2a01:111:2000:1::253a/128 } on-error={}
 :do { add list=IL address=2a01:111:2000:1::2b26/128 } on-error={}

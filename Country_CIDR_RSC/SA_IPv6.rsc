@@ -1045,6 +1045,7 @@
 :do { add list=SA address=2606:40:2972:c00::/54 } on-error={}
 :do { add list=SA address=2606:40:2978:f000::/54 } on-error={}
 :do { add list=SA address=2606:4700:7::322/128 } on-error={}
+:do { add list=SA address=2606:4700:4039::/48 } on-error={}
 :do { add list=SA address=2606:54c0:5118::/45 } on-error={}
 :do { add list=SA address=2606:54c0:5120::/43 } on-error={}
 :do { add list=SA address=2606:54c0:5140::/44 } on-error={}

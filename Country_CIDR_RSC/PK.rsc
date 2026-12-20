@@ -1121,8 +1121,6 @@
 :do { add list=PK address=104.30.172.202/32 } on-error={}
 :do { add list=PK address=104.30.173.146/31 } on-error={}
 :do { add list=PK address=104.30.183.222/32 } on-error={}
-:do { add list=PK address=104.44.36.138/32 } on-error={}
-:do { add list=PK address=104.44.36.140/32 } on-error={}
 :do { add list=PK address=104.148.17.64/26 } on-error={}
 :do { add list=PK address=107.166.59.176/29 } on-error={}
 :do { add list=PK address=107.166.81.240/28 } on-error={}
@@ -1427,7 +1425,6 @@
 :do { add list=PK address=115.186.62.0/23 } on-error={}
 :do { add list=PK address=115.186.64.0/21 } on-error={}
 :do { add list=PK address=115.186.72.0/22 } on-error={}
-:do { add list=PK address=115.186.84.0/24 } on-error={}
 :do { add list=PK address=115.186.85.0/24 } on-error={}
 :do { add list=PK address=115.186.86.0/23 } on-error={}
 :do { add list=PK address=115.186.88.0/23 } on-error={}
@@ -2126,6 +2123,7 @@
 :do { add list=PK address=154.59.43.0/24 } on-error={}
 :do { add list=PK address=154.59.44.0/23 } on-error={}
 :do { add list=PK address=154.59.46.0/23 } on-error={}
+:do { add list=PK address=154.81.224.0/19 } on-error={}
 :do { add list=PK address=154.92.30.0/24 } on-error={}
 :do { add list=PK address=154.93.79.0/24 } on-error={}
 :do { add list=PK address=154.93.86.0/24 } on-error={}
@@ -2135,6 +2133,7 @@
 :do { add list=PK address=154.95.92.0/24 } on-error={}
 :do { add list=PK address=154.192.0.0/16 } on-error={}
 :do { add list=PK address=154.198.13.0/24 } on-error={}
+:do { add list=PK address=154.198.64.0/18 } on-error={}
 :do { add list=PK address=154.203.133.0/24 } on-error={}
 :do { add list=PK address=154.203.176.0/24 } on-error={}
 :do { add list=PK address=154.205.145.0/24 } on-error={}
@@ -2483,6 +2482,8 @@
 :do { add list=PK address=182.188.16.0/21 } on-error={}
 :do { add list=PK address=182.188.24.0/22 } on-error={}
 :do { add list=PK address=182.188.28.0/23 } on-error={}
+:do { add list=PK address=182.188.30.96/27 } on-error={}
+:do { add list=PK address=182.188.30.208/28 } on-error={}
 :do { add list=PK address=182.188.31.0/24 } on-error={}
 :do { add list=PK address=182.188.32.0/19 } on-error={}
 :do { add list=PK address=182.188.64.0/18 } on-error={}

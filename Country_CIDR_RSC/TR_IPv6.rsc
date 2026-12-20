@@ -1567,7 +1567,13 @@
 :do { add list=TR address=2a01:3e0:3e00::90/124 } on-error={}
 :do { add list=TR address=2a01:3e0:3e00::a0/123 } on-error={}
 :do { add list=TR address=2a01:3e0:3e00::c0/122 } on-error={}
-:do { add list=TR address=2a01:3e0:3e00::100/120 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::100/126 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::106/127 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::108/125 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::110/124 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::120/123 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::140/122 } on-error={}
+:do { add list=TR address=2a01:3e0:3e00::180/121 } on-error={}
 :do { add list=TR address=2a01:3e0:3e00::200/119 } on-error={}
 :do { add list=TR address=2a01:3e0:3e00::400/118 } on-error={}
 :do { add list=TR address=2a01:3e0:3e00::800/117 } on-error={}
@@ -3907,7 +3913,11 @@
 :do { add list=TR address=2a0a:280:2c00::/38 } on-error={}
 :do { add list=TR address=2a0a:280:3000::/40 } on-error={}
 :do { add list=TR address=2a0a:280:3300::/40 } on-error={}
-:do { add list=TR address=2a0a:280:3700::/40 } on-error={}
+:do { add list=TR address=2a0a:280:3700::/44 } on-error={}
+:do { add list=TR address=2a0a:280:3710::/44 } on-error={}
+:do { add list=TR address=2a0a:280:3720::/43 } on-error={}
+:do { add list=TR address=2a0a:280:3740::/42 } on-error={}
+:do { add list=TR address=2a0a:280:3780::/41 } on-error={}
 :do { add list=TR address=2a0a:280:3800::/37 } on-error={}
 :do { add list=TR address=2a0a:280:4000::/34 } on-error={}
 :do { add list=TR address=2a0a:280:8000::/35 } on-error={}

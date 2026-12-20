@@ -2417,7 +2417,8 @@
 :do { add list=PL address=2001:bc8:1fb0:910::/61 } on-error={}
 :do { add list=PL address=2001:bc8:1fb0:91e::/64 } on-error={}
 :do { add list=PL address=2001:bc8:1fb0:920::/59 } on-error={}
-:do { add list=PL address=2001:bc8:1fb0:a00::/55 } on-error={}
+:do { add list=PL address=2001:bc8:1fb0:ac4::/64 } on-error={}
+:do { add list=PL address=2001:bc8:1fb0:ad0::/60 } on-error={}
 :do { add list=PL address=2001:bc8:1fff:5ca1::/64 } on-error={}
 :do { add list=PL address=2001:df7:d8c0:c00::/64 } on-error={}
 :do { add list=PL address=2001:df7:d8c0:cb00::/64 } on-error={}
@@ -7227,7 +7228,6 @@
 :do { add list=PL address=2a00:1d60:e000::/36 } on-error={}
 :do { add list=PL address=2a00:1d60:f000::/36 } on-error={}
 :do { add list=PL address=2a00:1e6c::/30 } on-error={}
-:do { add list=PL address=2a00:1e98:f000:cc00::/56 } on-error={}
 :do { add list=PL address=2a00:1e98:f00a:4500::/56 } on-error={}
 :do { add list=PL address=2a00:1ea0::/47 } on-error={}
 :do { add list=PL address=2a00:1ea0:2::/47 } on-error={}

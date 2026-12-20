@@ -1709,6 +1709,7 @@
 :do { add list=ZA address=2605:dd40:9006::/48 } on-error={}
 :do { add list=ZA address=2606:1a40:1021::/48 } on-error={}
 :do { add list=ZA address=2606:3dc0:8b::/48 } on-error={}
+:do { add list=ZA address=2606:4700:403a::/64 } on-error={}
 :do { add list=ZA address=2606:54c0:d3b0::/44 } on-error={}
 :do { add list=ZA address=2606:54c0:d3c0::/42 } on-error={}
 :do { add list=ZA address=2606:54c0:d400::/43 } on-error={}
