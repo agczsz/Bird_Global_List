@@ -176,3 +176,6 @@
 :do { add list=AF address=2a14:2d45:200::/40 } on-error={}
 :do { add list=AF address=2a14:67c1:b603::/48 } on-error={}
 :do { add list=AF address=2a14:67c2:8f9::/48 } on-error={}
+:do { add list=AF address=2a14:c380:2a:3000::/56 } on-error={}
+:do { add list=AF address=2a14:c380:2a:9e00::/56 } on-error={}
+:do { add list=AF address=2a14:c380:2b::/56 } on-error={}

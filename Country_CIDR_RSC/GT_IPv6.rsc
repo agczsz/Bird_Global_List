@@ -604,3 +604,6 @@
 :do { add list=GT address=2a14:1581:b500::/40 } on-error={}
 :do { add list=GT address=2a14:2d45:5a00::/40 } on-error={}
 :do { add list=GT address=2a14:67c2:8d2::/48 } on-error={}
+:do { add list=GT address=2a14:c380:2a:3300::/56 } on-error={}
+:do { add list=GT address=2a14:c380:2a:a100::/56 } on-error={}
+:do { add list=GT address=2a14:c380:2b:5c00::/56 } on-error={}

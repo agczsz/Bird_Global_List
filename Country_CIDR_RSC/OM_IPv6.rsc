@@ -1168,3 +1168,4 @@
 :do { add list=OM address=2a14:1000:2:5::/64 } on-error={}
 :do { add list=OM address=2a14:2d45:aa00::/40 } on-error={}
 :do { add list=OM address=2a14:67c2:80b::/48 } on-error={}
+:do { add list=OM address=2a14:c380:2b:9300::/56 } on-error={}

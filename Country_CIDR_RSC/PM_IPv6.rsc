@@ -62,3 +62,6 @@
 :do { add list=PM address=2a12:f381:2a00::/40 } on-error={}
 :do { add list=PM address=2a12:f382:2a00::/40 } on-error={}
 :do { add list=PM address=2a14:2d45:b200::/40 } on-error={}
+:do { add list=PM address=2a14:c380:2a:1900::/56 } on-error={}
+:do { add list=PM address=2a14:c380:2a:8700::/56 } on-error={}
+:do { add list=PM address=2a14:c380:2b:c000::/56 } on-error={}

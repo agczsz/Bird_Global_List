@@ -136,3 +136,4 @@
 :do { add list=SH address=2a13:b487:5037::/48 } on-error={}
 :do { add list=SH address=2a14:2d45:c500::/40 } on-error={}
 :do { add list=SH address=2a14:67c1:b6c5::/48 } on-error={}
+:do { add list=SH address=2a14:c380:2b:bb00::/56 } on-error={}

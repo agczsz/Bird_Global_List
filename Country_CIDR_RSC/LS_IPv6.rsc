@@ -70,6 +70,7 @@
 :do { add list=LS address=2a13:a5c3:d154::/46 } on-error={}
 :do { add list=LS address=2a14:2d45:8300::/40 } on-error={}
 :do { add list=LS address=2a14:67c2:8aa::/48 } on-error={}
+:do { add list=LS address=2a14:c380:2b:7900::/56 } on-error={}
 :do { add list=LS address=2c0f:3140::/32 } on-error={}
 :do { add list=LS address=2c0f:3480::/32 } on-error={}
 :do { add list=LS address=2c0f:f130::/32 } on-error={}

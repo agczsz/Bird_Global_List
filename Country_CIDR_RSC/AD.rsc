@@ -40,9 +40,7 @@
 :do { add list=AD address=80.80.84.0/22 } on-error={}
 :do { add list=AD address=80.80.92.0/22 } on-error={}
 :do { add list=AD address=85.94.160.0/19 } on-error={}
-:do { add list=AD address=85.189.84.128/25 } on-error={}
-:do { add list=AD address=85.189.85.0/24 } on-error={}
-:do { add list=AD address=85.189.86.0/23 } on-error={}
+:do { add list=AD address=85.189.84.0/22 } on-error={}
 :do { add list=AD address=87.81.245.128/31 } on-error={}
 :do { add list=AD address=87.81.246.128/31 } on-error={}
 :do { add list=AD address=87.81.247.128/31 } on-error={}

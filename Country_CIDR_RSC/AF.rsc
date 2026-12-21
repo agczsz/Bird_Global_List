@@ -404,7 +404,8 @@
 :do { add list=AF address=203.171.96.0/20 } on-error={}
 :do { add list=AF address=203.171.112.0/21 } on-error={}
 :do { add list=AF address=203.171.120.0/22 } on-error={}
-:do { add list=AF address=203.171.124.0/24 } on-error={}
+:do { add list=AF address=203.171.124.64/26 } on-error={}
+:do { add list=AF address=203.171.124.128/25 } on-error={}
 :do { add list=AF address=203.171.125.0/24 } on-error={}
 :do { add list=AF address=203.171.127.0/24 } on-error={}
 :do { add list=AF address=203.174.27.0/24 } on-error={}

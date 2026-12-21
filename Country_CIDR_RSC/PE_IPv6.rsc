@@ -1162,7 +1162,6 @@
 :do { add list=PE address=2803:b9c0:9200::/48 } on-error={}
 :do { add list=PE address=2803:b9c0:92c0::/46 } on-error={}
 :do { add list=PE address=2803:b9c0:92c4::/47 } on-error={}
-:do { add list=PE address=2803:b9c0:9300::/48 } on-error={}
 :do { add list=PE address=2803:b9c0:93c0::/47 } on-error={}
 :do { add list=PE address=2803:b9c0:93c2::/48 } on-error={}
 :do { add list=PE address=2803:b9c0:93d0::/48 } on-error={}
@@ -1900,3 +1899,6 @@
 :do { add list=PE address=2a14:1581:b080::/41 } on-error={}
 :do { add list=PE address=2a14:2d45:ac00::/40 } on-error={}
 :do { add list=PE address=2a14:67c2:8f1::/48 } on-error={}
+:do { add list=PE address=2a14:c380:2a:2900::/56 } on-error={}
+:do { add list=PE address=2a14:c380:2a:9700::/56 } on-error={}
+:do { add list=PE address=2a14:c380:2b:ad00::/56 } on-error={}

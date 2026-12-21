@@ -2152,7 +2152,6 @@
 :do { add list=NG address=169.255.208.0/22 } on-error={}
 :do { add list=NG address=169.255.236.0/23 } on-error={}
 :do { add list=NG address=169.255.238.0/23 } on-error={}
-:do { add list=NG address=170.62.128.0/24 } on-error={}
 :do { add list=NG address=172.69.12.0/24 } on-error={}
 :do { add list=NG address=172.69.253.0/24 } on-error={}
 :do { add list=NG address=172.96.127.0/24 } on-error={}

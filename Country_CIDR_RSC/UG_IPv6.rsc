@@ -207,6 +207,7 @@
 :do { add list=UG address=2a13:a5c3:d1c0::/46 } on-error={}
 :do { add list=UG address=2a14:2d45:e500::/40 } on-error={}
 :do { add list=UG address=2a14:67c2:8b8::/48 } on-error={}
+:do { add list=UG address=2a14:c380:2b:e600::/56 } on-error={}
 :do { add list=UG address=2c0f:3a0::/32 } on-error={}
 :do { add list=UG address=2c0f:1dc0::/32 } on-error={}
 :do { add list=UG address=2c0f:3d00::/32 } on-error={}

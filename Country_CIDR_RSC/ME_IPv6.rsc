@@ -119,3 +119,6 @@
 :do { add list=ME address=2a14:2d45:8b00::/40 } on-error={}
 :do { add list=ME address=2a14:67c1:b68a::/48 } on-error={}
 :do { add list=ME address=2a14:67c2:8de::/48 } on-error={}
+:do { add list=ME address=2a14:c380:2a:1200::/56 } on-error={}
+:do { add list=ME address=2a14:c380:2a:8000::/56 } on-error={}
+:do { add list=ME address=2a14:c380:2b:8f00::/56 } on-error={}

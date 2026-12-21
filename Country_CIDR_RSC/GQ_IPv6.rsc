@@ -74,6 +74,7 @@
 :do { add list=GQ address=2a14:2d45:5700::/40 } on-error={}
 :do { add list=GQ address=2a14:67c1:b656::/48 } on-error={}
 :do { add list=GQ address=2a14:67c2:8a0::/48 } on-error={}
+:do { add list=GQ address=2a14:c380:2b:4000::/56 } on-error={}
 :do { add list=GQ address=2c0f:f180::/32 } on-error={}
 :do { add list=GQ address=2c0f:f840::/32 } on-error={}
 :do { add list=GQ address=2c0f:f8c0::/64 } on-error={}

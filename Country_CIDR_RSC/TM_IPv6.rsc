@@ -78,3 +78,6 @@
 :do { add list=TM address=2a14:67c1:b6dc::/48 } on-error={}
 :do { add list=TM address=2a14:67c1:c703::/48 } on-error={}
 :do { add list=TM address=2a14:67c2:838::/48 } on-error={}
+:do { add list=TM address=2a14:c380:2a:5700::/56 } on-error={}
+:do { add list=TM address=2a14:c380:2a:c500::/56 } on-error={}
+:do { add list=TM address=2a14:c380:2b:e300::/56 } on-error={}

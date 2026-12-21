@@ -24,3 +24,4 @@
 :do { add list=GS address=2a10:fa81:1859::/48 } on-error={}
 :do { add list=GS address=2a13:b487:5034::/48 } on-error={}
 :do { add list=GS address=2a14:67c1:b658::/48 } on-error={}
+:do { add list=GS address=2a14:c380:2b:4600::/56 } on-error={}

@@ -113,3 +113,4 @@
 :do { add list=AX address=2a12:f382:8d00::/40 } on-error={}
 :do { add list=AX address=2a14:2d45:e00::/40 } on-error={}
 :do { add list=AX address=2a14:c300::/32 } on-error={}
+:do { add list=AX address=2a14:c380:2b:4900::/56 } on-error={}

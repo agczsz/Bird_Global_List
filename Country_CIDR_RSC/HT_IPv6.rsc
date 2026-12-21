@@ -114,3 +114,6 @@
 :do { add list=HT address=2a12:f382:d800::/40 } on-error={}
 :do { add list=HT address=2a14:2d45:6200::/40 } on-error={}
 :do { add list=HT address=2a14:67c2:8d4::/48 } on-error={}
+:do { add list=HT address=2a14:c380:2a:2f00::/56 } on-error={}
+:do { add list=HT address=2a14:c380:2a:9d00::/56 } on-error={}
+:do { add list=HT address=2a14:c380:2b:5f00::/56 } on-error={}

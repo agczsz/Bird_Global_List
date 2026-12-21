@@ -103,3 +103,6 @@
 :do { add list=NI address=2a12:f382:3700::/40 } on-error={}
 :do { add list=NI address=2a14:2d45:a300::/40 } on-error={}
 :do { add list=NI address=2a14:67c2:852::/48 } on-error={}
+:do { add list=NI address=2a14:c380:2a:3500::/56 } on-error={}
+:do { add list=NI address=2a14:c380:2a:a300::/56 } on-error={}
+:do { add list=NI address=2a14:c380:2b:9f00::/56 } on-error={}

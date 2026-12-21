@@ -1898,3 +1898,4 @@
 :do { add list=VE address=2a13:9500:1e4:1995::/64 } on-error={}
 :do { add list=VE address=2a14:2d45:ec00::/40 } on-error={}
 :do { add list=VE address=2a14:67c2:899::/48 } on-error={}
+:do { add list=VE address=2a14:c380:2b:f400::/56 } on-error={}

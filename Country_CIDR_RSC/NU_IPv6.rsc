@@ -62,3 +62,4 @@
 :do { add list=NU address=2a12:f382:3400::/40 } on-error={}
 :do { add list=NU address=2a14:2d45:a800::/40 } on-error={}
 :do { add list=NU address=2a14:67c2:8bf::/48 } on-error={}
+:do { add list=NU address=2a14:c380:2b:a200::/56 } on-error={}

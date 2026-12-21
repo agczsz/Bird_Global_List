@@ -668,3 +668,4 @@
 :do { add list=LK address=2a13:a5c3:d49c::/46 } on-error={}
 :do { add list=LK address=2a14:2d45:8100::/40 } on-error={}
 :do { add list=LK address=2a14:67c2:864::/48 } on-error={}
+:do { add list=LK address=2a14:c380:2b:2800::/56 } on-error={}

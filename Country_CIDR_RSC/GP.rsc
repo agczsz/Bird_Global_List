@@ -531,7 +531,6 @@
 :do { add list=GP address=89.16.22.9/32 } on-error={}
 :do { add list=GP address=89.16.23.0/24 } on-error={}
 :do { add list=GP address=89.16.27.0/24 } on-error={}
-:do { add list=GP address=89.157.101.0/24 } on-error={}
 :do { add list=GP address=89.157.116.0/24 } on-error={}
 :do { add list=GP address=89.157.122.4/32 } on-error={}
 :do { add list=GP address=90.15.0.0/23 } on-error={}

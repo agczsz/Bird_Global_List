@@ -159,6 +159,11 @@
 :do { add list=AD address=2a14:7580:cf00::/48 } on-error={}
 :do { add list=AD address=2a14:7581:5916::/48 } on-error={}
 :do { add list=AD address=2a14:c380:25::/48 } on-error={}
+:do { add list=AD address=2a14:c380:2a:500::/56 } on-error={}
+:do { add list=AD address=2a14:c380:2a:6f00::/56 } on-error={}
+:do { add list=AD address=2a14:c380:2a:dd00::/56 } on-error={}
+:do { add list=AD address=2a14:c380:2a:f000::/56 } on-error={}
+:do { add list=AD address=2a14:c380:2b:500::/56 } on-error={}
 :do { add list=AD address=2a14:c380:120::/44 } on-error={}
 :do { add list=AD address=2a14:c380:180::/44 } on-error={}
 :do { add list=AD address=2a14:c380:410::/44 } on-error={}

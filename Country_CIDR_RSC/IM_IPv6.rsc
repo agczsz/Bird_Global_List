@@ -495,3 +495,6 @@
 :do { add list=IM address=2a13:b600::/29 } on-error={}
 :do { add list=IM address=2a14:2d45:6700::/40 } on-error={}
 :do { add list=IM address=2a14:67c2:8c2::/48 } on-error={}
+:do { add list=IM address=2a14:c380:2a:3d00::/56 } on-error={}
+:do { add list=IM address=2a14:c380:2a:ab00::/56 } on-error={}
+:do { add list=IM address=2a14:c380:2b:ed00::/56 } on-error={}

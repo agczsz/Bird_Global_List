@@ -784,6 +784,7 @@
 :do { add list=NG address=2a14:67c2:8be::/48 } on-error={}
 :do { add list=NG address=2a14:7581:5915::/48 } on-error={}
 :do { add list=NG address=2a14:7583:fc23::/48 } on-error={}
+:do { add list=NG address=2a14:c380:2b:a100::/56 } on-error={}
 :do { add list=NG address=2a14:c380:160::/44 } on-error={}
 :do { add list=NG address=2c0f:a0:2000::/36 } on-error={}
 :do { add list=NG address=2c0f:180::/32 } on-error={}

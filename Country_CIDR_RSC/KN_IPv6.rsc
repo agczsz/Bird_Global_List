@@ -129,3 +129,4 @@
 :do { add list=KN address=2a12:f382:6c00::/40 } on-error={}
 :do { add list=KN address=2a14:2d45:7700::/40 } on-error={}
 :do { add list=KN address=2a14:67c2:832::/48 } on-error={}
+:do { add list=KN address=2a14:c380:2b:bc00::/56 } on-error={}

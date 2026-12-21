@@ -2346,4 +2346,5 @@
 :do { add list=GR address=2a14:8102::/31 } on-error={}
 :do { add list=GR address=2a14:8104::/30 } on-error={}
 :do { add list=GR address=2a14:9200::/29 } on-error={}
+:do { add list=GR address=2a14:c380:2b:5700::/56 } on-error={}
 :do { add list=GR address=2a14:ed00::/29 } on-error={}

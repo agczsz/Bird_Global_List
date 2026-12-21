@@ -2577,6 +2577,7 @@
 :do { add list=SA address=2a14:9101::/32 } on-error={}
 :do { add list=SA address=2a14:9102::/31 } on-error={}
 :do { add list=SA address=2a14:9104::/30 } on-error={}
+:do { add list=SA address=2a14:c380:2b:c400::/56 } on-error={}
 :do { add list=SA address=2a14:de80::/29 } on-error={}
 :do { add list=SA address=2a14:e500::/29 } on-error={}
 :do { add list=SA address=2a14:f800::/29 } on-error={}

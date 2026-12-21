@@ -93,3 +93,6 @@
 :do { add list=DM address=2a12:f382:b700::/40 } on-error={}
 :do { add list=DM address=2a14:2d45:3b00::/40 } on-error={}
 :do { add list=DM address=2a14:67c2:810::/48 } on-error={}
+:do { add list=DM address=2a14:c380:2a:2e00::/56 } on-error={}
+:do { add list=DM address=2a14:c380:2a:9c00::/56 } on-error={}
+:do { add list=DM address=2a14:c380:2b:3c00::/56 } on-error={}

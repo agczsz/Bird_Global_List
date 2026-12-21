@@ -495,3 +495,4 @@
 :do { add list=MN address=2a14:2d45:9200::/40 } on-error={}
 :do { add list=MN address=2a14:67c1:b691::/48 } on-error={}
 :do { add list=MN address=2a14:67c2:82b::/48 } on-error={}
+:do { add list=MN address=2a14:c380:2b:8d00::/56 } on-error={}

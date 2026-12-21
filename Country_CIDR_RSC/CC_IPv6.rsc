@@ -30,3 +30,4 @@
 :do { add list=CC address=2a13:b487:5033::/48 } on-error={}
 :do { add list=CC address=2a14:2d45:2600::/40 } on-error={}
 :do { add list=CC address=2a14:67c1:b625::/48 } on-error={}
+:do { add list=CC address=2a14:c380:2b:2e00::/56 } on-error={}

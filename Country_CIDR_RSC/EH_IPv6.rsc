@@ -34,3 +34,4 @@
 :do { add list=EH address=2a12:f381:bd00::/40 } on-error={}
 :do { add list=EH address=2a12:f382:bd00::/40 } on-error={}
 :do { add list=EH address=2a14:2d45:4100::/40 } on-error={}
+:do { add list=EH address=2a14:c380:2b:d300::/56 } on-error={}

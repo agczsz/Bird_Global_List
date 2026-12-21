@@ -735,3 +735,6 @@
 :do { add list=BO address=2a13:241:600::/40 } on-error={}
 :do { add list=BO address=2a14:2d45:1c00::/40 } on-error={}
 :do { add list=BO address=2a14:67c2:847::/48 } on-error={}
+:do { add list=BO address=2a14:c380:2a:2500::/56 } on-error={}
+:do { add list=BO address=2a14:c380:2a:9300::/56 } on-error={}
+:do { add list=BO address=2a14:c380:2b:1400::/56 } on-error={}

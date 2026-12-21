@@ -200,3 +200,6 @@
 :do { add list=LA address=2a14:2d45:7d00::/40 } on-error={}
 :do { add list=LA address=2a14:67c1:b67c::/48 } on-error={}
 :do { add list=LA address=2a14:67c2:898::/48 } on-error={}
+:do { add list=LA address=2a14:c380:2a:6300::/56 } on-error={}
+:do { add list=LA address=2a14:c380:2a:d100::/56 } on-error={}
+:do { add list=LA address=2a14:c380:2b:7700::/56 } on-error={}

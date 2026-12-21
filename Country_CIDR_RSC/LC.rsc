@@ -128,14 +128,8 @@
 :do { add list=LC address=199.127.199.92/32 } on-error={}
 :do { add list=LC address=199.127.199.94/31 } on-error={}
 :do { add list=LC address=199.127.199.96/27 } on-error={}
-:do { add list=LC address=199.127.199.128/28 } on-error={}
-:do { add list=LC address=199.127.199.144/29 } on-error={}
-:do { add list=LC address=199.127.199.152/31 } on-error={}
-:do { add list=LC address=199.127.199.154/32 } on-error={}
-:do { add list=LC address=199.127.199.156/30 } on-error={}
-:do { add list=LC address=199.127.199.168/29 } on-error={}
-:do { add list=LC address=199.127.199.176/28 } on-error={}
-:do { add list=LC address=199.127.199.192/26 } on-error={}
+:do { add list=LC address=199.127.199.153/32 } on-error={}
+:do { add list=LC address=199.127.199.209/32 } on-error={}
 :do { add list=LC address=199.189.114.0/24 } on-error={}
 :do { add list=LC address=199.192.226.0/23 } on-error={}
 :do { add list=LC address=199.223.248.64/26 } on-error={}

@@ -595,3 +595,12 @@
 :do { add list=AM address=2a14:2d85::/32 } on-error={}
 :do { add list=AM address=2a14:4800::/29 } on-error={}
 :do { add list=AM address=2a14:67c2:82c::/48 } on-error={}
+:do { add list=AM address=2a14:c380:2a:b00::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:3600::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:4500::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:6b00::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:a400::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:b300::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:d900::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2a:f600::/56 } on-error={}
+:do { add list=AM address=2a14:c380:2b:f00::/56 } on-error={}

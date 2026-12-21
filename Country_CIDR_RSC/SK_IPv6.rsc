@@ -1552,3 +1552,5 @@
 :do { add list=SK address=2a14:7583:8e00::/40 } on-error={}
 :do { add list=SK address=2a14:7583:fc4a::/48 } on-error={}
 :do { add list=SK address=2a14:9d80::/29 } on-error={}
+:do { add list=SK address=2a14:c380:2a:f00::/56 } on-error={}
+:do { add list=SK address=2a14:c380:2b:ca00::/56 } on-error={}

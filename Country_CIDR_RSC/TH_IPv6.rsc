@@ -5242,4 +5242,5 @@
 :do { add list=TH address=2a14:7580:ffc2::/47 } on-error={}
 :do { add list=TH address=2a14:7580:ffc4::/46 } on-error={}
 :do { add list=TH address=2a14:7580:ffc8::/45 } on-error={}
+:do { add list=TH address=2a14:c380:2b:db00::/56 } on-error={}
 :do { add list=TH address=2a14:c380:32b::/48 } on-error={}

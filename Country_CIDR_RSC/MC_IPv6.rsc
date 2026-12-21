@@ -198,3 +198,4 @@
 :do { add list=MC address=2a14:2d45:8900::/40 } on-error={}
 :do { add list=MC address=2a14:67c2:8fb::/48 } on-error={}
 :do { add list=MC address=2a14:ba80::/29 } on-error={}
+:do { add list=MC address=2a14:c380:2b:8c00::/56 } on-error={}

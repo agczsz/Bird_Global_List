@@ -117,3 +117,4 @@
 :do { add list=CW address=2a12:f382:7b00::/40 } on-error={}
 :do { add list=CW address=2a14:2d45:3400::/40 } on-error={}
 :do { add list=CW address=2a14:67c2:8b3::/48 } on-error={}
+:do { add list=CW address=2a14:c380:2b:9800::/56 } on-error={}

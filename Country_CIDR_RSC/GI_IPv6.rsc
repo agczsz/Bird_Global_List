@@ -214,3 +214,4 @@
 :do { add list=GI address=2a14:2d45:5200::/40 } on-error={}
 :do { add list=GI address=2a14:67c1:b651::/48 } on-error={}
 :do { add list=GI address=2a14:67c2:8e6::/48 } on-error={}
+:do { add list=GI address=2a14:c380:2b:5500::/56 } on-error={}

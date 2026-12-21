@@ -82,6 +82,7 @@
 :do { add list=DJ address=2a13:a5c3:d134::/46 } on-error={}
 :do { add list=DJ address=2a14:2d45:3900::/40 } on-error={}
 :do { add list=DJ address=2a14:67c2:8a1::/48 } on-error={}
+:do { add list=DJ address=2a14:c380:2b:4e00::/56 } on-error={}
 :do { add list=DJ address=2c0f:44c0::/32 } on-error={}
 :do { add list=DJ address=2c0f:feb0:6::/48 } on-error={}
 :do { add list=DJ address=2c0f:feb0:1a::/48 } on-error={}

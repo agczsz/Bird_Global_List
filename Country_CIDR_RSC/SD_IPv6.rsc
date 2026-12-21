@@ -87,6 +87,7 @@
 :do { add list=SD address=2a14:2d45:c200::/40 } on-error={}
 :do { add list=SD address=2a14:67c1:b6c2::/48 } on-error={}
 :do { add list=SD address=2a14:67c2:88d::/48 } on-error={}
+:do { add list=SD address=2a14:c380:2b:d200::/56 } on-error={}
 :do { add list=SD address=2c0f:1e40::/32 } on-error={}
 :do { add list=SD address=2c0f:2200::/32 } on-error={}
 :do { add list=SD address=2c0f:f0e0::/32 } on-error={}

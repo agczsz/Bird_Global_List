@@ -1768,6 +1768,9 @@
 :do { add list=QA address=2a14:5484::/30 } on-error={}
 :do { add list=QA address=2a14:67c1:b6b9::/48 } on-error={}
 :do { add list=QA address=2a14:67c2:811::/48 } on-error={}
+:do { add list=QA address=2a14:c380:2a:7000::/56 } on-error={}
+:do { add list=QA address=2a14:c380:2a:de00::/56 } on-error={}
+:do { add list=QA address=2a14:c380:2b:b500::/56 } on-error={}
 :do { add list=QA address=2a14:c600::/36 } on-error={}
 :do { add list=QA address=2a14:c600:1000::/47 } on-error={}
 :do { add list=QA address=2a14:c600:1002::/47 } on-error={}

@@ -331,6 +331,7 @@
 :do { add list=TZ address=2a13:a5c3:d1b4::/46 } on-error={}
 :do { add list=TZ address=2a14:2d45:e300::/40 } on-error={}
 :do { add list=TZ address=2a14:67c2:81a::/48 } on-error={}
+:do { add list=TZ address=2a14:c380:2b:ee00::/56 } on-error={}
 :do { add list=TZ address=2c0f:120::/32 } on-error={}
 :do { add list=TZ address=2c0f:280::/32 } on-error={}
 :do { add list=TZ address=2c0f:320::/32 } on-error={}

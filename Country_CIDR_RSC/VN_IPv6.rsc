@@ -5647,12 +5647,7 @@
 :do { add list=VN address=2a14:7583:f030::/44 } on-error={}
 :do { add list=VN address=2a14:7583:f040::/42 } on-error={}
 :do { add list=VN address=2a14:7583:f080::/41 } on-error={}
-:do { add list=VN address=2a14:7583:f100::/43 } on-error={}
-:do { add list=VN address=2a14:7583:f120::/45 } on-error={}
-:do { add list=VN address=2a14:7583:f128::/45 } on-error={}
-:do { add list=VN address=2a14:7583:f130::/45 } on-error={}
-:do { add list=VN address=2a14:7583:f138::/46 } on-error={}
-:do { add list=VN address=2a14:7583:f13c::/46 } on-error={}
+:do { add list=VN address=2a14:7583:f100::/42 } on-error={}
 :do { add list=VN address=2a14:7583:f140::/45 } on-error={}
 :do { add list=VN address=2a14:7583:f148::/46 } on-error={}
 :do { add list=VN address=2a14:7583:f14c::/46 } on-error={}
@@ -5669,4 +5664,5 @@
 :do { add list=VN address=2a14:7583:fc84::/48 } on-error={}
 :do { add list=VN address=2a14:7583:ff60::/44 } on-error={}
 :do { add list=VN address=2a14:ae00:10::/44 } on-error={}
+:do { add list=VN address=2a14:c380:2b:cb00::/56 } on-error={}
 :do { add list=VN address=2a14:c380:7d4::/47 } on-error={}

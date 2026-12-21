@@ -221,6 +221,7 @@
 :do { add list=MK address=2a13:ac00::/29 } on-error={}
 :do { add list=MK address=2a13:c8c3:cf41::/48 } on-error={}
 :do { add list=MK address=2a13:c8c3:cf43::/48 } on-error={}
+:do { add list=MK address=2a13:c8c3:cf44::/48 } on-error={}
 :do { add list=MK address=2a13:c8c3:e805::/48 } on-error={}
 :do { add list=MK address=2a14:2680::/29 } on-error={}
 :do { add list=MK address=2a14:2d45:8f00::/40 } on-error={}
@@ -229,3 +230,6 @@
 :do { add list=MK address=2a14:67c2:873::/48 } on-error={}
 :do { add list=MK address=2a14:7580:c300::/40 } on-error={}
 :do { add list=MK address=2a14:ae00:25::/48 } on-error={}
+:do { add list=MK address=2a14:c380:2a:900::/56 } on-error={}
+:do { add list=MK address=2a14:c380:2a:f400::/56 } on-error={}
+:do { add list=MK address=2a14:c380:2b:e800::/56 } on-error={}

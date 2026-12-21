@@ -118,3 +118,6 @@
 :do { add list=CU address=2a14:2d45:3200::/40 } on-error={}
 :do { add list=CU address=2a14:67c1:b631::/48 } on-error={}
 :do { add list=CU address=2a14:67c2:808::/48 } on-error={}
+:do { add list=CU address=2a14:c380:2a:2b00::/56 } on-error={}
+:do { add list=CU address=2a14:c380:2a:9900::/56 } on-error={}
+:do { add list=CU address=2a14:c380:2b:3700::/56 } on-error={}

@@ -552,6 +552,7 @@
 :do { add list=ZW address=2a14:2d45:f700::/40 } on-error={}
 :do { add list=ZW address=2a14:67c1:b6f7::/48 } on-error={}
 :do { add list=ZW address=2a14:67c2:876::/48 } on-error={}
+:do { add list=ZW address=2a14:c380:2b:cf00::/56 } on-error={}
 :do { add list=ZW address=2c0f:1c0::/32 } on-error={}
 :do { add list=ZW address=2c0f:45a0::/32 } on-error={}
 :do { add list=ZW address=2c0f:4a40::/32 } on-error={}

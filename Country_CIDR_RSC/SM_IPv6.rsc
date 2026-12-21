@@ -136,3 +136,4 @@
 :do { add list=SM address=2a14:2d45:ca00::/40 } on-error={}
 :do { add list=SM address=2a14:67c1:b6ca::/48 } on-error={}
 :do { add list=SM address=2a14:67c2:88e::/48 } on-error={}
+:do { add list=SM address=2a14:c380:2b:c200::/56 } on-error={}

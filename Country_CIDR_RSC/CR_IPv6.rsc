@@ -634,3 +634,4 @@
 :do { add list=CR address=2a13:241:1100::/40 } on-error={}
 :do { add list=CR address=2a14:2d45:3100::/40 } on-error={}
 :do { add list=CR address=2a14:67c2:85b::/48 } on-error={}
+:do { add list=CR address=2a14:c380:2b:3500::/56 } on-error={}

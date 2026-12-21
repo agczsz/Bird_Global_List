@@ -172,6 +172,7 @@
 :do { add list=RE address=2a12:f381:2300::/40 } on-error={}
 :do { add list=RE address=2a12:f382:2300::/40 } on-error={}
 :do { add list=RE address=2a14:2d45:ba00::/40 } on-error={}
+:do { add list=RE address=2a14:c380:2b:b600::/56 } on-error={}
 :do { add list=RE address=2c0f:3780::/32 } on-error={}
 :do { add list=RE address=2c0f:3781::/35 } on-error={}
 :do { add list=RE address=2c0f:3781:2000::/39 } on-error={}

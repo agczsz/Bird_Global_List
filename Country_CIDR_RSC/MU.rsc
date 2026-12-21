@@ -1457,7 +1457,7 @@
 :do { add list=MU address=197.226.230.52/30 } on-error={}
 :do { add list=MU address=197.226.230.56/32 } on-error={}
 :do { add list=MU address=197.226.230.58/32 } on-error={}
-:do { add list=MU address=197.226.230.60/32 } on-error={}
+:do { add list=MU address=197.226.230.60/31 } on-error={}
 :do { add list=MU address=197.226.230.62/32 } on-error={}
 :do { add list=MU address=197.226.230.64/32 } on-error={}
 :do { add list=MU address=197.226.230.66/32 } on-error={}

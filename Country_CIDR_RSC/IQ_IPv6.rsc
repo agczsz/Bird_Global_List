@@ -1307,3 +1307,4 @@
 :do { add list=IQ address=2a14:3540::/32 } on-error={}
 :do { add list=IQ address=2a14:4200::/29 } on-error={}
 :do { add list=IQ address=2a14:67c2:8cb::/48 } on-error={}
+:do { add list=IQ address=2a14:c380:2b:6900::/56 } on-error={}

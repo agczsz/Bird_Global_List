@@ -104,3 +104,4 @@
 :do { add list=VA address=2a14:2d45:ea00::/40 } on-error={}
 :do { add list=VA address=2a14:67c1:b6ea::/48 } on-error={}
 :do { add list=VA address=2a14:67c2:843::/48 } on-error={}
+:do { add list=VA address=2a14:c380:2b:6100::/56 } on-error={}

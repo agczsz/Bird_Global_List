@@ -3678,6 +3678,7 @@
 :do { add list=BG address=2a14:67c2:84a::/48 } on-error={}
 :do { add list=BG address=2a14:7580:efbd::/48 } on-error={}
 :do { add list=BG address=2a14:7981:3008::/48 } on-error={}
+:do { add list=BG address=2a14:c380:2b:1e00::/56 } on-error={}
 :do { add list=BG address=2a14:c380:90::/44 } on-error={}
 :do { add list=BG address=2a14:cd00::/47 } on-error={}
 :do { add list=BG address=2a14:cd00:2::/47 } on-error={}

@@ -415,3 +415,4 @@
 :do { add list=VG address=2a14:2d45:ed00::/40 } on-error={}
 :do { add list=VG address=2a14:67c1:b6ed::/48 } on-error={}
 :do { add list=VG address=2a14:6a80::/29 } on-error={}
+:do { add list=VG address=2a14:c380:2b:1c00::/56 } on-error={}

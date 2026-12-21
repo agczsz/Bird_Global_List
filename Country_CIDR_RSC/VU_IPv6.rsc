@@ -293,4 +293,7 @@
 :do { add list=VU address=2a14:2d45:f000::/40 } on-error={}
 :do { add list=VU address=2a14:67c1:b6f0::/48 } on-error={}
 :do { add list=VU address=2a14:67c2:8c0::/48 } on-error={}
+:do { add list=VU address=2a14:c380:2a:4f00::/56 } on-error={}
+:do { add list=VU address=2a14:c380:2a:bd00::/56 } on-error={}
+:do { add list=VU address=2a14:c380:2b:9c00::/56 } on-error={}
 :do { add list=VU address=2a14:c380:2f0::/44 } on-error={}

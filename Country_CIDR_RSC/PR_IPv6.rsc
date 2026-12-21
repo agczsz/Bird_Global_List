@@ -668,3 +668,4 @@
 :do { add list=PR address=2a13:241:4500::/40 } on-error={}
 :do { add list=PR address=2a14:2d45:b400::/40 } on-error={}
 :do { add list=PR address=2a14:67c2:867::/48 } on-error={}
+:do { add list=PR address=2a14:c380:2b:b400::/56 } on-error={}

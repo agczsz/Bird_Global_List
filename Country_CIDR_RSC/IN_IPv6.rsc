@@ -9532,9 +9532,9 @@
 :do { add list=IN address=2402:5740::/32 } on-error={}
 :do { add list=IN address=2402:5760::/32 } on-error={}
 :do { add list=IN address=2402:57c0::/32 } on-error={}
-:do { add list=IN address=2402:57e0::/48 } on-error={}
-:do { add list=IN address=2402:57e0:1::/48 } on-error={}
-:do { add list=IN address=2402:57e0:2::/47 } on-error={}
+:do { add list=IN address=2402:57e0::/47 } on-error={}
+:do { add list=IN address=2402:57e0:2::/48 } on-error={}
+:do { add list=IN address=2402:57e0:3::/48 } on-error={}
 :do { add list=IN address=2402:57e0:4::/46 } on-error={}
 :do { add list=IN address=2402:57e0:8::/45 } on-error={}
 :do { add list=IN address=2402:57e0:10::/44 } on-error={}
@@ -10996,9 +10996,7 @@
 :do { add list=IN address=2403:8600:ec00::/38 } on-error={}
 :do { add list=IN address=2403:8600:f000::/36 } on-error={}
 :do { add list=IN address=2403:8740::/32 } on-error={}
-:do { add list=IN address=2403:8780::/39 } on-error={}
-:do { add list=IN address=2403:8780:200::/40 } on-error={}
-:do { add list=IN address=2403:8780:300::/40 } on-error={}
+:do { add list=IN address=2403:8780::/38 } on-error={}
 :do { add list=IN address=2403:8780:400::/38 } on-error={}
 :do { add list=IN address=2403:8780:800::/38 } on-error={}
 :do { add list=IN address=2403:8780:c00::/39 } on-error={}
@@ -21872,6 +21870,7 @@
 :do { add list=IN address=2a01:111:f403:e408::/63 } on-error={}
 :do { add list=IN address=2a01:111:f403:e40a::/64 } on-error={}
 :do { add list=IN address=2a01:111:f403:e416::/63 } on-error={}
+:do { add list=IN address=2a01:3e0:3900::10a/127 } on-error={}
 :do { add list=IN address=2a01:3e0:3900::13b/128 } on-error={}
 :do { add list=IN address=2a01:4740::/48 } on-error={}
 :do { add list=IN address=2a01:4740:1::/48 } on-error={}
@@ -25712,5 +25711,6 @@
 :do { add list=IN address=2a14:7584:7800::/37 } on-error={}
 :do { add list=IN address=2a14:ae00:24::/48 } on-error={}
 :do { add list=IN address=2a14:ae00:112::/48 } on-error={}
+:do { add list=IN address=2a14:c380:2b:6600::/56 } on-error={}
 :do { add list=IN address=2c0f:feb0:10::/48 } on-error={}
 :do { add list=IN address=2c0f:feb0:24::/48 } on-error={}

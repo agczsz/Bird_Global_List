@@ -262,6 +262,7 @@
 :do { add list=SC address=156.236.84.0/24 } on-error={}
 :do { add list=SC address=156.236.87.0/24 } on-error={}
 :do { add list=SC address=156.238.18.0/24 } on-error={}
+:do { add list=SC address=156.252.124.0/24 } on-error={}
 :do { add list=SC address=163.116.167.23/32 } on-error={}
 :do { add list=SC address=163.116.167.24/32 } on-error={}
 :do { add list=SC address=163.116.174.143/32 } on-error={}

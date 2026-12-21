@@ -908,4 +908,7 @@
 :do { add list=IS address=2a14:6440::/29 } on-error={}
 :do { add list=IS address=2a14:67c2:802::/48 } on-error={}
 :do { add list=IS address=2a14:7580:ff61::/48 } on-error={}
+:do { add list=IS address=2a14:c380:2a:7900::/56 } on-error={}
+:do { add list=IS address=2a14:c380:2a:e700::/56 } on-error={}
+:do { add list=IS address=2a14:c380:2b:6500::/56 } on-error={}
 :do { add list=IS address=2a14:c380:715::/48 } on-error={}

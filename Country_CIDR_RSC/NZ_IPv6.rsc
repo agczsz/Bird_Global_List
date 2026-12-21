@@ -5316,5 +5316,6 @@
 :do { add list=NZ address=2a14:7581:64::/48 } on-error={}
 :do { add list=NZ address=2a14:7583:fc64::/48 } on-error={}
 :do { add list=NZ address=2a14:7586:6223::/48 } on-error={}
+:do { add list=NZ address=2a14:c380:2b:9e00::/56 } on-error={}
 :do { add list=NZ address=2a14:c380:c10::/48 } on-error={}
 :do { add list=NZ address=2a14:c380:c15::/48 } on-error={}

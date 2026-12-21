@@ -97,3 +97,4 @@
 :do { add list=SX address=2a12:f382:ec00::/40 } on-error={}
 :do { add list=SX address=2a14:2d45:d100::/40 } on-error={}
 :do { add list=SX address=2a14:67c2:8b0::/48 } on-error={}
+:do { add list=SX address=2a14:c380:2b:9900::/56 } on-error={}

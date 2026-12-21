@@ -2493,6 +2493,7 @@
 :do { add list=MU address=2a13:a5c3:d16c::/46 } on-error={}
 :do { add list=MU address=2a14:2d45:9900::/40 } on-error={}
 :do { add list=MU address=2a14:67c2:8d9::/48 } on-error={}
+:do { add list=MU address=2a14:c380:2b:8900::/56 } on-error={}
 :do { add list=MU address=2c00::/13 } on-error={}
 :do { add list=MU address=2c08::/14 } on-error={}
 :do { add list=MU address=2c0c::/15 } on-error={}

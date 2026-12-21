@@ -24,10 +24,8 @@
 :do { add list=BL address=2620:171:8a::/48 } on-error={}
 :do { add list=BL address=2a01:cb20:c001:aa00::/64 } on-error={}
 :do { add list=BL address=2a01:cb20:c009::/48 } on-error={}
-:do { add list=BL address=2a01:cb20:c012::/48 } on-error={}
-:do { add list=BL address=2a01:cb20:c014::/48 } on-error={}
-:do { add list=BL address=2a01:cb20:c01c::/48 } on-error={}
 :do { add list=BL address=2a01:cde0:108:3b00::/56 } on-error={}
+:do { add list=BL address=2a01:cde0:108:4900::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:108:9d00::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:109:3100::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:109:5d00::/56 } on-error={}
@@ -80,3 +78,4 @@
 :do { add list=BL address=2a12:f382:9800::/40 } on-error={}
 :do { add list=BL address=2a13:b487:1b10::/47 } on-error={}
 :do { add list=BL address=2a14:2d45:1900::/40 } on-error={}
+:do { add list=BL address=2a14:c380:2b:ba00::/56 } on-error={}

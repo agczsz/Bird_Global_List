@@ -1088,3 +1088,4 @@
 :do { add list=DO address=2a13:9500:1e4:3e5::/64 } on-error={}
 :do { add list=DO address=2a14:2d45:3c00::/40 } on-error={}
 :do { add list=DO address=2a14:67c2:8b7::/48 } on-error={}
+:do { add list=DO address=2a14:c380:2b:3d00::/56 } on-error={}

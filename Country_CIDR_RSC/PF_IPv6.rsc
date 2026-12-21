@@ -125,3 +125,4 @@
 :do { add list=PF address=2a12:f382:2f00::/40 } on-error={}
 :do { add list=PF address=2a14:2d45:ad00::/40 } on-error={}
 :do { add list=PF address=2a14:67c2:82d::/48 } on-error={}
+:do { add list=PF address=2a14:c380:2b:4c00::/56 } on-error={}

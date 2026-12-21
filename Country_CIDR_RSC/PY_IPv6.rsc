@@ -835,3 +835,6 @@
 :do { add list=PY address=2a13:241:4300::/40 } on-error={}
 :do { add list=PY address=2a14:2d45:b800::/40 } on-error={}
 :do { add list=PY address=2a14:67c2:8c5::/48 } on-error={}
+:do { add list=PY address=2a14:c380:2a:2600::/56 } on-error={}
+:do { add list=PY address=2a14:c380:2a:9400::/56 } on-error={}
+:do { add list=PY address=2a14:c380:2b:ac00::/56 } on-error={}

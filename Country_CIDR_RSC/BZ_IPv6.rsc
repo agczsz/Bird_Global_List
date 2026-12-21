@@ -146,4 +146,7 @@
 :do { add list=BZ address=2a14:2d45:2400::/40 } on-error={}
 :do { add list=BZ address=2a14:67c2:8f7::/48 } on-error={}
 :do { add list=BZ address=2a14:ae00:20::/48 } on-error={}
+:do { add list=BZ address=2a14:c380:2a:3400::/56 } on-error={}
+:do { add list=BZ address=2a14:c380:2a:a200::/56 } on-error={}
+:do { add list=BZ address=2a14:c380:2b:1900::/56 } on-error={}
 :do { add list=BZ address=2a14:c380:2d0::/44 } on-error={}

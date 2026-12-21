@@ -279,6 +279,7 @@
 :do { add list=SA address=37.242.64.0/18 } on-error={}
 :do { add list=SA address=37.242.128.0/17 } on-error={}
 :do { add list=SA address=37.243.0.0/16 } on-error={}
+:do { add list=SA address=38.30.205.0/24 } on-error={}
 :do { add list=SA address=38.33.153.0/24 } on-error={}
 :do { add list=SA address=38.54.38.0/24 } on-error={}
 :do { add list=SA address=38.54.39.0/24 } on-error={}
@@ -874,14 +875,7 @@
 :do { add list=SA address=80.225.16.0/21 } on-error={}
 :do { add list=SA address=80.225.64.0/20 } on-error={}
 :do { add list=SA address=80.231.200.187/32 } on-error={}
-:do { add list=SA address=80.231.212.0/30 } on-error={}
-:do { add list=SA address=80.231.212.4/31 } on-error={}
-:do { add list=SA address=80.231.212.6/32 } on-error={}
-:do { add list=SA address=80.231.212.8/29 } on-error={}
-:do { add list=SA address=80.231.212.16/30 } on-error={}
 :do { add list=SA address=80.231.212.20/32 } on-error={}
-:do { add list=SA address=80.231.212.22/31 } on-error={}
-:do { add list=SA address=80.231.212.24/29 } on-error={}
 :do { add list=SA address=80.231.213.0/32 } on-error={}
 :do { add list=SA address=80.231.213.2/31 } on-error={}
 :do { add list=SA address=80.231.213.4/30 } on-error={}
@@ -1322,7 +1316,6 @@
 :do { add list=SA address=91.209.253.8/30 } on-error={}
 :do { add list=SA address=91.209.253.12/31 } on-error={}
 :do { add list=SA address=91.209.253.16/29 } on-error={}
-:do { add list=SA address=91.209.253.48/30 } on-error={}
 :do { add list=SA address=91.209.253.52/31 } on-error={}
 :do { add list=SA address=91.209.253.58/31 } on-error={}
 :do { add list=SA address=91.209.253.60/30 } on-error={}
@@ -1345,7 +1338,6 @@
 :do { add list=SA address=91.209.253.226/31 } on-error={}
 :do { add list=SA address=91.209.253.228/30 } on-error={}
 :do { add list=SA address=91.209.253.232/29 } on-error={}
-:do { add list=SA address=91.209.253.240/31 } on-error={}
 :do { add list=SA address=91.209.253.244/30 } on-error={}
 :do { add list=SA address=91.209.253.248/29 } on-error={}
 :do { add list=SA address=91.212.67.0/24 } on-error={}

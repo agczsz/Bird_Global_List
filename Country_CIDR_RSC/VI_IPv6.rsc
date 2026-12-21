@@ -241,3 +241,4 @@
 :do { add list=VI address=2a14:7581:9f62::/47 } on-error={}
 :do { add list=VI address=2a14:7581:9f64::/46 } on-error={}
 :do { add list=VI address=2a14:c380:29::/48 } on-error={}
+:do { add list=VI address=2a14:c380:2b:f000::/56 } on-error={}

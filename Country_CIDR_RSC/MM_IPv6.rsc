@@ -708,3 +708,6 @@
 :do { add list=MM address=2a14:2d45:9100::/40 } on-error={}
 :do { add list=MM address=2a14:67c1:b690::/48 } on-error={}
 :do { add list=MM address=2a14:67c2:83d::/48 } on-error={}
+:do { add list=MM address=2a14:c380:2a:5f00::/56 } on-error={}
+:do { add list=MM address=2a14:c380:2a:cd00::/56 } on-error={}
+:do { add list=MM address=2a14:c380:2b:1f00::/56 } on-error={}

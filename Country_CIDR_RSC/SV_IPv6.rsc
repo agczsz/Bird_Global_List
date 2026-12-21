@@ -185,3 +185,6 @@
 :do { add list=SV address=2a13:9500:1e4:2c7::/64 } on-error={}
 :do { add list=SV address=2a14:2d45:d000::/40 } on-error={}
 :do { add list=SV address=2a14:67c2:880::/48 } on-error={}
+:do { add list=SV address=2a14:c380:2a:2d00::/56 } on-error={}
+:do { add list=SV address=2a14:c380:2a:9b00::/56 } on-error={}
+:do { add list=SV address=2a14:c380:2b:3f00::/56 } on-error={}

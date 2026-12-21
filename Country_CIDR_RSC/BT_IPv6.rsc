@@ -264,3 +264,4 @@
 :do { add list=BT address=2a14:2d45:2000::/40 } on-error={}
 :do { add list=BT address=2a14:67c1:b621::/48 } on-error={}
 :do { add list=BT address=2a14:67c2:871::/48 } on-error={}
+:do { add list=BT address=2a14:c380:2b:1300::/56 } on-error={}

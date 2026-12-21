@@ -209,3 +209,4 @@
 :do { add list=AS address=2a12:f382:8a00::/40 } on-error={}
 :do { add list=AS address=2a14:2d45:a00::/40 } on-error={}
 :do { add list=AS address=2a14:67c2:891::/48 } on-error={}
+:do { add list=AS address=2a14:c380:2b:400::/56 } on-error={}

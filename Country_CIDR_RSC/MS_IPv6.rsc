@@ -73,3 +73,4 @@
 :do { add list=MS address=2a12:f382:4300::/40 } on-error={}
 :do { add list=MS address=2a14:2d45:9700::/40 } on-error={}
 :do { add list=MS address=2a14:67c2:86e::/48 } on-error={}
+:do { add list=MS address=2a14:c380:2b:9000::/56 } on-error={}

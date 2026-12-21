@@ -326,3 +326,6 @@
 :do { add list=JO address=2a14:2840::/29 } on-error={}
 :do { add list=JO address=2a14:2d45:7000::/40 } on-error={}
 :do { add list=JO address=2a14:67c2:89f::/48 } on-error={}
+:do { add list=JO address=2a14:c380:2a:7c00::/56 } on-error={}
+:do { add list=JO address=2a14:c380:2a:ea00::/56 } on-error={}
+:do { add list=JO address=2a14:c380:2b:7100::/56 } on-error={}

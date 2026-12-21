@@ -206,6 +206,7 @@
 :do { add list=GH address=2a13:a5c7:3123::/48 } on-error={}
 :do { add list=GH address=2a14:2d45:5100::/40 } on-error={}
 :do { add list=GH address=2a14:67c2:822::/48 } on-error={}
+:do { add list=GH address=2a14:c380:2b:5400::/56 } on-error={}
 :do { add list=GH address=2c0e:a000::/24 } on-error={}
 :do { add list=GH address=2c0f:420::/32 } on-error={}
 :do { add list=GH address=2c0f:7a0::/32 } on-error={}

@@ -2113,3 +2113,4 @@
 :do { add list=EE address=2a14:b680:bb00::/40 } on-error={}
 :do { add list=EE address=2a14:b680:bc00::/38 } on-error={}
 :do { add list=EE address=2a14:b680:c000::/34 } on-error={}
+:do { add list=EE address=2a14:c380:2b:4300::/56 } on-error={}

@@ -70,4 +70,5 @@
 :do { add list=CF address=2a13:a5c3:d1e0::/43 } on-error={}
 :do { add list=CF address=2a14:2d45:2800::/40 } on-error={}
 :do { add list=CF address=2a14:67c2:8ed::/48 } on-error={}
+:do { add list=CF address=2a14:c380:2b:2700::/56 } on-error={}
 :do { add list=CF address=2c0f:eb00:100::/40 } on-error={}

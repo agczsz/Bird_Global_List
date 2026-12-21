@@ -72,3 +72,4 @@
 :do { add list=NF address=2a14:7584:2fff:2000::/51 } on-error={}
 :do { add list=NF address=2a14:7584:2fff:4000::/50 } on-error={}
 :do { add list=NF address=2a14:7584:2fff:8000::/49 } on-error={}
+:do { add list=NF address=2a14:c380:2b:a300::/56 } on-error={}

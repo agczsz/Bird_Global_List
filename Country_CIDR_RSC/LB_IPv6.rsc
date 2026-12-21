@@ -381,3 +381,6 @@
 :do { add list=LB address=2a14:67c2:859::/48 } on-error={}
 :do { add list=LB address=2a14:7900::/29 } on-error={}
 :do { add list=LB address=2a14:af80::/29 } on-error={}
+:do { add list=LB address=2a14:c380:2a:7100::/56 } on-error={}
+:do { add list=LB address=2a14:c380:2a:df00::/56 } on-error={}
+:do { add list=LB address=2a14:c380:2b:7800::/56 } on-error={}

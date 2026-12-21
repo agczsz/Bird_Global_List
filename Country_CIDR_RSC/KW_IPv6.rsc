@@ -205,3 +205,4 @@
 :do { add list=KW address=2a13:a5c3:d45c::/46 } on-error={}
 :do { add list=KW address=2a14:2d45:7a00::/40 } on-error={}
 :do { add list=KW address=2a14:67c2:837::/48 } on-error={}
+:do { add list=KW address=2a14:c380:2b:7500::/56 } on-error={}

@@ -419,3 +419,6 @@
 :do { add list=HN address=2a13:241:2100::/40 } on-error={}
 :do { add list=HN address=2a14:2d45:6000::/40 } on-error={}
 :do { add list=HN address=2a14:67c2:8db::/48 } on-error={}
+:do { add list=HN address=2a14:c380:2a:2c00::/56 } on-error={}
+:do { add list=HN address=2a14:c380:2a:9a00::/56 } on-error={}
+:do { add list=HN address=2a14:c380:2b:6200::/56 } on-error={}

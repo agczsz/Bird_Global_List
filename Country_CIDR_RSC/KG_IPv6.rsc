@@ -139,3 +139,8 @@
 :do { add list=KG address=2a14:2d45:7300::/40 } on-error={}
 :do { add list=KG address=2a14:67c2:88a::/48 } on-error={}
 :do { add list=KG address=2a14:b200::/29 } on-error={}
+:do { add list=KG address=2a14:c380:2a:c00::/56 } on-error={}
+:do { add list=KG address=2a14:c380:2a:4c00::/56 } on-error={}
+:do { add list=KG address=2a14:c380:2a:ba00::/56 } on-error={}
+:do { add list=KG address=2a14:c380:2a:f700::/56 } on-error={}
+:do { add list=KG address=2a14:c380:2b:7600::/56 } on-error={}

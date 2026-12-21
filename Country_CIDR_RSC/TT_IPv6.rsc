@@ -116,3 +116,6 @@
 :do { add list=TT address=2a13:9500:1e4:1f5::/64 } on-error={}
 :do { add list=TT address=2a14:2d45:e000::/40 } on-error={}
 :do { add list=TT address=2a14:67c2:804::/48 } on-error={}
+:do { add list=TT address=2a14:c380:2a:2100::/56 } on-error={}
+:do { add list=TT address=2a14:c380:2a:8f00::/56 } on-error={}
+:do { add list=TT address=2a14:c380:2b:df00::/56 } on-error={}

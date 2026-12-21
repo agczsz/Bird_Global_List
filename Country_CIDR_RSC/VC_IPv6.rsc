@@ -84,3 +84,4 @@
 :do { add list=VC address=2a14:67c1:b6eb::/48 } on-error={}
 :do { add list=VC address=2a14:67c2:8ba::/48 } on-error={}
 :do { add list=VC address=2a14:7583:eff7::/48 } on-error={}
+:do { add list=VC address=2a14:c380:2b:c100::/56 } on-error={}

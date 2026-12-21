@@ -161,6 +161,7 @@
 :do { add list=AO address=2a14:2d45:700::/40 } on-error={}
 :do { add list=AO address=2a14:67c1:b608::/48 } on-error={}
 :do { add list=AO address=2a14:67c2:8a2::/48 } on-error={}
+:do { add list=AO address=2a14:c380:2b:600::/56 } on-error={}
 :do { add list=AO address=2c0f:300::/32 } on-error={}
 :do { add list=AO address=2c0f:520::/32 } on-error={}
 :do { add list=AO address=2c0f:11c0::/32 } on-error={}

@@ -69,6 +69,7 @@
 :do { add list=BI address=2a13:a5c3:d114::/46 } on-error={}
 :do { add list=BI address=2a14:2d45:1700::/40 } on-error={}
 :do { add list=BI address=2a14:67c2:87e::/48 } on-error={}
+:do { add list=BI address=2a14:c380:2b:2000::/56 } on-error={}
 :do { add list=BI address=2c0f:eb00:1400::/40 } on-error={}
 :do { add list=BI address=2c0f:ef70::/32 } on-error={}
 :do { add list=BI address=2c0f:ef78:4::/48 } on-error={}

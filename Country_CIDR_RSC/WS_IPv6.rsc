@@ -111,3 +111,6 @@
 :do { add list=WS address=2a13:241:4900::/40 } on-error={}
 :do { add list=WS address=2a14:2d45:f200::/40 } on-error={}
 :do { add list=WS address=2a14:67c2:8bc::/48 } on-error={}
+:do { add list=WS address=2a14:c380:2a:5200::/56 } on-error={}
+:do { add list=WS address=2a14:c380:2a:c000::/56 } on-error={}
+:do { add list=WS address=2a14:c380:2b:f600::/56 } on-error={}

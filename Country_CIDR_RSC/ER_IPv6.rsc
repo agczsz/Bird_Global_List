@@ -76,3 +76,4 @@
 :do { add list=ER address=2a14:2d45:4200::/40 } on-error={}
 :do { add list=ER address=2a14:67c2:894::/48 } on-error={}
 :do { add list=ER address=2a14:7580:ffc1::/48 } on-error={}
+:do { add list=ER address=2a14:c380:2b:4200::/56 } on-error={}

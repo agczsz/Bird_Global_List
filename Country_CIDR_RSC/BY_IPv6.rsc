@@ -510,3 +510,9 @@
 :do { add list=BY address=2a14:2d45:2300::/40 } on-error={}
 :do { add list=BY address=2a14:3cc0::/29 } on-error={}
 :do { add list=BY address=2a14:67c2:8a8::/48 } on-error={}
+:do { add list=BY address=2a14:c380:2a::/56 } on-error={}
+:do { add list=BY address=2a14:c380:2a:4400::/56 } on-error={}
+:do { add list=BY address=2a14:c380:2a:5900::/56 } on-error={}
+:do { add list=BY address=2a14:c380:2a:b200::/56 } on-error={}
+:do { add list=BY address=2a14:c380:2a:c700::/56 } on-error={}
+:do { add list=BY address=2a14:c380:2b:2100::/56 } on-error={}

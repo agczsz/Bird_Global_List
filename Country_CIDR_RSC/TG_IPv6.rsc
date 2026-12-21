@@ -80,6 +80,7 @@
 :do { add list=TG address=2a13:a5c3:d1b8::/46 } on-error={}
 :do { add list=TG address=2a14:2d45:d700::/40 } on-error={}
 :do { add list=TG address=2a14:67c2:87d::/48 } on-error={}
+:do { add list=TG address=2a14:c380:2b:dc00::/56 } on-error={}
 :do { add list=TG address=2c0f:4080::/32 } on-error={}
 :do { add list=TG address=2c0f:4320::/47 } on-error={}
 :do { add list=TG address=2c0f:4320:2::/47 } on-error={}

@@ -1880,6 +1880,9 @@
 :do { add list=HU address=2a14:67c2:84b::/48 } on-error={}
 :do { add list=HU address=2a14:6940::/32 } on-error={}
 :do { add list=HU address=2a14:7000::/29 } on-error={}
+:do { add list=HU address=2a14:c380:2a:4900::/56 } on-error={}
+:do { add list=HU address=2a14:c380:2a:b700::/56 } on-error={}
+:do { add list=HU address=2a14:c380:2b:6400::/56 } on-error={}
 :do { add list=HU address=2a14:c580::/32 } on-error={}
 :do { add list=HU address=2a14:dd00::/30 } on-error={}
 :do { add list=HU address=2a14:dd04::/40 } on-error={}

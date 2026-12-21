@@ -315,6 +315,7 @@
 :do { add list=MO address=2001:470:b22d::/48 } on-error={}
 :do { add list=MO address=2001:470:b3b1::/48 } on-error={}
 :do { add list=MO address=2001:470:ccc1::/48 } on-error={}
+:do { add list=MO address=2001:470:daca::/48 } on-error={}
 :do { add list=MO address=2001:470:e0d0::/48 } on-error={}
 :do { add list=MO address=2001:470:e376::/48 } on-error={}
 :do { add list=MO address=2001:470:f0f1::/48 } on-error={}
@@ -1002,3 +1003,6 @@
 :do { add list=MO address=2a14:7581:9511::/48 } on-error={}
 :do { add list=MO address=2a14:7581:fbf0::/44 } on-error={}
 :do { add list=MO address=2a14:7583:fcd3::/48 } on-error={}
+:do { add list=MO address=2a14:c380:2a:5c00::/56 } on-error={}
+:do { add list=MO address=2a14:c380:2a:ca00::/56 } on-error={}
+:do { add list=MO address=2a14:c380:2b:8000::/56 } on-error={}

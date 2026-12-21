@@ -70,3 +70,4 @@
 :do { add list=UM address=2a12:f381:f700::/40 } on-error={}
 :do { add list=UM address=2a12:f382:f700::/40 } on-error={}
 :do { add list=UM address=2a14:2d45:e600::/40 } on-error={}
+:do { add list=UM address=2a14:c380:2b:a600::/56 } on-error={}

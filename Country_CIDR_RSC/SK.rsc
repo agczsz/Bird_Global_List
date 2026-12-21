@@ -198,7 +198,6 @@
 :do { add list=SK address=77.48.220.249/32 } on-error={}
 :do { add list=SK address=77.67.68.138/32 } on-error={}
 :do { add list=SK address=77.67.72.186/32 } on-error={}
-:do { add list=SK address=77.67.105.112/28 } on-error={}
 :do { add list=SK address=77.77.143.40/29 } on-error={}
 :do { add list=SK address=77.77.143.48/29 } on-error={}
 :do { add list=SK address=77.77.162.0/30 } on-error={}

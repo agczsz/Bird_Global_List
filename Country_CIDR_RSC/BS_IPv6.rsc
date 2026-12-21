@@ -217,4 +217,9 @@
 :do { add list=BS address=2a13:240:fe00::/40 } on-error={}
 :do { add list=BS address=2a14:2d45:1f00::/40 } on-error={}
 :do { add list=BS address=2a14:67c2:882::/48 } on-error={}
+:do { add list=BS address=2a14:c380:2a:1f00::/56 } on-error={}
+:do { add list=BS address=2a14:c380:2a:7500::/56 } on-error={}
+:do { add list=BS address=2a14:c380:2a:8d00::/56 } on-error={}
+:do { add list=BS address=2a14:c380:2a:e300::/56 } on-error={}
+:do { add list=BS address=2a14:c380:2b:c00::/56 } on-error={}
 :do { add list=BS address=2c0f:2cc0:100b::/48 } on-error={}

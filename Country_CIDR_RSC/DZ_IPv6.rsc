@@ -161,6 +161,7 @@
 :do { add list=DZ address=2a14:2d45:3d00::/40 } on-error={}
 :do { add list=DZ address=2a14:67c2:824::/48 } on-error={}
 :do { add list=DZ address=2a14:7583:efdd::/48 } on-error={}
+:do { add list=DZ address=2a14:c380:2b:300::/56 } on-error={}
 :do { add list=DZ address=2c0f:11a0::/32 } on-error={}
 :do { add list=DZ address=2c0f:41a0::/32 } on-error={}
 :do { add list=DZ address=2c0f:58a0::/32 } on-error={}

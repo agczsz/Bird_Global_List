@@ -412,3 +412,4 @@
 :do { add list=NP address=2a14:2d45:a600::/40 } on-error={}
 :do { add list=NP address=2a14:67c1:b6a6::/48 } on-error={}
 :do { add list=NP address=2a14:67c2:886::/48 } on-error={}
+:do { add list=NP address=2a14:c380:2b:9600::/56 } on-error={}

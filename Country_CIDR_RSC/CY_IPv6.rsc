@@ -1058,4 +1058,7 @@
 :do { add list=CY address=2a14:67c2:85d::/48 } on-error={}
 :do { add list=CY address=2a14:7581:9fe0::/44 } on-error={}
 :do { add list=CY address=2a14:8200::/29 } on-error={}
+:do { add list=CY address=2a14:c380:2a:5600::/56 } on-error={}
+:do { add list=CY address=2a14:c380:2a:c400::/56 } on-error={}
+:do { add list=CY address=2a14:c380:2b:3800::/56 } on-error={}
 :do { add list=CY address=2a14:d500::/29 } on-error={}

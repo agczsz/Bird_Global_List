@@ -728,3 +728,6 @@
 :do { add list=KH address=2a14:2d45:7400::/40 } on-error={}
 :do { add list=KH address=2a14:67c1:b673::/48 } on-error={}
 :do { add list=KH address=2a14:67c2:823::/48 } on-error={}
+:do { add list=KH address=2a14:c380:2a:6000::/56 } on-error={}
+:do { add list=KH address=2a14:c380:2a:ce00::/56 } on-error={}
+:do { add list=KH address=2a14:c380:2b:2200::/56 } on-error={}

@@ -83,3 +83,4 @@
 :do { add list=MP address=2a12:f382:4600::/40 } on-error={}
 :do { add list=MP address=2a14:2d45:9400::/40 } on-error={}
 :do { add list=MP address=2a14:67c2:8b9::/48 } on-error={}
+:do { add list=MP address=2a14:c380:2b:a500::/56 } on-error={}

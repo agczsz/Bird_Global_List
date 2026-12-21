@@ -68,4 +68,5 @@
 :do { add list=YT address=2a12:f382:900::/40 } on-error={}
 :do { add list=YT address=2a13:a5c3:d170::/46 } on-error={}
 :do { add list=YT address=2a14:2d45:f400::/40 } on-error={}
+:do { add list=YT address=2a14:c380:2b:3100::/56 } on-error={}
 :do { add list=YT address=2c0f:3781:221f:fb00::/56 } on-error={}

@@ -86,3 +86,4 @@
 :do { add list=SR address=2a13:241:4f00::/40 } on-error={}
 :do { add list=SR address=2a14:2d45:cd00::/40 } on-error={}
 :do { add list=SR address=2a14:67c2:839::/48 } on-error={}
+:do { add list=SR address=2a14:c380:2b:d400::/56 } on-error={}

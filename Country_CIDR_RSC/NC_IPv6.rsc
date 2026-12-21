@@ -142,3 +142,6 @@
 :do { add list=NC address=2a12:f382:3a00::/40 } on-error={}
 :do { add list=NC address=2a14:2d45:9f00::/40 } on-error={}
 :do { add list=NC address=2a14:67c2:8af::/48 } on-error={}
+:do { add list=NC address=2a14:c380:2a:3a00::/56 } on-error={}
+:do { add list=NC address=2a14:c380:2a:a800::/56 } on-error={}
+:do { add list=NC address=2a14:c380:2b:9b00::/56 } on-error={}

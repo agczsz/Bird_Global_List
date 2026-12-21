@@ -187,3 +187,4 @@
 :do { add list=GG address=2a13:a5c3:d0bc::/46 } on-error={}
 :do { add list=GG address=2a14:2d45:5000::/40 } on-error={}
 :do { add list=GG address=2a14:67c2:8b6::/48 } on-error={}
+:do { add list=GG address=2a14:c380:2b:eb00::/56 } on-error={}

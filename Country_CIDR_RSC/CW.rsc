@@ -88,9 +88,8 @@
 :do { add list=CW address=5.10.247.48/28 } on-error={}
 :do { add list=CW address=5.10.247.64/29 } on-error={}
 :do { add list=CW address=5.10.247.76/31 } on-error={}
-:do { add list=CW address=5.10.247.88/29 } on-error={}
-:do { add list=CW address=5.10.247.96/28 } on-error={}
-:do { add list=CW address=5.10.247.120/29 } on-error={}
+:do { add list=CW address=5.10.247.80/28 } on-error={}
+:do { add list=CW address=5.10.247.96/27 } on-error={}
 :do { add list=CW address=5.10.247.128/30 } on-error={}
 :do { add list=CW address=5.10.247.140/30 } on-error={}
 :do { add list=CW address=5.10.247.152/29 } on-error={}
@@ -102,7 +101,7 @@
 :do { add list=CW address=5.10.247.216/30 } on-error={}
 :do { add list=CW address=5.10.247.220/31 } on-error={}
 :do { add list=CW address=5.10.247.232/29 } on-error={}
-:do { add list=CW address=5.10.247.248/29 } on-error={}
+:do { add list=CW address=5.10.247.240/28 } on-error={}
 :do { add list=CW address=38.18.232.0/22 } on-error={}
 :do { add list=CW address=38.43.69.0/24 } on-error={}
 :do { add list=CW address=38.65.58.0/24 } on-error={}
@@ -186,9 +185,7 @@
 :do { add list=CW address=88.216.66.72/29 } on-error={}
 :do { add list=CW address=88.216.66.80/28 } on-error={}
 :do { add list=CW address=88.216.66.96/27 } on-error={}
-:do { add list=CW address=88.216.66.128/30 } on-error={}
-:do { add list=CW address=88.216.66.132/31 } on-error={}
-:do { add list=CW address=88.216.66.136/29 } on-error={}
+:do { add list=CW address=88.216.66.128/28 } on-error={}
 :do { add list=CW address=88.216.66.156/30 } on-error={}
 :do { add list=CW address=88.216.66.162/31 } on-error={}
 :do { add list=CW address=88.216.66.164/30 } on-error={}
@@ -376,13 +373,13 @@
 :do { add list=CW address=185.193.31.18/31 } on-error={}
 :do { add list=CW address=185.193.31.20/30 } on-error={}
 :do { add list=CW address=185.193.31.28/31 } on-error={}
-:do { add list=CW address=185.193.31.32/31 } on-error={}
+:do { add list=CW address=185.193.31.32/30 } on-error={}
 :do { add list=CW address=185.193.31.40/29 } on-error={}
 :do { add list=CW address=185.193.31.48/29 } on-error={}
 :do { add list=CW address=185.193.31.58/31 } on-error={}
 :do { add list=CW address=185.193.31.64/30 } on-error={}
 :do { add list=CW address=185.193.31.72/29 } on-error={}
-:do { add list=CW address=185.193.31.90/31 } on-error={}
+:do { add list=CW address=185.193.31.88/30 } on-error={}
 :do { add list=CW address=185.193.31.100/30 } on-error={}
 :do { add list=CW address=185.193.31.104/29 } on-error={}
 :do { add list=CW address=185.193.31.112/30 } on-error={}

@@ -1760,7 +1760,6 @@
 :do { add list=GR address=188.117.248.0/22 } on-error={}
 :do { add list=GR address=188.164.200.0/21 } on-error={}
 :do { add list=GR address=188.214.127.0/24 } on-error={}
-:do { add list=GR address=188.220.50.0/24 } on-error={}
 :do { add list=GR address=188.220.136.0/24 } on-error={}
 :do { add list=GR address=189.25.96.33/32 } on-error={}
 :do { add list=GR address=189.25.100.40/32 } on-error={}

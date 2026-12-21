@@ -544,3 +544,4 @@
 :do { add list=GU address=2a14:2d45:5b00::/40 } on-error={}
 :do { add list=GU address=2a14:67c1:b65a::/48 } on-error={}
 :do { add list=GU address=2a14:67c2:883::/48 } on-error={}
+:do { add list=GU address=2a14:c380:2b:5b00::/56 } on-error={}

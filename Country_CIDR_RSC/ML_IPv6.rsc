@@ -76,6 +76,7 @@
 :do { add list=ML address=2a14:2d45:9000::/40 } on-error={}
 :do { add list=ML address=2a14:67c1:b68f::/48 } on-error={}
 :do { add list=ML address=2a14:67c2:8f4::/48 } on-error={}
+:do { add list=ML address=2a14:c380:2b:8500::/56 } on-error={}
 :do { add list=ML address=2c0f:1b00::/32 } on-error={}
 :do { add list=ML address=2c0f:4cc0::/32 } on-error={}
 :do { add list=ML address=2c0f:e870::/32 } on-error={}

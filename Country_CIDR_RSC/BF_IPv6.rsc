@@ -98,6 +98,7 @@
 :do { add list=BF address=2a13:a5c3:d110::/46 } on-error={}
 :do { add list=BF address=2a14:2d45:1400::/40 } on-error={}
 :do { add list=BF address=2a14:67c2:8a9::/48 } on-error={}
+:do { add list=BF address=2a14:c380:2b:f100::/56 } on-error={}
 :do { add list=BF address=2c0f:ca0::/48 } on-error={}
 :do { add list=BF address=2c0f:ca0:1::/48 } on-error={}
 :do { add list=BF address=2c0f:ca0:2::/47 } on-error={}

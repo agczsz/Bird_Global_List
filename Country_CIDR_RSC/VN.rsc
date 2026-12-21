@@ -1895,6 +1895,7 @@
 :do { add list=VN address=103.235.208.0/22 } on-error={}
 :do { add list=VN address=103.235.212.0/22 } on-error={}
 :do { add list=VN address=103.236.174.0/23 } on-error={}
+:do { add list=VN address=103.236.251.0/24 } on-error={}
 :do { add list=VN address=103.237.60.0/22 } on-error={}
 :do { add list=VN address=103.237.64.0/22 } on-error={}
 :do { add list=VN address=103.237.86.0/23 } on-error={}

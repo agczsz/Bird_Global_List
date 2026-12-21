@@ -39,6 +39,7 @@
 :do { add list=YT address=90.96.180.2/32 } on-error={}
 :do { add list=YT address=92.142.128.0/20 } on-error={}
 :do { add list=YT address=92.142.144.0/21 } on-error={}
+:do { add list=YT address=92.142.160.0/21 } on-error={}
 :do { add list=YT address=92.142.171.238/32 } on-error={}
 :do { add list=YT address=92.142.184.0/21 } on-error={}
 :do { add list=YT address=92.142.192.0/19 } on-error={}

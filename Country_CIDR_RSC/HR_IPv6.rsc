@@ -1351,4 +1351,5 @@
 :do { add list=HR address=2a14:2d45:6100::/40 } on-error={}
 :do { add list=HR address=2a14:2d86::/32 } on-error={}
 :do { add list=HR address=2a14:67c2:8cc::/48 } on-error={}
+:do { add list=HR address=2a14:c380:2b:3600::/56 } on-error={}
 :do { add list=HR address=2a14:c380:c60::/44 } on-error={}

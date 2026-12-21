@@ -86,3 +86,4 @@
 :do { add list=GY address=2a13:241:2000::/40 } on-error={}
 :do { add list=GY address=2a14:2d45:5d00::/40 } on-error={}
 :do { add list=GY address=2a14:67c2:89e::/48 } on-error={}
+:do { add list=GY address=2a14:c380:2b:5e00::/56 } on-error={}

@@ -78,6 +78,7 @@
 :do { add list=SO address=2a14:2d45:cc00::/40 } on-error={}
 :do { add list=SO address=2a14:67c1:b6cc::/48 } on-error={}
 :do { add list=SO address=2a14:67c2:84e::/48 } on-error={}
+:do { add list=SO address=2a14:c380:2b:cd00::/56 } on-error={}
 :do { add list=SO address=2c0f:b00::/32 } on-error={}
 :do { add list=SO address=2c0f:4700::/32 } on-error={}
 :do { add list=SO address=2c0f:5d40::/32 } on-error={}

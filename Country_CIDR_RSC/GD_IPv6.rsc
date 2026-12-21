@@ -86,3 +86,6 @@
 :do { add list=GD address=2a13:241:1d00::/40 } on-error={}
 :do { add list=GD address=2a14:2d45:4d00::/40 } on-error={}
 :do { add list=GD address=2a14:67c2:881::/48 } on-error={}
+:do { add list=GD address=2a14:c380:2a:7400::/56 } on-error={}
+:do { add list=GD address=2a14:c380:2a:e200::/56 } on-error={}
+:do { add list=GD address=2a14:c380:2b:5900::/56 } on-error={}
