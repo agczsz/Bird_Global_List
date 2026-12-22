@@ -1,10 +1,6 @@
 /log info "Loading MD IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=MD address=2001:470:1:4c::2/128 } on-error={}
-:do { add list=MD address=2001:470:24:1e6::/64 } on-error={}
-:do { add list=MD address=2001:470:24:4ed::/64 } on-error={}
-:do { add list=MD address=2001:470:24:590::/64 } on-error={}
-:do { add list=MD address=2001:470:71:77b::/64 } on-error={}
 :do { add list=MD address=2001:470:1a2b::/48 } on-error={}
 :do { add list=MD address=2001:470:1f13:448::/64 } on-error={}
 :do { add list=MD address=2001:470:1f21:b5::/64 } on-error={}

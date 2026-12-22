@@ -1,5 +1,6 @@
 /log info "Loading MF IPv4 Address List"
 /ip firewall address-list
+:do { add list=MF address=5.102.77.0/24 } on-error={}
 :do { add list=MF address=5.187.103.62/32 } on-error={}
 :do { add list=MF address=5.187.103.90/32 } on-error={}
 :do { add list=MF address=5.187.105.14/32 } on-error={}

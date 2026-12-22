@@ -27,6 +27,7 @@
 :do { add list=SM address=31.193.39.200/29 } on-error={}
 :do { add list=SM address=31.193.39.252/32 } on-error={}
 :do { add list=SM address=45.65.80.0/22 } on-error={}
+:do { add list=SM address=62.94.19.192/28 } on-error={}
 :do { add list=SM address=69.195.182.94/31 } on-error={}
 :do { add list=SM address=77.242.208.0/20 } on-error={}
 :do { add list=SM address=80.80.80.0/23 } on-error={}

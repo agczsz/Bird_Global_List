@@ -9,9 +9,6 @@
 :do { add list=PK address=2001:470:19:124f::/64 } on-error={}
 :do { add list=PK address=2001:470:1d:1d3::/64 } on-error={}
 :do { add list=PK address=2001:470:1d:503::/64 } on-error={}
-:do { add list=PK address=2001:470:24:48::/64 } on-error={}
-:do { add list=PK address=2001:470:24:453::/64 } on-error={}
-:do { add list=PK address=2001:470:24:84e::/64 } on-error={}
 :do { add list=PK address=2001:470:36:16d::/64 } on-error={}
 :do { add list=PK address=2001:470:36:317::/64 } on-error={}
 :do { add list=PK address=2001:470:36:355::/64 } on-error={}
@@ -2435,7 +2432,6 @@
 :do { add list=PK address=2a13:9500:1e4:82::/64 } on-error={}
 :do { add list=PK address=2a13:9500:1e4:3d1::/64 } on-error={}
 :do { add list=PK address=2a13:a5c3:d488::/46 } on-error={}
-:do { add list=PK address=2a13:a5c6:6400::/40 } on-error={}
 :do { add list=PK address=2a13:b487:500f::/48 } on-error={}
 :do { add list=PK address=2a14:2d45:b000::/40 } on-error={}
 :do { add list=PK address=2a14:67c1:b6b0::/48 } on-error={}

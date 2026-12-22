@@ -8,13 +8,6 @@
 :do { add list=RE address=5.57.104.0/21 } on-error={}
 :do { add list=RE address=5.57.112.0/20 } on-error={}
 :do { add list=RE address=5.102.74.0/24 } on-error={}
-:do { add list=RE address=5.102.77.0/26 } on-error={}
-:do { add list=RE address=5.102.77.64/27 } on-error={}
-:do { add list=RE address=5.102.77.96/28 } on-error={}
-:do { add list=RE address=5.102.77.112/31 } on-error={}
-:do { add list=RE address=5.102.77.116/30 } on-error={}
-:do { add list=RE address=5.102.77.120/29 } on-error={}
-:do { add list=RE address=5.102.77.128/25 } on-error={}
 :do { add list=RE address=5.187.116.124/30 } on-error={}
 :do { add list=RE address=41.213.128.0/17 } on-error={}
 :do { add list=RE address=41.242.124.0/22 } on-error={}
@@ -193,6 +186,7 @@
 :do { add list=RE address=92.165.143.0/24 } on-error={}
 :do { add list=RE address=92.165.146.0/23 } on-error={}
 :do { add list=RE address=92.165.148.0/23 } on-error={}
+:do { add list=RE address=92.165.150.0/24 } on-error={}
 :do { add list=RE address=92.165.152.0/24 } on-error={}
 :do { add list=RE address=92.165.154.0/23 } on-error={}
 :do { add list=RE address=92.165.156.0/24 } on-error={}

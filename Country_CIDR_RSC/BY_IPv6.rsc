@@ -8,6 +8,7 @@
 :do { add list=BY address=2001:7f9:10::/48 } on-error={}
 :do { add list=BY address=2001:3786:4444:400::/56 } on-error={}
 :do { add list=BY address=2001:3786:5007:200::/56 } on-error={}
+:do { add list=BY address=2001:3786:6969:100::/56 } on-error={}
 :do { add list=BY address=2001:4860:7:205::/64 } on-error={}
 :do { add list=BY address=2001:4860:7:605::/64 } on-error={}
 :do { add list=BY address=2001:4860:7:1405::/64 } on-error={}

@@ -1,6 +1,5 @@
 /log info "Loading BZ IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BZ address=2001:470:24:31c::/64 } on-error={}
 :do { add list=BZ address=2001:470:36:a7::/64 } on-error={}
 :do { add list=BZ address=2001:470:36:804::/64 } on-error={}
 :do { add list=BZ address=2001:470:36:898::/64 } on-error={}

@@ -9,11 +9,8 @@
 :do { add list=KZ address=2001:470:19:de6::/64 } on-error={}
 :do { add list=KZ address=2001:470:19:f8f::/64 } on-error={}
 :do { add list=KZ address=2001:470:1d:36a::/64 } on-error={}
-:do { add list=KZ address=2001:470:24:611::/64 } on-error={}
-:do { add list=KZ address=2001:470:24:99f::/64 } on-error={}
 :do { add list=KZ address=2001:470:36:ae::/64 } on-error={}
 :do { add list=KZ address=2001:470:36:10e::/64 } on-error={}
-:do { add list=KZ address=2001:470:71:69b::/64 } on-error={}
 :do { add list=KZ address=2001:470:18ba::/48 } on-error={}
 :do { add list=KZ address=2001:470:18c0::/48 } on-error={}
 :do { add list=KZ address=2001:470:18f6::/48 } on-error={}

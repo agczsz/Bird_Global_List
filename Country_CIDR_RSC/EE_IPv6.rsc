@@ -2043,7 +2043,6 @@
 :do { add list=EE address=2a13:e5c0:8888::/48 } on-error={}
 :do { add list=EE address=2a13:f0c0::/29 } on-error={}
 :do { add list=EE address=2a14:280::/29 } on-error={}
-:do { add list=EE address=2a14:1580::/48 } on-error={}
 :do { add list=EE address=2a14:1580:1::/48 } on-error={}
 :do { add list=EE address=2a14:1580:2::/47 } on-error={}
 :do { add list=EE address=2a14:1580:4::/46 } on-error={}

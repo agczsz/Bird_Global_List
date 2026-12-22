@@ -14,9 +14,6 @@
 :do { add list=MX address=2001:470:1d:271::/64 } on-error={}
 :do { add list=MX address=2001:470:1d:3bd::/64 } on-error={}
 :do { add list=MX address=2001:470:1d:3ea::/64 } on-error={}
-:do { add list=MX address=2001:470:24:244::/64 } on-error={}
-:do { add list=MX address=2001:470:24:55b::/64 } on-error={}
-:do { add list=MX address=2001:470:24:7c5::/64 } on-error={}
 :do { add list=MX address=2001:470:36:7a9::/64 } on-error={}
 :do { add list=MX address=2001:470:36:1303::/64 } on-error={}
 :do { add list=MX address=2001:470:67:2ff::/64 } on-error={}
@@ -737,9 +734,7 @@
 :do { add list=MX address=2001:1248:9e7e::/48 } on-error={}
 :do { add list=MX address=2001:1248:9e7f::/48 } on-error={}
 :do { add list=MX address=2001:1248:9e80::/44 } on-error={}
-:do { add list=MX address=2001:1248:9e90::/47 } on-error={}
-:do { add list=MX address=2001:1248:9e92::/48 } on-error={}
-:do { add list=MX address=2001:1248:9e93::/48 } on-error={}
+:do { add list=MX address=2001:1248:9e90::/46 } on-error={}
 :do { add list=MX address=2001:1248:9e94::/46 } on-error={}
 :do { add list=MX address=2001:1248:9e98::/45 } on-error={}
 :do { add list=MX address=2001:1248:9ea0::/43 } on-error={}
@@ -1731,6 +1726,9 @@
 :do { add list=MX address=2602:f2ce::/40 } on-error={}
 :do { add list=MX address=2602:f2dd::/40 } on-error={}
 :do { add list=MX address=2602:f306::/40 } on-error={}
+:do { add list=MX address=2602:f34c:f106::/48 } on-error={}
+:do { add list=MX address=2602:f34c:f128::/47 } on-error={}
+:do { add list=MX address=2602:f34c:f12a::/48 } on-error={}
 :do { add list=MX address=2602:f3d9:1::/48 } on-error={}
 :do { add list=MX address=2602:f3d9:2::/47 } on-error={}
 :do { add list=MX address=2602:f3d9:4::/46 } on-error={}
@@ -16276,6 +16274,9 @@
 :do { add list=MX address=2a11:840:44::/48 } on-error={}
 :do { add list=MX address=2a11:f2c0:fff7:be00::/56 } on-error={}
 :do { add list=MX address=2a11:f2c0:fff7:cc00::/56 } on-error={}
+:do { add list=MX address=2a12:ef43::/32 } on-error={}
+:do { add list=MX address=2a12:ef44::/35 } on-error={}
+:do { add list=MX address=2a12:ef46::/48 } on-error={}
 :do { add list=MX address=2a12:f187::/32 } on-error={}
 :do { add list=MX address=2a12:f381:3e00::/40 } on-error={}
 :do { add list=MX address=2a12:f382:3e00::/40 } on-error={}

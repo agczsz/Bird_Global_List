@@ -1,7 +1,6 @@
 /log info "Loading ST IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=ST address=2001:470:19:5a::/64 } on-error={}
-:do { add list=ST address=2001:470:24:ef::/64 } on-error={}
 :do { add list=ST address=2001:470:36:19e::/64 } on-error={}
 :do { add list=ST address=2001:470:36:2bd::/64 } on-error={}
 :do { add list=ST address=2001:470:48b1::/48 } on-error={}

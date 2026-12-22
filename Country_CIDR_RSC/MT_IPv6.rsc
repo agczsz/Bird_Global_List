@@ -1,7 +1,6 @@
 /log info "Loading MT IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=MT address=2001:470:1d:6bc::/64 } on-error={}
-:do { add list=MT address=2001:470:24:38::/64 } on-error={}
 :do { add list=MT address=2001:470:1869::/48 } on-error={}
 :do { add list=MT address=2001:470:1f13:2ea::/64 } on-error={}
 :do { add list=MT address=2001:470:1f13:364::/64 } on-error={}
@@ -35,6 +34,7 @@
 :do { add list=MT address=2001:1a71::/32 } on-error={}
 :do { add list=MT address=2001:1a72::/31 } on-error={}
 :do { add list=MT address=2001:1a74::/30 } on-error={}
+:do { add list=MT address=2001:3786:6969:500::/56 } on-error={}
 :do { add list=MT address=2400:cb00:1182::/48 } on-error={}
 :do { add list=MT address=2401:b60:18d0::/44 } on-error={}
 :do { add list=MT address=2600:70ff:b39a::/48 } on-error={}

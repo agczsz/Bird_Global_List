@@ -7,7 +7,6 @@
 :do { add list=GR address=2001:470:1:f99::/64 } on-error={}
 :do { add list=GR address=2001:470:e:168::2/128 } on-error={}
 :do { add list=GR address=2001:470:19:1ba::/64 } on-error={}
-:do { add list=GR address=2001:470:24:306::/64 } on-error={}
 :do { add list=GR address=2001:470:31e::/64 } on-error={}
 :do { add list=GR address=2001:470:3f3::/64 } on-error={}
 :do { add list=GR address=2001:470:5f0:1::/64 } on-error={}

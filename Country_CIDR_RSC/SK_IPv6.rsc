@@ -4,7 +4,6 @@
 :do { add list=SK address=2001:470:0:2c0::/64 } on-error={}
 :do { add list=SK address=2001:470:0:33f::2/128 } on-error={}
 :do { add list=SK address=2001:470:0:412::2/128 } on-error={}
-:do { add list=SK address=2001:470:24:869::/64 } on-error={}
 :do { add list=SK address=2001:470:129::/64 } on-error={}
 :do { add list=SK address=2001:470:1f13:582::/64 } on-error={}
 :do { add list=SK address=2001:470:1f21:1e7::/64 } on-error={}

@@ -118,7 +118,14 @@
 :do { add list=HN address=2803:4600:1017:5000::/52 } on-error={}
 :do { add list=HN address=2803:4600:1017:6000::/51 } on-error={}
 :do { add list=HN address=2803:4600:1017:8000::/49 } on-error={}
-:do { add list=HN address=2803:4600:1018::/48 } on-error={}
+:do { add list=HN address=2803:4600:1018::/52 } on-error={}
+:do { add list=HN address=2803:4600:1018:1000::/53 } on-error={}
+:do { add list=HN address=2803:4600:1018:1800::/56 } on-error={}
+:do { add list=HN address=2803:4600:1018:1a00::/55 } on-error={}
+:do { add list=HN address=2803:4600:1018:1c00::/54 } on-error={}
+:do { add list=HN address=2803:4600:1018:2000::/51 } on-error={}
+:do { add list=HN address=2803:4600:1018:4000::/50 } on-error={}
+:do { add list=HN address=2803:4600:1018:8000::/49 } on-error={}
 :do { add list=HN address=2803:4600:1019::/55 } on-error={}
 :do { add list=HN address=2803:4600:1019:300::/56 } on-error={}
 :do { add list=HN address=2803:4600:1019:400::/54 } on-error={}

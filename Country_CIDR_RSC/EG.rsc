@@ -1219,7 +1219,6 @@
 :do { add list=EG address=154.14.156.94/32 } on-error={}
 :do { add list=EG address=154.14.156.102/32 } on-error={}
 :do { add list=EG address=154.16.104.0/24 } on-error={}
-:do { add list=EG address=154.85.75.0/24 } on-error={}
 :do { add list=EG address=154.93.45.0/24 } on-error={}
 :do { add list=EG address=154.94.107.0/24 } on-error={}
 :do { add list=EG address=154.128.0.0/12 } on-error={}

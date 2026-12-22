@@ -1,11 +1,5 @@
 /log info "Loading VI IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=VI address=2001:470:24:2ee::/64 } on-error={}
-:do { add list=VI address=2001:470:24:40f::/64 } on-error={}
-:do { add list=VI address=2001:470:24:439::/64 } on-error={}
-:do { add list=VI address=2001:470:24:618::/64 } on-error={}
-:do { add list=VI address=2001:470:24:8d7::/64 } on-error={}
-:do { add list=VI address=2001:470:24:134b::/64 } on-error={}
 :do { add list=VI address=2001:470:36:1d2::/64 } on-error={}
 :do { add list=VI address=2001:470:36:372::/64 } on-error={}
 :do { add list=VI address=2001:470:36:7f0::/64 } on-error={}

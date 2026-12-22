@@ -262,6 +262,7 @@
 :do { add list=JM address=104.30.182.189/32 } on-error={}
 :do { add list=JM address=104.152.236.0/22 } on-error={}
 :do { add list=JM address=104.244.224.0/21 } on-error={}
+:do { add list=JM address=104.255.178.218/32 } on-error={}
 :do { add list=JM address=136.22.25.202/32 } on-error={}
 :do { add list=JM address=136.23.8.210/32 } on-error={}
 :do { add list=JM address=136.23.40.205/32 } on-error={}

@@ -331,7 +331,6 @@
 :do { add list=CW address=185.193.29.104/29 } on-error={}
 :do { add list=CW address=185.193.29.112/28 } on-error={}
 :do { add list=CW address=185.193.29.128/28 } on-error={}
-:do { add list=CW address=185.193.29.148/31 } on-error={}
 :do { add list=CW address=185.193.29.152/30 } on-error={}
 :do { add list=CW address=185.193.29.160/29 } on-error={}
 :do { add list=CW address=185.193.29.176/28 } on-error={}

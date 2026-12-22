@@ -8,9 +8,6 @@
 :do { add list=CU address=2001:470:19:615::/64 } on-error={}
 :do { add list=CU address=2001:470:19:12e1::/64 } on-error={}
 :do { add list=CU address=2001:470:1d:1f1::/64 } on-error={}
-:do { add list=CU address=2001:470:24:34f::/64 } on-error={}
-:do { add list=CU address=2001:470:24:8b7::/64 } on-error={}
-:do { add list=CU address=2001:470:24:8bc::/64 } on-error={}
 :do { add list=CU address=2001:470:36:b5::/64 } on-error={}
 :do { add list=CU address=2001:470:1f27:84::/64 } on-error={}
 :do { add list=CU address=2001:470:1f2b:f1::/64 } on-error={}

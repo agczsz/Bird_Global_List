@@ -181,6 +181,7 @@
 :do { add list=GI address=2a05:dc86::/31 } on-error={}
 :do { add list=GI address=2a05:dfc1:8c37::/48 } on-error={}
 :do { add list=GI address=2a07:d887:5200::/40 } on-error={}
+:do { add list=GI address=2a09:3f00:3c9e::/49 } on-error={}
 :do { add list=GI address=2a09:82c0::/29 } on-error={}
 :do { add list=GI address=2a09:bac1:2b80::/64 } on-error={}
 :do { add list=GI address=2a09:bac1:2ba0::/64 } on-error={}

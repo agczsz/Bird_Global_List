@@ -2504,7 +2504,6 @@
 :do { add list=SA address=2a13:9500:1e4:3b6::/64 } on-error={}
 :do { add list=SA address=2a13:9500:1e4:1099::/64 } on-error={}
 :do { add list=SA address=2a13:a5c3:d494::/46 } on-error={}
-:do { add list=SA address=2a13:a5c6:7800::/40 } on-error={}
 :do { add list=SA address=2a13:a5c7:3125::/48 } on-error={}
 :do { add list=SA address=2a13:a5c7:31bf::/48 } on-error={}
 :do { add list=SA address=2a13:a7c0::/29 } on-error={}

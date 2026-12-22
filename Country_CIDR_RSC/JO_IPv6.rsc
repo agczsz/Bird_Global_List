@@ -3,7 +3,6 @@
 :do { add list=JO address=2001:470:19:bd::/64 } on-error={}
 :do { add list=JO address=2001:470:19:8ca::/64 } on-error={}
 :do { add list=JO address=2001:470:1d:b6::/64 } on-error={}
-:do { add list=JO address=2001:470:24:105::/64 } on-error={}
 :do { add list=JO address=2001:470:19b4::/48 } on-error={}
 :do { add list=JO address=2001:470:1f13:3c3::/64 } on-error={}
 :do { add list=JO address=2001:470:1f21:cc::/64 } on-error={}

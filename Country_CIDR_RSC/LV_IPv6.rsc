@@ -3,7 +3,6 @@
 :do { add list=LV address=2001:470:0:47d::2/128 } on-error={}
 :do { add list=LV address=2001:470:1:69d::/64 } on-error={}
 :do { add list=LV address=2001:470:19:386::/64 } on-error={}
-:do { add list=LV address=2001:470:24:212::/64 } on-error={}
 :do { add list=LV address=2001:470:208::/64 } on-error={}
 :do { add list=LV address=2001:470:30c:1::/64 } on-error={}
 :do { add list=LV address=2001:470:65c:1::/64 } on-error={}
@@ -1111,6 +1110,7 @@
 :do { add list=LV address=2a13:240:5::/48 } on-error={}
 :do { add list=LV address=2a13:240:3500::/40 } on-error={}
 :do { add list=LV address=2a13:240:4800::/40 } on-error={}
+:do { add list=LV address=2a13:4ac0:3d::/48 } on-error={}
 :do { add list=LV address=2a13:4ac0:3e::/47 } on-error={}
 :do { add list=LV address=2a13:4ac0:40::/42 } on-error={}
 :do { add list=LV address=2a13:4ac0:80::/41 } on-error={}

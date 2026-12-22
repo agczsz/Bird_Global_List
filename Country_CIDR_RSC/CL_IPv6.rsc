@@ -2998,7 +2998,6 @@
 :do { add list=CL address=2a0d:2587:11::/48 } on-error={}
 :do { add list=CL address=2a0d:2587:12::/48 } on-error={}
 :do { add list=CL address=2a0d:2587:7f85::/48 } on-error={}
-:do { add list=CL address=2a0d:2587:7fca::/48 } on-error={}
 :do { add list=CL address=2a0d:2587:7fdb::/48 } on-error={}
 :do { add list=CL address=2a0d:2684:2d::/48 } on-error={}
 :do { add list=CL address=2a0e:4207::/47 } on-error={}

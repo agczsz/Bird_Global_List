@@ -2016,6 +2016,14 @@
 :do { add list=NG address=160.226.112.0/21 } on-error={}
 :do { add list=NG address=160.226.120.0/22 } on-error={}
 :do { add list=NG address=160.226.124.0/22 } on-error={}
+:do { add list=NG address=161.248.29.0/25 } on-error={}
+:do { add list=NG address=161.248.29.128/26 } on-error={}
+:do { add list=NG address=161.248.29.192/27 } on-error={}
+:do { add list=NG address=161.248.29.224/28 } on-error={}
+:do { add list=NG address=161.248.29.240/30 } on-error={}
+:do { add list=NG address=161.248.29.244/31 } on-error={}
+:do { add list=NG address=161.248.29.247/32 } on-error={}
+:do { add list=NG address=161.248.29.248/29 } on-error={}
 :do { add list=NG address=162.10.247.0/24 } on-error={}
 :do { add list=NG address=162.120.187.117/32 } on-error={}
 :do { add list=NG address=162.120.187.245/32 } on-error={}

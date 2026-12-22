@@ -11,7 +11,6 @@
 :do { add list=VC address=2606:40:203c:e000::/54 } on-error={}
 :do { add list=VC address=2606:40:214c:c000::/54 } on-error={}
 :do { add list=VC address=2606:40:2393:7c00::/54 } on-error={}
-:do { add list=VC address=2606:3c80:1600:129f::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:1306::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:176f::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:1a51::/64 } on-error={}

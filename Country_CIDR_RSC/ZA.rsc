@@ -259,6 +259,7 @@
 :do { add list=ZA address=23.147.136.243/32 } on-error={}
 :do { add list=ZA address=23.147.136.244/30 } on-error={}
 :do { add list=ZA address=23.147.136.248/29 } on-error={}
+:do { add list=ZA address=23.191.88.17/32 } on-error={}
 :do { add list=ZA address=23.193.16.0/22 } on-error={}
 :do { add list=ZA address=23.196.227.0/24 } on-error={}
 :do { add list=ZA address=23.201.24.0/22 } on-error={}
@@ -1409,7 +1410,6 @@
 :do { add list=ZA address=41.175.254.0/23 } on-error={}
 :do { add list=ZA address=41.177.0.0/16 } on-error={}
 :do { add list=ZA address=41.180.0.0/17 } on-error={}
-:do { add list=ZA address=41.180.158.128/25 } on-error={}
 :do { add list=ZA address=41.180.180.0/22 } on-error={}
 :do { add list=ZA address=41.180.216.0/21 } on-error={}
 :do { add list=ZA address=41.181.0.0/18 } on-error={}
@@ -2559,6 +2559,9 @@
 :do { add list=ZA address=45.205.214.0/23 } on-error={}
 :do { add list=ZA address=45.205.216.0/21 } on-error={}
 :do { add list=ZA address=45.205.224.0/20 } on-error={}
+:do { add list=ZA address=45.206.33.0/24 } on-error={}
+:do { add list=ZA address=45.206.34.0/23 } on-error={}
+:do { add list=ZA address=45.206.36.0/23 } on-error={}
 :do { add list=ZA address=45.207.24.0/23 } on-error={}
 :do { add list=ZA address=45.207.28.0/24 } on-error={}
 :do { add list=ZA address=45.207.30.0/24 } on-error={}
@@ -2839,6 +2842,7 @@
 :do { add list=ZA address=52.143.204.0/23 } on-error={}
 :do { add list=ZA address=52.143.206.0/24 } on-error={}
 :do { add list=ZA address=52.239.232.0/24 } on-error={}
+:do { add list=ZA address=54.25.77.0/24 } on-error={}
 :do { add list=ZA address=54.115.2.0/24 } on-error={}
 :do { add list=ZA address=54.230.131.0/24 } on-error={}
 :do { add list=ZA address=54.239.1.128/28 } on-error={}
@@ -13714,7 +13718,6 @@
 :do { add list=ZA address=210.184.95.0/24 } on-error={}
 :do { add list=ZA address=212.78.248.0/24 } on-error={}
 :do { add list=ZA address=212.90.122.0/23 } on-error={}
-:do { add list=ZA address=212.96.19.0/24 } on-error={}
 :do { add list=ZA address=212.96.21.0/24 } on-error={}
 :do { add list=ZA address=212.96.23.0/24 } on-error={}
 :do { add list=ZA address=212.137.54.0/24 } on-error={}

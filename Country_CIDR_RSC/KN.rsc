@@ -68,6 +68,7 @@
 :do { add list=KN address=104.218.179.0/24 } on-error={}
 :do { add list=KN address=104.245.228.0/22 } on-error={}
 :do { add list=KN address=104.255.178.1/32 } on-error={}
+:do { add list=KN address=104.255.178.6/31 } on-error={}
 :do { add list=KN address=104.255.178.8/31 } on-error={}
 :do { add list=KN address=104.255.178.18/31 } on-error={}
 :do { add list=KN address=104.255.178.23/32 } on-error={}
@@ -77,6 +78,7 @@
 :do { add list=KN address=104.255.178.38/32 } on-error={}
 :do { add list=KN address=104.255.178.42/32 } on-error={}
 :do { add list=KN address=104.255.178.44/30 } on-error={}
+:do { add list=KN address=104.255.178.48/30 } on-error={}
 :do { add list=KN address=104.255.178.60/31 } on-error={}
 :do { add list=KN address=104.255.178.62/32 } on-error={}
 :do { add list=KN address=104.255.178.67/32 } on-error={}
@@ -84,7 +86,6 @@
 :do { add list=KN address=104.255.178.75/32 } on-error={}
 :do { add list=KN address=104.255.178.82/31 } on-error={}
 :do { add list=KN address=104.255.178.86/31 } on-error={}
-:do { add list=KN address=104.255.178.88/30 } on-error={}
 :do { add list=KN address=104.255.178.92/32 } on-error={}
 :do { add list=KN address=104.255.178.95/32 } on-error={}
 :do { add list=KN address=104.255.178.100/31 } on-error={}
@@ -100,12 +101,15 @@
 :do { add list=KN address=104.255.178.168/32 } on-error={}
 :do { add list=KN address=104.255.178.176/32 } on-error={}
 :do { add list=KN address=104.255.178.179/32 } on-error={}
+:do { add list=KN address=104.255.178.184/32 } on-error={}
 :do { add list=KN address=104.255.178.188/30 } on-error={}
 :do { add list=KN address=104.255.178.193/32 } on-error={}
 :do { add list=KN address=104.255.178.197/32 } on-error={}
+:do { add list=KN address=104.255.178.205/32 } on-error={}
 :do { add list=KN address=104.255.178.212/31 } on-error={}
-:do { add list=KN address=104.255.178.218/31 } on-error={}
+:do { add list=KN address=104.255.178.219/32 } on-error={}
 :do { add list=KN address=104.255.178.230/31 } on-error={}
+:do { add list=KN address=104.255.178.240/32 } on-error={}
 :do { add list=KN address=104.255.178.242/31 } on-error={}
 :do { add list=KN address=104.255.178.247/32 } on-error={}
 :do { add list=KN address=104.255.178.248/32 } on-error={}

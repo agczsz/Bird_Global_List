@@ -1,7 +1,6 @@
 /log info "Loading SI IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=SI address=2001:470:1:5be::/64 } on-error={}
-:do { add list=SI address=2001:470:24:826::/64 } on-error={}
 :do { add list=SI address=2001:470:435:1::/64 } on-error={}
 :do { add list=SI address=2001:470:1f0b:118::/64 } on-error={}
 :do { add list=SI address=2001:470:1f13:1a0::/64 } on-error={}

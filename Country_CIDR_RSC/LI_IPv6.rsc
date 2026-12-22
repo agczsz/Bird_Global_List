@@ -190,6 +190,7 @@
 :do { add list=LI address=2a00:da60:ad0::/45 } on-error={}
 :do { add list=LI address=2a00:da60:ad8::/46 } on-error={}
 :do { add list=LI address=2a00:da60:adc::/47 } on-error={}
+:do { add list=LI address=2a00:da60:ade::/48 } on-error={}
 :do { add list=LI address=2a00:da60:adf::/48 } on-error={}
 :do { add list=LI address=2a00:da60:ae0::/43 } on-error={}
 :do { add list=LI address=2a00:da60:b00::/40 } on-error={}

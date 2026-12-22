@@ -4,7 +4,6 @@
 :do { add list=AX address=2001:470:19:d10::/64 } on-error={}
 :do { add list=AX address=2001:470:1d:1e9::/64 } on-error={}
 :do { add list=AX address=2001:470:1d:1f6::/64 } on-error={}
-:do { add list=AX address=2001:470:24:387::/64 } on-error={}
 :do { add list=AX address=2001:470:36:9a::/64 } on-error={}
 :do { add list=AX address=2001:470:36:1cb::/64 } on-error={}
 :do { add list=AX address=2001:470:36:994::/64 } on-error={}

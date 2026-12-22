@@ -1,7 +1,5 @@
 /log info "Loading GE IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=GE address=2001:470:24:e::/64 } on-error={}
-:do { add list=GE address=2001:470:24:737::/64 } on-error={}
 :do { add list=GE address=2001:470:36:64b::/64 } on-error={}
 :do { add list=GE address=2001:470:36:776::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:4fd::/64 } on-error={}

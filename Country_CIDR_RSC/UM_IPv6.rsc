@@ -7,8 +7,6 @@
 :do { add list=UM address=2001:470:19:61a::/64 } on-error={}
 :do { add list=UM address=2001:470:1d:158::/64 } on-error={}
 :do { add list=UM address=2001:470:1d:2b9::/64 } on-error={}
-:do { add list=UM address=2001:470:24:30f::/64 } on-error={}
-:do { add list=UM address=2001:470:24:620::/64 } on-error={}
 :do { add list=UM address=2001:470:36:6dc::/64 } on-error={}
 :do { add list=UM address=2001:470:36:8e7::/64 } on-error={}
 :do { add list=UM address=2001:470:180a::/48 } on-error={}

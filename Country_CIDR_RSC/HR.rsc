@@ -501,7 +501,6 @@
 :do { add list=HR address=90.96.187.212/30 } on-error={}
 :do { add list=HR address=90.96.187.216/30 } on-error={}
 :do { add list=HR address=90.96.187.220/32 } on-error={}
-:do { add list=HR address=90.139.101.16/28 } on-error={}
 :do { add list=HR address=91.142.139.0/24 } on-error={}
 :do { add list=HR address=91.194.242.0/23 } on-error={}
 :do { add list=HR address=91.198.216.0/24 } on-error={}

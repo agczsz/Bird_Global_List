@@ -2,9 +2,6 @@
 /ipv6 firewall address-list
 :do { add list=AG address=2001:470:19:a7::/64 } on-error={}
 :do { add list=AG address=2001:470:19:4cc::/64 } on-error={}
-:do { add list=AG address=2001:470:24:53c::/64 } on-error={}
-:do { add list=AG address=2001:470:24:650::/64 } on-error={}
-:do { add list=AG address=2001:470:24:6af::/64 } on-error={}
 :do { add list=AG address=2001:470:36:8c::/64 } on-error={}
 :do { add list=AG address=2001:470:1f13:33c::/64 } on-error={}
 :do { add list=AG address=2001:470:1f2b:1b::/64 } on-error={}

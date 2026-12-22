@@ -1,7 +1,6 @@
 /log info "Loading PA IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=PA address=2001:470:19:552::/64 } on-error={}
-:do { add list=PA address=2001:470:24:31a::/64 } on-error={}
 :do { add list=PA address=2001:470:36:470::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:144::/64 } on-error={}
 :do { add list=PA address=2001:470:1f2b:15a::/64 } on-error={}

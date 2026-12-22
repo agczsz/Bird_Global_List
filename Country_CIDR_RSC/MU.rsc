@@ -183,6 +183,8 @@
 :do { add list=MU address=41.218.100.240/30 } on-error={}
 :do { add list=MU address=41.218.101.148/30 } on-error={}
 :do { add list=MU address=41.218.111.2/31 } on-error={}
+:do { add list=MU address=41.220.49.0/24 } on-error={}
+:do { add list=MU address=41.220.51.0/24 } on-error={}
 :do { add list=MU address=41.220.52.0/22 } on-error={}
 :do { add list=MU address=41.220.56.0/23 } on-error={}
 :do { add list=MU address=41.220.59.0/24 } on-error={}

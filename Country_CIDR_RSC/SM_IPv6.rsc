@@ -1,7 +1,6 @@
 /log info "Loading SM IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=SM address=2001:470:36:194::/64 } on-error={}
-:do { add list=SM address=2001:470:71:3fd::/64 } on-error={}
 :do { add list=SM address=2001:470:768d::/48 } on-error={}
 :do { add list=SM address=2001:470:b66e::/48 } on-error={}
 :do { add list=SM address=2001:678:28::/48 } on-error={}

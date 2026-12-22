@@ -11,9 +11,6 @@
 :do { add list=AR address=2001:470:19:1221::/64 } on-error={}
 :do { add list=AR address=2001:470:1d:2cf::/64 } on-error={}
 :do { add list=AR address=2001:470:1d:466::/64 } on-error={}
-:do { add list=AR address=2001:470:24:153::/64 } on-error={}
-:do { add list=AR address=2001:470:24:2cc::/64 } on-error={}
-:do { add list=AR address=2001:470:24:9b8::/64 } on-error={}
 :do { add list=AR address=2001:470:36:39c::/64 } on-error={}
 :do { add list=AR address=2001:470:36:491::/64 } on-error={}
 :do { add list=AR address=2001:470:36:98f::/64 } on-error={}

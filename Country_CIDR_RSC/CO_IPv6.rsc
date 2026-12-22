@@ -210,6 +210,7 @@
 :do { add list=CO address=2001:470:1f2b:18a::/63 } on-error={}
 :do { add list=CO address=2001:470:1f2b:19c::/63 } on-error={}
 :do { add list=CO address=2001:470:1f2b:1a7::/64 } on-error={}
+:do { add list=CO address=2001:470:1f2b:1a9::/64 } on-error={}
 :do { add list=CO address=2001:470:1f2b:1d4::/64 } on-error={}
 :do { add list=CO address=2001:470:1f2b:1d9::/64 } on-error={}
 :do { add list=CO address=2001:470:1f2b:1e8::/64 } on-error={}

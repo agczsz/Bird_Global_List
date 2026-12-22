@@ -3,13 +3,6 @@
 :do { add list=AD address=2001:470:19:c6e::/64 } on-error={}
 :do { add list=AD address=2001:470:1d:361::/64 } on-error={}
 :do { add list=AD address=2001:470:1d:3c9::/64 } on-error={}
-:do { add list=AD address=2001:470:24:7f::/64 } on-error={}
-:do { add list=AD address=2001:470:24:93::/64 } on-error={}
-:do { add list=AD address=2001:470:24:4f4::/64 } on-error={}
-:do { add list=AD address=2001:470:24:579::/64 } on-error={}
-:do { add list=AD address=2001:470:24:5de::/64 } on-error={}
-:do { add list=AD address=2001:470:24:883::/64 } on-error={}
-:do { add list=AD address=2001:470:24:1345::/64 } on-error={}
 :do { add list=AD address=2001:470:36:680::/64 } on-error={}
 :do { add list=AD address=2001:470:1860::/48 } on-error={}
 :do { add list=AD address=2001:470:1870::/48 } on-error={}
@@ -38,6 +31,7 @@
 :do { add list=AD address=2001:470:fc96::/48 } on-error={}
 :do { add list=AD address=2001:470:ffd6::/48 } on-error={}
 :do { add list=AD address=2001:3786:5005:300::/56 } on-error={}
+:do { add list=AD address=2001:3786:6969:600::/56 } on-error={}
 :do { add list=AD address=2401:b60:1050::/44 } on-error={}
 :do { add list=AD address=2401:2060:b000::/47 } on-error={}
 :do { add list=AD address=2600:70ff:b3c8::/48 } on-error={}

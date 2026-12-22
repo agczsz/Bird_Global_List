@@ -34,7 +34,6 @@
 :do { add list=BJ address=41.86.232.0/21 } on-error={}
 :do { add list=BJ address=41.86.240.0/23 } on-error={}
 :do { add list=BJ address=41.86.242.0/24 } on-error={}
-:do { add list=BJ address=41.86.243.192/26 } on-error={}
 :do { add list=BJ address=41.86.244.0/22 } on-error={}
 :do { add list=BJ address=41.86.248.0/21 } on-error={}
 :do { add list=BJ address=41.138.88.0/22 } on-error={}

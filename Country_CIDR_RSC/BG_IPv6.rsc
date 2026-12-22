@@ -14,13 +14,8 @@
 :do { add list=BG address=2001:470:e:168::1/128 } on-error={}
 :do { add list=BG address=2001:470:e:16b::2/128 } on-error={}
 :do { add list=BG address=2001:470:19:586::/64 } on-error={}
-:do { add list=BG address=2001:470:24:27f::/64 } on-error={}
-:do { add list=BG address=2001:470:24:5b2::/64 } on-error={}
-:do { add list=BG address=2001:470:24:6b4::/64 } on-error={}
-:do { add list=BG address=2001:470:24:784::/64 } on-error={}
 :do { add list=BG address=2001:470:36:8aa::/64 } on-error={}
 :do { add list=BG address=2001:470:36:8e6::/64 } on-error={}
-:do { add list=BG address=2001:470:71:830::/64 } on-error={}
 :do { add list=BG address=2001:470:431::/64 } on-error={}
 :do { add list=BG address=2001:470:1f13:e5::/64 } on-error={}
 :do { add list=BG address=2001:470:1f13:18f::/64 } on-error={}

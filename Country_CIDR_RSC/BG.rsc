@@ -110,7 +110,7 @@
 :do { add list=BG address=23.137.251.0/24 } on-error={}
 :do { add list=BG address=23.235.34.154/32 } on-error={}
 :do { add list=BG address=31.3.157.0/24 } on-error={}
-:do { add list=BG address=31.7.83.128/25 } on-error={}
+:do { add list=BG address=31.7.83.0/24 } on-error={}
 :do { add list=BG address=31.13.192.0/24 } on-error={}
 :do { add list=BG address=31.13.195.0/24 } on-error={}
 :do { add list=BG address=31.13.196.0/24 } on-error={}
@@ -257,6 +257,7 @@
 :do { add list=BG address=44.61.18.0/28 } on-error={}
 :do { add list=BG address=44.61.128.128/25 } on-error={}
 :do { add list=BG address=44.63.0.77/32 } on-error={}
+:do { add list=BG address=44.63.11.112/29 } on-error={}
 :do { add list=BG address=44.63.20.64/28 } on-error={}
 :do { add list=BG address=44.185.0.0/16 } on-error={}
 :do { add list=BG address=45.8.92.0/24 } on-error={}
@@ -5971,7 +5972,6 @@
 :do { add list=BG address=185.196.101.0/24 } on-error={}
 :do { add list=BG address=185.197.152.0/22 } on-error={}
 :do { add list=BG address=185.197.193.0/24 } on-error={}
-:do { add list=BG address=185.199.36.0/24 } on-error={}
 :do { add list=BG address=185.199.37.0/24 } on-error={}
 :do { add list=BG address=185.199.38.0/24 } on-error={}
 :do { add list=BG address=185.199.39.0/24 } on-error={}
@@ -6160,7 +6160,6 @@
 :do { add list=BG address=187.15.125.0/24 } on-error={}
 :do { add list=BG address=187.15.167.0/24 } on-error={}
 :do { add list=BG address=187.54.4.0/23 } on-error={}
-:do { add list=BG address=187.55.32.0/24 } on-error={}
 :do { add list=BG address=187.78.203.0/24 } on-error={}
 :do { add list=BG address=188.92.2.0/24 } on-error={}
 :do { add list=BG address=188.92.254.0/23 } on-error={}
@@ -7046,7 +7045,6 @@
 :do { add list=BG address=209.198.131.0/24 } on-error={}
 :do { add list=BG address=209.198.138.0/23 } on-error={}
 :do { add list=BG address=209.206.2.0/24 } on-error={}
-:do { add list=BG address=209.237.140.0/28 } on-error={}
 :do { add list=BG address=212.3.228.129/32 } on-error={}
 :do { add list=BG address=212.3.236.0/24 } on-error={}
 :do { add list=BG address=212.5.32.0/21 } on-error={}

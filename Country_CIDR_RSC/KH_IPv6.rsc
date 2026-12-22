@@ -14,7 +14,6 @@
 :do { add list=KH address=2001:470:19:e39::/64 } on-error={}
 :do { add list=KH address=2001:470:19:f53::/64 } on-error={}
 :do { add list=KH address=2001:470:19:1225::/64 } on-error={}
-:do { add list=KH address=2001:470:24:67d::/64 } on-error={}
 :do { add list=KH address=2001:470:36:1b0::/64 } on-error={}
 :do { add list=KH address=2001:470:36:4ee::/64 } on-error={}
 :do { add list=KH address=2001:470:36:546::/64 } on-error={}

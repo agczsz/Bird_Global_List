@@ -40,7 +40,15 @@
 :do { add list=VU address=2400:3400:4020::/43 } on-error={}
 :do { add list=VU address=2400:3400:4040::/42 } on-error={}
 :do { add list=VU address=2400:3400:4080::/41 } on-error={}
-:do { add list=VU address=2400:3400:4100::/40 } on-error={}
+:do { add list=VU address=2400:3400:4100::/43 } on-error={}
+:do { add list=VU address=2400:3400:4120::/44 } on-error={}
+:do { add list=VU address=2400:3400:4130::/45 } on-error={}
+:do { add list=VU address=2400:3400:4138::/48 } on-error={}
+:do { add list=VU address=2400:3400:4139::/48 } on-error={}
+:do { add list=VU address=2400:3400:413a::/47 } on-error={}
+:do { add list=VU address=2400:3400:413c::/46 } on-error={}
+:do { add list=VU address=2400:3400:4140::/42 } on-error={}
+:do { add list=VU address=2400:3400:4180::/41 } on-error={}
 :do { add list=VU address=2400:3400:4200::/39 } on-error={}
 :do { add list=VU address=2400:3400:4400::/38 } on-error={}
 :do { add list=VU address=2400:3400:4800::/37 } on-error={}

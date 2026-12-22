@@ -1876,6 +1876,7 @@
 :do { add list=PE address=2a13:9500:1e9::/48 } on-error={}
 :do { add list=PE address=2a13:a5c7:3177::/48 } on-error={}
 :do { add list=PE address=2a13:c8c3:e804::/48 } on-error={}
+:do { add list=PE address=2a14:1580::/48 } on-error={}
 :do { add list=PE address=2a14:1580:2000::/36 } on-error={}
 :do { add list=PE address=2a14:1581:b000::/47 } on-error={}
 :do { add list=PE address=2a14:1581:b002::/47 } on-error={}

@@ -390,7 +390,6 @@
 :do { add list=GE address=176.221.128.0/17 } on-error={}
 :do { add list=GE address=178.22.27.0/24 } on-error={}
 :do { add list=GE address=178.34.95.0/24 } on-error={}
-:do { add list=GE address=178.57.66.192/29 } on-error={}
 :do { add list=GE address=178.83.174.0/24 } on-error={}
 :do { add list=GE address=178.134.0.0/17 } on-error={}
 :do { add list=GE address=178.134.128.0/18 } on-error={}

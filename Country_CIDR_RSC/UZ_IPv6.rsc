@@ -6,6 +6,7 @@
 :do { add list=UZ address=2001:7f8:110::/48 } on-error={}
 :do { add list=UZ address=2001:7f8:131::/48 } on-error={}
 :do { add list=UZ address=2001:7f8:14f::/48 } on-error={}
+:do { add list=UZ address=2001:3786:6969:700::/56 } on-error={}
 :do { add list=UZ address=2001:4860:7:235::/64 } on-error={}
 :do { add list=UZ address=2001:4860:7:635::/64 } on-error={}
 :do { add list=UZ address=2001:4860:7:1435::/64 } on-error={}

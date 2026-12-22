@@ -2,7 +2,6 @@
 /ipv6 firewall address-list
 :do { add list=HU address=2001:470:0:2ba::/64 } on-error={}
 :do { add list=HU address=2001:470:0:6b3::/64 } on-error={}
-:do { add list=HU address=2001:470:24:979::/64 } on-error={}
 :do { add list=HU address=2001:470:20f::/64 } on-error={}
 :do { add list=HU address=2001:470:36b::/64 } on-error={}
 :do { add list=HU address=2001:470:1871::/48 } on-error={}
@@ -1020,7 +1019,6 @@
 :do { add list=HU address=2a01:3e0:3400:100::/60 } on-error={}
 :do { add list=HU address=2a01:3e0:3401::/48 } on-error={}
 :do { add list=HU address=2a01:3e0:ff00:2000::1f/128 } on-error={}
-:do { add list=HU address=2a01:3e2:3400::/64 } on-error={}
 :do { add list=HU address=2a01:3e4:3400::/64 } on-error={}
 :do { add list=HU address=2a01:4a0:0:2112::23/128 } on-error={}
 :do { add list=HU address=2a01:4a0:0:2113::23/128 } on-error={}

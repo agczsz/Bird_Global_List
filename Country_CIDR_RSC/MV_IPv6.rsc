@@ -5,8 +5,6 @@
 :do { add list=MV address=2001:470:19:56b::/64 } on-error={}
 :do { add list=MV address=2001:470:19:57d::/64 } on-error={}
 :do { add list=MV address=2001:470:19:1297::/64 } on-error={}
-:do { add list=MV address=2001:470:24:2d7::/64 } on-error={}
-:do { add list=MV address=2001:470:24:35a::/64 } on-error={}
 :do { add list=MV address=2001:470:24:35c::/64 } on-error={}
 :do { add list=MV address=2001:470:36:121::/64 } on-error={}
 :do { add list=MV address=2001:470:36:1df::/64 } on-error={}
