@@ -7358,9 +7358,7 @@
 :do { add list=CO address=207.180.4.0/24 } on-error={}
 :do { add list=CO address=207.209.84.192/26 } on-error={}
 :do { add list=CO address=207.209.93.128/26 } on-error={}
-:do { add list=CO address=207.230.8.0/23 } on-error={}
-:do { add list=CO address=207.230.10.0/24 } on-error={}
-:do { add list=CO address=207.230.11.0/24 } on-error={}
+:do { add list=CO address=207.230.8.0/22 } on-error={}
 :do { add list=CO address=207.248.81.0/24 } on-error={}
 :do { add list=CO address=208.33.28.180/32 } on-error={}
 :do { add list=CO address=208.115.128.1/32 } on-error={}

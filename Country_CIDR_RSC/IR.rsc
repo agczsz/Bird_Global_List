@@ -2381,7 +2381,8 @@
 :do { add list=IR address=94.182.130.0/24 } on-error={}
 :do { add list=IR address=94.182.131.0/24 } on-error={}
 :do { add list=IR address=94.182.132.0/23 } on-error={}
-:do { add list=IR address=94.182.134.0/23 } on-error={}
+:do { add list=IR address=94.182.134.0/24 } on-error={}
+:do { add list=IR address=94.182.135.0/24 } on-error={}
 :do { add list=IR address=94.182.136.0/24 } on-error={}
 :do { add list=IR address=94.182.137.0/24 } on-error={}
 :do { add list=IR address=94.182.138.0/23 } on-error={}
@@ -2837,8 +2838,7 @@
 :do { add list=IR address=151.234.64.0/22 } on-error={}
 :do { add list=IR address=151.234.68.0/22 } on-error={}
 :do { add list=IR address=151.234.72.0/21 } on-error={}
-:do { add list=IR address=151.234.80.0/22 } on-error={}
-:do { add list=IR address=151.234.84.0/22 } on-error={}
+:do { add list=IR address=151.234.80.0/21 } on-error={}
 :do { add list=IR address=151.234.88.0/23 } on-error={}
 :do { add list=IR address=151.234.90.0/23 } on-error={}
 :do { add list=IR address=151.234.92.0/22 } on-error={}
@@ -3411,9 +3411,7 @@
 :do { add list=IR address=185.128.136.0/22 } on-error={}
 :do { add list=IR address=185.128.152.0/23 } on-error={}
 :do { add list=IR address=185.128.154.0/23 } on-error={}
-:do { add list=IR address=185.128.164.0/23 } on-error={}
-:do { add list=IR address=185.128.166.0/24 } on-error={}
-:do { add list=IR address=185.128.167.0/24 } on-error={}
+:do { add list=IR address=185.128.164.0/22 } on-error={}
 :do { add list=IR address=185.129.80.0/23 } on-error={}
 :do { add list=IR address=185.129.82.0/24 } on-error={}
 :do { add list=IR address=185.129.83.0/24 } on-error={}

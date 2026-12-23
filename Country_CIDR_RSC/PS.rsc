@@ -506,12 +506,7 @@
 :do { add list=PS address=217.21.2.0/23 } on-error={}
 :do { add list=PS address=217.21.4.0/22 } on-error={}
 :do { add list=PS address=217.21.8.0/21 } on-error={}
-:do { add list=PS address=217.66.224.0/23 } on-error={}
-:do { add list=PS address=217.66.226.0/24 } on-error={}
-:do { add list=PS address=217.66.227.0/24 } on-error={}
-:do { add list=PS address=217.66.228.0/22 } on-error={}
-:do { add list=PS address=217.66.232.0/21 } on-error={}
-:do { add list=PS address=217.66.240.0/20 } on-error={}
+:do { add list=PS address=217.66.224.0/19 } on-error={}
 :do { add list=PS address=217.78.48.0/21 } on-error={}
 :do { add list=PS address=217.78.56.0/24 } on-error={}
 :do { add list=PS address=217.78.57.0/24 } on-error={}

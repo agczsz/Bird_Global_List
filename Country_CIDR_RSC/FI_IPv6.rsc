@@ -44884,7 +44884,13 @@
 :do { add list=FI address=2a09:54c5:100::/40 } on-error={}
 :do { add list=FI address=2a09:54c5:200::/39 } on-error={}
 :do { add list=FI address=2a09:54c5:400::/38 } on-error={}
-:do { add list=FI address=2a09:54c5:800::/37 } on-error={}
+:do { add list=FI address=2a09:54c5:800::/38 } on-error={}
+:do { add list=FI address=2a09:54c5:c00::/39 } on-error={}
+:do { add list=FI address=2a09:54c5:e00::/40 } on-error={}
+:do { add list=FI address=2a09:54c5:f00::/43 } on-error={}
+:do { add list=FI address=2a09:54c5:f20::/43 } on-error={}
+:do { add list=FI address=2a09:54c5:f40::/42 } on-error={}
+:do { add list=FI address=2a09:54c5:f80::/41 } on-error={}
 :do { add list=FI address=2a09:5600::/32 } on-error={}
 :do { add list=FI address=2a09:6ac0::/29 } on-error={}
 :do { add list=FI address=2a09:6f47:e::/48 } on-error={}

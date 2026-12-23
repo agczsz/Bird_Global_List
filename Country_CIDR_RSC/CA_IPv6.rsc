@@ -9252,9 +9252,7 @@
 :do { add list=CA address=2602:f865:800::/37 } on-error={}
 :do { add list=CA address=2602:f86e::/37 } on-error={}
 :do { add list=CA address=2602:f86e:800::/38 } on-error={}
-:do { add list=CA address=2602:f86e:c00::/48 } on-error={}
-:do { add list=CA address=2602:f86e:c01::/48 } on-error={}
-:do { add list=CA address=2602:f86e:c02::/47 } on-error={}
+:do { add list=CA address=2602:f86e:c00::/46 } on-error={}
 :do { add list=CA address=2602:f86e:c04::/48 } on-error={}
 :do { add list=CA address=2602:f86e:c05::/48 } on-error={}
 :do { add list=CA address=2602:f86e:c06::/47 } on-error={}

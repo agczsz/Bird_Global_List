@@ -405,7 +405,9 @@
 :do { add list=MU address=102.200.24.0/21 } on-error={}
 :do { add list=MU address=102.200.32.0/19 } on-error={}
 :do { add list=MU address=102.200.64.0/19 } on-error={}
-:do { add list=MU address=102.200.96.0/20 } on-error={}
+:do { add list=MU address=102.200.96.0/21 } on-error={}
+:do { add list=MU address=102.200.104.0/22 } on-error={}
+:do { add list=MU address=102.200.108.0/22 } on-error={}
 :do { add list=MU address=102.200.124.0/23 } on-error={}
 :do { add list=MU address=102.200.212.0/22 } on-error={}
 :do { add list=MU address=102.202.140.0/22 } on-error={}

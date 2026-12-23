@@ -880,7 +880,8 @@
 :do { add list=IR address=2a05:9080:6::/48 } on-error={}
 :do { add list=IR address=2a05:9080:7::/48 } on-error={}
 :do { add list=IR address=2a05:9080:8::/45 } on-error={}
-:do { add list=IR address=2a05:9080:10::/47 } on-error={}
+:do { add list=IR address=2a05:9080:10::/48 } on-error={}
+:do { add list=IR address=2a05:9080:11::/48 } on-error={}
 :do { add list=IR address=2a05:9080:12::/48 } on-error={}
 :do { add list=IR address=2a05:9080:13::/48 } on-error={}
 :do { add list=IR address=2a05:9080:14::/48 } on-error={}

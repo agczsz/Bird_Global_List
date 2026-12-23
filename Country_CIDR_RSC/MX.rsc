@@ -4820,8 +4820,7 @@
 :do { add list=MX address=148.239.74.0/24 } on-error={}
 :do { add list=MX address=148.239.75.0/24 } on-error={}
 :do { add list=MX address=148.239.76.0/22 } on-error={}
-:do { add list=MX address=148.239.80.0/24 } on-error={}
-:do { add list=MX address=148.239.81.0/24 } on-error={}
+:do { add list=MX address=148.239.80.0/23 } on-error={}
 :do { add list=MX address=148.239.82.0/24 } on-error={}
 :do { add list=MX address=148.239.83.0/24 } on-error={}
 :do { add list=MX address=148.239.84.0/24 } on-error={}
@@ -5322,7 +5321,8 @@
 :do { add list=MX address=154.26.24.12/32 } on-error={}
 :do { add list=MX address=154.26.24.239/32 } on-error={}
 :do { add list=MX address=154.26.26.143/32 } on-error={}
-:do { add list=MX address=154.27.192.0/23 } on-error={}
+:do { add list=MX address=154.27.192.0/24 } on-error={}
+:do { add list=MX address=154.27.193.0/24 } on-error={}
 :do { add list=MX address=154.27.194.0/24 } on-error={}
 :do { add list=MX address=154.27.195.0/30 } on-error={}
 :do { add list=MX address=154.27.195.4/31 } on-error={}

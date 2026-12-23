@@ -2252,7 +2252,10 @@
 :do { add list=LU address=2a12:4946:5a81::/48 } on-error={}
 :do { add list=LU address=2a12:4946:5a82::/47 } on-error={}
 :do { add list=LU address=2a12:4946:5a84::/46 } on-error={}
-:do { add list=LU address=2a12:4946:5a88::/45 } on-error={}
+:do { add list=LU address=2a12:4946:5a88::/46 } on-error={}
+:do { add list=LU address=2a12:4946:5a8c::/47 } on-error={}
+:do { add list=LU address=2a12:4946:5a8e::/48 } on-error={}
+:do { add list=LU address=2a12:4946:5a8f::/48 } on-error={}
 :do { add list=LU address=2a12:4946:5a90::/44 } on-error={}
 :do { add list=LU address=2a12:4946:5aa0::/43 } on-error={}
 :do { add list=LU address=2a12:4946:5ac0::/42 } on-error={}

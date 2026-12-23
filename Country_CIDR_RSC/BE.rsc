@@ -5878,7 +5878,8 @@
 :do { add list=BE address=150.171.80.28/30 } on-error={}
 :do { add list=BE address=150.171.80.48/30 } on-error={}
 :do { add list=BE address=150.228.116.0/23 } on-error={}
-:do { add list=BE address=150.237.118.0/23 } on-error={}
+:do { add list=BE address=150.237.118.0/24 } on-error={}
+:do { add list=BE address=150.237.119.0/24 } on-error={}
 :do { add list=BE address=150.251.0.0/24 } on-error={}
 :do { add list=BE address=150.251.3.0/24 } on-error={}
 :do { add list=BE address=150.251.4.0/24 } on-error={}

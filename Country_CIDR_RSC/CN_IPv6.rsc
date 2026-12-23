@@ -281,7 +281,9 @@
 :do { add list=CN address=2001:250:1600::/39 } on-error={}
 :do { add list=CN address=2001:250:1800::/38 } on-error={}
 :do { add list=CN address=2001:250:1c00::/45 } on-error={}
-:do { add list=CN address=2001:250:1c08::/46 } on-error={}
+:do { add list=CN address=2001:250:1c08::/47 } on-error={}
+:do { add list=CN address=2001:250:1c0a::/48 } on-error={}
+:do { add list=CN address=2001:250:1c0b::/48 } on-error={}
 :do { add list=CN address=2001:250:1c0c::/48 } on-error={}
 :do { add list=CN address=2001:250:1c0d::/48 } on-error={}
 :do { add list=CN address=2001:250:1c0e::/47 } on-error={}
@@ -5768,7 +5770,11 @@
 :do { add list=CN address=2001:dc7:fe00::/40 } on-error={}
 :do { add list=CN address=2001:dc7:ff00::/41 } on-error={}
 :do { add list=CN address=2001:dc7:ff80::/42 } on-error={}
-:do { add list=CN address=2001:dc7:ffc0::/44 } on-error={}
+:do { add list=CN address=2001:dc7:ffc0::/47 } on-error={}
+:do { add list=CN address=2001:dc7:ffc2::/48 } on-error={}
+:do { add list=CN address=2001:dc7:ffc3::/48 } on-error={}
+:do { add list=CN address=2001:dc7:ffc4::/46 } on-error={}
+:do { add list=CN address=2001:dc7:ffc8::/45 } on-error={}
 :do { add list=CN address=2001:dc7:ffd0::/47 } on-error={}
 :do { add list=CN address=2001:dc7:ffd2::/47 } on-error={}
 :do { add list=CN address=2001:dc7:ffd4::/46 } on-error={}

@@ -5720,7 +5720,8 @@
 :do { add list=RO address=2a12:5700::/29 } on-error={}
 :do { add list=RO address=2a12:5842:2280::/48 } on-error={}
 :do { add list=RO address=2a12:5842:2410::/44 } on-error={}
-:do { add list=RO address=2a12:5842:4000::/35 } on-error={}
+:do { add list=RO address=2a12:5842:4000::/36 } on-error={}
+:do { add list=RO address=2a12:5842:5000::/36 } on-error={}
 :do { add list=RO address=2a12:5842:6000::/36 } on-error={}
 :do { add list=RO address=2a12:5842:8000::/35 } on-error={}
 :do { add list=RO address=2a12:5842:c000::/35 } on-error={}

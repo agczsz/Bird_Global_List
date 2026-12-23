@@ -7267,8 +7267,7 @@
 :do { add list=IN address=2401:4900:e120::/44 } on-error={}
 :do { add list=IN address=2401:4900:e130::/44 } on-error={}
 :do { add list=IN address=2401:4900:e140::/42 } on-error={}
-:do { add list=IN address=2401:4900:e180::/42 } on-error={}
-:do { add list=IN address=2401:4900:e1c0::/42 } on-error={}
+:do { add list=IN address=2401:4900:e180::/41 } on-error={}
 :do { add list=IN address=2401:4900:e200::/39 } on-error={}
 :do { add list=IN address=2401:4900:e400::/38 } on-error={}
 :do { add list=IN address=2401:4900:e800::/43 } on-error={}
@@ -24864,10 +24863,7 @@
 :do { add list=IN address=2a0b:4e07:5e0::/44 } on-error={}
 :do { add list=IN address=2a0b:4e07:600::/39 } on-error={}
 :do { add list=IN address=2a0b:4e07:b1e::/48 } on-error={}
-:do { add list=IN address=2a0b:4e07:b90::/47 } on-error={}
-:do { add list=IN address=2a0b:4e07:b92::/47 } on-error={}
-:do { add list=IN address=2a0b:4e07:b94::/46 } on-error={}
-:do { add list=IN address=2a0b:4e07:b98::/45 } on-error={}
+:do { add list=IN address=2a0b:4e07:b90::/44 } on-error={}
 :do { add list=IN address=2a0b:4e07:bec::/47 } on-error={}
 :do { add list=IN address=2a0b:4e07:1800::/38 } on-error={}
 :do { add list=IN address=2a0b:4e07:1c00::/47 } on-error={}

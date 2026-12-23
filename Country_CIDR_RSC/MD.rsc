@@ -690,8 +690,7 @@
 :do { add list=MD address=188.214.144.0/23 } on-error={}
 :do { add list=MD address=188.214.146.0/23 } on-error={}
 :do { add list=MD address=188.214.200.0/21 } on-error={}
-:do { add list=MD address=188.214.230.0/24 } on-error={}
-:do { add list=MD address=188.214.231.0/24 } on-error={}
+:do { add list=MD address=188.214.230.0/23 } on-error={}
 :do { add list=MD address=188.215.252.0/22 } on-error={}
 :do { add list=MD address=188.237.0.0/16 } on-error={}
 :do { add list=MD address=188.244.16.0/20 } on-error={}

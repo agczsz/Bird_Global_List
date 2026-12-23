@@ -115,9 +115,7 @@
 :do { add list=PE address=8.243.113.64/26 } on-error={}
 :do { add list=PE address=8.243.113.128/25 } on-error={}
 :do { add list=PE address=8.243.114.0/23 } on-error={}
-:do { add list=PE address=8.243.116.0/24 } on-error={}
-:do { add list=PE address=8.243.117.0/24 } on-error={}
-:do { add list=PE address=8.243.118.0/23 } on-error={}
+:do { add list=PE address=8.243.116.0/22 } on-error={}
 :do { add list=PE address=8.243.120.0/22 } on-error={}
 :do { add list=PE address=8.243.124.0/23 } on-error={}
 :do { add list=PE address=8.243.126.0/24 } on-error={}

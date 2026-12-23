@@ -146,8 +146,7 @@
 :do { add list=TH address=14.137.166.0/23 } on-error={}
 :do { add list=TH address=14.207.0.0/24 } on-error={}
 :do { add list=TH address=14.207.1.0/24 } on-error={}
-:do { add list=TH address=14.207.2.0/24 } on-error={}
-:do { add list=TH address=14.207.3.0/24 } on-error={}
+:do { add list=TH address=14.207.2.0/23 } on-error={}
 :do { add list=TH address=14.207.4.0/24 } on-error={}
 :do { add list=TH address=14.207.5.0/24 } on-error={}
 :do { add list=TH address=14.207.6.0/24 } on-error={}
