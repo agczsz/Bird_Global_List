@@ -39178,8 +39178,7 @@
 :do { add list=FR address=2a02:26f0:82::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:a5::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:a6::/47 } on-error={}
-:do { add list=FR address=2a02:26f0:124::/48 } on-error={}
-:do { add list=FR address=2a02:26f0:125::/48 } on-error={}
+:do { add list=FR address=2a02:26f0:124::/47 } on-error={}
 :do { add list=FR address=2a02:26f0:680::/48 } on-error={}
 :do { add list=FR address=2a02:26f0:c80::/64 } on-error={}
 :do { add list=FR address=2a02:26f0:d80:200::/64 } on-error={}
@@ -49250,9 +49249,7 @@
 :do { add list=FR address=2a13:c7c4::/30 } on-error={}
 :do { add list=FR address=2a13:c880::/29 } on-error={}
 :do { add list=FR address=2a13:c8c4:2400::/44 } on-error={}
-:do { add list=FR address=2a13:c8c4:f400::/41 } on-error={}
-:do { add list=FR address=2a13:c8c4:f480::/42 } on-error={}
-:do { add list=FR address=2a13:c8c4:f4c0::/42 } on-error={}
+:do { add list=FR address=2a13:c8c4:f400::/40 } on-error={}
 :do { add list=FR address=2a13:c8c4:fc07::/48 } on-error={}
 :do { add list=FR address=2a13:c8c4:fc20::/48 } on-error={}
 :do { add list=FR address=2a13:c8c4:fc22::/47 } on-error={}

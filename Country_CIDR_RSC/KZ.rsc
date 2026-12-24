@@ -31,7 +31,8 @@
 :do { add list=KZ address=5.35.104.0/21 } on-error={}
 :do { add list=KZ address=5.39.253.0/24 } on-error={}
 :do { add list=KZ address=5.42.222.0/24 } on-error={}
-:do { add list=KZ address=5.59.0.0/22 } on-error={}
+:do { add list=KZ address=5.59.0.0/23 } on-error={}
+:do { add list=KZ address=5.59.2.0/23 } on-error={}
 :do { add list=KZ address=5.59.40.0/22 } on-error={}
 :do { add list=KZ address=5.59.57.0/24 } on-error={}
 :do { add list=KZ address=5.59.58.0/23 } on-error={}

@@ -28350,7 +28350,8 @@
 :do { add list=FR address=104.212.67.229/32 } on-error={}
 :do { add list=FR address=104.223.114.0/24 } on-error={}
 :do { add list=FR address=104.234.52.0/24 } on-error={}
-:do { add list=FR address=104.238.12.0/23 } on-error={}
+:do { add list=FR address=104.238.12.0/24 } on-error={}
+:do { add list=FR address=104.238.13.0/24 } on-error={}
 :do { add list=FR address=104.238.17.0/24 } on-error={}
 :do { add list=FR address=104.238.19.0/24 } on-error={}
 :do { add list=FR address=104.238.188.0/22 } on-error={}

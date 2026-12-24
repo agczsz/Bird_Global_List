@@ -4191,7 +4191,10 @@
 :do { add list=PT address=2a14:67c2:8f2::/48 } on-error={}
 :do { add list=PT address=2a14:67c3:41b::/48 } on-error={}
 :do { add list=PT address=2a14:6f44:14::/46 } on-error={}
-:do { add list=PT address=2a14:6f44:18::/45 } on-error={}
+:do { add list=PT address=2a14:6f44:18::/46 } on-error={}
+:do { add list=PT address=2a14:6f44:1c::/47 } on-error={}
+:do { add list=PT address=2a14:6f44:1e::/48 } on-error={}
+:do { add list=PT address=2a14:6f44:1f::/48 } on-error={}
 :do { add list=PT address=2a14:c380:2b:b100::/56 } on-error={}
 :do { add list=PT address=2a14:da80::/29 } on-error={}
 :do { add list=PT address=2c0f:1d00:0:10::34/128 } on-error={}

@@ -597,10 +597,7 @@
 :do { add list=TW address=2001:ac8:97::/48 } on-error={}
 :do { add list=TW address=2001:c08::/32 } on-error={}
 :do { add list=TW address=2001:c50::/32 } on-error={}
-:do { add list=TW address=2001:c58::/33 } on-error={}
-:do { add list=TW address=2001:c58:8000::/35 } on-error={}
-:do { add list=TW address=2001:c58:a000::/35 } on-error={}
-:do { add list=TW address=2001:c58:c000::/34 } on-error={}
+:do { add list=TW address=2001:c58::/32 } on-error={}
 :do { add list=TW address=2001:ca0::/32 } on-error={}
 :do { add list=TW address=2001:cd8::/32 } on-error={}
 :do { add list=TW address=2001:d40::/32 } on-error={}

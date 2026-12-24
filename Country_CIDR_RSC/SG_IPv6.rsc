@@ -43803,7 +43803,8 @@
 :do { add list=SG address=240d:c010:1ba:4000::/50 } on-error={}
 :do { add list=SG address=240d:c010:1ba:8000::/49 } on-error={}
 :do { add list=SG address=240d:c010:1bd::/48 } on-error={}
-:do { add list=SG address=240d:c010:1be::/47 } on-error={}
+:do { add list=SG address=240d:c010:1be::/48 } on-error={}
+:do { add list=SG address=240d:c010:1bf::/48 } on-error={}
 :do { add list=SG address=240d:c010:1c0:4::/62 } on-error={}
 :do { add list=SG address=240d:c010:1c0:8::/61 } on-error={}
 :do { add list=SG address=240d:c010:1c0:10::/60 } on-error={}

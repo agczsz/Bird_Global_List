@@ -2710,8 +2710,7 @@
 :do { add list=TR address=80.253.246.0/24 } on-error={}
 :do { add list=TR address=80.253.247.0/24 } on-error={}
 :do { add list=TR address=80.253.254.0/23 } on-error={}
-:do { add list=TR address=81.2.184.0/24 } on-error={}
-:do { add list=TR address=81.2.185.0/24 } on-error={}
+:do { add list=TR address=81.2.184.0/23 } on-error={}
 :do { add list=TR address=81.6.64.0/18 } on-error={}
 :do { add list=TR address=81.7.60.0/25 } on-error={}
 :do { add list=TR address=81.8.0.0/21 } on-error={}
@@ -7029,7 +7028,13 @@
 :do { add list=TR address=176.239.128.0/19 } on-error={}
 :do { add list=TR address=176.239.160.0/19 } on-error={}
 :do { add list=TR address=176.239.192.0/18 } on-error={}
-:do { add list=TR address=176.240.0.0/18 } on-error={}
+:do { add list=TR address=176.240.0.0/23 } on-error={}
+:do { add list=TR address=176.240.2.0/24 } on-error={}
+:do { add list=TR address=176.240.3.0/24 } on-error={}
+:do { add list=TR address=176.240.4.0/22 } on-error={}
+:do { add list=TR address=176.240.8.0/21 } on-error={}
+:do { add list=TR address=176.240.16.0/20 } on-error={}
+:do { add list=TR address=176.240.32.0/19 } on-error={}
 :do { add list=TR address=176.240.64.0/24 } on-error={}
 :do { add list=TR address=176.240.65.0/24 } on-error={}
 :do { add list=TR address=176.240.66.0/23 } on-error={}
@@ -7773,8 +7778,7 @@
 :do { add list=TR address=185.148.84.0/22 } on-error={}
 :do { add list=TR address=185.148.240.0/24 } on-error={}
 :do { add list=TR address=185.148.241.0/24 } on-error={}
-:do { add list=TR address=185.148.242.0/24 } on-error={}
-:do { add list=TR address=185.148.243.0/24 } on-error={}
+:do { add list=TR address=185.148.242.0/23 } on-error={}
 :do { add list=TR address=185.149.100.0/22 } on-error={}
 :do { add list=TR address=185.149.249.0/24 } on-error={}
 :do { add list=TR address=185.150.2.0/24 } on-error={}

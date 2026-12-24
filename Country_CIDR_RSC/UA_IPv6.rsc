@@ -1985,10 +1985,7 @@
 :do { add list=UA address=2a00:fc00:e002::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e003::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e004::/46 } on-error={}
-:do { add list=UA address=2a00:fc00:e008::/48 } on-error={}
-:do { add list=UA address=2a00:fc00:e009::/48 } on-error={}
-:do { add list=UA address=2a00:fc00:e00a::/47 } on-error={}
-:do { add list=UA address=2a00:fc00:e00c::/46 } on-error={}
+:do { add list=UA address=2a00:fc00:e008::/45 } on-error={}
 :do { add list=UA address=2a00:fc00:e010::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e011::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e012::/47 } on-error={}

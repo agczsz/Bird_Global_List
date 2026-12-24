@@ -808,7 +808,10 @@
 :do { add list=SA address=77.240.132.0/22 } on-error={}
 :do { add list=SA address=77.240.136.0/21 } on-error={}
 :do { add list=SA address=77.247.32.0/19 } on-error={}
-:do { add list=SA address=78.40.16.0/21 } on-error={}
+:do { add list=SA address=78.40.16.0/24 } on-error={}
+:do { add list=SA address=78.40.17.0/24 } on-error={}
+:do { add list=SA address=78.40.18.0/23 } on-error={}
+:do { add list=SA address=78.40.20.0/22 } on-error={}
 :do { add list=SA address=78.93.0.0/19 } on-error={}
 :do { add list=SA address=78.93.32.0/21 } on-error={}
 :do { add list=SA address=78.93.40.0/23 } on-error={}

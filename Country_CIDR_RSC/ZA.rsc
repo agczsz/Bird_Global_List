@@ -8781,9 +8781,7 @@
 :do { add list=ZA address=156.247.0.0/24 } on-error={}
 :do { add list=ZA address=156.253.128.0/24 } on-error={}
 :do { add list=ZA address=156.253.131.0/24 } on-error={}
-:do { add list=ZA address=156.253.132.0/23 } on-error={}
-:do { add list=ZA address=156.253.134.0/24 } on-error={}
-:do { add list=ZA address=156.253.135.0/24 } on-error={}
+:do { add list=ZA address=156.253.132.0/22 } on-error={}
 :do { add list=ZA address=156.253.136.0/21 } on-error={}
 :do { add list=ZA address=156.253.160.0/22 } on-error={}
 :do { add list=ZA address=156.253.164.0/23 } on-error={}

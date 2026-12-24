@@ -4197,7 +4197,14 @@
 :do { add list=DK address=2a0e:8f02:f034::/48 } on-error={}
 :do { add list=DK address=2a0e:8f02:f059::/48 } on-error={}
 :do { add list=DK address=2a0e:97c0:ae0::/44 } on-error={}
-:do { add list=DK address=2a0e:a780::/29 } on-error={}
+:do { add list=DK address=2a0e:a780::/32 } on-error={}
+:do { add list=DK address=2a0e:a781::/32 } on-error={}
+:do { add list=DK address=2a0e:a782::/32 } on-error={}
+:do { add list=DK address=2a0e:a783::/32 } on-error={}
+:do { add list=DK address=2a0e:a784::/32 } on-error={}
+:do { add list=DK address=2a0e:a785::/32 } on-error={}
+:do { add list=DK address=2a0e:a786::/32 } on-error={}
+:do { add list=DK address=2a0e:a787::/32 } on-error={}
 :do { add list=DK address=2a0e:acc0:ac48::/48 } on-error={}
 :do { add list=DK address=2a0e:b107:127::/48 } on-error={}
 :do { add list=DK address=2a0e:b107:990::/44 } on-error={}

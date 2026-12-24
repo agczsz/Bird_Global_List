@@ -1469,7 +1469,10 @@
 :do { add list=EE address=2a07:e000:43:8000::/49 } on-error={}
 :do { add list=EE address=2a07:e000:44::/48 } on-error={}
 :do { add list=EE address=2a07:e000:47::/48 } on-error={}
-:do { add list=EE address=2a07:e000:48::/45 } on-error={}
+:do { add list=EE address=2a07:e000:48::/48 } on-error={}
+:do { add list=EE address=2a07:e000:49::/48 } on-error={}
+:do { add list=EE address=2a07:e000:4a::/47 } on-error={}
+:do { add list=EE address=2a07:e000:4c::/46 } on-error={}
 :do { add list=EE address=2a07:e000:50::/44 } on-error={}
 :do { add list=EE address=2a07:e000:60::/43 } on-error={}
 :do { add list=EE address=2a07:e000:80::/41 } on-error={}

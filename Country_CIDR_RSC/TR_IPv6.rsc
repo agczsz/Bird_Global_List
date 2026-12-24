@@ -5387,14 +5387,11 @@
 :do { add list=TR address=2a14:d700::/29 } on-error={}
 :do { add list=TR address=2a14:db80::/46 } on-error={}
 :do { add list=TR address=2a14:db80:5::/48 } on-error={}
-:do { add list=TR address=2a14:db80:6::/48 } on-error={}
-:do { add list=TR address=2a14:db80:7::/48 } on-error={}
+:do { add list=TR address=2a14:db80:6::/47 } on-error={}
 :do { add list=TR address=2a14:db80:8::/45 } on-error={}
 :do { add list=TR address=2a14:db80:11::/48 } on-error={}
 :do { add list=TR address=2a14:db80:12::/47 } on-error={}
-:do { add list=TR address=2a14:db80:14::/47 } on-error={}
-:do { add list=TR address=2a14:db80:16::/48 } on-error={}
-:do { add list=TR address=2a14:db80:17::/48 } on-error={}
+:do { add list=TR address=2a14:db80:14::/46 } on-error={}
 :do { add list=TR address=2a14:db80:18::/45 } on-error={}
 :do { add list=TR address=2a14:db80:20::/43 } on-error={}
 :do { add list=TR address=2a14:db80:40::/42 } on-error={}

@@ -9,7 +9,11 @@
 :do { add list=CM address=2001:4268:20::/43 } on-error={}
 :do { add list=CM address=2001:4268:40::/42 } on-error={}
 :do { add list=CM address=2001:4268:80::/41 } on-error={}
-:do { add list=CM address=2001:4268:100::/40 } on-error={}
+:do { add list=CM address=2001:4268:100::/43 } on-error={}
+:do { add list=CM address=2001:4268:120::/44 } on-error={}
+:do { add list=CM address=2001:4268:130::/44 } on-error={}
+:do { add list=CM address=2001:4268:140::/42 } on-error={}
+:do { add list=CM address=2001:4268:180::/41 } on-error={}
 :do { add list=CM address=2001:4268:200::/48 } on-error={}
 :do { add list=CM address=2001:4268:201::/48 } on-error={}
 :do { add list=CM address=2001:4268:202::/47 } on-error={}

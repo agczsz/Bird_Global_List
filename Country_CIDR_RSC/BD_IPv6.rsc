@@ -1806,7 +1806,10 @@
 :do { add list=BD address=2401:14c0:14::/48 } on-error={}
 :do { add list=BD address=2401:14c0:15::/48 } on-error={}
 :do { add list=BD address=2401:14c0:16::/47 } on-error={}
-:do { add list=BD address=2401:14c0:18::/45 } on-error={}
+:do { add list=BD address=2401:14c0:18::/48 } on-error={}
+:do { add list=BD address=2401:14c0:19::/48 } on-error={}
+:do { add list=BD address=2401:14c0:1a::/47 } on-error={}
+:do { add list=BD address=2401:14c0:1c::/46 } on-error={}
 :do { add list=BD address=2401:14c0:20::/45 } on-error={}
 :do { add list=BD address=2401:14c0:28::/47 } on-error={}
 :do { add list=BD address=2401:14c0:2a::/48 } on-error={}

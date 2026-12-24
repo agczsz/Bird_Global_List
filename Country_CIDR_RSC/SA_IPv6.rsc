@@ -2451,7 +2451,8 @@
 :do { add list=SA address=2a0f:85c1:d01:fff8::/62 } on-error={}
 :do { add list=SA address=2a0f:85c1:d01:fffc::/63 } on-error={}
 :do { add list=SA address=2a0f:85c1:d01:fffe::/64 } on-error={}
-:do { add list=SA address=2a0f:85c1:d02::/47 } on-error={}
+:do { add list=SA address=2a0f:85c1:d02::/48 } on-error={}
+:do { add list=SA address=2a0f:85c1:d03::/48 } on-error={}
 :do { add list=SA address=2a0f:85c1:d04::/48 } on-error={}
 :do { add list=SA address=2a0f:85c1:d05::/48 } on-error={}
 :do { add list=SA address=2a0f:85c1:d06::/47 } on-error={}

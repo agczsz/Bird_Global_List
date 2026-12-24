@@ -1664,8 +1664,7 @@
 :do { add list=PE address=2803:ff50:100::/40 } on-error={}
 :do { add list=PE address=2803:ff50:200::/39 } on-error={}
 :do { add list=PE address=2803:ff50:400::/39 } on-error={}
-:do { add list=PE address=2803:ff50:600::/40 } on-error={}
-:do { add list=PE address=2803:ff50:700::/40 } on-error={}
+:do { add list=PE address=2803:ff50:600::/39 } on-error={}
 :do { add list=PE address=2803:ff50:800::/37 } on-error={}
 :do { add list=PE address=2803:ff50:1000::/36 } on-error={}
 :do { add list=PE address=2803:ff50:2000::/35 } on-error={}

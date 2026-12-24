@@ -7382,7 +7382,8 @@
 :do { add list=MX address=181.191.190.0/23 } on-error={}
 :do { add list=MX address=181.191.244.0/22 } on-error={}
 :do { add list=MX address=181.191.248.0/21 } on-error={}
-:do { add list=MX address=181.199.192.0/23 } on-error={}
+:do { add list=MX address=181.199.192.0/24 } on-error={}
+:do { add list=MX address=181.199.193.0/24 } on-error={}
 :do { add list=MX address=181.199.194.0/24 } on-error={}
 :do { add list=MX address=181.199.195.0/24 } on-error={}
 :do { add list=MX address=181.199.196.0/24 } on-error={}

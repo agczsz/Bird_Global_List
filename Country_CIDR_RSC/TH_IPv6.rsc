@@ -172,8 +172,7 @@
 :do { add list=TH address=2001:3c8:c100::/45 } on-error={}
 :do { add list=TH address=2001:3c8:c108::/48 } on-error={}
 :do { add list=TH address=2001:3c8:c109::/48 } on-error={}
-:do { add list=TH address=2001:3c8:c10a::/48 } on-error={}
-:do { add list=TH address=2001:3c8:c10b::/48 } on-error={}
+:do { add list=TH address=2001:3c8:c10a::/47 } on-error={}
 :do { add list=TH address=2001:3c8:c10c::/46 } on-error={}
 :do { add list=TH address=2001:3c8:c110::/44 } on-error={}
 :do { add list=TH address=2001:3c8:c120::/43 } on-error={}
