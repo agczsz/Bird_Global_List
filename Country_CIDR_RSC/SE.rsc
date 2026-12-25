@@ -10184,7 +10184,13 @@
 :do { add list=SE address=80.225.56.0/21 } on-error={}
 :do { add list=SE address=80.225.102.0/23 } on-error={}
 :do { add list=SE address=80.225.120.0/21 } on-error={}
-:do { add list=SE address=80.225.128.0/19 } on-error={}
+:do { add list=SE address=80.225.128.0/21 } on-error={}
+:do { add list=SE address=80.225.136.0/22 } on-error={}
+:do { add list=SE address=80.225.140.0/23 } on-error={}
+:do { add list=SE address=80.225.142.0/23 } on-error={}
+:do { add list=SE address=80.225.144.0/22 } on-error={}
+:do { add list=SE address=80.225.148.0/22 } on-error={}
+:do { add list=SE address=80.225.152.0/21 } on-error={}
 :do { add list=SE address=80.225.180.0/22 } on-error={}
 :do { add list=SE address=80.231.30.0/23 } on-error={}
 :do { add list=SE address=80.231.89.2/32 } on-error={}

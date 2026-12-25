@@ -3324,8 +3324,7 @@
 :do { add list=KR address=2a01:ce9f::/36 } on-error={}
 :do { add list=KR address=2a02:2d8:0:1ee::/64 } on-error={}
 :do { add list=KR address=2a02:56f:ff10::/48 } on-error={}
-:do { add list=KR address=2a02:26f7:166::/48 } on-error={}
-:do { add list=KR address=2a02:26f7:167::/48 } on-error={}
+:do { add list=KR address=2a02:26f7:166::/47 } on-error={}
 :do { add list=KR address=2a02:26f7:c3c0::/48 } on-error={}
 :do { add list=KR address=2a02:26f7:c3c1:4000::/64 } on-error={}
 :do { add list=KR address=2a02:26f7:c3c2::/53 } on-error={}

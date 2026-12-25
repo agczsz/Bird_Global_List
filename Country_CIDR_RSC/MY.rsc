@@ -4722,7 +4722,13 @@
 :do { add list=MY address=203.112.242.0/23 } on-error={}
 :do { add list=MY address=203.112.244.0/22 } on-error={}
 :do { add list=MY address=203.112.248.0/21 } on-error={}
-:do { add list=MY address=203.115.192.0/18 } on-error={}
+:do { add list=MY address=203.115.192.0/21 } on-error={}
+:do { add list=MY address=203.115.200.0/22 } on-error={}
+:do { add list=MY address=203.115.204.0/23 } on-error={}
+:do { add list=MY address=203.115.206.0/24 } on-error={}
+:do { add list=MY address=203.115.207.0/24 } on-error={}
+:do { add list=MY address=203.115.208.0/20 } on-error={}
+:do { add list=MY address=203.115.224.0/19 } on-error={}
 :do { add list=MY address=203.119.57.0/24 } on-error={}
 :do { add list=MY address=203.121.0.0/21 } on-error={}
 :do { add list=MY address=203.121.8.0/23 } on-error={}

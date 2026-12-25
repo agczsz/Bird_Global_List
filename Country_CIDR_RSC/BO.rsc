@@ -381,7 +381,8 @@
 :do { add list=BO address=190.14.101.0/24 } on-error={}
 :do { add list=BO address=190.14.102.0/24 } on-error={}
 :do { add list=BO address=190.14.103.0/24 } on-error={}
-:do { add list=BO address=190.14.104.0/23 } on-error={}
+:do { add list=BO address=190.14.104.0/24 } on-error={}
+:do { add list=BO address=190.14.105.0/24 } on-error={}
 :do { add list=BO address=190.14.106.0/24 } on-error={}
 :do { add list=BO address=190.14.107.0/24 } on-error={}
 :do { add list=BO address=190.14.108.0/23 } on-error={}

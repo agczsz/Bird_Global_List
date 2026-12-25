@@ -6903,8 +6903,7 @@
 :do { add list=RU address=2a01:a280::/46 } on-error={}
 :do { add list=RU address=2a01:a280:4::/48 } on-error={}
 :do { add list=RU address=2a01:a280:5::/48 } on-error={}
-:do { add list=RU address=2a01:a280:6::/48 } on-error={}
-:do { add list=RU address=2a01:a280:7::/48 } on-error={}
+:do { add list=RU address=2a01:a280:6::/47 } on-error={}
 :do { add list=RU address=2a01:a280:8::/45 } on-error={}
 :do { add list=RU address=2a01:a280:10::/44 } on-error={}
 :do { add list=RU address=2a01:a280:20::/43 } on-error={}

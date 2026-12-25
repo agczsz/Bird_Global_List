@@ -9480,8 +9480,7 @@
 :do { add list=ZA address=165.90.32.0/21 } on-error={}
 :do { add list=ZA address=165.90.40.0/24 } on-error={}
 :do { add list=ZA address=165.90.41.0/24 } on-error={}
-:do { add list=ZA address=165.90.42.0/24 } on-error={}
-:do { add list=ZA address=165.90.43.0/24 } on-error={}
+:do { add list=ZA address=165.90.42.0/23 } on-error={}
 :do { add list=ZA address=165.90.44.0/22 } on-error={}
 :do { add list=ZA address=165.90.48.0/20 } on-error={}
 :do { add list=ZA address=165.90.192.0/20 } on-error={}
@@ -11172,7 +11171,8 @@
 :do { add list=ZA address=196.10.64.0/20 } on-error={}
 :do { add list=ZA address=196.10.80.0/21 } on-error={}
 :do { add list=ZA address=196.10.88.0/23 } on-error={}
-:do { add list=ZA address=196.10.90.0/23 } on-error={}
+:do { add list=ZA address=196.10.90.0/24 } on-error={}
+:do { add list=ZA address=196.10.91.0/24 } on-error={}
 :do { add list=ZA address=196.10.93.0/24 } on-error={}
 :do { add list=ZA address=196.10.94.0/23 } on-error={}
 :do { add list=ZA address=196.10.96.0/24 } on-error={}

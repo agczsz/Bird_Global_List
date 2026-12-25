@@ -3624,7 +3624,8 @@
 :do { add list=BG address=94.236.200.0/23 } on-error={}
 :do { add list=BG address=94.236.202.0/24 } on-error={}
 :do { add list=BG address=94.236.203.0/24 } on-error={}
-:do { add list=BG address=94.236.204.0/23 } on-error={}
+:do { add list=BG address=94.236.204.0/24 } on-error={}
+:do { add list=BG address=94.236.205.0/24 } on-error={}
 :do { add list=BG address=94.236.206.0/23 } on-error={}
 :do { add list=BG address=94.236.208.0/21 } on-error={}
 :do { add list=BG address=94.236.216.0/21 } on-error={}

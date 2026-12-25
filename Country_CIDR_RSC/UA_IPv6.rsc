@@ -1985,7 +1985,10 @@
 :do { add list=UA address=2a00:fc00:e002::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e003::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e004::/46 } on-error={}
-:do { add list=UA address=2a00:fc00:e008::/45 } on-error={}
+:do { add list=UA address=2a00:fc00:e008::/48 } on-error={}
+:do { add list=UA address=2a00:fc00:e009::/48 } on-error={}
+:do { add list=UA address=2a00:fc00:e00a::/47 } on-error={}
+:do { add list=UA address=2a00:fc00:e00c::/46 } on-error={}
 :do { add list=UA address=2a00:fc00:e010::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e011::/48 } on-error={}
 :do { add list=UA address=2a00:fc00:e012::/47 } on-error={}
@@ -3348,7 +3351,11 @@
 :do { add list=UA address=2a03:7380:7300::/41 } on-error={}
 :do { add list=UA address=2a03:7380:7380::/42 } on-error={}
 :do { add list=UA address=2a03:7380:73c0::/42 } on-error={}
-:do { add list=UA address=2a03:7380:7400::/38 } on-error={}
+:do { add list=UA address=2a03:7380:7400::/42 } on-error={}
+:do { add list=UA address=2a03:7380:7440::/42 } on-error={}
+:do { add list=UA address=2a03:7380:7480::/41 } on-error={}
+:do { add list=UA address=2a03:7380:7500::/40 } on-error={}
+:do { add list=UA address=2a03:7380:7600::/39 } on-error={}
 :do { add list=UA address=2a03:7380:7800::/37 } on-error={}
 :do { add list=UA address=2a03:7380:8000::/33 } on-error={}
 :do { add list=UA address=2a03:7720::/44 } on-error={}

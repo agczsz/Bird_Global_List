@@ -4396,7 +4396,11 @@
 :do { add list=NL address=2001:678:148c::/48 } on-error={}
 :do { add list=NL address=2001:678:148d::/48 } on-error={}
 :do { add list=NL address=2001:678:148e::/47 } on-error={}
-:do { add list=NL address=2001:678:1490::/44 } on-error={}
+:do { add list=NL address=2001:678:1490::/45 } on-error={}
+:do { add list=NL address=2001:678:1498::/46 } on-error={}
+:do { add list=NL address=2001:678:149c::/48 } on-error={}
+:do { add list=NL address=2001:678:149d::/48 } on-error={}
+:do { add list=NL address=2001:678:149e::/47 } on-error={}
 :do { add list=NL address=2001:678:14a0::/43 } on-error={}
 :do { add list=NL address=2001:678:14c0::/42 } on-error={}
 :do { add list=NL address=2001:678:1500::/40 } on-error={}

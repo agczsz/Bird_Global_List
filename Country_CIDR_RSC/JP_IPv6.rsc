@@ -23525,7 +23525,9 @@
 :do { add list=JP address=2401:d20:1018::/45 } on-error={}
 :do { add list=JP address=2401:d20:1020::/45 } on-error={}
 :do { add list=JP address=2401:d20:1028::/45 } on-error={}
-:do { add list=JP address=2401:d20:1030::/44 } on-error={}
+:do { add list=JP address=2401:d20:1030::/46 } on-error={}
+:do { add list=JP address=2401:d20:1034::/46 } on-error={}
+:do { add list=JP address=2401:d20:1038::/45 } on-error={}
 :do { add list=JP address=2401:d20:1040::/42 } on-error={}
 :do { add list=JP address=2401:d20:1080::/41 } on-error={}
 :do { add list=JP address=2401:d20:1100::/40 } on-error={}

@@ -3045,9 +3045,7 @@
 :do { add list=IR address=185.4.1.0/24 } on-error={}
 :do { add list=IR address=185.4.2.0/23 } on-error={}
 :do { add list=IR address=185.4.16.0/22 } on-error={}
-:do { add list=IR address=185.4.28.0/24 } on-error={}
-:do { add list=IR address=185.4.29.0/24 } on-error={}
-:do { add list=IR address=185.4.30.0/23 } on-error={}
+:do { add list=IR address=185.4.28.0/22 } on-error={}
 :do { add list=IR address=185.4.104.0/22 } on-error={}
 :do { add list=IR address=185.5.156.0/22 } on-error={}
 :do { add list=IR address=185.5.213.0/24 } on-error={}

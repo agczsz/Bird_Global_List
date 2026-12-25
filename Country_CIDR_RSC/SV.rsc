@@ -383,7 +383,8 @@
 :do { add list=SV address=179.238.182.0/23 } on-error={}
 :do { add list=SV address=181.78.60.0/23 } on-error={}
 :do { add list=SV address=181.78.98.0/23 } on-error={}
-:do { add list=SV address=181.79.178.0/23 } on-error={}
+:do { add list=SV address=181.79.178.0/24 } on-error={}
+:do { add list=SV address=181.79.179.0/24 } on-error={}
 :do { add list=SV address=181.79.193.0/24 } on-error={}
 :do { add list=SV address=181.79.196.0/24 } on-error={}
 :do { add list=SV address=181.79.198.0/24 } on-error={}

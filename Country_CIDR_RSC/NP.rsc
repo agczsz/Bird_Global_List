@@ -8,7 +8,8 @@
 :do { add list=NP address=36.0.4.0/22 } on-error={}
 :do { add list=NP address=36.50.148.0/23 } on-error={}
 :do { add list=NP address=36.252.0.0/15 } on-error={}
-:do { add list=NP address=38.54.70.0/23 } on-error={}
+:do { add list=NP address=38.54.70.0/24 } on-error={}
+:do { add list=NP address=38.54.71.0/24 } on-error={}
 :do { add list=NP address=38.253.67.0/24 } on-error={}
 :do { add list=NP address=43.109.184.0/24 } on-error={}
 :do { add list=NP address=43.152.13.0/24 } on-error={}

@@ -875,7 +875,9 @@
 :do { add list=QA address=2001:1a11:419::/48 } on-error={}
 :do { add list=QA address=2001:1a11:41a::/47 } on-error={}
 :do { add list=QA address=2001:1a11:41c::/46 } on-error={}
-:do { add list=QA address=2001:1a11:420::/46 } on-error={}
+:do { add list=QA address=2001:1a11:420::/48 } on-error={}
+:do { add list=QA address=2001:1a11:421::/48 } on-error={}
+:do { add list=QA address=2001:1a11:422::/47 } on-error={}
 :do { add list=QA address=2001:1a11:424::/48 } on-error={}
 :do { add list=QA address=2001:1a11:425::/48 } on-error={}
 :do { add list=QA address=2001:1a11:426::/48 } on-error={}

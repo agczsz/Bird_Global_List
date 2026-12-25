@@ -277,11 +277,13 @@
 :do { add list=DO address=2803:6ad0:8000::/33 } on-error={}
 :do { add list=DO address=2803:6b30::/32 } on-error={}
 :do { add list=DO address=2803:6cd0::/46 } on-error={}
-:do { add list=DO address=2803:6cd0:4::/48 } on-error={}
-:do { add list=DO address=2803:6cd0:5::/48 } on-error={}
+:do { add list=DO address=2803:6cd0:4::/47 } on-error={}
 :do { add list=DO address=2803:6cd0:6::/48 } on-error={}
 :do { add list=DO address=2803:6cd0:7::/48 } on-error={}
-:do { add list=DO address=2803:6cd0:8::/45 } on-error={}
+:do { add list=DO address=2803:6cd0:8::/48 } on-error={}
+:do { add list=DO address=2803:6cd0:9::/48 } on-error={}
+:do { add list=DO address=2803:6cd0:a::/47 } on-error={}
+:do { add list=DO address=2803:6cd0:c::/46 } on-error={}
 :do { add list=DO address=2803:6cd0:10::/44 } on-error={}
 :do { add list=DO address=2803:6cd0:20::/43 } on-error={}
 :do { add list=DO address=2803:6cd0:40::/42 } on-error={}

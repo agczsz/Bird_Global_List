@@ -3128,9 +3128,7 @@
 :do { add list=CA address=38.45.20.0/22 } on-error={}
 :do { add list=CA address=38.45.24.0/21 } on-error={}
 :do { add list=CA address=38.45.200.0/22 } on-error={}
-:do { add list=CA address=38.45.224.0/24 } on-error={}
-:do { add list=CA address=38.45.225.0/24 } on-error={}
-:do { add list=CA address=38.45.226.0/23 } on-error={}
+:do { add list=CA address=38.45.224.0/22 } on-error={}
 :do { add list=CA address=38.46.87.32/29 } on-error={}
 :do { add list=CA address=38.46.148.0/24 } on-error={}
 :do { add list=CA address=38.46.149.0/25 } on-error={}

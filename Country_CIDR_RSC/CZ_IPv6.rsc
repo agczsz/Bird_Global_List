@@ -9049,8 +9049,7 @@
 :do { add list=CZ address=2a13:c8c4:214d:e800::/53 } on-error={}
 :do { add list=CZ address=2a13:c8c4:214d:f000::/52 } on-error={}
 :do { add list=CZ address=2a13:c8c4:214e::/47 } on-error={}
-:do { add list=CZ address=2a13:c8c4:2150::/47 } on-error={}
-:do { add list=CZ address=2a13:c8c4:2152::/47 } on-error={}
+:do { add list=CZ address=2a13:c8c4:2150::/46 } on-error={}
 :do { add list=CZ address=2a13:c8c4:2154::/47 } on-error={}
 :do { add list=CZ address=2a13:c8c4:2157::/49 } on-error={}
 :do { add list=CZ address=2a13:c8c4:2157:8000::/52 } on-error={}

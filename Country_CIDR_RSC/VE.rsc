@@ -226,7 +226,8 @@
 :do { add list=VE address=38.172.56.0/24 } on-error={}
 :do { add list=VE address=38.172.57.0/24 } on-error={}
 :do { add list=VE address=38.172.58.0/23 } on-error={}
-:do { add list=VE address=38.172.138.0/23 } on-error={}
+:do { add list=VE address=38.172.138.0/24 } on-error={}
+:do { add list=VE address=38.172.139.0/24 } on-error={}
 :do { add list=VE address=38.172.160.0/20 } on-error={}
 :do { add list=VE address=38.172.176.0/21 } on-error={}
 :do { add list=VE address=38.172.184.0/24 } on-error={}

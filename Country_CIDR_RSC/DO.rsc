@@ -96,7 +96,9 @@
 :do { add list=DO address=38.75.209.0/24 } on-error={}
 :do { add list=DO address=38.76.68.0/24 } on-error={}
 :do { add list=DO address=38.76.152.0/22 } on-error={}
-:do { add list=DO address=38.76.156.0/22 } on-error={}
+:do { add list=DO address=38.76.156.0/24 } on-error={}
+:do { add list=DO address=38.76.157.0/24 } on-error={}
+:do { add list=DO address=38.76.158.0/23 } on-error={}
 :do { add list=DO address=38.76.250.0/23 } on-error={}
 :do { add list=DO address=38.78.150.0/24 } on-error={}
 :do { add list=DO address=38.78.202.0/24 } on-error={}

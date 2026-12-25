@@ -8268,9 +8268,7 @@
 :do { add list=ES address=91.233.196.0/24 } on-error={}
 :do { add list=ES address=91.233.197.0/24 } on-error={}
 :do { add list=ES address=91.235.40.0/23 } on-error={}
-:do { add list=ES address=91.235.48.0/23 } on-error={}
-:do { add list=ES address=91.235.50.0/24 } on-error={}
-:do { add list=ES address=91.235.51.0/24 } on-error={}
+:do { add list=ES address=91.235.48.0/22 } on-error={}
 :do { add list=ES address=91.235.108.0/22 } on-error={}
 :do { add list=ES address=91.235.182.0/24 } on-error={}
 :do { add list=ES address=91.236.59.0/24 } on-error={}

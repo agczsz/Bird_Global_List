@@ -77804,7 +77804,14 @@
 :do { add list=GB address=2a06:1281:70::/44 } on-error={}
 :do { add list=GB address=2a06:1281:a0::/43 } on-error={}
 :do { add list=GB address=2a06:1281:c0::/42 } on-error={}
-:do { add list=GB address=2a06:1281:100::/40 } on-error={}
+:do { add list=GB address=2a06:1281:100::/45 } on-error={}
+:do { add list=GB address=2a06:1281:108::/47 } on-error={}
+:do { add list=GB address=2a06:1281:10a::/47 } on-error={}
+:do { add list=GB address=2a06:1281:10c::/46 } on-error={}
+:do { add list=GB address=2a06:1281:110::/44 } on-error={}
+:do { add list=GB address=2a06:1281:120::/43 } on-error={}
+:do { add list=GB address=2a06:1281:140::/42 } on-error={}
+:do { add list=GB address=2a06:1281:180::/41 } on-error={}
 :do { add list=GB address=2a06:1281:200::/39 } on-error={}
 :do { add list=GB address=2a06:1281:400::/38 } on-error={}
 :do { add list=GB address=2a06:1281:800::/37 } on-error={}
@@ -95628,8 +95635,7 @@
 :do { add list=GB address=2a0f:cdc6:8000::/33 } on-error={}
 :do { add list=GB address=2a0f:cdc7::/32 } on-error={}
 :do { add list=GB address=2a0f:d400::/29 } on-error={}
-:do { add list=GB address=2a0f:d480::/32 } on-error={}
-:do { add list=GB address=2a0f:d481::/32 } on-error={}
+:do { add list=GB address=2a0f:d480::/31 } on-error={}
 :do { add list=GB address=2a0f:d482:e000::/38 } on-error={}
 :do { add list=GB address=2a0f:d482:e400::/39 } on-error={}
 :do { add list=GB address=2a0f:d482:e600::/40 } on-error={}
@@ -102711,8 +102717,7 @@
 :do { add list=GB address=2a12:6340::/29 } on-error={}
 :do { add list=GB address=2a12:6680::/29 } on-error={}
 :do { add list=GB address=2a12:6800::/29 } on-error={}
-:do { add list=GB address=2a12:6b80::/32 } on-error={}
-:do { add list=GB address=2a12:6b81::/32 } on-error={}
+:do { add list=GB address=2a12:6b80::/31 } on-error={}
 :do { add list=GB address=2a12:6b82:e500::/48 } on-error={}
 :do { add list=GB address=2a12:6b82:e502::/47 } on-error={}
 :do { add list=GB address=2a12:6b82:e504::/46 } on-error={}

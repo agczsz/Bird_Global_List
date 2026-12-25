@@ -32302,8 +32302,11 @@
 :do { add list=FR address=146.94.240.0/22 } on-error={}
 :do { add list=FR address=146.94.244.0/24 } on-error={}
 :do { add list=FR address=146.94.245.0/24 } on-error={}
-:do { add list=FR address=146.94.246.0/23 } on-error={}
-:do { add list=FR address=146.94.248.0/22 } on-error={}
+:do { add list=FR address=146.94.246.0/24 } on-error={}
+:do { add list=FR address=146.94.247.0/24 } on-error={}
+:do { add list=FR address=146.94.248.0/24 } on-error={}
+:do { add list=FR address=146.94.249.0/24 } on-error={}
+:do { add list=FR address=146.94.250.0/23 } on-error={}
 :do { add list=FR address=146.94.252.0/23 } on-error={}
 :do { add list=FR address=146.94.254.128/25 } on-error={}
 :do { add list=FR address=146.94.255.0/24 } on-error={}

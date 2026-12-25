@@ -5193,7 +5193,15 @@
 :do { add list=IE address=136.144.126.0/24 } on-error={}
 :do { add list=IE address=136.144.127.0/24 } on-error={}
 :do { add list=IE address=136.201.0.0/16 } on-error={}
-:do { add list=IE address=136.206.0.0/16 } on-error={}
+:do { add list=IE address=136.206.0.0/20 } on-error={}
+:do { add list=IE address=136.206.16.0/24 } on-error={}
+:do { add list=IE address=136.206.17.0/24 } on-error={}
+:do { add list=IE address=136.206.18.0/23 } on-error={}
+:do { add list=IE address=136.206.20.0/22 } on-error={}
+:do { add list=IE address=136.206.24.0/21 } on-error={}
+:do { add list=IE address=136.206.32.0/19 } on-error={}
+:do { add list=IE address=136.206.64.0/18 } on-error={}
+:do { add list=IE address=136.206.128.0/17 } on-error={}
 :do { add list=IE address=136.225.0.0/20 } on-error={}
 :do { add list=IE address=136.228.210.0/24 } on-error={}
 :do { add list=IE address=137.31.166.0/24 } on-error={}
