@@ -1,12 +1,11 @@
 /log info "Loading DO IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=DO address=2001:470:1d:aa::/64 } on-error={}
-:do { add list=DO address=2001:470:36:bc::/64 } on-error={}
-:do { add list=DO address=2001:470:36:1f2::/64 } on-error={}
 :do { add list=DO address=2001:470:1f13:6d5::/64 } on-error={}
 :do { add list=DO address=2001:470:1f2b:e::/64 } on-error={}
 :do { add list=DO address=2001:470:3840::/48 } on-error={}
 :do { add list=DO address=2001:470:791e::/48 } on-error={}
+:do { add list=DO address=2001:470:80ad::/48 } on-error={}
 :do { add list=DO address=2001:470:b886::/48 } on-error={}
 :do { add list=DO address=2001:470:b8a7::/48 } on-error={}
 :do { add list=DO address=2001:470:d802::/48 } on-error={}
@@ -21,6 +20,7 @@
 :do { add list=DO address=2001:470:da36::/48 } on-error={}
 :do { add list=DO address=2001:470:da98::/48 } on-error={}
 :do { add list=DO address=2001:470:dac2::/48 } on-error={}
+:do { add list=DO address=2001:470:e01c::/48 } on-error={}
 :do { add list=DO address=2001:470:e24f::/48 } on-error={}
 :do { add list=DO address=2001:1308::/32 } on-error={}
 :do { add list=DO address=2001:13e0::/32 } on-error={}
@@ -52,6 +52,7 @@
 :do { add list=DO address=2606:40:2140:2400::/54 } on-error={}
 :do { add list=DO address=2606:40:214a::/54 } on-error={}
 :do { add list=DO address=2606:40:2393:2c00::/54 } on-error={}
+:do { add list=DO address=2606:1d40::17/128 } on-error={}
 :do { add list=DO address=2606:54c0:3000::/44 } on-error={}
 :do { add list=DO address=2606:54c0:d490::/45 } on-error={}
 :do { add list=DO address=2606:54c1:1:12f::/64 } on-error={}
@@ -63,7 +64,6 @@
 :do { add list=DO address=2606:54c3:0:b7f::/64 } on-error={}
 :do { add list=DO address=2606:54c3:0:12d6::/64 } on-error={}
 :do { add list=DO address=2607:f438:0:2102::/64 } on-error={}
-:do { add list=DO address=2620:0:876:114::/64 } on-error={}
 :do { add list=DO address=2620:171:4e::/48 } on-error={}
 :do { add list=DO address=2800:3d0:1188::/56 } on-error={}
 :do { add list=DO address=2800:c90::/32 } on-error={}
@@ -88,6 +88,7 @@
 :do { add list=DO address=2801:1f5:80::/41 } on-error={}
 :do { add list=DO address=2803:d0::/32 } on-error={}
 :do { add list=DO address=2803:230::/32 } on-error={}
+:do { add list=DO address=2803:2b0::/32 } on-error={}
 :do { add list=DO address=2803:550::/32 } on-error={}
 :do { add list=DO address=2803:6e0::/32 } on-error={}
 :do { add list=DO address=2803:760::/32 } on-error={}
@@ -732,6 +733,7 @@
 :do { add list=DO address=2803:c010::/32 } on-error={}
 :do { add list=DO address=2803:c250::/32 } on-error={}
 :do { add list=DO address=2803:c260::/32 } on-error={}
+:do { add list=DO address=2803:c2b0::/32 } on-error={}
 :do { add list=DO address=2803:c3d0::/32 } on-error={}
 :do { add list=DO address=2803:c430::/32 } on-error={}
 :do { add list=DO address=2803:c750::/32 } on-error={}
@@ -770,6 +772,7 @@
 :do { add list=DO address=2803:e950::/32 } on-error={}
 :do { add list=DO address=2803:ebd0::/32 } on-error={}
 :do { add list=DO address=2803:ec30::/32 } on-error={}
+:do { add list=DO address=2803:ecb0::/32 } on-error={}
 :do { add list=DO address=2803:f080:2e40::/43 } on-error={}
 :do { add list=DO address=2803:f080:2e80::/43 } on-error={}
 :do { add list=DO address=2803:f1a0::/32 } on-error={}
@@ -1087,4 +1090,3 @@
 :do { add list=DO address=2a13:9500:1e4:3e5::/64 } on-error={}
 :do { add list=DO address=2a14:2d45:3c00::/40 } on-error={}
 :do { add list=DO address=2a14:67c2:8b7::/48 } on-error={}
-:do { add list=DO address=2a14:c380:2b:3d00::/56 } on-error={}

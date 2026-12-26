@@ -1,14 +1,7 @@
 /log info "Loading UM IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=UM address=2001:470:19:76::/64 } on-error={}
-:do { add list=UM address=2001:470:19:ad::/64 } on-error={}
-:do { add list=UM address=2001:470:19:218::/64 } on-error={}
-:do { add list=UM address=2001:470:19:279::/64 } on-error={}
-:do { add list=UM address=2001:470:19:61a::/64 } on-error={}
 :do { add list=UM address=2001:470:1d:158::/64 } on-error={}
 :do { add list=UM address=2001:470:1d:2b9::/64 } on-error={}
-:do { add list=UM address=2001:470:36:6dc::/64 } on-error={}
-:do { add list=UM address=2001:470:36:8e7::/64 } on-error={}
 :do { add list=UM address=2001:470:180a::/48 } on-error={}
 :do { add list=UM address=2001:470:1f21:12a::/64 } on-error={}
 :do { add list=UM address=2001:470:283f::/48 } on-error={}
@@ -68,4 +61,3 @@
 :do { add list=UM address=2a12:f381:f700::/40 } on-error={}
 :do { add list=UM address=2a12:f382:f700::/40 } on-error={}
 :do { add list=UM address=2a14:2d45:e600::/40 } on-error={}
-:do { add list=UM address=2a14:c380:2b:a600::/56 } on-error={}

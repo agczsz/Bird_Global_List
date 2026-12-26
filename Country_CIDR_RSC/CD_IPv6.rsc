@@ -140,11 +140,9 @@
 :do { add list=CD address=2a10:24c4:53a0::/44 } on-error={}
 :do { add list=CD address=2a12:f381:a600::/40 } on-error={}
 :do { add list=CD address=2a12:f382:a600::/40 } on-error={}
-:do { add list=CD address=2a13:9500:1e4:16f::/64 } on-error={}
 :do { add list=CD address=2a13:a5c3:d130::/46 } on-error={}
 :do { add list=CD address=2a14:2d45:2700::/40 } on-error={}
 :do { add list=CD address=2a14:67c2:845::/48 } on-error={}
-:do { add list=CD address=2a14:c380:2b:3300::/56 } on-error={}
 :do { add list=CD address=2c0f:8a0::/32 } on-error={}
 :do { add list=CD address=2c0f:e00::/31 } on-error={}
 :do { add list=CD address=2c0f:e02::/31 } on-error={}

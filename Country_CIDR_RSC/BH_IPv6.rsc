@@ -1,11 +1,9 @@
 /log info "Loading BH IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=BH address=2001:500:15:5900::/56 } on-error={}
-:do { add list=BH address=2001:978:2:14::23:2/128 } on-error={}
 :do { add list=BH address=2001:1670::129:1:1:b/128 } on-error={}
 :do { add list=BH address=2001:1670::130:0:0:6e/128 } on-error={}
 :do { add list=BH address=2001:1a00:acca:1505::2/128 } on-error={}
-:do { add list=BH address=2001:1a00:acca:1506::2/128 } on-error={}
 :do { add list=BH address=2001:1a40::/44 } on-error={}
 :do { add list=BH address=2001:1a40:10::/81 } on-error={}
 :do { add list=BH address=2001:1a40:10::8000:0:0/83 } on-error={}
@@ -17,7 +15,7 @@
 :do { add list=BH address=2001:1a40:10::a500:8060:0/108 } on-error={}
 :do { add list=BH address=2001:1a40:10::a500:8070:0/110 } on-error={}
 :do { add list=BH address=2001:1a40:10::a500:8074:0/112 } on-error={}
-:do { add list=BH address=2001:1a40:10::a500:8075:0/128 } on-error={}
+:do { add list=BH address=2001:1a40:10::a500:8075:0/127 } on-error={}
 :do { add list=BH address=2001:1a40:10::a500:8075:3/128 } on-error={}
 :do { add list=BH address=2001:1a40:10::a500:8075:4/126 } on-error={}
 :do { add list=BH address=2001:1a40:10::a500:8075:8/125 } on-error={}
@@ -163,11 +161,11 @@
 :do { add list=BH address=2606:f4c0:4fd0::/44 } on-error={}
 :do { add list=BH address=2606:f4c0:6100::/44 } on-error={}
 :do { add list=BH address=2606:f4c0:6250::/44 } on-error={}
-:do { add list=BH address=2620:0:876:834::2/128 } on-error={}
+:do { add list=BH address=2620:0:876:834::/64 } on-error={}
 :do { add list=BH address=2620:171:af::/48 } on-error={}
 :do { add list=BH address=2a00:6600::/29 } on-error={}
 :do { add list=BH address=2a00:dde0::/32 } on-error={}
-:do { add list=BH address=2a01:3e0:3c00::/60 } on-error={}
+:do { add list=BH address=2a01:3e0:3c00::/64 } on-error={}
 :do { add list=BH address=2a01:578:0:7600::1/128 } on-error={}
 :do { add list=BH address=2a01:578:0:7601::1/128 } on-error={}
 :do { add list=BH address=2a01:578:0:7602::1/128 } on-error={}
@@ -256,6 +254,7 @@
 :do { add list=BH address=2a05:d07f:e000::/40 } on-error={}
 :do { add list=BH address=2a06:9801:fc7::/48 } on-error={}
 :do { add list=BH address=2a06:9801:3569::/48 } on-error={}
+:do { add list=BH address=2a06:9801:35be::/48 } on-error={}
 :do { add list=BH address=2a07:4340:ff00:1::2e/128 } on-error={}
 :do { add list=BH address=2a07:4340:ff00:1::33/128 } on-error={}
 :do { add list=BH address=2a07:4342:0:210::/64 } on-error={}
@@ -317,6 +316,3 @@
 :do { add list=BH address=2a14:67c1:b617::/48 } on-error={}
 :do { add list=BH address=2a14:67c2:89c::/48 } on-error={}
 :do { add list=BH address=2a14:7180::/29 } on-error={}
-:do { add list=BH address=2a14:c380:2a:5800::/56 } on-error={}
-:do { add list=BH address=2a14:c380:2a:c600::/56 } on-error={}
-:do { add list=BH address=2a14:c380:2b:d00::/56 } on-error={}

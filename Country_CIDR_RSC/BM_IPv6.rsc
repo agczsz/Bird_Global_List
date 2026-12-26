@@ -141,6 +141,3 @@
 :do { add list=BM address=2a14:2d45:1a00::/40 } on-error={}
 :do { add list=BM address=2a14:67c1:b61b::/48 } on-error={}
 :do { add list=BM address=2a14:67c2:8ae::/48 } on-error={}
-:do { add list=BM address=2a14:c380:2a:1800::/56 } on-error={}
-:do { add list=BM address=2a14:c380:2a:8600::/56 } on-error={}
-:do { add list=BM address=2a14:c380:2b:1200::/56 } on-error={}

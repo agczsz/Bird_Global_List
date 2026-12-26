@@ -76,7 +76,6 @@
 :do { add list=SZ address=2a12:f382:ea00::/40 } on-error={}
 :do { add list=SZ address=2a14:2d45:d300::/40 } on-error={}
 :do { add list=SZ address=2a14:67c2:8ac::/48 } on-error={}
-:do { add list=SZ address=2a14:c380:2b:d600::/56 } on-error={}
 :do { add list=SZ address=2c0f:940:1::/48 } on-error={}
 :do { add list=SZ address=2c0f:940:2::/47 } on-error={}
 :do { add list=SZ address=2c0f:940:4::/46 } on-error={}

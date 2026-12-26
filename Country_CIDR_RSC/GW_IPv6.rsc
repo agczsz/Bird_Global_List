@@ -1,5 +1,6 @@
 /log info "Loading GW IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=GW address=2001:43f8:1a50::/47 } on-error={}
 :do { add list=GW address=2401:b60:15c0::/44 } on-error={}
 :do { add list=GW address=2602:814:fd70::/46 } on-error={}
 :do { add list=GW address=2605:59c0:8300::/40 } on-error={}
@@ -79,6 +80,5 @@
 :do { add list=GW address=2a13:a5c3:d14c::/46 } on-error={}
 :do { add list=GW address=2a14:2d45:5c00::/40 } on-error={}
 :do { add list=GW address=2a14:67c2:8d0::/48 } on-error={}
-:do { add list=GW address=2a14:c380:2b:b200::/56 } on-error={}
 :do { add list=GW address=2c0f:ec50::/32 } on-error={}
 :do { add list=GW address=2c0f:f928::/32 } on-error={}

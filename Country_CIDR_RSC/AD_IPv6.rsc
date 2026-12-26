@@ -1,9 +1,7 @@
 /log info "Loading AD IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=AD address=2001:470:19:c6e::/64 } on-error={}
 :do { add list=AD address=2001:470:1d:361::/64 } on-error={}
 :do { add list=AD address=2001:470:1d:3c9::/64 } on-error={}
-:do { add list=AD address=2001:470:36:680::/64 } on-error={}
 :do { add list=AD address=2001:470:1860::/48 } on-error={}
 :do { add list=AD address=2001:470:1870::/48 } on-error={}
 :do { add list=AD address=2001:470:1f13:78::/64 } on-error={}
@@ -20,6 +18,7 @@
 :do { add list=AD address=2001:470:70d0::/48 } on-error={}
 :do { add list=AD address=2001:470:7647::/48 } on-error={}
 :do { add list=AD address=2001:470:79f4::/48 } on-error={}
+:do { add list=AD address=2001:470:80c0::/48 } on-error={}
 :do { add list=AD address=2001:470:b6e9::/48 } on-error={}
 :do { add list=AD address=2001:470:b8fc::/48 } on-error={}
 :do { add list=AD address=2001:470:c816::/48 } on-error={}
@@ -153,11 +152,6 @@
 :do { add list=AD address=2a14:7580:cf00::/48 } on-error={}
 :do { add list=AD address=2a14:7581:5916::/48 } on-error={}
 :do { add list=AD address=2a14:c380:25::/48 } on-error={}
-:do { add list=AD address=2a14:c380:2a:500::/56 } on-error={}
-:do { add list=AD address=2a14:c380:2a:6f00::/56 } on-error={}
-:do { add list=AD address=2a14:c380:2a:dd00::/56 } on-error={}
-:do { add list=AD address=2a14:c380:2a:f000::/56 } on-error={}
-:do { add list=AD address=2a14:c380:2b:500::/56 } on-error={}
 :do { add list=AD address=2a14:c380:120::/44 } on-error={}
 :do { add list=AD address=2a14:c380:180::/44 } on-error={}
 :do { add list=AD address=2a14:c380:410::/44 } on-error={}

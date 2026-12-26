@@ -50,7 +50,6 @@
 :do { add list=AQ address=104.28.212.152/31 } on-error={}
 :do { add list=AQ address=104.28.244.152/31 } on-error={}
 :do { add list=AQ address=104.29.202.119/32 } on-error={}
-:do { add list=AQ address=135.126.90.0/24 } on-error={}
 :do { add list=AQ address=136.22.25.183/32 } on-error={}
 :do { add list=AQ address=136.23.40.187/32 } on-error={}
 :do { add list=AQ address=140.248.0.2/31 } on-error={}

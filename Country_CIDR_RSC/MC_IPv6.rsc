@@ -1,6 +1,5 @@
 /log info "Loading MC IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=MC address=2001:470:36:11c::/64 } on-error={}
 :do { add list=MC address=2001:470:183a::/48 } on-error={}
 :do { add list=MC address=2001:470:196b::/48 } on-error={}
 :do { add list=MC address=2001:470:1f13:19c::/64 } on-error={}
@@ -198,4 +197,3 @@
 :do { add list=MC address=2a14:2d45:8900::/40 } on-error={}
 :do { add list=MC address=2a14:67c2:8fb::/48 } on-error={}
 :do { add list=MC address=2a14:ba80::/29 } on-error={}
-:do { add list=MC address=2a14:c380:2b:8c00::/56 } on-error={}

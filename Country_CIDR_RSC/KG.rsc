@@ -35,7 +35,6 @@
 :do { add list=KG address=57.90.154.0/23 } on-error={}
 :do { add list=KG address=62.4.108.0/24 } on-error={}
 :do { add list=KG address=66.132.134.0/24 } on-error={}
-:do { add list=KG address=66.234.157.0/25 } on-error={}
 :do { add list=KG address=69.91.158.0/24 } on-error={}
 :do { add list=KG address=69.195.170.204/30 } on-error={}
 :do { add list=KG address=74.245.35.0/24 } on-error={}
@@ -54,13 +53,14 @@
 :do { add list=KG address=84.54.12.0/24 } on-error={}
 :do { add list=KG address=85.113.0.0/19 } on-error={}
 :do { add list=KG address=85.142.238.0/23 } on-error={}
-:do { add list=KG address=85.142.250.0/24 } on-error={}
 :do { add list=KG address=85.209.11.0/24 } on-error={}
+:do { add list=KG address=87.81.249.84/31 } on-error={}
+:do { add list=KG address=87.81.250.84/31 } on-error={}
+:do { add list=KG address=87.81.251.84/31 } on-error={}
+:do { add list=KG address=87.81.253.84/31 } on-error={}
 :do { add list=KG address=87.81.255.46/31 } on-error={}
 :do { add list=KG address=87.245.231.113/32 } on-error={}
-:do { add list=KG address=87.245.238.7/32 } on-error={}
 :do { add list=KG address=87.245.238.19/32 } on-error={}
-:do { add list=KG address=89.31.189.241/32 } on-error={}
 :do { add list=KG address=89.126.234.0/24 } on-error={}
 :do { add list=KG address=89.237.192.0/18 } on-error={}
 :do { add list=KG address=90.96.181.102/31 } on-error={}
@@ -149,6 +149,7 @@
 :do { add list=KG address=140.248.61.115/32 } on-error={}
 :do { add list=KG address=140.248.62.115/32 } on-error={}
 :do { add list=KG address=140.248.63.115/32 } on-error={}
+:do { add list=KG address=145.11.144.128/26 } on-error={}
 :do { add list=KG address=146.19.220.0/24 } on-error={}
 :do { add list=KG address=146.75.162.38/31 } on-error={}
 :do { add list=KG address=146.120.212.0/23 } on-error={}
@@ -171,7 +172,6 @@
 :do { add list=KG address=164.137.105.0/24 } on-error={}
 :do { add list=KG address=166.0.209.0/24 } on-error={}
 :do { add list=KG address=168.235.200.0/24 } on-error={}
-:do { add list=KG address=170.168.55.0/24 } on-error={}
 :do { add list=KG address=172.64.196.0/24 } on-error={}
 :do { add list=KG address=172.225.54.96/27 } on-error={}
 :do { add list=KG address=172.225.71.0/27 } on-error={}
@@ -218,14 +218,12 @@
 :do { add list=KG address=193.151.226.0/24 } on-error={}
 :do { add list=KG address=193.176.239.0/24 } on-error={}
 :do { add list=KG address=194.26.221.0/24 } on-error={}
-:do { add list=KG address=194.49.52.0/24 } on-error={}
 :do { add list=KG address=194.56.214.0/24 } on-error={}
 :do { add list=KG address=194.107.125.0/24 } on-error={}
 :do { add list=KG address=194.150.178.0/24 } on-error={}
 :do { add list=KG address=194.152.36.0/23 } on-error={}
 :do { add list=KG address=194.176.111.0/24 } on-error={}
 :do { add list=KG address=194.180.245.0/24 } on-error={}
-:do { add list=KG address=194.186.168.66/32 } on-error={}
 :do { add list=KG address=195.38.160.0/19 } on-error={}
 :do { add list=KG address=195.54.180.0/23 } on-error={}
 :do { add list=KG address=195.114.240.0/20 } on-error={}

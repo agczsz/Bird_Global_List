@@ -1,6 +1,5 @@
 /log info "Loading GG IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=GG address=2001:470:36:d4::/64 } on-error={}
 :do { add list=GG address=2001:470:36:7ad::/64 } on-error={}
 :do { add list=GG address=2001:470:1868::/48 } on-error={}
 :do { add list=GG address=2001:470:1f13:f1::/64 } on-error={}

@@ -64,4 +64,3 @@
 :do { add list=PW address=2a14:2d45:b700::/40 } on-error={}
 :do { add list=PW address=2a14:67c1:b6b7::/48 } on-error={}
 :do { add list=PW address=2a14:67c2:8fd::/48 } on-error={}
-:do { add list=PW address=2a14:c380:2b:a800::/56 } on-error={}

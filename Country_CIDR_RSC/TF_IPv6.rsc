@@ -17,6 +17,7 @@
 :do { add list=TF address=2a0a:6044:acad::/48 } on-error={}
 :do { add list=TF address=2a0d:2684:d8::/48 } on-error={}
 :do { add list=TF address=2a0f:1cc1:fe40::/44 } on-error={}
+:do { add list=TF address=2a0f:6280:1004::/48 } on-error={}
 :do { add list=TF address=2a10:24c0:bbd5::/48 } on-error={}
 :do { add list=TF address=2a10:24c0:de3d::/48 } on-error={}
 :do { add list=TF address=2a10:24c4:1500::/44 } on-error={}
@@ -26,4 +27,3 @@
 :do { add list=TF address=2a13:b487:503a::/48 } on-error={}
 :do { add list=TF address=2a14:2d45:d600::/40 } on-error={}
 :do { add list=TF address=2a14:67c1:b6d6::/48 } on-error={}
-:do { add list=TF address=2a14:c380:2b:4d00::/56 } on-error={}

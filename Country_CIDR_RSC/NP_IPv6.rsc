@@ -3,22 +3,6 @@
 :do { add list=NP address=2001:dd8:7::/48 } on-error={}
 :do { add list=NP address=2001:dd8:10::/47 } on-error={}
 :do { add list=NP address=2001:dd8:24::/48 } on-error={}
-:do { add list=NP address=2001:dd8:25::/62 } on-error={}
-:do { add list=NP address=2001:dd8:25:4::/63 } on-error={}
-:do { add list=NP address=2001:dd8:25:6::/64 } on-error={}
-:do { add list=NP address=2001:dd8:25:8::/61 } on-error={}
-:do { add list=NP address=2001:dd8:25:10::/60 } on-error={}
-:do { add list=NP address=2001:dd8:25:20::/59 } on-error={}
-:do { add list=NP address=2001:dd8:25:40::/58 } on-error={}
-:do { add list=NP address=2001:dd8:25:80::/57 } on-error={}
-:do { add list=NP address=2001:dd8:25:100::/56 } on-error={}
-:do { add list=NP address=2001:dd8:25:200::/55 } on-error={}
-:do { add list=NP address=2001:dd8:25:400::/54 } on-error={}
-:do { add list=NP address=2001:dd8:25:800::/53 } on-error={}
-:do { add list=NP address=2001:dd8:25:1000::/52 } on-error={}
-:do { add list=NP address=2001:dd8:25:2000::/51 } on-error={}
-:do { add list=NP address=2001:dd8:25:4000::/50 } on-error={}
-:do { add list=NP address=2001:dd8:25:8000::/49 } on-error={}
 :do { add list=NP address=2001:def:8000::/47 } on-error={}
 :do { add list=NP address=2001:df0:8b::/48 } on-error={}
 :do { add list=NP address=2001:df0:274::/46 } on-error={}
@@ -257,9 +241,6 @@
 :do { add list=NP address=2404:7c00:7e00::/39 } on-error={}
 :do { add list=NP address=2404:7c00:8000::/33 } on-error={}
 :do { add list=NP address=2404:9a80::/32 } on-error={}
-:do { add list=NP address=2404:a800:1a00:209::a/128 } on-error={}
-:do { add list=NP address=2404:a800:1a00:209::116/128 } on-error={}
-:do { add list=NP address=2405:2000:d00:100::42/128 } on-error={}
 :do { add list=NP address=2405:4cc1:900::/40 } on-error={}
 :do { add list=NP address=2405:55c0::/32 } on-error={}
 :do { add list=NP address=2405:6600::/32 } on-error={}
@@ -306,7 +287,6 @@
 :do { add list=NP address=2407:6200::/32 } on-error={}
 :do { add list=NP address=2407:efc0::/32 } on-error={}
 :do { add list=NP address=2407:fe40::/32 } on-error={}
-:do { add list=NP address=240d:c010:8d::/48 } on-error={}
 :do { add list=NP address=2602:814:fe9c::/46 } on-error={}
 :do { add list=NP address=2602:fa80:13::/48 } on-error={}
 :do { add list=NP address=2602:fcff:60::/48 } on-error={}
@@ -428,4 +408,3 @@
 :do { add list=NP address=2a14:2d45:a600::/40 } on-error={}
 :do { add list=NP address=2a14:67c1:b6a6::/48 } on-error={}
 :do { add list=NP address=2a14:67c2:886::/48 } on-error={}
-:do { add list=NP address=2a14:c380:2b:9600::/56 } on-error={}

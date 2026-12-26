@@ -24,18 +24,8 @@
 :do { add list=AI address=76.76.185.20/30 } on-error={}
 :do { add list=AI address=76.76.185.24/29 } on-error={}
 :do { add list=AI address=76.76.185.32/27 } on-error={}
-:do { add list=AI address=76.76.185.64/27 } on-error={}
-:do { add list=AI address=76.76.185.96/29 } on-error={}
-:do { add list=AI address=76.76.185.104/32 } on-error={}
-:do { add list=AI address=76.76.185.106/31 } on-error={}
-:do { add list=AI address=76.76.185.108/30 } on-error={}
-:do { add list=AI address=76.76.185.112/28 } on-error={}
-:do { add list=AI address=76.76.185.128/29 } on-error={}
-:do { add list=AI address=76.76.185.136/31 } on-error={}
-:do { add list=AI address=76.76.185.138/32 } on-error={}
-:do { add list=AI address=76.76.185.140/30 } on-error={}
-:do { add list=AI address=76.76.185.144/28 } on-error={}
-:do { add list=AI address=76.76.185.160/27 } on-error={}
+:do { add list=AI address=76.76.185.64/26 } on-error={}
+:do { add list=AI address=76.76.185.128/26 } on-error={}
 :do { add list=AI address=76.76.185.192/27 } on-error={}
 :do { add list=AI address=76.76.185.224/28 } on-error={}
 :do { add list=AI address=76.76.185.240/32 } on-error={}
@@ -75,7 +65,6 @@
 :do { add list=AI address=104.28.240.182/31 } on-error={}
 :do { add list=AI address=104.29.200.148/32 } on-error={}
 :do { add list=AI address=104.193.196.0/23 } on-error={}
-:do { add list=AI address=104.193.198.1/32 } on-error={}
 :do { add list=AI address=104.193.198.146/32 } on-error={}
 :do { add list=AI address=104.193.198.196/32 } on-error={}
 :do { add list=AI address=104.255.178.126/32 } on-error={}
@@ -104,6 +93,7 @@
 :do { add list=AI address=172.225.204.0/27 } on-error={}
 :do { add list=AI address=172.225.238.16/28 } on-error={}
 :do { add list=AI address=172.226.191.192/27 } on-error={}
+:do { add list=AI address=194.50.99.5/32 } on-error={}
 :do { add list=AI address=199.195.223.0/24 } on-error={}
 :do { add list=AI address=204.14.248.0/25 } on-error={}
 :do { add list=AI address=204.14.248.128/28 } on-error={}

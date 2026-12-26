@@ -39,6 +39,7 @@
 :do { add list=TM address=104.28.51.229/32 } on-error={}
 :do { add list=TM address=104.28.51.230/32 } on-error={}
 :do { add list=TM address=104.28.81.22/31 } on-error={}
+:do { add list=TM address=104.28.81.24/31 } on-error={}
 :do { add list=TM address=104.28.106.236/31 } on-error={}
 :do { add list=TM address=104.28.194.142/31 } on-error={}
 :do { add list=TM address=104.28.194.144/30 } on-error={}

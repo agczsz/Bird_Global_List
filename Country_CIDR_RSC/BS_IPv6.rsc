@@ -1,6 +1,5 @@
 /log info "Loading BS IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BS address=2001:668:1f:da::/64 } on-error={}
 :do { add list=BS address=2001:3786:5006:100::/56 } on-error={}
 :do { add list=BS address=2401:b60:1100::/44 } on-error={}
 :do { add list=BS address=2602:80a:5000::/40 } on-error={}
@@ -34,8 +33,8 @@
 :do { add list=BS address=2607:fe68:0:4e::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:53::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:54::/64 } on-error={}
-:do { add list=BS address=2607:fe68:0:59::/64 } on-error={}
-:do { add list=BS address=2607:fe68:0:5a::/63 } on-error={}
+:do { add list=BS address=2607:fe68:0:57::/64 } on-error={}
+:do { add list=BS address=2607:fe68:0:58::/62 } on-error={}
 :do { add list=BS address=2607:fe68:0:5c::/63 } on-error={}
 :do { add list=BS address=2607:fe68:0:5e::/64 } on-error={}
 :do { add list=BS address=2607:fe68:0:61::/64 } on-error={}
@@ -203,6 +202,7 @@
 :do { add list=BS address=2a0f:ca80:1339:d0::/64 } on-error={}
 :do { add list=BS address=2a0f:ca80:1339:171::/64 } on-error={}
 :do { add list=BS address=2a0f:ca80:b00b:52::/64 } on-error={}
+:do { add list=BS address=2a0f:ca81:deed:4e::/64 } on-error={}
 :do { add list=BS address=2a10:500:9b00::/40 } on-error={}
 :do { add list=BS address=2a10:24c0:c668::/47 } on-error={}
 :do { add list=BS address=2a10:24c0:c66a::/48 } on-error={}
@@ -217,9 +217,4 @@
 :do { add list=BS address=2a13:240:fe00::/40 } on-error={}
 :do { add list=BS address=2a14:2d45:1f00::/40 } on-error={}
 :do { add list=BS address=2a14:67c2:882::/48 } on-error={}
-:do { add list=BS address=2a14:c380:2a:1f00::/56 } on-error={}
-:do { add list=BS address=2a14:c380:2a:7500::/56 } on-error={}
-:do { add list=BS address=2a14:c380:2a:8d00::/56 } on-error={}
-:do { add list=BS address=2a14:c380:2a:e300::/56 } on-error={}
-:do { add list=BS address=2a14:c380:2b:c00::/56 } on-error={}
 :do { add list=BS address=2c0f:2cc0:100b::/48 } on-error={}

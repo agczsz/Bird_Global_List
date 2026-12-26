@@ -25,6 +25,7 @@
 :do { add list=ET address=2606:54c1:1:135d::/64 } on-error={}
 :do { add list=ET address=2606:54c3:0:33c::/64 } on-error={}
 :do { add list=ET address=2606:54c3:0:8b5::/64 } on-error={}
+:do { add list=ET address=2620:134:b0fe:249::/64 } on-error={}
 :do { add list=ET address=2620:171:92::/48 } on-error={}
 :do { add list=ET address=2a00:ca0:2003:9000::/52 } on-error={}
 :do { add list=ET address=2a02:26f7:d740:4000::/64 } on-error={}
@@ -97,7 +98,6 @@
 :do { add list=ET address=2a13:a5c3:d144::/46 } on-error={}
 :do { add list=ET address=2a14:2d45:4400::/40 } on-error={}
 :do { add list=ET address=2a14:67c2:861::/48 } on-error={}
-:do { add list=ET address=2a14:c380:2b:4100::/56 } on-error={}
 :do { add list=ET address=2c0e:c000::/24 } on-error={}
 :do { add list=ET address=2c0f:36c0::/32 } on-error={}
 :do { add list=ET address=2c0f:3c40::/32 } on-error={}

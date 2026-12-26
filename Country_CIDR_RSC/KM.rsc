@@ -23,7 +23,6 @@
 :do { add list=KM address=80.231.195.0/24 } on-error={}
 :do { add list=KM address=87.81.254.198/31 } on-error={}
 :do { add list=KM address=90.96.190.184/32 } on-error={}
-:do { add list=KM address=94.118.53.0/24 } on-error={}
 :do { add list=KM address=94.192.64.198/31 } on-error={}
 :do { add list=KM address=94.192.66.198/31 } on-error={}
 :do { add list=KM address=94.192.68.198/31 } on-error={}

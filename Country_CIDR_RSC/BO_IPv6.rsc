@@ -1,7 +1,6 @@
 /log info "Loading BO IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=BO address=2001:1378::/32 } on-error={}
-:do { add list=BO address=2001:1498:1:966:1::962/128 } on-error={}
 :do { add list=BO address=2001:4860:1:1::1efd/128 } on-error={}
 :do { add list=BO address=2001:4860:7:302::/64 } on-error={}
 :do { add list=BO address=2001:4860:7:702::/64 } on-error={}
@@ -417,32 +416,13 @@
 :do { add list=BO address=2803:1920::9c8f:e163:c00:0/104 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d00:0/106 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d40:0/107 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d60:0/109 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d68:0/110 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6c:0/112 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:1/128 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:2/127 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:4/126 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:8/125 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:10/124 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:20/123 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:40/122 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:80/121 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:100/120 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:200/119 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:400/118 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:800/117 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:1000/116 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:2000/115 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:4000/114 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6d:8000/113 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d6e:0/111 } on-error={}
+:do { add list=BO address=2803:1920::9c8f:e163:d60:0/108 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d70:0/110 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d74:0/111 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d76:0/112 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d77:0/124 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d77:10/125 } on-error={}
-:do { add list=BO address=2803:1920::9c8f:e163:d77:18/128 } on-error={}
+:do { add list=BO address=2803:1920::9c8f:e163:d77:18/127 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d77:1a/128 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d77:1c/126 } on-error={}
 :do { add list=BO address=2803:1920::9c8f:e163:d77:20/123 } on-error={}
@@ -719,6 +699,7 @@
 :do { add list=BO address=2a0f:ca80:1339:c4::/64 } on-error={}
 :do { add list=BO address=2a0f:ca80:1339:e5::/64 } on-error={}
 :do { add list=BO address=2a0f:ca80:b00b:5f::/64 } on-error={}
+:do { add list=BO address=2a0f:ca81:deed:29::/64 } on-error={}
 :do { add list=BO address=2a10:500:c000::/40 } on-error={}
 :do { add list=BO address=2a10:24c0:83d0::/47 } on-error={}
 :do { add list=BO address=2a10:24c0:83d2::/48 } on-error={}
@@ -735,6 +716,3 @@
 :do { add list=BO address=2a13:241:600::/40 } on-error={}
 :do { add list=BO address=2a14:2d45:1c00::/40 } on-error={}
 :do { add list=BO address=2a14:67c2:847::/48 } on-error={}
-:do { add list=BO address=2a14:c380:2a:2500::/56 } on-error={}
-:do { add list=BO address=2a14:c380:2a:9300::/56 } on-error={}
-:do { add list=BO address=2a14:c380:2b:1400::/56 } on-error={}

@@ -83,4 +83,3 @@
 :do { add list=AI address=2a12:f382:8400::/40 } on-error={}
 :do { add list=AI address=2a14:2d45:400::/40 } on-error={}
 :do { add list=AI address=2a14:67c2:8a6::/48 } on-error={}
-:do { add list=AI address=2a14:c380:2b:bd00::/56 } on-error={}

@@ -63,6 +63,5 @@
 :do { add list=KM address=2a13:a5c3:d128::/46 } on-error={}
 :do { add list=KM address=2a14:2d45:7600::/40 } on-error={}
 :do { add list=KM address=2a14:67c2:8c7::/48 } on-error={}
-:do { add list=KM address=2a14:c380:2b:3000::/56 } on-error={}
 :do { add list=KM address=2c0f:f2c8::/32 } on-error={}
 :do { add list=KM address=2c0f:f560::/32 } on-error={}

@@ -1,6 +1,5 @@
 /log info "Loading NI IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=NI address=2001:3786:2929:300::/56 } on-error={}
 :do { add list=NI address=2401:b60:1a40::/44 } on-error={}
 :do { add list=NI address=2602:814:fe90::/46 } on-error={}
 :do { add list=NI address=2605:59c7:a000:7b::/64 } on-error={}
@@ -90,6 +89,7 @@
 :do { add list=NI address=2a0f:1cc1:e500::/40 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:dd::/64 } on-error={}
 :do { add list=NI address=2a0f:ca80:1339:17f::/64 } on-error={}
+:do { add list=NI address=2a0f:ca81:deed:71::/64 } on-error={}
 :do { add list=NI address=2a10:500:aa00::/40 } on-error={}
 :do { add list=NI address=2a10:24c0:111c::/47 } on-error={}
 :do { add list=NI address=2a10:24c0:111e::/48 } on-error={}
@@ -103,6 +103,3 @@
 :do { add list=NI address=2a12:f382:3700::/40 } on-error={}
 :do { add list=NI address=2a14:2d45:a300::/40 } on-error={}
 :do { add list=NI address=2a14:67c2:852::/48 } on-error={}
-:do { add list=NI address=2a14:c380:2a:3500::/56 } on-error={}
-:do { add list=NI address=2a14:c380:2a:a300::/56 } on-error={}
-:do { add list=NI address=2a14:c380:2b:9f00::/56 } on-error={}

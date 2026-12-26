@@ -223,4 +223,3 @@
 :do { add list=SY address=2a14:6544::/31 } on-error={}
 :do { add list=SY address=2a14:6546::/31 } on-error={}
 :do { add list=SY address=2a14:67c2:8a7::/48 } on-error={}
-:do { add list=SY address=2a14:c380:2b:d900::/56 } on-error={}

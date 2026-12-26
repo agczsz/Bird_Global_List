@@ -1,25 +1,6 @@
 /log info "Loading KH IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=KH address=2001:470:19:7c::/64 } on-error={}
-:do { add list=KH address=2001:470:19:180::/64 } on-error={}
-:do { add list=KH address=2001:470:19:1c9::/64 } on-error={}
-:do { add list=KH address=2001:470:19:25f::/64 } on-error={}
-:do { add list=KH address=2001:470:19:3af::/64 } on-error={}
-:do { add list=KH address=2001:470:19:3b0::/64 } on-error={}
-:do { add list=KH address=2001:470:19:3e7::/64 } on-error={}
-:do { add list=KH address=2001:470:19:3f1::/64 } on-error={}
-:do { add list=KH address=2001:470:19:4f8::/64 } on-error={}
-:do { add list=KH address=2001:470:19:5ee::/64 } on-error={}
-:do { add list=KH address=2001:470:19:e0e::/64 } on-error={}
-:do { add list=KH address=2001:470:19:e39::/64 } on-error={}
-:do { add list=KH address=2001:470:19:f53::/64 } on-error={}
-:do { add list=KH address=2001:470:19:1225::/64 } on-error={}
-:do { add list=KH address=2001:470:36:1b0::/64 } on-error={}
 :do { add list=KH address=2001:470:36:4ee::/64 } on-error={}
-:do { add list=KH address=2001:470:36:546::/64 } on-error={}
-:do { add list=KH address=2001:470:36:690::/64 } on-error={}
-:do { add list=KH address=2001:470:36:964::/64 } on-error={}
-:do { add list=KH address=2001:470:36:9a5::/64 } on-error={}
 :do { add list=KH address=2001:470:197e::/48 } on-error={}
 :do { add list=KH address=2001:470:4912::/48 } on-error={}
 :do { add list=KH address=2001:470:7587::/48 } on-error={}
@@ -304,7 +285,6 @@
 :do { add list=KH address=2404:b300:10::50/126 } on-error={}
 :do { add list=KH address=2404:b300:10::54/128 } on-error={}
 :do { add list=KH address=2404:b300:10::57/128 } on-error={}
-:do { add list=KH address=2404:b300:10::59/128 } on-error={}
 :do { add list=KH address=2404:b300:10::5a/127 } on-error={}
 :do { add list=KH address=2404:b300:10::5c/126 } on-error={}
 :do { add list=KH address=2404:b300:10::60/123 } on-error={}
@@ -688,6 +668,7 @@
 :do { add list=KH address=2a09:bac0:1000:ced::/64 } on-error={}
 :do { add list=KH address=2a09:bac0:1000:1235::/64 } on-error={}
 :do { add list=KH address=2a09:bac0:1000:1357::/64 } on-error={}
+:do { add list=KH address=2a09:bac0:1000:1dd0::/64 } on-error={}
 :do { add list=KH address=2a09:bac1:3c80::/64 } on-error={}
 :do { add list=KH address=2a09:bac1:3ca0::/64 } on-error={}
 :do { add list=KH address=2a09:bac1:3cc0::/64 } on-error={}
@@ -727,6 +708,3 @@
 :do { add list=KH address=2a14:2d45:7400::/40 } on-error={}
 :do { add list=KH address=2a14:67c1:b673::/48 } on-error={}
 :do { add list=KH address=2a14:67c2:823::/48 } on-error={}
-:do { add list=KH address=2a14:c380:2a:6000::/56 } on-error={}
-:do { add list=KH address=2a14:c380:2a:ce00::/56 } on-error={}
-:do { add list=KH address=2a14:c380:2b:2200::/56 } on-error={}

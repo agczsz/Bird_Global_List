@@ -1,6 +1,5 @@
 /log info "Loading HN IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=HN address=2001:470:19:58d::/64 } on-error={}
 :do { add list=HN address=2001:470:1f2b:f2::/64 } on-error={}
 :do { add list=HN address=2001:470:222d::/48 } on-error={}
 :do { add list=HN address=2001:470:8b4c::/48 } on-error={}
@@ -46,10 +45,8 @@
 :do { add list=HN address=2607:f438:0:1:69:79:100:189/128 } on-error={}
 :do { add list=HN address=2607:f438:0:1:69:79:100:191/128 } on-error={}
 :do { add list=HN address=2607:f438:0:1:69:79:100:193/128 } on-error={}
-:do { add list=HN address=2607:f438:0:1:69:79:100:199/128 } on-error={}
 :do { add list=HN address=2607:f438:0:1:69:79:100:203/128 } on-error={}
 :do { add list=HN address=2607:f438:0:1:69:79:100:209/128 } on-error={}
-:do { add list=HN address=2607:f438:0:1013:69:79:102:55/128 } on-error={}
 :do { add list=HN address=2607:f438:0:3002::/64 } on-error={}
 :do { add list=HN address=2607:f438:0:3104::/64 } on-error={}
 :do { add list=HN address=2607:f438:0:3200::/56 } on-error={}
@@ -118,14 +115,7 @@
 :do { add list=HN address=2803:4600:1017:5000::/52 } on-error={}
 :do { add list=HN address=2803:4600:1017:6000::/51 } on-error={}
 :do { add list=HN address=2803:4600:1017:8000::/49 } on-error={}
-:do { add list=HN address=2803:4600:1018::/52 } on-error={}
-:do { add list=HN address=2803:4600:1018:1000::/53 } on-error={}
-:do { add list=HN address=2803:4600:1018:1800::/56 } on-error={}
-:do { add list=HN address=2803:4600:1018:1a00::/55 } on-error={}
-:do { add list=HN address=2803:4600:1018:1c00::/54 } on-error={}
-:do { add list=HN address=2803:4600:1018:2000::/51 } on-error={}
-:do { add list=HN address=2803:4600:1018:4000::/50 } on-error={}
-:do { add list=HN address=2803:4600:1018:8000::/49 } on-error={}
+:do { add list=HN address=2803:4600:1018::/48 } on-error={}
 :do { add list=HN address=2803:4600:1019::/55 } on-error={}
 :do { add list=HN address=2803:4600:1019:300::/56 } on-error={}
 :do { add list=HN address=2803:4600:1019:400::/54 } on-error={}
@@ -137,20 +127,7 @@
 :do { add list=HN address=2803:4600:101a::/47 } on-error={}
 :do { add list=HN address=2803:4600:101c::/46 } on-error={}
 :do { add list=HN address=2803:4600:1020::/43 } on-error={}
-:do { add list=HN address=2803:4600:1040::/43 } on-error={}
-:do { add list=HN address=2803:4600:1060::/48 } on-error={}
-:do { add list=HN address=2803:4600:1061::/49 } on-error={}
-:do { add list=HN address=2803:4600:1061:8000::/50 } on-error={}
-:do { add list=HN address=2803:4600:1061:c000::/51 } on-error={}
-:do { add list=HN address=2803:4600:1061:e000::/54 } on-error={}
-:do { add list=HN address=2803:4600:1061:e400::/56 } on-error={}
-:do { add list=HN address=2803:4600:1061:e600::/55 } on-error={}
-:do { add list=HN address=2803:4600:1061:e800::/53 } on-error={}
-:do { add list=HN address=2803:4600:1061:f000::/52 } on-error={}
-:do { add list=HN address=2803:4600:1062::/47 } on-error={}
-:do { add list=HN address=2803:4600:1064::/46 } on-error={}
-:do { add list=HN address=2803:4600:1068::/45 } on-error={}
-:do { add list=HN address=2803:4600:1070::/44 } on-error={}
+:do { add list=HN address=2803:4600:1040::/42 } on-error={}
 :do { add list=HN address=2803:4600:1080::/41 } on-error={}
 :do { add list=HN address=2803:4600:1100::/40 } on-error={}
 :do { add list=HN address=2803:4600:1200::/39 } on-error={}
@@ -383,6 +360,8 @@
 :do { add list=HN address=2a07:d887:6000::/40 } on-error={}
 :do { add list=HN address=2a09:bac0:1000:627::/64 } on-error={}
 :do { add list=HN address=2a09:bac0:1000:d2f::/64 } on-error={}
+:do { add list=HN address=2a09:bac0:1000:1da6::/64 } on-error={}
+:do { add list=HN address=2a09:bac0:1000:1db4::/64 } on-error={}
 :do { add list=HN address=2a09:bac1:3280::/64 } on-error={}
 :do { add list=HN address=2a09:bac1:3280:8::/64 } on-error={}
 :do { add list=HN address=2a09:bac1:3280:60::/64 } on-error={}
@@ -426,6 +405,3 @@
 :do { add list=HN address=2a13:241:2100::/40 } on-error={}
 :do { add list=HN address=2a14:2d45:6000::/40 } on-error={}
 :do { add list=HN address=2a14:67c2:8db::/48 } on-error={}
-:do { add list=HN address=2a14:c380:2a:2c00::/56 } on-error={}
-:do { add list=HN address=2a14:c380:2a:9a00::/56 } on-error={}
-:do { add list=HN address=2a14:c380:2b:6200::/56 } on-error={}

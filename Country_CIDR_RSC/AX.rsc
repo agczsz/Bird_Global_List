@@ -84,6 +84,7 @@
 :do { add list=AX address=194.112.2.64/27 } on-error={}
 :do { add list=AX address=194.112.2.96/30 } on-error={}
 :do { add list=AX address=194.112.2.102/31 } on-error={}
+:do { add list=AX address=194.112.2.104/32 } on-error={}
 :do { add list=AX address=194.112.2.106/32 } on-error={}
 :do { add list=AX address=194.112.2.110/31 } on-error={}
 :do { add list=AX address=194.112.2.112/28 } on-error={}
@@ -101,13 +102,10 @@
 :do { add list=AX address=194.112.6.0/24 } on-error={}
 :do { add list=AX address=194.112.7.0/25 } on-error={}
 :do { add list=AX address=194.112.7.128/27 } on-error={}
-:do { add list=AX address=194.112.7.160/29 } on-error={}
-:do { add list=AX address=194.112.7.168/31 } on-error={}
-:do { add list=AX address=194.112.7.171/32 } on-error={}
-:do { add list=AX address=194.112.7.172/30 } on-error={}
+:do { add list=AX address=194.112.7.160/28 } on-error={}
 :do { add list=AX address=194.112.7.176/29 } on-error={}
 :do { add list=AX address=194.112.7.185/32 } on-error={}
-:do { add list=AX address=194.112.7.187/32 } on-error={}
+:do { add list=AX address=194.112.7.186/31 } on-error={}
 :do { add list=AX address=194.112.7.188/30 } on-error={}
 :do { add list=AX address=194.112.7.192/26 } on-error={}
 :do { add list=AX address=194.112.8.0/23 } on-error={}
@@ -119,6 +117,8 @@
 :do { add list=AX address=212.17.170.0/23 } on-error={}
 :do { add list=AX address=212.17.172.0/22 } on-error={}
 :do { add list=AX address=212.17.176.0/22 } on-error={}
+:do { add list=AX address=212.17.184.0/27 } on-error={}
+:do { add list=AX address=212.17.184.192/26 } on-error={}
 :do { add list=AX address=212.17.188.0/22 } on-error={}
 :do { add list=AX address=212.56.15.80/29 } on-error={}
 :do { add list=AX address=213.204.32.0/20 } on-error={}
@@ -126,6 +126,3 @@
 :do { add list=AX address=213.204.56.0/22 } on-error={}
 :do { add list=AX address=213.204.62.0/23 } on-error={}
 :do { add list=AX address=216.128.16.0/23 } on-error={}
-:do { add list=AX address=217.29.224.28/32 } on-error={}
-:do { add list=AX address=217.29.224.44/32 } on-error={}
-:do { add list=AX address=217.29.224.108/32 } on-error={}

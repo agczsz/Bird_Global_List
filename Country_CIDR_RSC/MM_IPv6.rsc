@@ -1,25 +1,6 @@
 /log info "Loading MM IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=MM address=2001:470:19:25d::/64 } on-error={}
-:do { add list=MM address=2001:470:19:56d::/64 } on-error={}
-:do { add list=MM address=2001:470:19:720::/64 } on-error={}
-:do { add list=MM address=2001:470:19:c26::/64 } on-error={}
-:do { add list=MM address=2001:470:19:d7a::/64 } on-error={}
-:do { add list=MM address=2001:470:19:1253::/64 } on-error={}
-:do { add list=MM address=2001:470:19:128d::/64 } on-error={}
-:do { add list=MM address=2001:470:36:154::/64 } on-error={}
-:do { add list=MM address=2001:470:36:176::/64 } on-error={}
-:do { add list=MM address=2001:470:36:18b::/64 } on-error={}
-:do { add list=MM address=2001:470:36:39a::/64 } on-error={}
-:do { add list=MM address=2001:470:36:3a2::/64 } on-error={}
-:do { add list=MM address=2001:470:36:57f::/64 } on-error={}
-:do { add list=MM address=2001:470:36:5db::/64 } on-error={}
-:do { add list=MM address=2001:470:36:69c::/64 } on-error={}
-:do { add list=MM address=2001:470:36:6f4::/64 } on-error={}
 :do { add list=MM address=2001:470:36:913::/64 } on-error={}
-:do { add list=MM address=2001:470:36:d87::/64 } on-error={}
-:do { add list=MM address=2001:470:36:1066::/64 } on-error={}
-:do { add list=MM address=2001:470:36:12fa::/64 } on-error={}
 :do { add list=MM address=2001:470:1f13:3d4::/64 } on-error={}
 :do { add list=MM address=2001:470:217c::/48 } on-error={}
 :do { add list=MM address=2001:470:2227::/48 } on-error={}
@@ -95,6 +76,7 @@
 :do { add list=MM address=2001:df7:e500::/48 } on-error={}
 :do { add list=MM address=2001:df7:fbc0::/48 } on-error={}
 :do { add list=MM address=2001:3786:5008:100::/56 } on-error={}
+:do { add list=MM address=2001:41a8:6000:2::162/128 } on-error={}
 :do { add list=MM address=2001:4860:7:409::/64 } on-error={}
 :do { add list=MM address=2001:4860:7:509::/64 } on-error={}
 :do { add list=MM address=2001:4860:7:809::/64 } on-error={}
@@ -506,6 +488,8 @@
 :do { add list=MM address=2606:f4c0:2280::/44 } on-error={}
 :do { add list=MM address=2606:f4c0:b5a0::/44 } on-error={}
 :do { add list=MM address=2606:f4c0:bb30::/44 } on-error={}
+:do { add list=MM address=2607:8940:3a7e:16dc::/62 } on-error={}
+:do { add list=MM address=2607:8940:3a7e:1700::/56 } on-error={}
 :do { add list=MM address=2620:0:877:9500::/64 } on-error={}
 :do { add list=MM address=2620:171:78::/48 } on-error={}
 :do { add list=MM address=2a02:26f7:d500:4000::/64 } on-error={}
@@ -517,8 +501,8 @@
 :do { add list=MM address=2a02:26f7:d504:4000::/64 } on-error={}
 :do { add list=MM address=2a02:26f7:d504:d0c0::/61 } on-error={}
 :do { add list=MM address=2a02:26f7:d505:4000::/64 } on-error={}
-:do { add list=MM address=2a02:26f7:d510:4000::/50 } on-error={}
-:do { add list=MM address=2a02:26f7:d510:8000::/49 } on-error={}
+:do { add list=MM address=2a02:26f7:d510:4000::/64 } on-error={}
+:do { add list=MM address=2a02:26f7:d510:d0c0::/61 } on-error={}
 :do { add list=MM address=2a02:26f7:d511:4000::/64 } on-error={}
 :do { add list=MM address=2a04:4e41:64:a400::/55 } on-error={}
 :do { add list=MM address=2a04:4e41:68:a400::/55 } on-error={}
@@ -621,6 +605,3 @@
 :do { add list=MM address=2a14:2d45:9100::/40 } on-error={}
 :do { add list=MM address=2a14:67c1:b690::/48 } on-error={}
 :do { add list=MM address=2a14:67c2:83d::/48 } on-error={}
-:do { add list=MM address=2a14:c380:2a:5f00::/56 } on-error={}
-:do { add list=MM address=2a14:c380:2a:cd00::/56 } on-error={}
-:do { add list=MM address=2a14:c380:2b:1f00::/56 } on-error={}

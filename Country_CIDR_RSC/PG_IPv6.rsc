@@ -1,12 +1,6 @@
 /log info "Loading PG IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=PG address=2001:470:19:8ab::/64 } on-error={}
-:do { add list=PG address=2001:470:19:bd9::/64 } on-error={}
-:do { add list=PG address=2001:470:36:223::/64 } on-error={}
-:do { add list=PG address=2001:470:36:428::/64 } on-error={}
-:do { add list=PG address=2001:470:36:62e::/64 } on-error={}
 :do { add list=PG address=2001:470:36:856::/64 } on-error={}
-:do { add list=PG address=2001:470:36:883::/64 } on-error={}
 :do { add list=PG address=2001:470:19d::/64 } on-error={}
 :do { add list=PG address=2001:470:1f1f:1e::/64 } on-error={}
 :do { add list=PG address=2001:470:5a19::/48 } on-error={}
@@ -153,6 +147,3 @@
 :do { add list=PG address=2a13:241:4200::/40 } on-error={}
 :do { add list=PG address=2a14:2d45:ae00::/40 } on-error={}
 :do { add list=PG address=2a14:67c2:8d8::/48 } on-error={}
-:do { add list=PG address=2a14:c380:2a:3b00::/56 } on-error={}
-:do { add list=PG address=2a14:c380:2a:a900::/56 } on-error={}
-:do { add list=PG address=2a14:c380:2b:ab00::/56 } on-error={}

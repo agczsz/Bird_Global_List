@@ -64,6 +64,7 @@
 :do { add list=VA address=2a04:4e41:408e:b000::/52 } on-error={}
 :do { add list=VA address=2a04:4e41:5220::/48 } on-error={}
 :do { add list=VA address=2a04:4e41:580b::/48 } on-error={}
+:do { add list=VA address=2a06:9801:284::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:5130::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:5405::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:6106::/48 } on-error={}
@@ -104,4 +105,3 @@
 :do { add list=VA address=2a14:2d45:ea00::/40 } on-error={}
 :do { add list=VA address=2a14:67c1:b6ea::/48 } on-error={}
 :do { add list=VA address=2a14:67c2:843::/48 } on-error={}
-:do { add list=VA address=2a14:c380:2b:6100::/56 } on-error={}

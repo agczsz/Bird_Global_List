@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do { add list=DJ address=5.62.63.72/30 } on-error={}
 :do { add list=DJ address=9.170.88.0/22 } on-error={}
+:do { add list=DJ address=41.79.199.98/32 } on-error={}
 :do { add list=DJ address=41.189.224.0/24 } on-error={}
 :do { add list=DJ address=41.189.225.0/31 } on-error={}
 :do { add list=DJ address=41.189.225.3/32 } on-error={}
@@ -46,6 +47,7 @@
 :do { add list=DJ address=74.245.21.0/24 } on-error={}
 :do { add list=DJ address=74.245.22.0/24 } on-error={}
 :do { add list=DJ address=74.245.205.0/25 } on-error={}
+:do { add list=DJ address=74.245.205.128/26 } on-error={}
 :do { add list=DJ address=87.81.254.216/31 } on-error={}
 :do { add list=DJ address=90.96.179.217/32 } on-error={}
 :do { add list=DJ address=93.186.129.173/32 } on-error={}
@@ -60,6 +62,7 @@
 :do { add list=DJ address=102.64.101.0/25 } on-error={}
 :do { add list=DJ address=102.64.101.216/29 } on-error={}
 :do { add list=DJ address=102.64.101.224/27 } on-error={}
+:do { add list=DJ address=102.68.115.153/32 } on-error={}
 :do { add list=DJ address=102.202.232.0/23 } on-error={}
 :do { add list=DJ address=102.202.234.0/24 } on-error={}
 :do { add list=DJ address=102.202.235.0/24 } on-error={}
@@ -106,9 +109,11 @@
 :do { add list=DJ address=146.75.166.40/31 } on-error={}
 :do { add list=DJ address=146.75.169.70/31 } on-error={}
 :do { add list=DJ address=149.11.240.191/32 } on-error={}
-:do { add list=DJ address=149.11.242.106/32 } on-error={}
+:do { add list=DJ address=149.11.242.90/32 } on-error={}
 :do { add list=DJ address=149.11.242.195/32 } on-error={}
-:do { add list=DJ address=149.14.125.186/32 } on-error={}
+:do { add list=DJ address=149.14.134.34/32 } on-error={}
+:do { add list=DJ address=154.18.19.202/32 } on-error={}
+:do { add list=DJ address=154.18.34.26/32 } on-error={}
 :do { add list=DJ address=154.66.245.0/30 } on-error={}
 :do { add list=DJ address=154.66.245.4/31 } on-error={}
 :do { add list=DJ address=154.66.245.6/32 } on-error={}
@@ -124,7 +129,6 @@
 :do { add list=DJ address=154.66.245.128/25 } on-error={}
 :do { add list=DJ address=154.209.21.9/32 } on-error={}
 :do { add list=DJ address=154.209.21.13/32 } on-error={}
-:do { add list=DJ address=154.209.21.21/32 } on-error={}
 :do { add list=DJ address=159.26.127.28/30 } on-error={}
 :do { add list=DJ address=162.120.135.1/32 } on-error={}
 :do { add list=DJ address=162.120.216.176/32 } on-error={}
@@ -166,23 +170,21 @@
 :do { add list=DJ address=197.241.48.0/20 } on-error={}
 :do { add list=DJ address=197.241.64.0/18 } on-error={}
 :do { add list=DJ address=206.214.230.96/31 } on-error={}
+:do { add list=DJ address=206.214.230.100/30 } on-error={}
 :do { add list=DJ address=212.73.241.122/32 } on-error={}
 :do { add list=DJ address=213.144.175.0/25 } on-error={}
+:do { add list=DJ address=213.144.176.17/32 } on-error={}
 :do { add list=DJ address=217.28.40.0/23 } on-error={}
 :do { add list=DJ address=223.118.3.254/32 } on-error={}
 :do { add list=DJ address=223.118.4.21/32 } on-error={}
 :do { add list=DJ address=223.118.4.22/32 } on-error={}
 :do { add list=DJ address=223.118.4.202/32 } on-error={}
-:do { add list=DJ address=223.118.5.222/32 } on-error={}
-:do { add list=DJ address=223.118.18.58/32 } on-error={}
 :do { add list=DJ address=223.118.18.169/32 } on-error={}
 :do { add list=DJ address=223.118.21.86/32 } on-error={}
 :do { add list=DJ address=223.118.21.90/32 } on-error={}
 :do { add list=DJ address=223.118.21.94/32 } on-error={}
-:do { add list=DJ address=223.118.21.106/32 } on-error={}
 :do { add list=DJ address=223.118.21.110/32 } on-error={}
 :do { add list=DJ address=223.118.21.114/32 } on-error={}
-:do { add list=DJ address=223.118.21.118/32 } on-error={}
 :do { add list=DJ address=223.118.21.122/32 } on-error={}
 :do { add list=DJ address=223.118.21.126/32 } on-error={}
 :do { add list=DJ address=223.118.21.130/32 } on-error={}

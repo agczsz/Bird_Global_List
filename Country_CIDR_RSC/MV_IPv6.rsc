@@ -1,18 +1,8 @@
 /log info "Loading MV IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=MV address=2001:470:19:b0::/64 } on-error={}
-:do { add list=MV address=2001:470:19:3a6::/64 } on-error={}
-:do { add list=MV address=2001:470:19:56b::/64 } on-error={}
-:do { add list=MV address=2001:470:19:57d::/64 } on-error={}
-:do { add list=MV address=2001:470:19:1297::/64 } on-error={}
 :do { add list=MV address=2001:470:24:35c::/64 } on-error={}
-:do { add list=MV address=2001:470:36:121::/64 } on-error={}
 :do { add list=MV address=2001:470:36:1df::/64 } on-error={}
-:do { add list=MV address=2001:470:36:386::/64 } on-error={}
-:do { add list=MV address=2001:470:36:3a4::/64 } on-error={}
-:do { add list=MV address=2001:470:36:4e8::/64 } on-error={}
 :do { add list=MV address=2001:470:36:7ea::/64 } on-error={}
-:do { add list=MV address=2001:470:36:872::/64 } on-error={}
 :do { add list=MV address=2001:470:36:87d::/64 } on-error={}
 :do { add list=MV address=2001:470:f1b0::/48 } on-error={}
 :do { add list=MV address=2001:470:f36d::/48 } on-error={}
@@ -135,6 +125,7 @@
 :do { add list=MV address=2a07:d887:9a00::/40 } on-error={}
 :do { add list=MV address=2a09:bac0:1000:11d4::/64 } on-error={}
 :do { add list=MV address=2a09:bac0:1000:13ba::/64 } on-error={}
+:do { add list=MV address=2a09:bac0:1000:1de1::/64 } on-error={}
 :do { add list=MV address=2a09:bac1:4f80::/64 } on-error={}
 :do { add list=MV address=2a09:bac1:4fa0::/64 } on-error={}
 :do { add list=MV address=2a09:bac1:4fc0::/64 } on-error={}
@@ -164,4 +155,3 @@
 :do { add list=MV address=2a13:a5c7:153e::/48 } on-error={}
 :do { add list=MV address=2a14:2d45:9a00::/40 } on-error={}
 :do { add list=MV address=2a14:67c2:8ab::/48 } on-error={}
-:do { add list=MV address=2a14:c380:2b:8400::/56 } on-error={}

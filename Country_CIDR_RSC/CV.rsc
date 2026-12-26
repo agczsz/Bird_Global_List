@@ -13,7 +13,6 @@
 :do { add list=CV address=80.81.195.91/32 } on-error={}
 :do { add list=CV address=87.81.254.182/31 } on-error={}
 :do { add list=CV address=90.96.183.94/32 } on-error={}
-:do { add list=CV address=94.118.43.0/24 } on-error={}
 :do { add list=CV address=94.192.64.182/31 } on-error={}
 :do { add list=CV address=94.192.66.182/31 } on-error={}
 :do { add list=CV address=94.192.68.182/31 } on-error={}

@@ -1,9 +1,5 @@
 /log info "Loading MP IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=MP address=2001:470:19:51e::/64 } on-error={}
-:do { add list=MP address=2001:470:36:6d::/64 } on-error={}
-:do { add list=MP address=2001:470:36:138::/64 } on-error={}
-:do { add list=MP address=2001:470:36:148::/64 } on-error={}
 :do { add list=MP address=2001:470:36:7e1::/64 } on-error={}
 :do { add list=MP address=2001:470:3884::/48 } on-error={}
 :do { add list=MP address=2001:470:7615::/48 } on-error={}
@@ -81,4 +77,3 @@
 :do { add list=MP address=2a12:f382:4600::/40 } on-error={}
 :do { add list=MP address=2a14:2d45:9400::/40 } on-error={}
 :do { add list=MP address=2a14:67c2:8b9::/48 } on-error={}
-:do { add list=MP address=2a14:c380:2b:a500::/56 } on-error={}

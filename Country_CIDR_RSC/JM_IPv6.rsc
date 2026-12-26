@@ -1,12 +1,11 @@
 /log info "Loading JM IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=JM address=2001:470:19:c1e::/64 } on-error={}
-:do { add list=JM address=2001:470:36:fc::/64 } on-error={}
 :do { add list=JM address=2001:470:18a6::/48 } on-error={}
 :do { add list=JM address=2001:470:1f29:75::/64 } on-error={}
 :do { add list=JM address=2001:470:1f2b:ea::/64 } on-error={}
 :do { add list=JM address=2001:470:2817::/48 } on-error={}
 :do { add list=JM address=2001:470:b52a::/48 } on-error={}
+:do { add list=JM address=2001:470:d8e2::/48 } on-error={}
 :do { add list=JM address=2001:470:d9ac::/48 } on-error={}
 :do { add list=JM address=2001:504:3e::/48 } on-error={}
 :do { add list=JM address=2001:3786:5006:200::/56 } on-error={}
@@ -185,6 +184,3 @@
 :do { add list=JM address=2a13:241:2500::/40 } on-error={}
 :do { add list=JM address=2a14:2d45:6f00::/40 } on-error={}
 :do { add list=JM address=2a14:67c2:841::/48 } on-error={}
-:do { add list=JM address=2a14:c380:2a:2000::/56 } on-error={}
-:do { add list=JM address=2a14:c380:2a:8e00::/56 } on-error={}
-:do { add list=JM address=2a14:c380:2b:6e00::/56 } on-error={}

@@ -1,23 +1,16 @@
 /log info "Loading GU IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=GU address=2001:388:bc:27::/64 } on-error={}
-:do { add list=GU address=2001:388:bc:e3::1/128 } on-error={}
+:do { add list=GU address=2001:388:bc:e3::/64 } on-error={}
 :do { add list=GU address=2001:388:cf85:5::/64 } on-error={}
 :do { add list=GU address=2001:470:0:49e::2/128 } on-error={}
 :do { add list=GU address=2001:470:1:e81::/64 } on-error={}
-:do { add list=GU address=2001:470:19:26::/64 } on-error={}
-:do { add list=GU address=2001:470:19:b2::/64 } on-error={}
-:do { add list=GU address=2001:470:19:18e::/64 } on-error={}
-:do { add list=GU address=2001:470:19:2f6::/64 } on-error={}
-:do { add list=GU address=2001:470:19:3a1::/64 } on-error={}
-:do { add list=GU address=2001:470:19:5e2::/64 } on-error={}
 :do { add list=GU address=2001:470:19:ba8::/64 } on-error={}
-:do { add list=GU address=2001:470:36:e3::/64 } on-error={}
 :do { add list=GU address=2001:470:36:855::/64 } on-error={}
 :do { add list=GU address=2001:470:1f2d:31::/64 } on-error={}
 :do { add list=GU address=2001:470:f814::/48 } on-error={}
 :do { add list=GU address=2001:470:f857::/48 } on-error={}
-:do { add list=GU address=2001:470:f8eb::/48 } on-error={}
+:do { add list=GU address=2001:470:f986::/48 } on-error={}
 :do { add list=GU address=2001:470:f9f6::/48 } on-error={}
 :do { add list=GU address=2001:470:fb47::/48 } on-error={}
 :do { add list=GU address=2001:5a0:2200:300::d/128 } on-error={}
@@ -33,9 +26,7 @@
 :do { add list=GU address=2401:58c0:0:1::10/128 } on-error={}
 :do { add list=GU address=2401:58c0:0:1::12/127 } on-error={}
 :do { add list=GU address=2401:58c0:0:1::14/126 } on-error={}
-:do { add list=GU address=2401:58c0:0:1::18/126 } on-error={}
-:do { add list=GU address=2401:58c0:0:1::1c/127 } on-error={}
-:do { add list=GU address=2401:58c0:0:1::1e/128 } on-error={}
+:do { add list=GU address=2401:58c0:0:1::18/125 } on-error={}
 :do { add list=GU address=2401:58c0:0:1::20/123 } on-error={}
 :do { add list=GU address=2401:58c0:0:1::40/122 } on-error={}
 :do { add list=GU address=2401:58c0:0:1::80/124 } on-error={}
@@ -217,10 +208,7 @@
 :do { add list=GU address=2404:8c00:0:3::/64 } on-error={}
 :do { add list=GU address=2404:8c00:0:4::/62 } on-error={}
 :do { add list=GU address=2404:8c00:0:8::/61 } on-error={}
-:do { add list=GU address=2404:8c00:0:10::/61 } on-error={}
-:do { add list=GU address=2404:8c00:0:18::/62 } on-error={}
-:do { add list=GU address=2404:8c00:0:1c::/63 } on-error={}
-:do { add list=GU address=2404:8c00:0:1f::/64 } on-error={}
+:do { add list=GU address=2404:8c00:0:10::/60 } on-error={}
 :do { add list=GU address=2404:8c00:0:20::/59 } on-error={}
 :do { add list=GU address=2404:8c00:0:40::/58 } on-error={}
 :do { add list=GU address=2404:8c00:0:80::/57 } on-error={}
@@ -362,10 +350,7 @@
 :do { add list=GU address=2405:7400:0:9246:114:142:196:66/127 } on-error={}
 :do { add list=GU address=2405:7400:0:9246:114:142:196:68/125 } on-error={}
 :do { add list=GU address=2405:7400:0:9246:114:142:196:70/124 } on-error={}
-:do { add list=GU address=2405:7400:0:9246:114:142:196:80/125 } on-error={}
-:do { add list=GU address=2405:7400:0:9246:114:142:196:88/126 } on-error={}
-:do { add list=GU address=2405:7400:0:9246:114:142:196:8c/127 } on-error={}
-:do { add list=GU address=2405:7400:0:9246:114:142:196:8e/128 } on-error={}
+:do { add list=GU address=2405:7400:0:9246:114:142:196:80/124 } on-error={}
 :do { add list=GU address=2405:7400:0:9246:114:142:196:92/127 } on-error={}
 :do { add list=GU address=2405:7400:0:9246:114:142:196:94/126 } on-error={}
 :do { add list=GU address=2405:7400:0:9246:114:142:196:98/127 } on-error={}
@@ -508,6 +493,7 @@
 :do { add list=GU address=2a04:4e41:6e0a::/48 } on-error={}
 :do { add list=GU address=2a05:dfc1:8c12::/47 } on-error={}
 :do { add list=GU address=2a07:d887:5b00::/40 } on-error={}
+:do { add list=GU address=2a09:bac0:1000:1d9b::/64 } on-error={}
 :do { add list=GU address=2a09:bac1:3000:400::/64 } on-error={}
 :do { add list=GU address=2a09:bac1:3000:408::/64 } on-error={}
 :do { add list=GU address=2a09:bac1:3020:400::/64 } on-error={}
@@ -543,4 +529,3 @@
 :do { add list=GU address=2a14:2d45:5b00::/40 } on-error={}
 :do { add list=GU address=2a14:67c1:b65a::/48 } on-error={}
 :do { add list=GU address=2a14:67c2:883::/48 } on-error={}
-:do { add list=GU address=2a14:c380:2b:5b00::/56 } on-error={}

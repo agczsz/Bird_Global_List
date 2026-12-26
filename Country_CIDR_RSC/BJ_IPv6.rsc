@@ -53,6 +53,10 @@
 :do { add list=BJ address=2a02:26f7:f0cc:cd20::/63 } on-error={}
 :do { add list=BJ address=2a02:26f7:f0cc:cd22::/64 } on-error={}
 :do { add list=BJ address=2a02:26f7:f0cd:4000::/64 } on-error={}
+:do { add list=BJ address=2a04:4e41:64:4e00::/55 } on-error={}
+:do { add list=BJ address=2a04:4e41:68:4e00::/55 } on-error={}
+:do { add list=BJ address=2a04:4e41:6c:4e00::/55 } on-error={}
+:do { add list=BJ address=2a04:4e41:74:4e00::/55 } on-error={}
 :do { add list=BJ address=2a04:4e41:80:4600::/56 } on-error={}
 :do { add list=BJ address=2a04:4e41:84:4600::/56 } on-error={}
 :do { add list=BJ address=2a04:4e41:88:4600::/56 } on-error={}

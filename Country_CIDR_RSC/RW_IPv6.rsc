@@ -85,7 +85,6 @@
 :do { add list=RW address=2a13:a5c3:d18c::/46 } on-error={}
 :do { add list=RW address=2a14:2d45:be00::/40 } on-error={}
 :do { add list=RW address=2a14:67c2:8e7::/48 } on-error={}
-:do { add list=RW address=2a14:c380:2b:b900::/56 } on-error={}
 :do { add list=RW address=2c0e:7c00::/24 } on-error={}
 :do { add list=RW address=2c0f:580::/32 } on-error={}
 :do { add list=RW address=2c0f:9a0::/32 } on-error={}

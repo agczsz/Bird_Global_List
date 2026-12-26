@@ -1,14 +1,7 @@
 /log info "Loading CU IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=CU address=2001:470:b:7a5::/64 } on-error={}
-:do { add list=CU address=2001:470:19:b8::/64 } on-error={}
-:do { add list=CU address=2001:470:19:c1::/64 } on-error={}
-:do { add list=CU address=2001:470:19:539::/64 } on-error={}
-:do { add list=CU address=2001:470:19:5f7::/64 } on-error={}
-:do { add list=CU address=2001:470:19:615::/64 } on-error={}
-:do { add list=CU address=2001:470:19:12e1::/64 } on-error={}
 :do { add list=CU address=2001:470:1d:1f1::/64 } on-error={}
-:do { add list=CU address=2001:470:36:b5::/64 } on-error={}
 :do { add list=CU address=2001:470:1f27:84::/64 } on-error={}
 :do { add list=CU address=2001:470:1f2b:f1::/64 } on-error={}
 :do { add list=CU address=2001:470:4951::/48 } on-error={}
@@ -45,8 +38,7 @@
 :do { add list=CU address=2606:54c3:0:9e5::/64 } on-error={}
 :do { add list=CU address=2606:54c3:0:164f::/64 } on-error={}
 :do { add list=CU address=2606:54c3:0:1a75::/64 } on-error={}
-:do { add list=CU address=2620:134:b0ff::bc2/128 } on-error={}
-:do { add list=CU address=2620:134:b0ff::c48/128 } on-error={}
+:do { add list=CU address=2620:0:1cff:dead:beef::6223/128 } on-error={}
 :do { add list=CU address=2800:230::/32 } on-error={}
 :do { add list=CU address=2800:360::/32 } on-error={}
 :do { add list=CU address=2800:910::/32 } on-error={}
@@ -115,6 +107,3 @@
 :do { add list=CU address=2a14:2d45:3200::/40 } on-error={}
 :do { add list=CU address=2a14:67c1:b631::/48 } on-error={}
 :do { add list=CU address=2a14:67c2:808::/48 } on-error={}
-:do { add list=CU address=2a14:c380:2a:2b00::/56 } on-error={}
-:do { add list=CU address=2a14:c380:2a:9900::/56 } on-error={}
-:do { add list=CU address=2a14:c380:2b:3700::/56 } on-error={}

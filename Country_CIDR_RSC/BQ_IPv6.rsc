@@ -60,4 +60,3 @@
 :do { add list=BQ address=2a12:f381:9c00::/40 } on-error={}
 :do { add list=BQ address=2a12:f382:9c00::/40 } on-error={}
 :do { add list=BQ address=2a14:2d45:1d00::/40 } on-error={}
-:do { add list=BQ address=2a14:c380:2b:9a00::/56 } on-error={}

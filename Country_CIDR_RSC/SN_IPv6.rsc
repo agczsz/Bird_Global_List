@@ -117,7 +117,6 @@
 :do { add list=SN address=2a13:a5c3:d198::/46 } on-error={}
 :do { add list=SN address=2a14:2d45:cb00::/40 } on-error={}
 :do { add list=SN address=2a14:67c2:86b::/48 } on-error={}
-:do { add list=SN address=2a14:c380:2b:c500::/56 } on-error={}
 :do { add list=SN address=2c0f:10a0::/32 } on-error={}
 :do { add list=SN address=2c0f:e960::/32 } on-error={}
 :do { add list=SN address=2c0f:eb00:800::/40 } on-error={}

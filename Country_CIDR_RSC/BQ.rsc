@@ -66,6 +66,7 @@
 :do { add list=BQ address=190.123.17.5/32 } on-error={}
 :do { add list=BQ address=190.123.17.48/28 } on-error={}
 :do { add list=BQ address=190.123.18.192/26 } on-error={}
+:do { add list=BQ address=194.50.99.30/32 } on-error={}
 :do { add list=BQ address=200.6.144.0/21 } on-error={}
 :do { add list=BQ address=200.71.248.0/21 } on-error={}
 :do { add list=BQ address=200.107.84.0/22 } on-error={}

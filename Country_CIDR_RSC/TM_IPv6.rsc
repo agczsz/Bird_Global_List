@@ -70,7 +70,6 @@
 :do { add list=TM address=2a10:24c4:7a60::/44 } on-error={}
 :do { add list=TM address=2a12:f381:e100::/40 } on-error={}
 :do { add list=TM address=2a12:f382:e100::/40 } on-error={}
-:do { add list=TM address=2a13:9500:1e4:58::/64 } on-error={}
 :do { add list=TM address=2a13:a5c3:d4b8::/46 } on-error={}
 :do { add list=TM address=2a13:b487:501f::/48 } on-error={}
 :do { add list=TM address=2a14:340::/29 } on-error={}
@@ -78,6 +77,3 @@
 :do { add list=TM address=2a14:67c1:b6dc::/48 } on-error={}
 :do { add list=TM address=2a14:67c1:c703::/48 } on-error={}
 :do { add list=TM address=2a14:67c2:838::/48 } on-error={}
-:do { add list=TM address=2a14:c380:2a:5700::/56 } on-error={}
-:do { add list=TM address=2a14:c380:2a:c500::/56 } on-error={}
-:do { add list=TM address=2a14:c380:2b:e300::/56 } on-error={}

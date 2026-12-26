@@ -1,6 +1,5 @@
 /log info "Loading TK IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=TK address=2001:668:1f:123::/64 } on-error={}
 :do { add list=TK address=2001:678:50::/48 } on-error={}
 :do { add list=TK address=2001:678:54::/48 } on-error={}
 :do { add list=TK address=2001:678:58::/48 } on-error={}
@@ -64,4 +63,3 @@
 :do { add list=TK address=2a12:f381:e300::/40 } on-error={}
 :do { add list=TK address=2a12:f382:e300::/40 } on-error={}
 :do { add list=TK address=2a14:2d45:da00::/40 } on-error={}
-:do { add list=TK address=2a14:c380:2b:dd00::/56 } on-error={}

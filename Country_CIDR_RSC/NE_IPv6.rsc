@@ -13,6 +13,7 @@
 :do { add list=NE address=2606:54c0:4cb8::/45 } on-error={}
 :do { add list=NE address=2606:54c1:1:176::/64 } on-error={}
 :do { add list=NE address=2606:54c3:0:1101::/64 } on-error={}
+:do { add list=NE address=2607:8940:2166:800::/55 } on-error={}
 :do { add list=NE address=2620:134:b054:100::94/127 } on-error={}
 :do { add list=NE address=2a02:26f7:ed80:4000::/64 } on-error={}
 :do { add list=NE address=2a02:26f7:ed80:c600::/64 } on-error={}
@@ -23,6 +24,10 @@
 :do { add list=NE address=2a02:26f7:ed8c:4000::/64 } on-error={}
 :do { add list=NE address=2a02:26f7:ed8c:c600::/64 } on-error={}
 :do { add list=NE address=2a02:26f7:ed8d:4000::/64 } on-error={}
+:do { add list=NE address=2a04:4e41:64:6000::/55 } on-error={}
+:do { add list=NE address=2a04:4e41:68:6000::/55 } on-error={}
+:do { add list=NE address=2a04:4e41:6c:6000::/55 } on-error={}
+:do { add list=NE address=2a04:4e41:74:6000::/55 } on-error={}
 :do { add list=NE address=2a04:4e41:80:b100::/56 } on-error={}
 :do { add list=NE address=2a04:4e41:84:b100::/56 } on-error={}
 :do { add list=NE address=2a04:4e41:88:b100::/56 } on-error={}
@@ -55,6 +60,7 @@
 :do { add list=NE address=2a09:bac6:4d68::/45 } on-error={}
 :do { add list=NE address=2a0d:2684:a2::/48 } on-error={}
 :do { add list=NE address=2a0f:1cc1:d2a0::/44 } on-error={}
+:do { add list=NE address=2a0f:6284:5::/48 } on-error={}
 :do { add list=NE address=2a10:24c0:d0a4::/47 } on-error={}
 :do { add list=NE address=2a10:24c0:d0a6::/48 } on-error={}
 :do { add list=NE address=2a10:24c0:f740::/47 } on-error={}
@@ -70,7 +76,6 @@
 :do { add list=NE address=2a13:a5c3:d180::/46 } on-error={}
 :do { add list=NE address=2a14:2d45:a000::/40 } on-error={}
 :do { add list=NE address=2a14:67c2:84c::/48 } on-error={}
-:do { add list=NE address=2a14:c380:2b:a000::/56 } on-error={}
 :do { add list=NE address=2c0f:1620::/32 } on-error={}
 :do { add list=NE address=2c0f:3700::/32 } on-error={}
 :do { add list=NE address=2c0f:6880::/32 } on-error={}

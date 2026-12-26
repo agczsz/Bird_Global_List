@@ -1,6 +1,5 @@
 /log info "Loading FO IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=FO address=2001:470:36:c6::/64 } on-error={}
 :do { add list=FO address=2001:470:1a34::/48 } on-error={}
 :do { add list=FO address=2001:470:758d::/48 } on-error={}
 :do { add list=FO address=2401:b60:1470::/44 } on-error={}
@@ -77,4 +76,3 @@
 :do { add list=FO address=2a14:2d45:4900::/40 } on-error={}
 :do { add list=FO address=2a14:67c1:b648::/48 } on-error={}
 :do { add list=FO address=2a14:67c2:830::/48 } on-error={}
-:do { add list=FO address=2a14:c380:2b:4400::/56 } on-error={}

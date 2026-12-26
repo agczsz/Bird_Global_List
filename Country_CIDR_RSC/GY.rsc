@@ -36,6 +36,7 @@
 :do { add list=GY address=104.28.250.154/31 } on-error={}
 :do { add list=GY address=104.29.205.99/32 } on-error={}
 :do { add list=GY address=104.30.178.111/32 } on-error={}
+:do { add list=GY address=104.30.184.166/32 } on-error={}
 :do { add list=GY address=136.23.8.208/32 } on-error={}
 :do { add list=GY address=136.23.40.202/32 } on-error={}
 :do { add list=GY address=138.94.248.0/22 } on-error={}

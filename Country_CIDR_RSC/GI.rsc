@@ -150,8 +150,7 @@
 :do { add list=GI address=185.112.132.17/32 } on-error={}
 :do { add list=GI address=185.120.96.0/22 } on-error={}
 :do { add list=GI address=185.192.4.0/22 } on-error={}
-:do { add list=GI address=192.190.168.0/24 } on-error={}
-:do { add list=GI address=192.190.170.0/23 } on-error={}
+:do { add list=GI address=192.190.168.0/22 } on-error={}
 :do { add list=GI address=193.169.30.0/24 } on-error={}
 :do { add list=GI address=194.6.81.120/29 } on-error={}
 :do { add list=GI address=194.164.146.0/24 } on-error={}
@@ -216,4 +215,5 @@
 :do { add list=GI address=217.147.120.0/24 } on-error={}
 :do { add list=GI address=217.147.122.0/24 } on-error={}
 :do { add list=GI address=217.147.123.0/24 } on-error={}
+:do { add list=GI address=217.147.124.0/24 } on-error={}
 :do { add list=GI address=217.161.40.0/25 } on-error={}

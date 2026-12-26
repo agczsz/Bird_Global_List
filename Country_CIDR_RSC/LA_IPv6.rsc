@@ -1,10 +1,6 @@
 /log info "Loading LA IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=LA address=2001:470:19:5ed::/64 } on-error={}
 :do { add list=LA address=2001:470:19:6ec::/64 } on-error={}
-:do { add list=LA address=2001:470:19:cb6::/64 } on-error={}
-:do { add list=LA address=2001:470:19:1224::/64 } on-error={}
-:do { add list=LA address=2001:470:36:39b::/64 } on-error={}
 :do { add list=LA address=2001:470:1f13:25d::/64 } on-error={}
 :do { add list=LA address=2001:470:7599::/48 } on-error={}
 :do { add list=LA address=2001:470:75ac::/48 } on-error={}
@@ -129,6 +125,10 @@
 :do { add list=LA address=2a02:26f7:c748:4000::/64 } on-error={}
 :do { add list=LA address=2a02:26f7:c748:c460::/64 } on-error={}
 :do { add list=LA address=2a02:26f7:c749:4000::/64 } on-error={}
+:do { add list=LA address=2a04:4e41:64:5800::/55 } on-error={}
+:do { add list=LA address=2a04:4e41:68:5800::/55 } on-error={}
+:do { add list=LA address=2a04:4e41:6c:5800::/55 } on-error={}
+:do { add list=LA address=2a04:4e41:74:5800::/55 } on-error={}
 :do { add list=LA address=2a04:4e41:80:9000::/56 } on-error={}
 :do { add list=LA address=2a04:4e41:84:9000::/56 } on-error={}
 :do { add list=LA address=2a04:4e41:88:9000::/56 } on-error={}
@@ -199,6 +199,3 @@
 :do { add list=LA address=2a14:2d45:7d00::/40 } on-error={}
 :do { add list=LA address=2a14:67c1:b67c::/48 } on-error={}
 :do { add list=LA address=2a14:67c2:898::/48 } on-error={}
-:do { add list=LA address=2a14:c380:2a:6300::/56 } on-error={}
-:do { add list=LA address=2a14:c380:2a:d100::/56 } on-error={}
-:do { add list=LA address=2a14:c380:2b:7700::/56 } on-error={}

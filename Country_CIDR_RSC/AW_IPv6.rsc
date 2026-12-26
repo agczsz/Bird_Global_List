@@ -67,4 +67,3 @@
 :do { add list=AW address=2a14:2d45:d00::/40 } on-error={}
 :do { add list=AW address=2a14:67c1:b60e::/48 } on-error={}
 :do { add list=AW address=2a14:67c2:8d7::/48 } on-error={}
-:do { add list=AW address=2a14:c380:2b:9d00::/56 } on-error={}

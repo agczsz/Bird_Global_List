@@ -12,4 +12,3 @@
 :do { add list=HM address=2a13:b487:5035::/48 } on-error={}
 :do { add list=HM address=2a14:2d45:5f00::/40 } on-error={}
 :do { add list=HM address=2a14:67c1:b65e::/48 } on-error={}
-:do { add list=HM address=2a14:c380:2b:6000::/56 } on-error={}

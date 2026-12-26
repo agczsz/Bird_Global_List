@@ -17,7 +17,8 @@
 :do { add list=VC address=2606:3c80:1600:5656::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:7600::/56 } on-error={}
 :do { add list=VC address=2606:3c80:1600:7aac::/64 } on-error={}
-:do { add list=VC address=2606:3c80:1600:7e00::/56 } on-error={}
+:do { add list=VC address=2606:3c80:1600:7cc9::/64 } on-error={}
+:do { add list=VC address=2606:3c80:1600:8170::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:8300::/56 } on-error={}
 :do { add list=VC address=2606:3c80:1600:851f::/64 } on-error={}
 :do { add list=VC address=2606:3c80:1600:86e7::/64 } on-error={}
@@ -83,4 +84,3 @@
 :do { add list=VC address=2a14:67c1:b6eb::/48 } on-error={}
 :do { add list=VC address=2a14:67c2:8ba::/48 } on-error={}
 :do { add list=VC address=2a14:7583:eff7::/48 } on-error={}
-:do { add list=VC address=2a14:c380:2b:c100::/56 } on-error={}

@@ -24,6 +24,10 @@
 :do { add list=SO address=2a02:26f7:d2c8:4000::/64 } on-error={}
 :do { add list=SO address=2a02:26f7:d2c8:cc60::/63 } on-error={}
 :do { add list=SO address=2a02:26f7:d2c9:4000::/64 } on-error={}
+:do { add list=SO address=2a04:4e41:64:6600::/55 } on-error={}
+:do { add list=SO address=2a04:4e41:68:6600::/55 } on-error={}
+:do { add list=SO address=2a04:4e41:6c:6600::/55 } on-error={}
+:do { add list=SO address=2a04:4e41:74:6600::/55 } on-error={}
 :do { add list=SO address=2a04:4e41:80:d200::/56 } on-error={}
 :do { add list=SO address=2a04:4e41:84:d200::/56 } on-error={}
 :do { add list=SO address=2a04:4e41:88:d200::/56 } on-error={}
@@ -78,7 +82,6 @@
 :do { add list=SO address=2a14:2d45:cc00::/40 } on-error={}
 :do { add list=SO address=2a14:67c1:b6cc::/48 } on-error={}
 :do { add list=SO address=2a14:67c2:84e::/48 } on-error={}
-:do { add list=SO address=2a14:c380:2b:cd00::/56 } on-error={}
 :do { add list=SO address=2c0f:b00::/32 } on-error={}
 :do { add list=SO address=2c0f:4700::/32 } on-error={}
 :do { add list=SO address=2c0f:5d40::/32 } on-error={}

@@ -74,4 +74,3 @@
 :do { add list=WF address=2a12:f382:c00::/40 } on-error={}
 :do { add list=WF address=2a14:2d45:f100::/40 } on-error={}
 :do { add list=WF address=2a14:67c2:8d5::/48 } on-error={}
-:do { add list=WF address=2a14:c380:2b:f500::/56 } on-error={}

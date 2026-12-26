@@ -1,13 +1,10 @@
 /log info "Loading BZ IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BZ address=2001:470:36:a7::/64 } on-error={}
-:do { add list=BZ address=2001:470:36:804::/64 } on-error={}
-:do { add list=BZ address=2001:470:36:898::/64 } on-error={}
 :do { add list=BZ address=2001:470:1f05:616::/64 } on-error={}
+:do { add list=BZ address=2001:470:82fb::/48 } on-error={}
 :do { add list=BZ address=2001:470:ba48::/48 } on-error={}
 :do { add list=BZ address=2001:470:d988::/48 } on-error={}
 :do { add list=BZ address=2001:470:fe82::/48 } on-error={}
-:do { add list=BZ address=2001:3786:2929:200::/56 } on-error={}
 :do { add list=BZ address=2401:b60:1160::/44 } on-error={}
 :do { add list=BZ address=2602:814:fc90::/46 } on-error={}
 :do { add list=BZ address=2605:59c0:4b00::/40 } on-error={}
@@ -145,7 +142,4 @@
 :do { add list=BZ address=2a14:2d45:2400::/40 } on-error={}
 :do { add list=BZ address=2a14:67c2:8f7::/48 } on-error={}
 :do { add list=BZ address=2a14:ae00:20::/48 } on-error={}
-:do { add list=BZ address=2a14:c380:2a:3400::/56 } on-error={}
-:do { add list=BZ address=2a14:c380:2a:a200::/56 } on-error={}
-:do { add list=BZ address=2a14:c380:2b:1900::/56 } on-error={}
 :do { add list=BZ address=2a14:c380:2d0::/44 } on-error={}

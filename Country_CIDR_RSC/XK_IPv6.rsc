@@ -5,8 +5,6 @@
 :do { add list=XK address=2001:3784::/32 } on-error={}
 :do { add list=XK address=2001:3a80::/29 } on-error={}
 :do { add list=XK address=2400:cb00:1415::/48 } on-error={}
-:do { add list=XK address=2620:0:1cff:dead:bef1:100:4:bb7/128 } on-error={}
-:do { add list=XK address=2620:0:1cff:dead:bef1:100:12:bcd/128 } on-error={}
 :do { add list=XK address=2a00:73a0::/32 } on-error={}
 :do { add list=XK address=2a02:26f7:dc80:d887::/64 } on-error={}
 :do { add list=XK address=2a02:26f7:dc80:d8a2::/64 } on-error={}
@@ -77,3 +75,4 @@
 :do { add list=XK address=2a12:4042::/31 } on-error={}
 :do { add list=XK address=2a13:c8c3:e8ff::/48 } on-error={}
 :do { add list=XK address=2a14:3400::/30 } on-error={}
+:do { add list=XK address=2a14:3dc0::/29 } on-error={}

@@ -1,7 +1,6 @@
 /log info "Loading ZW IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=ZW address=2001:470:1d:43d::/64 } on-error={}
-:do { add list=ZW address=2001:470:36:22c::/64 } on-error={}
 :do { add list=ZW address=2001:470:1f1f:56::/64 } on-error={}
 :do { add list=ZW address=2001:470:7551::/48 } on-error={}
 :do { add list=ZW address=2001:470:79b9::/48 } on-error={}
@@ -39,7 +38,13 @@
 :do { add list=ZW address=2a00:ca0:2004:1000::/52 } on-error={}
 :do { add list=ZW address=2a00:ca0:202c::/50 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::/120 } on-error={}
-:do { add list=ZW address=2a01:410:1:1::100/121 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::100/124 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::110/127 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::112/128 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::114/126 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::118/125 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::120/123 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::140/122 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::180/126 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::186/127 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::188/125 } on-error={}
@@ -67,6 +72,7 @@
 :do { add list=ZW address=2a01:410:1:1::1000/117 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1800/125 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1808/127 } on-error={}
+:do { add list=ZW address=2a01:410:1:1::180b/128 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::180c/126 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1810/124 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1820/123 } on-error={}
@@ -191,7 +197,8 @@
 :do { add list=ZW address=2a01:410:1:1:41:60:135:140/124 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:41:60:135:150/127 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:41:60:135:152/128 } on-error={}
-:do { add list=ZW address=2a01:410:1:1:41:60:135:154/126 } on-error={}
+:do { add list=ZW address=2a01:410:1:1:41:60:135:154/128 } on-error={}
+:do { add list=ZW address=2a01:410:1:1:41:60:135:156/127 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:41:60:135:158/125 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:41:60:135:160/123 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:41:60:135:180/121 } on-error={}
@@ -333,6 +340,7 @@
 :do { add list=ZW address=2a01:410:1:1:77:246:50:0/109 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:77:246:58:0/112 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:77:246:59:0/121 } on-error={}
+:do { add list=ZW address=2a01:410:1:1:77:246:59:80/128 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:77:246:59:82/127 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:77:246:59:84/126 } on-error={}
 :do { add list=ZW address=2a01:410:1:1:77:246:59:88/125 } on-error={}
@@ -424,12 +432,12 @@
 :do { add list=ZW address=2a01:410:1:4200::/55 } on-error={}
 :do { add list=ZW address=2a01:410:1:4400::/54 } on-error={}
 :do { add list=ZW address=2a01:410:1:4800::/53 } on-error={}
-:do { add list=ZW address=2a01:410:1:5000::/59 } on-error={}
-:do { add list=ZW address=2a01:410:1:5020::/61 } on-error={}
-:do { add list=ZW address=2a01:410:1:5028::/64 } on-error={}
-:do { add list=ZW address=2a01:410:1:502a::/63 } on-error={}
-:do { add list=ZW address=2a01:410:1:502c::/62 } on-error={}
-:do { add list=ZW address=2a01:410:1:5030::/60 } on-error={}
+:do { add list=ZW address=2a01:410:1:5000::/60 } on-error={}
+:do { add list=ZW address=2a01:410:1:5011::/64 } on-error={}
+:do { add list=ZW address=2a01:410:1:5012::/63 } on-error={}
+:do { add list=ZW address=2a01:410:1:5014::/62 } on-error={}
+:do { add list=ZW address=2a01:410:1:5018::/61 } on-error={}
+:do { add list=ZW address=2a01:410:1:5020::/59 } on-error={}
 :do { add list=ZW address=2a01:410:1:5040::/58 } on-error={}
 :do { add list=ZW address=2a01:410:1:5080::/57 } on-error={}
 :do { add list=ZW address=2a01:410:1:5100::/56 } on-error={}
@@ -448,7 +456,11 @@
 :do { add list=ZW address=2a01:410:1:9019::/64 } on-error={}
 :do { add list=ZW address=2a01:410:1:901a::/63 } on-error={}
 :do { add list=ZW address=2a01:410:1:901c::/62 } on-error={}
-:do { add list=ZW address=2a01:410:1:9020::/59 } on-error={}
+:do { add list=ZW address=2a01:410:1:9020::/60 } on-error={}
+:do { add list=ZW address=2a01:410:1:9031::/64 } on-error={}
+:do { add list=ZW address=2a01:410:1:9032::/63 } on-error={}
+:do { add list=ZW address=2a01:410:1:9034::/62 } on-error={}
+:do { add list=ZW address=2a01:410:1:9038::/61 } on-error={}
 :do { add list=ZW address=2a01:410:1:9040::/58 } on-error={}
 :do { add list=ZW address=2a01:410:1:9080::/57 } on-error={}
 :do { add list=ZW address=2a01:410:1:9100::/56 } on-error={}
@@ -493,6 +505,10 @@
 :do { add list=ZW address=2a02:f402:fdb1:9000::/52 } on-error={}
 :do { add list=ZW address=2a02:f402:fdb1:a000::/51 } on-error={}
 :do { add list=ZW address=2a02:f402:fdb1:c000::/50 } on-error={}
+:do { add list=ZW address=2a04:4e41:64:6e00::/55 } on-error={}
+:do { add list=ZW address=2a04:4e41:68:6e00::/55 } on-error={}
+:do { add list=ZW address=2a04:4e41:6c:6e00::/55 } on-error={}
+:do { add list=ZW address=2a04:4e41:74:6e00::/55 } on-error={}
 :do { add list=ZW address=2a04:4e41:80:f200::/56 } on-error={}
 :do { add list=ZW address=2a04:4e41:84:f200::/56 } on-error={}
 :do { add list=ZW address=2a04:4e41:88:f200::/56 } on-error={}
@@ -552,7 +568,6 @@
 :do { add list=ZW address=2a14:2d45:f700::/40 } on-error={}
 :do { add list=ZW address=2a14:67c1:b6f7::/48 } on-error={}
 :do { add list=ZW address=2a14:67c2:876::/48 } on-error={}
-:do { add list=ZW address=2a14:c380:2b:cf00::/56 } on-error={}
 :do { add list=ZW address=2c0f:1c0::/32 } on-error={}
 :do { add list=ZW address=2c0f:45a0::/32 } on-error={}
 :do { add list=ZW address=2c0f:4a40::/32 } on-error={}
@@ -565,7 +580,7 @@
 :do { add list=ZW address=2c0f:f758::/32 } on-error={}
 :do { add list=ZW address=2c0f:f7a0::/32 } on-error={}
 :do { add list=ZW address=2c0f:f830:100::/49 } on-error={}
-:do { add list=ZW address=2c0f:f830:120::/44 } on-error={}
+:do { add list=ZW address=2c0f:f830:120::/48 } on-error={}
 :do { add list=ZW address=2c0f:f8f0::/32 } on-error={}
 :do { add list=ZW address=2c0f:f980:a100::/64 } on-error={}
 :do { add list=ZW address=2c0f:fa98::/32 } on-error={}

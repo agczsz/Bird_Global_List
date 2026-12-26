@@ -73,7 +73,6 @@
 :do { add list=GA address=2a13:a5c3:d148::/46 } on-error={}
 :do { add list=GA address=2a14:2d45:4b00::/40 } on-error={}
 :do { add list=GA address=2a14:67c2:821::/48 } on-error={}
-:do { add list=GA address=2a14:c380:2b:4f00::/56 } on-error={}
 :do { add list=GA address=2c0f:3800::/32 } on-error={}
 :do { add list=GA address=2c0f:4e00:87f0:981b::/64 } on-error={}
 :do { add list=GA address=2c0f:4e00:c000::/35 } on-error={}

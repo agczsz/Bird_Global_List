@@ -21,8 +21,7 @@
 :do { add list=SH address=2a09:bac4:1628::/45 } on-error={}
 :do { add list=SH address=2a0b:4e07:60::/44 } on-error={}
 :do { add list=SH address=2a0d:2684:c7::/48 } on-error={}
-:do { add list=SH address=2a0e:4001:900::/48 } on-error={}
-:do { add list=SH address=2a0e:4001:902::/47 } on-error={}
+:do { add list=SH address=2a0e:4001:900::/46 } on-error={}
 :do { add list=SH address=2a0e:4001:907::/48 } on-error={}
 :do { add list=SH address=2a0e:4001:908::/45 } on-error={}
 :do { add list=SH address=2a0e:4001:910::/44 } on-error={}
@@ -136,4 +135,3 @@
 :do { add list=SH address=2a13:b487:5037::/48 } on-error={}
 :do { add list=SH address=2a14:2d45:c500::/40 } on-error={}
 :do { add list=SH address=2a14:67c1:b6c5::/48 } on-error={}
-:do { add list=SH address=2a14:c380:2b:bb00::/56 } on-error={}

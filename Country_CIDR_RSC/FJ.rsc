@@ -27,6 +27,8 @@
 :do { add list=FJ address=103.77.225.0/24 } on-error={}
 :do { add list=FJ address=103.99.43.0/24 } on-error={}
 :do { add list=FJ address=103.101.240.0/22 } on-error={}
+:do { add list=FJ address=103.103.61.158/31 } on-error={}
+:do { add list=FJ address=103.103.61.160/31 } on-error={}
 :do { add list=FJ address=103.116.156.0/24 } on-error={}
 :do { add list=FJ address=103.137.129.0/24 } on-error={}
 :do { add list=FJ address=103.147.194.0/23 } on-error={}
@@ -175,8 +177,8 @@
 :do { add list=FJ address=183.81.137.192/27 } on-error={}
 :do { add list=FJ address=183.81.137.224/28 } on-error={}
 :do { add list=FJ address=183.81.137.240/29 } on-error={}
-:do { add list=FJ address=183.81.137.252/32 } on-error={}
-:do { add list=FJ address=183.81.137.255/32 } on-error={}
+:do { add list=FJ address=183.81.137.248/32 } on-error={}
+:do { add list=FJ address=183.81.137.251/32 } on-error={}
 :do { add list=FJ address=183.81.138.0/23 } on-error={}
 :do { add list=FJ address=183.81.140.0/22 } on-error={}
 :do { add list=FJ address=185.112.134.7/32 } on-error={}

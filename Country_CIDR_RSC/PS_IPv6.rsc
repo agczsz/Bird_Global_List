@@ -72,6 +72,10 @@
 :do { add list=PS address=2a04:940::/29 } on-error={}
 :do { add list=PS address=2a04:19c0::/29 } on-error={}
 :do { add list=PS address=2a04:28a0::/32 } on-error={}
+:do { add list=PS address=2a04:4e41:64:6200::/55 } on-error={}
+:do { add list=PS address=2a04:4e41:68:6200::/55 } on-error={}
+:do { add list=PS address=2a04:4e41:6c:6200::/55 } on-error={}
+:do { add list=PS address=2a04:4e41:74:6200::/55 } on-error={}
 :do { add list=PS address=2a04:4e41:1421::/48 } on-error={}
 :do { add list=PS address=2a04:4e41:1834::/48 } on-error={}
 :do { add list=PS address=2a04:4e41:402b:6000::/52 } on-error={}

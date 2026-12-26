@@ -26,6 +26,10 @@
 :do { add list=GN address=2a02:26f7:cc08:4000::/64 } on-error={}
 :do { add list=GN address=2a02:26f7:cc08:cb00::/63 } on-error={}
 :do { add list=GN address=2a02:26f7:cc09:4000::/64 } on-error={}
+:do { add list=GN address=2a04:4e41:64:5000::/55 } on-error={}
+:do { add list=GN address=2a04:4e41:68:5000::/55 } on-error={}
+:do { add list=GN address=2a04:4e41:6c:5000::/55 } on-error={}
+:do { add list=GN address=2a04:4e41:74:5000::/55 } on-error={}
 :do { add list=GN address=2a04:4e41:80:7800::/56 } on-error={}
 :do { add list=GN address=2a04:4e41:84:7800::/56 } on-error={}
 :do { add list=GN address=2a04:4e41:88:7800::/56 } on-error={}
@@ -71,7 +75,6 @@
 :do { add list=GN address=2a12:f382:7e00::/40 } on-error={}
 :do { add list=GN address=2a14:2d45:5500::/40 } on-error={}
 :do { add list=GN address=2a14:67c2:853::/48 } on-error={}
-:do { add list=GN address=2a14:c380:2b:5d00::/56 } on-error={}
 :do { add list=GN address=2c0f:1e20::/32 } on-error={}
 :do { add list=GN address=2c0f:2dc0::/32 } on-error={}
 :do { add list=GN address=2c0f:3e00::/32 } on-error={}

@@ -1,6 +1,5 @@
 /log info "Loading LB IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=LB address=2001:668:1f:dc::/64 } on-error={}
 :do { add list=LB address=2001:67c:1150::/48 } on-error={}
 :do { add list=LB address=2001:7f8:2::/48 } on-error={}
 :do { add list=LB address=2001:7f8:c2::/48 } on-error={}
@@ -90,6 +89,10 @@
 :do { add list=LB address=2a03:7060::/32 } on-error={}
 :do { add list=LB address=2a03:8760::/32 } on-error={}
 :do { add list=LB address=2a03:a3e0::/32 } on-error={}
+:do { add list=LB address=2a04:4e41:64:5a00::/55 } on-error={}
+:do { add list=LB address=2a04:4e41:68:5a00::/55 } on-error={}
+:do { add list=LB address=2a04:4e41:6c:5a00::/55 } on-error={}
+:do { add list=LB address=2a04:4e41:74:5a00::/55 } on-error={}
 :do { add list=LB address=2a04:4e41:80:9200::/56 } on-error={}
 :do { add list=LB address=2a04:4e41:84:9200::/56 } on-error={}
 :do { add list=LB address=2a04:4e41:88:9200::/56 } on-error={}
@@ -148,7 +151,6 @@
 :do { add list=LB address=2a06:eb80::/29 } on-error={}
 :do { add list=LB address=2a06:ec80::/29 } on-error={}
 :do { add list=LB address=2a07:3680::/29 } on-error={}
-:do { add list=LB address=2a07:cec0:9::/48 } on-error={}
 :do { add list=LB address=2a07:d887:7e00::/40 } on-error={}
 :do { add list=LB address=2a07:f100::/35 } on-error={}
 :do { add list=LB address=2a07:f100:2000::/35 } on-error={}
@@ -328,6 +330,22 @@
 :do { add list=LB address=2a0f:9400:8011::/48 } on-error={}
 :do { add list=LB address=2a0f:9540::/29 } on-error={}
 :do { add list=LB address=2a0f:b1c0::/29 } on-error={}
+:do { add list=LB address=2a0f:b280:0:1::/64 } on-error={}
+:do { add list=LB address=2a0f:b280:0:2::/63 } on-error={}
+:do { add list=LB address=2a0f:b280:0:4::/62 } on-error={}
+:do { add list=LB address=2a0f:b280:0:8::/61 } on-error={}
+:do { add list=LB address=2a0f:b280:0:10::/60 } on-error={}
+:do { add list=LB address=2a0f:b280:0:20::/59 } on-error={}
+:do { add list=LB address=2a0f:b280:0:40::/58 } on-error={}
+:do { add list=LB address=2a0f:b280:0:80::/57 } on-error={}
+:do { add list=LB address=2a0f:b280:0:100::/56 } on-error={}
+:do { add list=LB address=2a0f:b280:0:200::/55 } on-error={}
+:do { add list=LB address=2a0f:b280:0:400::/54 } on-error={}
+:do { add list=LB address=2a0f:b280:0:800::/53 } on-error={}
+:do { add list=LB address=2a0f:b280:0:1000::/52 } on-error={}
+:do { add list=LB address=2a0f:b280:0:2000::/51 } on-error={}
+:do { add list=LB address=2a0f:b280:0:4000::/50 } on-error={}
+:do { add list=LB address=2a0f:b280:0:8000::/49 } on-error={}
 :do { add list=LB address=2a0f:b280:1::/48 } on-error={}
 :do { add list=LB address=2a0f:b280:2::/47 } on-error={}
 :do { add list=LB address=2a0f:b280:4::/46 } on-error={}
@@ -381,6 +399,3 @@
 :do { add list=LB address=2a14:67c2:859::/48 } on-error={}
 :do { add list=LB address=2a14:7900::/29 } on-error={}
 :do { add list=LB address=2a14:af80::/29 } on-error={}
-:do { add list=LB address=2a14:c380:2a:7100::/56 } on-error={}
-:do { add list=LB address=2a14:c380:2a:df00::/56 } on-error={}
-:do { add list=LB address=2a14:c380:2b:7800::/56 } on-error={}

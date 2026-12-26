@@ -1,8 +1,5 @@
 /log info "Loading HT IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=HT address=2001:470:19:4b0::/64 } on-error={}
-:do { add list=HT address=2001:470:36:ec::/64 } on-error={}
-:do { add list=HT address=2001:470:36:923::/64 } on-error={}
 :do { add list=HT address=2001:470:1f17:16f::/64 } on-error={}
 :do { add list=HT address=2001:470:1f27:7::/64 } on-error={}
 :do { add list=HT address=2001:470:30d5::/48 } on-error={}
@@ -63,6 +60,10 @@
 :do { add list=HT address=2a02:26f7:f798:4000::/64 } on-error={}
 :do { add list=HT address=2a02:26f7:f798:4640::/64 } on-error={}
 :do { add list=HT address=2a02:26f7:f799:4000::/64 } on-error={}
+:do { add list=HT address=2a04:4e41:64:5200::/55 } on-error={}
+:do { add list=HT address=2a04:4e41:68:5200::/55 } on-error={}
+:do { add list=HT address=2a04:4e41:6c:5200::/55 } on-error={}
+:do { add list=HT address=2a04:4e41:74:5200::/55 } on-error={}
 :do { add list=HT address=2a04:4e41:80:7b00::/56 } on-error={}
 :do { add list=HT address=2a04:4e41:84:7b00::/56 } on-error={}
 :do { add list=HT address=2a04:4e41:88:7b00::/56 } on-error={}
@@ -110,6 +111,3 @@
 :do { add list=HT address=2a12:f382:d800::/40 } on-error={}
 :do { add list=HT address=2a14:2d45:6200::/40 } on-error={}
 :do { add list=HT address=2a14:67c2:8d4::/48 } on-error={}
-:do { add list=HT address=2a14:c380:2a:2f00::/56 } on-error={}
-:do { add list=HT address=2a14:c380:2a:9d00::/56 } on-error={}
-:do { add list=HT address=2a14:c380:2b:5f00::/56 } on-error={}

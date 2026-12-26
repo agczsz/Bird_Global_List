@@ -79,4 +79,3 @@
 :do { add list=CK address=2a12:f382:aa00::/40 } on-error={}
 :do { add list=CK address=2a14:2d45:2c00::/40 } on-error={}
 :do { add list=CK address=2a14:67c2:84d::/48 } on-error={}
-:do { add list=CK address=2a14:c380:2b:3400::/56 } on-error={}

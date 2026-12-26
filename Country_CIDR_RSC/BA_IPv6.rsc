@@ -1,10 +1,6 @@
 /log info "Loading BA IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=BA address=2001:470:19:a9::/64 } on-error={}
-:do { add list=BA address=2001:470:19:638::/64 } on-error={}
 :do { add list=BA address=2001:470:24:7ea::/64 } on-error={}
-:do { add list=BA address=2001:470:36:16a::/64 } on-error={}
-:do { add list=BA address=2001:470:36:79c::/64 } on-error={}
 :do { add list=BA address=2001:470:1f13:727::/64 } on-error={}
 :do { add list=BA address=2001:470:1f1b:1f8::/64 } on-error={}
 :do { add list=BA address=2001:470:207d::/48 } on-error={}
@@ -25,6 +21,7 @@
 :do { add list=BA address=2001:678:1108::/48 } on-error={}
 :do { add list=BA address=2001:7f8:d7::/48 } on-error={}
 :do { add list=BA address=2001:978:2:25::6:9/128 } on-error={}
+:do { add list=BA address=2001:2035:0:26f0::/64 } on-error={}
 :do { add list=BA address=2001:2035:0:2948::/64 } on-error={}
 :do { add list=BA address=2001:3786:4848:400::/56 } on-error={}
 :do { add list=BA address=2001:3786:6886:300::/56 } on-error={}
@@ -36,14 +33,16 @@
 :do { add list=BA address=2001:4860:7:1607::/64 } on-error={}
 :do { add list=BA address=2001:4860:7:1707::/64 } on-error={}
 :do { add list=BA address=2001:4b50:200::/42 } on-error={}
+:do { add list=BA address=2001:5000:0:7::/64 } on-error={}
 :do { add list=BA address=2001:5000:0:38::1/128 } on-error={}
 :do { add list=BA address=2001:5000:0:78::1/128 } on-error={}
 :do { add list=BA address=2001:5000:0:80::/64 } on-error={}
 :do { add list=BA address=2001:5000:0:83::/64 } on-error={}
+:do { add list=BA address=2001:5000:0:84::1/128 } on-error={}
 :do { add list=BA address=2001:5000:0:87::1/128 } on-error={}
 :do { add list=BA address=2001:5000:0:94::/64 } on-error={}
 :do { add list=BA address=2001:5000:0:c7::/64 } on-error={}
-:do { add list=BA address=2001:5000:0:e6::1/128 } on-error={}
+:do { add list=BA address=2001:5000:0:e6::/64 } on-error={}
 :do { add list=BA address=2001:5000:0:ff::1/128 } on-error={}
 :do { add list=BA address=2001:5000:0:179::/64 } on-error={}
 :do { add list=BA address=2001:5000:0:1e1::1/128 } on-error={}
@@ -111,7 +110,7 @@
 :do { add list=BA address=2001:5000:0:320:2000::/67 } on-error={}
 :do { add list=BA address=2001:5000:0:320:4000::/66 } on-error={}
 :do { add list=BA address=2001:5000:0:320:8000::/65 } on-error={}
-:do { add list=BA address=2001:500f:400::/64 } on-error={}
+:do { add list=BA address=2001:500f:200:2::/64 } on-error={}
 :do { add list=BA address=2401:b60:11c0::/44 } on-error={}
 :do { add list=BA address=2602:814:fc40::/46 } on-error={}
 :do { add list=BA address=2605:59c7:a000:2ba::/64 } on-error={}
@@ -144,8 +143,7 @@
 :do { add list=BA address=2a02:2230:300::/48 } on-error={}
 :do { add list=BA address=2a02:2230:3300::/48 } on-error={}
 :do { add list=BA address=2a02:2608:ffff:fffe::153/128 } on-error={}
-:do { add list=BA address=2a02:2608:ffff:fffe::156/127 } on-error={}
-:do { add list=BA address=2a02:2608:ffff:ffff:185:151:132:142/127 } on-error={}
+:do { add list=BA address=2a02:2608:ffff:fffe::157/128 } on-error={}
 :do { add list=BA address=2a02:2608:ffff:ffff:185:151:134:223/128 } on-error={}
 :do { add list=BA address=2a02:2608:ffff:ffff:185:151:134:228/128 } on-error={}
 :do { add list=BA address=2a02:26f7:ca40:4000::/50 } on-error={}
@@ -169,14 +167,6 @@
 :do { add list=BA address=2a02:26f7:ca49:4000::/64 } on-error={}
 :do { add list=BA address=2a02:27b0::/32 } on-error={}
 :do { add list=BA address=2a02:28b8::/29 } on-error={}
-:do { add list=BA address=2a02:5740:53::/48 } on-error={}
-:do { add list=BA address=2a02:5741:53::/48 } on-error={}
-:do { add list=BA address=2a02:5742:53::/48 } on-error={}
-:do { add list=BA address=2a02:5743:53::/48 } on-error={}
-:do { add list=BA address=2a02:5744:53::/48 } on-error={}
-:do { add list=BA address=2a02:5745:53::/48 } on-error={}
-:do { add list=BA address=2a02:5746:53::/48 } on-error={}
-:do { add list=BA address=2a02:5747:53::/48 } on-error={}
 :do { add list=BA address=2a02:6020::/29 } on-error={}
 :do { add list=BA address=2a03:3320::/46 } on-error={}
 :do { add list=BA address=2a03:3320:4::/48 } on-error={}
@@ -279,7 +269,6 @@
 :do { add list=BA address=2a10:24c4:2520::/44 } on-error={}
 :do { add list=BA address=2a10:24c4:6500::/43 } on-error={}
 :do { add list=BA address=2a10:24c4:6520::/44 } on-error={}
-:do { add list=BA address=2a11:3803::/32 } on-error={}
 :do { add list=BA address=2a12:1d80::/29 } on-error={}
 :do { add list=BA address=2a12:f381:8f00::/40 } on-error={}
 :do { add list=BA address=2a12:f382:8f00::/40 } on-error={}
@@ -287,11 +276,5 @@
 :do { add list=BA address=2a13:a5c3:d014::/46 } on-error={}
 :do { add list=BA address=2a14:2d45:1000::/40 } on-error={}
 :do { add list=BA address=2a14:67c2:848::/48 } on-error={}
-:do { add list=BA address=2a14:c380:2a:a00::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2a:1300::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2a:7a00::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2a:8100::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2a:e800::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2a:f500::/56 } on-error={}
-:do { add list=BA address=2a14:c380:2b:1500::/56 } on-error={}
+:do { add list=BA address=2a14:a100::/29 } on-error={}
 :do { add list=BA address=2a14:ce80::/29 } on-error={}

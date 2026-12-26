@@ -1,7 +1,5 @@
 /log info "Loading VI IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=VI address=2001:470:36:1d2::/64 } on-error={}
-:do { add list=VI address=2001:470:36:372::/64 } on-error={}
 :do { add list=VI address=2001:470:36:7f0::/64 } on-error={}
 :do { add list=VI address=2001:470:1828::/48 } on-error={}
 :do { add list=VI address=2001:470:1f13:1f1::/64 } on-error={}
@@ -21,22 +19,6 @@
 :do { add list=VI address=2602:f3f0:1b6::/47 } on-error={}
 :do { add list=VI address=2602:f3f0:1b8::/48 } on-error={}
 :do { add list=VI address=2602:f3f0:1ba::/47 } on-error={}
-:do { add list=VI address=2602:f441:ff::/64 } on-error={}
-:do { add list=VI address=2602:f441:ff:2::/63 } on-error={}
-:do { add list=VI address=2602:f441:ff:4::/62 } on-error={}
-:do { add list=VI address=2602:f441:ff:8::/61 } on-error={}
-:do { add list=VI address=2602:f441:ff:10::/60 } on-error={}
-:do { add list=VI address=2602:f441:ff:20::/59 } on-error={}
-:do { add list=VI address=2602:f441:ff:40::/58 } on-error={}
-:do { add list=VI address=2602:f441:ff:80::/57 } on-error={}
-:do { add list=VI address=2602:f441:ff:100::/56 } on-error={}
-:do { add list=VI address=2602:f441:ff:200::/55 } on-error={}
-:do { add list=VI address=2602:f441:ff:400::/54 } on-error={}
-:do { add list=VI address=2602:f441:ff:800::/53 } on-error={}
-:do { add list=VI address=2602:f441:ff:1000::/52 } on-error={}
-:do { add list=VI address=2602:f441:ff:2000::/51 } on-error={}
-:do { add list=VI address=2602:f441:ff:4000::/50 } on-error={}
-:do { add list=VI address=2602:f441:ff:8000::/49 } on-error={}
 :do { add list=VI address=2602:f96d:101::/48 } on-error={}
 :do { add list=VI address=2602:f9ba:a5::/48 } on-error={}
 :do { add list=VI address=2604:ea40::/32 } on-error={}
@@ -68,17 +50,7 @@
 :do { add list=VI address=2606:6a40:75:d000::/52 } on-error={}
 :do { add list=VI address=2606:6a40:75:e000::/51 } on-error={}
 :do { add list=VI address=2606:6a40:76::/47 } on-error={}
-:do { add list=VI address=2606:6a40:78::/47 } on-error={}
-:do { add list=VI address=2606:6a40:7a::/49 } on-error={}
-:do { add list=VI address=2606:6a40:7a:8000::/50 } on-error={}
-:do { add list=VI address=2606:6a40:7a:c000::/53 } on-error={}
-:do { add list=VI address=2606:6a40:7a:c800::/55 } on-error={}
-:do { add list=VI address=2606:6a40:7a:ca00::/56 } on-error={}
-:do { add list=VI address=2606:6a40:7a:cc00::/54 } on-error={}
-:do { add list=VI address=2606:6a40:7a:d000::/52 } on-error={}
-:do { add list=VI address=2606:6a40:7a:e000::/51 } on-error={}
-:do { add list=VI address=2606:6a40:7b::/48 } on-error={}
-:do { add list=VI address=2606:6a40:7c::/46 } on-error={}
+:do { add list=VI address=2606:6a40:78::/45 } on-error={}
 :do { add list=VI address=2606:fd40::/32 } on-error={}
 :do { add list=VI address=2607:8580::/32 } on-error={}
 :do { add list=VI address=2607:f838::/32 } on-error={}
@@ -165,7 +137,6 @@
 :do { add list=VI address=2a0d:d904:40::/44 } on-error={}
 :do { add list=VI address=2a0d:d904:50::/47 } on-error={}
 :do { add list=VI address=2a0d:d904:52::/48 } on-error={}
-:do { add list=VI address=2a0d:d904:53::/48 } on-error={}
 :do { add list=VI address=2a0d:d904:54::/46 } on-error={}
 :do { add list=VI address=2a0d:d904:58::/45 } on-error={}
 :do { add list=VI address=2a0d:d904:60::/43 } on-error={}
@@ -179,7 +150,6 @@
 :do { add list=VI address=2a0d:d904:4000::/34 } on-error={}
 :do { add list=VI address=2a0d:d904:8000::/34 } on-error={}
 :do { add list=VI address=2a0d:d904:c000::/40 } on-error={}
-:do { add list=VI address=2a0d:d904:c100::/44 } on-error={}
 :do { add list=VI address=2a0d:d904:c110::/44 } on-error={}
 :do { add list=VI address=2a0d:d904:c120::/43 } on-error={}
 :do { add list=VI address=2a0d:d904:c140::/42 } on-error={}
@@ -244,4 +214,3 @@
 :do { add list=VI address=2a14:7581:9f62::/47 } on-error={}
 :do { add list=VI address=2a14:7581:9f64::/46 } on-error={}
 :do { add list=VI address=2a14:c380:29::/48 } on-error={}
-:do { add list=VI address=2a14:c380:2b:f000::/56 } on-error={}

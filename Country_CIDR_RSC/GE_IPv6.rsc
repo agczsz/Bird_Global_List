@@ -1,7 +1,5 @@
 /log info "Loading GE IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=GE address=2001:470:36:64b::/64 } on-error={}
-:do { add list=GE address=2001:470:36:776::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:4fd::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:558::/64 } on-error={}
 :do { add list=GE address=2001:470:1f13:570::/64 } on-error={}
@@ -91,6 +89,7 @@
 :do { add list=GE address=2a00:1e6a:4000::/34 } on-error={}
 :do { add list=GE address=2a00:1e6a:8000::/33 } on-error={}
 :do { add list=GE address=2a00:1e6b::/32 } on-error={}
+:do { add list=GE address=2a00:1e6c::/30 } on-error={}
 :do { add list=GE address=2a00:5180::/48 } on-error={}
 :do { add list=GE address=2a00:5180:1::/48 } on-error={}
 :do { add list=GE address=2a00:5180:2::/48 } on-error={}
@@ -447,6 +446,10 @@
 :do { add list=GE address=2a03:5a00:27::/48 } on-error={}
 :do { add list=GE address=2a03:6947:900::/40 } on-error={}
 :do { add list=GE address=2a03:c240::/32 } on-error={}
+:do { add list=GE address=2a04:4e41:64:7800::/55 } on-error={}
+:do { add list=GE address=2a04:4e41:68:7800::/55 } on-error={}
+:do { add list=GE address=2a04:4e41:6c:7800::/55 } on-error={}
+:do { add list=GE address=2a04:4e41:74:7800::/55 } on-error={}
 :do { add list=GE address=2a04:4e41:80:7200::/56 } on-error={}
 :do { add list=GE address=2a04:4e41:84:7200::/56 } on-error={}
 :do { add list=GE address=2a04:4e41:88:7200::/56 } on-error={}
@@ -625,15 +628,4 @@
 :do { add list=GE address=2a14:67c2:855::/48 } on-error={}
 :do { add list=GE address=2a14:6f00::/29 } on-error={}
 :do { add list=GE address=2a14:7580:ffef::/48 } on-error={}
-:do { add list=GE address=2a14:c380:2a:1400::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:2700::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:4b00::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:5100::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:7b00::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:8200::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:9500::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:b900::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:bf00::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2a:e900::/56 } on-error={}
-:do { add list=GE address=2a14:c380:2b:5000::/56 } on-error={}
 :do { add list=GE address=2a14:e380::/29 } on-error={}

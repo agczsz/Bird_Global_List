@@ -1,9 +1,6 @@
 /log info "Loading KW IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=KW address=2001:470:19:58f::/64 } on-error={}
-:do { add list=KW address=2001:470:19:c1d::/64 } on-error={}
 :do { add list=KW address=2001:470:1d:496::/64 } on-error={}
-:do { add list=KW address=2001:470:36:807::/64 } on-error={}
 :do { add list=KW address=2001:470:1f29:25::/64 } on-error={}
 :do { add list=KW address=2001:470:1f29:96::/64 } on-error={}
 :do { add list=KW address=2001:470:1f29:211::/64 } on-error={}
@@ -14,6 +11,7 @@
 :do { add list=KW address=2001:470:688d::/48 } on-error={}
 :do { add list=KW address=2001:470:79bb::/48 } on-error={}
 :do { add list=KW address=2001:470:fae1::/48 } on-error={}
+:do { add list=KW address=2001:5a0:1600:100::/64 } on-error={}
 :do { add list=KW address=2001:67c:7f4::/48 } on-error={}
 :do { add list=KW address=2400:cb00:53::/48 } on-error={}
 :do { add list=KW address=2400:cb00:245::/48 } on-error={}
@@ -116,6 +114,10 @@
 :do { add list=KW address=2a03:5780:4000::/34 } on-error={}
 :do { add list=KW address=2a03:5780:8000::/33 } on-error={}
 :do { add list=KW address=2a03:6700::/29 } on-error={}
+:do { add list=KW address=2a04:4e41:64:5600::/55 } on-error={}
+:do { add list=KW address=2a04:4e41:68:5600::/55 } on-error={}
+:do { add list=KW address=2a04:4e41:6c:5600::/55 } on-error={}
+:do { add list=KW address=2a04:4e41:74:5600::/55 } on-error={}
 :do { add list=KW address=2a04:4e41:80:8e00::/56 } on-error={}
 :do { add list=KW address=2a04:4e41:84:8e00::/56 } on-error={}
 :do { add list=KW address=2a04:4e41:88:8e00::/56 } on-error={}
@@ -205,4 +207,3 @@
 :do { add list=KW address=2a13:a5c3:d45c::/46 } on-error={}
 :do { add list=KW address=2a14:2d45:7a00::/40 } on-error={}
 :do { add list=KW address=2a14:67c2:837::/48 } on-error={}
-:do { add list=KW address=2a14:c380:2b:7500::/56 } on-error={}

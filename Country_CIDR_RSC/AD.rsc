@@ -124,6 +124,7 @@
 :do { add list=AD address=140.248.63.0/32 } on-error={}
 :do { add list=AD address=144.125.25.128/27 } on-error={}
 :do { add list=AD address=144.125.134.192/27 } on-error={}
+:do { add list=AD address=145.11.144.0/26 } on-error={}
 :do { add list=AD address=146.75.168.0/31 } on-error={}
 :do { add list=AD address=146.75.182.0/31 } on-error={}
 :do { add list=AD address=146.75.185.0/31 } on-error={}
@@ -137,6 +138,7 @@
 :do { add list=AD address=153.72.34.192/26 } on-error={}
 :do { add list=AD address=157.167.111.0/24 } on-error={}
 :do { add list=AD address=158.94.220.0/23 } on-error={}
+:do { add list=AD address=159.234.223.192/26 } on-error={}
 :do { add list=AD address=162.120.131.50/32 } on-error={}
 :do { add list=AD address=162.120.161.192/32 } on-error={}
 :do { add list=AD address=162.120.204.64/32 } on-error={}
@@ -178,7 +180,20 @@
 :do { add list=AD address=188.241.26.0/23 } on-error={}
 :do { add list=AD address=191.168.89.1/32 } on-error={}
 :do { add list=AD address=193.227.113.0/24 } on-error={}
-:do { add list=AD address=194.158.64.0/19 } on-error={}
+:do { add list=AD address=194.50.99.1/32 } on-error={}
+:do { add list=AD address=194.158.64.0/20 } on-error={}
+:do { add list=AD address=194.158.80.0/22 } on-error={}
+:do { add list=AD address=194.158.84.0/25 } on-error={}
+:do { add list=AD address=194.158.84.128/28 } on-error={}
+:do { add list=AD address=194.158.84.144/30 } on-error={}
+:do { add list=AD address=194.158.84.149/32 } on-error={}
+:do { add list=AD address=194.158.84.150/31 } on-error={}
+:do { add list=AD address=194.158.84.152/29 } on-error={}
+:do { add list=AD address=194.158.84.160/27 } on-error={}
+:do { add list=AD address=194.158.84.192/26 } on-error={}
+:do { add list=AD address=194.158.85.0/24 } on-error={}
+:do { add list=AD address=194.158.86.0/23 } on-error={}
+:do { add list=AD address=194.158.88.0/21 } on-error={}
 :do { add list=AD address=202.181.129.176/29 } on-error={}
 :do { add list=AD address=208.127.27.1/32 } on-error={}
 :do { add list=AD address=208.127.27.2/31 } on-error={}

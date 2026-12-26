@@ -301,5 +301,3 @@
 :do { add list=MC address=213.193.238.0/23 } on-error={}
 :do { add list=MC address=213.242.120.238/32 } on-error={}
 :do { add list=MC address=213.242.126.90/32 } on-error={}
-:do { add list=MC address=213.249.127.246/32 } on-error={}
-:do { add list=MC address=217.163.109.158/32 } on-error={}

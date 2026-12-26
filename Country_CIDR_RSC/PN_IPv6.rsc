@@ -31,4 +31,3 @@
 :do { add list=PN address=2a12:f381:2900::/40 } on-error={}
 :do { add list=PN address=2a12:f382:2900::/40 } on-error={}
 :do { add list=PN address=2a14:2d45:b300::/40 } on-error={}
-:do { add list=PN address=2a14:c380:2b:af00::/56 } on-error={}
