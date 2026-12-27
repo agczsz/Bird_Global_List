@@ -1353,8 +1353,7 @@
 :do { add list=PH address=103.30.8.0/23 } on-error={}
 :do { add list=PH address=103.31.72.0/22 } on-error={}
 :do { add list=PH address=103.31.79.0/24 } on-error={}
-:do { add list=PH address=103.36.16.0/24 } on-error={}
-:do { add list=PH address=103.36.17.0/24 } on-error={}
+:do { add list=PH address=103.36.16.0/23 } on-error={}
 :do { add list=PH address=103.36.18.0/23 } on-error={}
 :do { add list=PH address=103.37.48.0/22 } on-error={}
 :do { add list=PH address=103.38.151.0/24 } on-error={}
@@ -1903,10 +1902,7 @@
 :do { add list=PH address=103.250.77.0/24 } on-error={}
 :do { add list=PH address=103.250.140.0/24 } on-error={}
 :do { add list=PH address=103.250.196.0/23 } on-error={}
-:do { add list=PH address=103.252.32.0/24 } on-error={}
-:do { add list=PH address=103.252.33.0/24 } on-error={}
-:do { add list=PH address=103.252.34.0/24 } on-error={}
-:do { add list=PH address=103.252.35.0/24 } on-error={}
+:do { add list=PH address=103.252.32.0/22 } on-error={}
 :do { add list=PH address=103.252.176.0/22 } on-error={}
 :do { add list=PH address=103.253.184.0/22 } on-error={}
 :do { add list=PH address=103.254.214.0/24 } on-error={}
@@ -3971,7 +3967,8 @@
 :do { add list=PH address=154.94.35.0/24 } on-error={}
 :do { add list=PH address=154.94.118.0/24 } on-error={}
 :do { add list=PH address=154.94.119.0/24 } on-error={}
-:do { add list=PH address=154.94.120.0/23 } on-error={}
+:do { add list=PH address=154.94.120.0/24 } on-error={}
+:do { add list=PH address=154.94.121.0/24 } on-error={}
 :do { add list=PH address=154.197.0.0/24 } on-error={}
 :do { add list=PH address=154.197.28.128/26 } on-error={}
 :do { add list=PH address=154.197.28.254/32 } on-error={}

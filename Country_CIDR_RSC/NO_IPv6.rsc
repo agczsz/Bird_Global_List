@@ -2278,8 +2278,7 @@
 :do { add list=NO address=2a01:bb40::/32 } on-error={}
 :do { add list=NO address=2a01:bf80::/32 } on-error={}
 :do { add list=NO address=2a01:ce8e:2000::/36 } on-error={}
-:do { add list=NO address=2a01:ffc0::/31 } on-error={}
-:do { add list=NO address=2a01:ffc2::/31 } on-error={}
+:do { add list=NO address=2a01:ffc0::/30 } on-error={}
 :do { add list=NO address=2a01:ffc4::/31 } on-error={}
 :do { add list=NO address=2a01:ffc6::/34 } on-error={}
 :do { add list=NO address=2a01:ffc6:4000::/48 } on-error={}

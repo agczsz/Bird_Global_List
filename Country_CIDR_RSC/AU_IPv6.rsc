@@ -110213,8 +110213,7 @@
 :do { add list=AU address=2a0c:9a40:8f00::/48 } on-error={}
 :do { add list=AU address=2a0c:9a40:8f10::/45 } on-error={}
 :do { add list=AU address=2a0c:9a40:8f18::/46 } on-error={}
-:do { add list=AU address=2a0c:9a40:8f1c::/47 } on-error={}
-:do { add list=AU address=2a0c:9a40:8f1e::/47 } on-error={}
+:do { add list=AU address=2a0c:9a40:8f1c::/46 } on-error={}
 :do { add list=AU address=2a0c:9a40:95e5::/48 } on-error={}
 :do { add list=AU address=2a0c:9a40:9c00::/41 } on-error={}
 :do { add list=AU address=2a0c:9a40:9c80::/42 } on-error={}

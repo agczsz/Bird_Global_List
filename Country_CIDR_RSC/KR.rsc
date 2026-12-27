@@ -16468,7 +16468,8 @@
 :do { add list=KR address=206.237.15.0/24 } on-error={}
 :do { add list=KR address=206.237.75.0/24 } on-error={}
 :do { add list=KR address=206.237.81.0/24 } on-error={}
-:do { add list=KR address=206.237.92.0/23 } on-error={}
+:do { add list=KR address=206.237.92.0/24 } on-error={}
+:do { add list=KR address=206.237.93.0/24 } on-error={}
 :do { add list=KR address=206.237.94.0/24 } on-error={}
 :do { add list=KR address=207.117.113.0/24 } on-error={}
 :do { add list=KR address=207.176.50.16/30 } on-error={}

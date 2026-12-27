@@ -5891,7 +5891,10 @@
 :do { add list=RO address=2a14:b00:14::/47 } on-error={}
 :do { add list=RO address=2a14:b00:16::/48 } on-error={}
 :do { add list=RO address=2a14:b00:17::/48 } on-error={}
-:do { add list=RO address=2a14:b00:18::/45 } on-error={}
+:do { add list=RO address=2a14:b00:18::/48 } on-error={}
+:do { add list=RO address=2a14:b00:19::/48 } on-error={}
+:do { add list=RO address=2a14:b00:1a::/47 } on-error={}
+:do { add list=RO address=2a14:b00:1c::/46 } on-error={}
 :do { add list=RO address=2a14:b00:20::/43 } on-error={}
 :do { add list=RO address=2a14:b00:40::/42 } on-error={}
 :do { add list=RO address=2a14:b00:80::/41 } on-error={}

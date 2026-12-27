@@ -1999,7 +1999,8 @@
 :do { add list=IL address=109.64.68.0/22 } on-error={}
 :do { add list=IL address=109.64.72.0/22 } on-error={}
 :do { add list=IL address=109.64.77.0/24 } on-error={}
-:do { add list=IL address=109.64.78.0/23 } on-error={}
+:do { add list=IL address=109.64.78.0/24 } on-error={}
+:do { add list=IL address=109.64.79.0/24 } on-error={}
 :do { add list=IL address=109.64.82.0/24 } on-error={}
 :do { add list=IL address=109.64.88.0/24 } on-error={}
 :do { add list=IL address=109.64.91.0/24 } on-error={}

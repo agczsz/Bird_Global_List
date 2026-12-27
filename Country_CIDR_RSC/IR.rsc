@@ -501,7 +501,8 @@
 :do { add list=IR address=5.239.192.0/19 } on-error={}
 :do { add list=IR address=5.239.224.0/20 } on-error={}
 :do { add list=IR address=5.239.240.0/23 } on-error={}
-:do { add list=IR address=5.239.242.0/23 } on-error={}
+:do { add list=IR address=5.239.242.0/24 } on-error={}
+:do { add list=IR address=5.239.243.0/24 } on-error={}
 :do { add list=IR address=5.239.244.0/23 } on-error={}
 :do { add list=IR address=5.239.246.0/23 } on-error={}
 :do { add list=IR address=5.239.248.0/21 } on-error={}

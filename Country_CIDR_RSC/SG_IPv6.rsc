@@ -2132,10 +2132,7 @@
 :do { add list=SG address=2001:c20:c83c::/47 } on-error={}
 :do { add list=SG address=2001:c20:c83e::/48 } on-error={}
 :do { add list=SG address=2001:c20:c83f::/48 } on-error={}
-:do { add list=SG address=2001:c20:c840::/46 } on-error={}
-:do { add list=SG address=2001:c20:c844::/48 } on-error={}
-:do { add list=SG address=2001:c20:c845::/48 } on-error={}
-:do { add list=SG address=2001:c20:c846::/47 } on-error={}
+:do { add list=SG address=2001:c20:c840::/45 } on-error={}
 :do { add list=SG address=2001:c20:c848::/46 } on-error={}
 :do { add list=SG address=2001:c20:c84c::/47 } on-error={}
 :do { add list=SG address=2001:c20:c84e::/48 } on-error={}
