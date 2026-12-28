@@ -49109,8 +49109,7 @@
 :do { add list=CN address=2a14:7583:8f30::/44 } on-error={}
 :do { add list=CN address=2a14:7583:8f40::/48 } on-error={}
 :do { add list=CN address=2a14:7583:8f41::/48 } on-error={}
-:do { add list=CN address=2a14:7583:8f42::/48 } on-error={}
-:do { add list=CN address=2a14:7583:8f43::/48 } on-error={}
+:do { add list=CN address=2a14:7583:8f42::/47 } on-error={}
 :do { add list=CN address=2a14:7583:8f44::/46 } on-error={}
 :do { add list=CN address=2a14:7583:8f48::/45 } on-error={}
 :do { add list=CN address=2a14:7583:8f50::/44 } on-error={}

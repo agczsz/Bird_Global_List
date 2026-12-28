@@ -578,7 +578,8 @@
 :do { add list=CY address=85.132.252.0/22 } on-error={}
 :do { add list=CY address=85.136.210.0/23 } on-error={}
 :do { add list=CY address=85.137.20.0/22 } on-error={}
-:do { add list=CY address=85.137.168.0/23 } on-error={}
+:do { add list=CY address=85.137.168.0/24 } on-error={}
+:do { add list=CY address=85.137.169.0/24 } on-error={}
 :do { add list=CY address=85.190.230.0/24 } on-error={}
 :do { add list=CY address=85.208.97.192/26 } on-error={}
 :do { add list=CY address=85.208.98.97/32 } on-error={}

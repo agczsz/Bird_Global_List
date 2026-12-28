@@ -13628,7 +13628,8 @@
 :do { add list=SG address=120.181.224.0/23 } on-error={}
 :do { add list=SG address=120.181.226.0/24 } on-error={}
 :do { add list=SG address=120.181.227.0/24 } on-error={}
-:do { add list=SG address=120.181.228.0/22 } on-error={}
+:do { add list=SG address=120.181.228.0/23 } on-error={}
+:do { add list=SG address=120.181.230.0/23 } on-error={}
 :do { add list=SG address=120.181.232.0/21 } on-error={}
 :do { add list=SG address=120.181.240.0/21 } on-error={}
 :do { add list=SG address=120.181.248.0/22 } on-error={}

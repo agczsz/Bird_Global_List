@@ -21397,7 +21397,8 @@
 :do { add list=NL address=130.117.74.64/26 } on-error={}
 :do { add list=NL address=130.117.74.128/25 } on-error={}
 :do { add list=NL address=130.117.75.0/24 } on-error={}
-:do { add list=NL address=130.117.76.0/23 } on-error={}
+:do { add list=NL address=130.117.76.0/24 } on-error={}
+:do { add list=NL address=130.117.77.0/24 } on-error={}
 :do { add list=NL address=130.117.78.0/24 } on-error={}
 :do { add list=NL address=130.117.79.0/24 } on-error={}
 :do { add list=NL address=130.117.88.142/31 } on-error={}
@@ -25266,7 +25267,11 @@
 :do { add list=NL address=153.69.9.0/24 } on-error={}
 :do { add list=NL address=153.69.10.0/24 } on-error={}
 :do { add list=NL address=153.69.22.0/24 } on-error={}
-:do { add list=NL address=153.70.128.0/20 } on-error={}
+:do { add list=NL address=153.70.128.0/24 } on-error={}
+:do { add list=NL address=153.70.129.0/24 } on-error={}
+:do { add list=NL address=153.70.130.0/23 } on-error={}
+:do { add list=NL address=153.70.132.0/22 } on-error={}
+:do { add list=NL address=153.70.136.0/21 } on-error={}
 :do { add list=NL address=153.70.144.0/24 } on-error={}
 :do { add list=NL address=153.70.145.0/24 } on-error={}
 :do { add list=NL address=153.70.146.0/23 } on-error={}

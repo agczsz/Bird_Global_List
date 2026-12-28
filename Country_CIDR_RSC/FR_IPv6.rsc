@@ -49328,7 +49328,14 @@
 :do { add list=FR address=2a0f:b240:1610::/44 } on-error={}
 :do { add list=FR address=2a0f:b240:1620::/43 } on-error={}
 :do { add list=FR address=2a0f:b240:1640::/42 } on-error={}
-:do { add list=FR address=2a0f:b240:1680::/41 } on-error={}
+:do { add list=FR address=2a0f:b240:1680::/42 } on-error={}
+:do { add list=FR address=2a0f:b240:16c0::/43 } on-error={}
+:do { add list=FR address=2a0f:b240:16e0::/44 } on-error={}
+:do { add list=FR address=2a0f:b240:16f0::/45 } on-error={}
+:do { add list=FR address=2a0f:b240:16f8::/46 } on-error={}
+:do { add list=FR address=2a0f:b240:16fc::/47 } on-error={}
+:do { add list=FR address=2a0f:b240:16fe::/48 } on-error={}
+:do { add list=FR address=2a0f:b240:16ff::/48 } on-error={}
 :do { add list=FR address=2a0f:b240:7900::/40 } on-error={}
 :do { add list=FR address=2a0f:b7c0::/29 } on-error={}
 :do { add list=FR address=2a0f:be80::/32 } on-error={}

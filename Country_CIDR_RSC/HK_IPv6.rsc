@@ -27315,7 +27315,8 @@
 :do { add list=HK address=2a14:c380:325::/48 } on-error={}
 :do { add list=HK address=2a14:c380:3b0::/48 } on-error={}
 :do { add list=HK address=2a14:c380:3b1::/48 } on-error={}
-:do { add list=HK address=2a14:c380:3b2::/47 } on-error={}
+:do { add list=HK address=2a14:c380:3b2::/48 } on-error={}
+:do { add list=HK address=2a14:c380:3b3::/48 } on-error={}
 :do { add list=HK address=2a14:c380:3b4::/46 } on-error={}
 :do { add list=HK address=2a14:c380:3b8::/45 } on-error={}
 :do { add list=HK address=2a14:c380:c12::/48 } on-error={}

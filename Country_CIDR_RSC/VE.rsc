@@ -203,7 +203,9 @@
 :do { add list=VE address=38.123.168.0/22 } on-error={}
 :do { add list=VE address=38.124.62.0/23 } on-error={}
 :do { add list=VE address=38.125.106.0/24 } on-error={}
-:do { add list=VE address=38.125.236.0/22 } on-error={}
+:do { add list=VE address=38.125.236.0/24 } on-error={}
+:do { add list=VE address=38.125.237.0/24 } on-error={}
+:do { add list=VE address=38.125.238.0/23 } on-error={}
 :do { add list=VE address=38.127.220.0/23 } on-error={}
 :do { add list=VE address=38.129.7.0/24 } on-error={}
 :do { add list=VE address=38.129.89.0/24 } on-error={}
@@ -237,8 +239,7 @@
 :do { add list=VE address=38.172.56.0/24 } on-error={}
 :do { add list=VE address=38.172.57.0/24 } on-error={}
 :do { add list=VE address=38.172.58.0/23 } on-error={}
-:do { add list=VE address=38.172.138.0/24 } on-error={}
-:do { add list=VE address=38.172.139.0/24 } on-error={}
+:do { add list=VE address=38.172.138.0/23 } on-error={}
 :do { add list=VE address=38.172.160.0/20 } on-error={}
 :do { add list=VE address=38.172.176.0/21 } on-error={}
 :do { add list=VE address=38.172.184.0/24 } on-error={}
@@ -255,9 +256,7 @@
 :do { add list=VE address=38.187.254.0/23 } on-error={}
 :do { add list=VE address=38.188.48.0/24 } on-error={}
 :do { add list=VE address=38.188.52.0/22 } on-error={}
-:do { add list=VE address=38.188.96.0/23 } on-error={}
-:do { add list=VE address=38.188.98.0/24 } on-error={}
-:do { add list=VE address=38.188.99.0/24 } on-error={}
+:do { add list=VE address=38.188.96.0/22 } on-error={}
 :do { add list=VE address=38.188.200.0/23 } on-error={}
 :do { add list=VE address=38.188.232.0/21 } on-error={}
 :do { add list=VE address=38.188.240.0/23 } on-error={}
@@ -839,8 +838,7 @@
 :do { add list=VE address=150.185.224.0/19 } on-error={}
 :do { add list=VE address=150.186.0.0/19 } on-error={}
 :do { add list=VE address=150.186.32.0/19 } on-error={}
-:do { add list=VE address=150.186.64.0/19 } on-error={}
-:do { add list=VE address=150.186.96.0/19 } on-error={}
+:do { add list=VE address=150.186.64.0/18 } on-error={}
 :do { add list=VE address=150.186.128.0/17 } on-error={}
 :do { add list=VE address=150.187.0.0/16 } on-error={}
 :do { add list=VE address=150.188.0.0/15 } on-error={}

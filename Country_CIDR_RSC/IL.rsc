@@ -1720,7 +1720,8 @@
 :do { add list=IL address=95.36.204.0/22 } on-error={}
 :do { add list=IL address=95.36.208.0/24 } on-error={}
 :do { add list=IL address=95.36.209.0/24 } on-error={}
-:do { add list=IL address=95.36.210.0/23 } on-error={}
+:do { add list=IL address=95.36.210.0/24 } on-error={}
+:do { add list=IL address=95.36.211.0/24 } on-error={}
 :do { add list=IL address=95.36.212.0/22 } on-error={}
 :do { add list=IL address=95.36.216.0/21 } on-error={}
 :do { add list=IL address=95.36.224.0/19 } on-error={}

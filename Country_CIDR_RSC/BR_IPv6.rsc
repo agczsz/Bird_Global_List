@@ -22991,7 +22991,8 @@
 :do { add list=BR address=2804:7f2c:8000::/34 } on-error={}
 :do { add list=BR address=2804:7f2c:c000::/34 } on-error={}
 :do { add list=BR address=2804:7f30::/32 } on-error={}
-:do { add list=BR address=2804:7f34::/33 } on-error={}
+:do { add list=BR address=2804:7f34::/34 } on-error={}
+:do { add list=BR address=2804:7f34:4000::/34 } on-error={}
 :do { add list=BR address=2804:7f34:8000::/34 } on-error={}
 :do { add list=BR address=2804:7f34:c000::/40 } on-error={}
 :do { add list=BR address=2804:7f34:c100::/40 } on-error={}

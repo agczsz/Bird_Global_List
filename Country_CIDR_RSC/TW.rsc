@@ -640,7 +640,8 @@
 :do { add list=TW address=45.153.5.0/24 } on-error={}
 :do { add list=TW address=45.192.233.0/24 } on-error={}
 :do { add list=TW address=45.194.56.0/23 } on-error={}
-:do { add list=TW address=45.194.60.0/23 } on-error={}
+:do { add list=TW address=45.194.60.0/24 } on-error={}
+:do { add list=TW address=45.194.61.0/24 } on-error={}
 :do { add list=TW address=45.194.62.0/24 } on-error={}
 :do { add list=TW address=45.195.216.0/24 } on-error={}
 :do { add list=TW address=45.197.92.0/24 } on-error={}

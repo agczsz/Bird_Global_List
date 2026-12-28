@@ -8894,11 +8894,7 @@
 :do { add list=AT address=2a10:e8c0:8000::/33 } on-error={}
 :do { add list=AT address=2a10:e9c0::/29 } on-error={}
 :do { add list=AT address=2a10:f8c0::/29 } on-error={}
-:do { add list=AT address=2a10:fa80:190::/48 } on-error={}
-:do { add list=AT address=2a10:fa80:191::/48 } on-error={}
-:do { add list=AT address=2a10:fa80:192::/47 } on-error={}
-:do { add list=AT address=2a10:fa80:194::/46 } on-error={}
-:do { add list=AT address=2a10:fa80:198::/45 } on-error={}
+:do { add list=AT address=2a10:fa80:190::/44 } on-error={}
 :do { add list=AT address=2a10:fa81:180b::/48 } on-error={}
 :do { add list=AT address=2a10:fd00::/32 } on-error={}
 :do { add list=AT address=2a11:840:5:1b::/64 } on-error={}

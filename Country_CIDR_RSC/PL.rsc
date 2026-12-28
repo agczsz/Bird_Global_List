@@ -7277,7 +7277,8 @@
 :do { add list=PL address=135.126.107.128/27 } on-error={}
 :do { add list=PL address=135.126.107.192/26 } on-error={}
 :do { add list=PL address=135.126.114.0/24 } on-error={}
-:do { add list=PL address=135.126.122.0/23 } on-error={}
+:do { add list=PL address=135.126.122.0/24 } on-error={}
+:do { add list=PL address=135.126.123.0/24 } on-error={}
 :do { add list=PL address=135.126.124.0/24 } on-error={}
 :do { add list=PL address=135.130.208.0/23 } on-error={}
 :do { add list=PL address=135.136.77.0/24 } on-error={}

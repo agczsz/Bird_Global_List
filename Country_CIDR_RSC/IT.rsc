@@ -7533,7 +7533,8 @@
 :do { add list=IT address=130.117.233.0/24 } on-error={}
 :do { add list=IT address=130.117.234.0/24 } on-error={}
 :do { add list=IT address=130.117.235.0/24 } on-error={}
-:do { add list=IT address=130.117.236.0/23 } on-error={}
+:do { add list=IT address=130.117.236.0/24 } on-error={}
+:do { add list=IT address=130.117.237.0/24 } on-error={}
 :do { add list=IT address=130.117.238.128/27 } on-error={}
 :do { add list=IT address=130.117.254.121/32 } on-error={}
 :do { add list=IT address=130.117.254.122/32 } on-error={}

@@ -1300,7 +1300,8 @@
 :do { add list=ID address=38.111.14.0/24 } on-error={}
 :do { add list=ID address=38.111.103.0/24 } on-error={}
 :do { add list=ID address=38.123.162.0/24 } on-error={}
-:do { add list=ID address=38.127.154.0/23 } on-error={}
+:do { add list=ID address=38.127.154.0/24 } on-error={}
+:do { add list=ID address=38.127.155.0/24 } on-error={}
 :do { add list=ID address=38.129.9.0/24 } on-error={}
 :do { add list=ID address=38.130.108.0/22 } on-error={}
 :do { add list=ID address=38.130.139.0/24 } on-error={}
