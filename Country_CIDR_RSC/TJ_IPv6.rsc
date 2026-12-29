@@ -23,7 +23,6 @@
 :do { add list=TJ address=2606:54c1:1:126::/64 } on-error={}
 :do { add list=TJ address=2606:54c3:0:12f8::/64 } on-error={}
 :do { add list=TJ address=2a00:1248:5000:1::232/128 } on-error={}
-:do { add list=TJ address=2a01:620:1:2038::/64 } on-error={}
 :do { add list=TJ address=2a01:5d60::/30 } on-error={}
 :do { add list=TJ address=2a01:5d64::/30 } on-error={}
 :do { add list=TJ address=2a02:26f7:da80:4000::/64 } on-error={}

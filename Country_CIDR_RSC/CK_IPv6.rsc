@@ -1,22 +1,7 @@
 /log info "Loading CK IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=CK address=2401:b60:1340::/44 } on-error={}
-:do { add list=CK address=2401:4d20::/39 } on-error={}
-:do { add list=CK address=2401:4d20:200::/42 } on-error={}
-:do { add list=CK address=2401:4d20:240::/45 } on-error={}
-:do { add list=CK address=2401:4d20:248::/48 } on-error={}
-:do { add list=CK address=2401:4d20:24a::/47 } on-error={}
-:do { add list=CK address=2401:4d20:24c::/46 } on-error={}
-:do { add list=CK address=2401:4d20:250::/44 } on-error={}
-:do { add list=CK address=2401:4d20:260::/43 } on-error={}
-:do { add list=CK address=2401:4d20:280::/41 } on-error={}
-:do { add list=CK address=2401:4d20:300::/40 } on-error={}
-:do { add list=CK address=2401:4d20:400::/38 } on-error={}
-:do { add list=CK address=2401:4d20:800::/37 } on-error={}
-:do { add list=CK address=2401:4d20:1000::/36 } on-error={}
-:do { add list=CK address=2401:4d20:2000::/35 } on-error={}
-:do { add list=CK address=2401:4d20:4000::/34 } on-error={}
-:do { add list=CK address=2401:4d20:8000::/33 } on-error={}
+:do { add list=CK address=2401:4d20::/32 } on-error={}
 :do { add list=CK address=2406:2d40:a400::/40 } on-error={}
 :do { add list=CK address=2407:5800::/32 } on-error={}
 :do { add list=CK address=2602:814:fcb0::/46 } on-error={}

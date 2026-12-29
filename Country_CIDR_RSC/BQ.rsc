@@ -19,6 +19,7 @@
 :do { add list=BQ address=136.23.8.196/32 } on-error={}
 :do { add list=BQ address=136.23.40.190/32 } on-error={}
 :do { add list=BQ address=138.99.215.160/28 } on-error={}
+:do { add list=BQ address=138.185.210.129/32 } on-error={}
 :do { add list=BQ address=140.248.4.6/31 } on-error={}
 :do { add list=BQ address=140.248.44.12/31 } on-error={}
 :do { add list=BQ address=140.248.57.29/32 } on-error={}
@@ -63,7 +64,8 @@
 :do { add list=BQ address=190.123.16.234/31 } on-error={}
 :do { add list=BQ address=190.123.17.1/32 } on-error={}
 :do { add list=BQ address=190.123.17.2/31 } on-error={}
-:do { add list=BQ address=190.123.17.5/32 } on-error={}
+:do { add list=BQ address=190.123.17.4/30 } on-error={}
+:do { add list=BQ address=190.123.17.8/29 } on-error={}
 :do { add list=BQ address=190.123.17.48/28 } on-error={}
 :do { add list=BQ address=190.123.18.192/26 } on-error={}
 :do { add list=BQ address=194.50.99.30/32 } on-error={}

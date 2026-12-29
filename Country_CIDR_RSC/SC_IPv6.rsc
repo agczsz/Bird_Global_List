@@ -1,5 +1,6 @@
 /log info "Loading SC IPv6 Address List"
 /ipv6 firewall address-list
+:do { add list=SC address=2001:470:49eb::/48 } on-error={}
 :do { add list=SC address=2001:470:fb41::/48 } on-error={}
 :do { add list=SC address=2001:470:fd16::/48 } on-error={}
 :do { add list=SC address=2001:470:fe91::/48 } on-error={}
@@ -136,6 +137,7 @@
 :do { add list=SC address=2a02:5741:7::/48 } on-error={}
 :do { add list=SC address=2a02:5741:a::/47 } on-error={}
 :do { add list=SC address=2a02:5741:c::/46 } on-error={}
+:do { add list=SC address=2a02:5741:11::/48 } on-error={}
 :do { add list=SC address=2a02:5741:13::/48 } on-error={}
 :do { add list=SC address=2a02:5741:15::/48 } on-error={}
 :do { add list=SC address=2a02:5741:17::/48 } on-error={}
@@ -207,6 +209,7 @@
 :do { add list=SC address=2a02:5742:7::/48 } on-error={}
 :do { add list=SC address=2a02:5742:a::/47 } on-error={}
 :do { add list=SC address=2a02:5742:c::/46 } on-error={}
+:do { add list=SC address=2a02:5742:11::/48 } on-error={}
 :do { add list=SC address=2a02:5742:13::/48 } on-error={}
 :do { add list=SC address=2a02:5742:15::/48 } on-error={}
 :do { add list=SC address=2a02:5742:17::/48 } on-error={}
@@ -278,6 +281,7 @@
 :do { add list=SC address=2a02:5743:7::/48 } on-error={}
 :do { add list=SC address=2a02:5743:a::/47 } on-error={}
 :do { add list=SC address=2a02:5743:c::/46 } on-error={}
+:do { add list=SC address=2a02:5743:11::/48 } on-error={}
 :do { add list=SC address=2a02:5743:13::/48 } on-error={}
 :do { add list=SC address=2a02:5743:15::/48 } on-error={}
 :do { add list=SC address=2a02:5743:17::/48 } on-error={}
@@ -349,6 +353,7 @@
 :do { add list=SC address=2a02:5744:7::/48 } on-error={}
 :do { add list=SC address=2a02:5744:a::/47 } on-error={}
 :do { add list=SC address=2a02:5744:c::/46 } on-error={}
+:do { add list=SC address=2a02:5744:11::/48 } on-error={}
 :do { add list=SC address=2a02:5744:13::/48 } on-error={}
 :do { add list=SC address=2a02:5744:15::/48 } on-error={}
 :do { add list=SC address=2a02:5744:17::/48 } on-error={}
@@ -420,6 +425,7 @@
 :do { add list=SC address=2a02:5745:7::/48 } on-error={}
 :do { add list=SC address=2a02:5745:a::/47 } on-error={}
 :do { add list=SC address=2a02:5745:c::/46 } on-error={}
+:do { add list=SC address=2a02:5745:11::/48 } on-error={}
 :do { add list=SC address=2a02:5745:13::/48 } on-error={}
 :do { add list=SC address=2a02:5745:15::/48 } on-error={}
 :do { add list=SC address=2a02:5745:17::/48 } on-error={}
@@ -491,6 +497,7 @@
 :do { add list=SC address=2a02:5746:7::/48 } on-error={}
 :do { add list=SC address=2a02:5746:a::/47 } on-error={}
 :do { add list=SC address=2a02:5746:c::/46 } on-error={}
+:do { add list=SC address=2a02:5746:11::/48 } on-error={}
 :do { add list=SC address=2a02:5746:13::/48 } on-error={}
 :do { add list=SC address=2a02:5746:15::/48 } on-error={}
 :do { add list=SC address=2a02:5746:17::/48 } on-error={}
@@ -562,6 +569,7 @@
 :do { add list=SC address=2a02:5747:7::/48 } on-error={}
 :do { add list=SC address=2a02:5747:a::/47 } on-error={}
 :do { add list=SC address=2a02:5747:c::/46 } on-error={}
+:do { add list=SC address=2a02:5747:11::/48 } on-error={}
 :do { add list=SC address=2a02:5747:13::/48 } on-error={}
 :do { add list=SC address=2a02:5747:15::/48 } on-error={}
 :do { add list=SC address=2a02:5747:17::/48 } on-error={}
@@ -684,17 +692,6 @@
 :do { add list=SC address=2a0a:2d07:a8::/48 } on-error={}
 :do { add list=SC address=2a0a:2d07:fc42::/48 } on-error={}
 :do { add list=SC address=2a0a:2d07:fc63::/48 } on-error={}
-:do { add list=SC address=2a0c:4d00:1::/48 } on-error={}
-:do { add list=SC address=2a0c:4d00:4::/46 } on-error={}
-:do { add list=SC address=2a0c:4d00:8::/45 } on-error={}
-:do { add list=SC address=2a0c:4d00:10::/44 } on-error={}
-:do { add list=SC address=2a0c:4d00:20::/43 } on-error={}
-:do { add list=SC address=2a0c:4d00:40::/42 } on-error={}
-:do { add list=SC address=2a0c:4d00:80::/41 } on-error={}
-:do { add list=SC address=2a0c:4d00:100::/40 } on-error={}
-:do { add list=SC address=2a0c:4d00:200::/39 } on-error={}
-:do { add list=SC address=2a0c:4d00:400::/38 } on-error={}
-:do { add list=SC address=2a0c:4d00:800::/37 } on-error={}
 :do { add list=SC address=2a0c:4d00:1000::/36 } on-error={}
 :do { add list=SC address=2a0c:4d00:2000::/35 } on-error={}
 :do { add list=SC address=2a0c:4d00:4000::/34 } on-error={}
@@ -893,22 +890,6 @@
 :do { add list=SC address=2a10:24c0:7aec::/48 } on-error={}
 :do { add list=SC address=2a10:24c4:1b40::/44 } on-error={}
 :do { add list=SC address=2a10:24c4:5b40::/44 } on-error={}
-:do { add list=SC address=2a10:5fc0:1::/48 } on-error={}
-:do { add list=SC address=2a10:5fc0:2::/47 } on-error={}
-:do { add list=SC address=2a10:5fc0:4::/46 } on-error={}
-:do { add list=SC address=2a10:5fc0:8::/45 } on-error={}
-:do { add list=SC address=2a10:5fc0:10::/44 } on-error={}
-:do { add list=SC address=2a10:5fc0:20::/43 } on-error={}
-:do { add list=SC address=2a10:5fc0:40::/42 } on-error={}
-:do { add list=SC address=2a10:5fc0:80::/41 } on-error={}
-:do { add list=SC address=2a10:5fc0:100::/40 } on-error={}
-:do { add list=SC address=2a10:5fc0:200::/39 } on-error={}
-:do { add list=SC address=2a10:5fc0:400::/38 } on-error={}
-:do { add list=SC address=2a10:5fc0:800::/37 } on-error={}
-:do { add list=SC address=2a10:5fc0:1000::/36 } on-error={}
-:do { add list=SC address=2a10:5fc0:2000::/35 } on-error={}
-:do { add list=SC address=2a10:5fc0:4000::/34 } on-error={}
-:do { add list=SC address=2a10:5fc0:8000::/33 } on-error={}
 :do { add list=SC address=2a10:5fc1::/32 } on-error={}
 :do { add list=SC address=2a10:5fc2::/32 } on-error={}
 :do { add list=SC address=2a10:5fc3::/32 } on-error={}
@@ -1092,7 +1073,6 @@
 :do { add list=SC address=2a13:18c6:e000::/35 } on-error={}
 :do { add list=SC address=2a13:8c86:110::/48 } on-error={}
 :do { add list=SC address=2a13:8c86:130::/48 } on-error={}
-:do { add list=SC address=2a13:9b00::/29 } on-error={}
 :do { add list=SC address=2a13:a5c3:d19c::/46 } on-error={}
 :do { add list=SC address=2a13:c900:77::/48 } on-error={}
 :do { add list=SC address=2a13:c900:88::/48 } on-error={}

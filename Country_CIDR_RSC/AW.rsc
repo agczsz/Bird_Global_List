@@ -52,7 +52,11 @@
 :do { add list=AW address=138.255.252.127/32 } on-error={}
 :do { add list=AW address=138.255.252.128/25 } on-error={}
 :do { add list=AW address=138.255.254.0/25 } on-error={}
-:do { add list=AW address=138.255.254.128/27 } on-error={}
+:do { add list=AW address=138.255.254.128/30 } on-error={}
+:do { add list=AW address=138.255.254.132/31 } on-error={}
+:do { add list=AW address=138.255.254.135/32 } on-error={}
+:do { add list=AW address=138.255.254.136/29 } on-error={}
+:do { add list=AW address=138.255.254.144/28 } on-error={}
 :do { add list=AW address=138.255.254.161/32 } on-error={}
 :do { add list=AW address=138.255.254.162/31 } on-error={}
 :do { add list=AW address=138.255.254.164/30 } on-error={}

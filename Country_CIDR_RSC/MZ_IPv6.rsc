@@ -167,12 +167,7 @@
 :do { add list=MZ address=2c0f:ea68:0:4:1400::/70 } on-error={}
 :do { add list=MZ address=2c0f:ea68:0:4:1800::/69 } on-error={}
 :do { add list=MZ address=2c0f:ea68:0:4:2000::/68 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::/124 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::10/125 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::18/127 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::1b/128 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::1c/126 } on-error={}
-:do { add list=MZ address=2c0f:ea68:0:4:3000::20/123 } on-error={}
+:do { add list=MZ address=2c0f:ea68:0:4:3000::/122 } on-error={}
 :do { add list=MZ address=2c0f:ea68:0:4:3000::41/128 } on-error={}
 :do { add list=MZ address=2c0f:ea68:0:4:3000::42/127 } on-error={}
 :do { add list=MZ address=2c0f:ea68:0:4:3000::44/126 } on-error={}

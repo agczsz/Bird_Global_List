@@ -5,7 +5,6 @@
 :do { add list=JM address=2001:470:1f2b:ea::/64 } on-error={}
 :do { add list=JM address=2001:470:2817::/48 } on-error={}
 :do { add list=JM address=2001:470:b52a::/48 } on-error={}
-:do { add list=JM address=2001:470:d8e2::/48 } on-error={}
 :do { add list=JM address=2001:470:d9ac::/48 } on-error={}
 :do { add list=JM address=2001:504:3e::/48 } on-error={}
 :do { add list=JM address=2001:3786:5006:200::/56 } on-error={}

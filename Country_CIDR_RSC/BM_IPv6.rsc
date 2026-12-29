@@ -108,8 +108,6 @@
 :do { add list=BM address=2a04:4e41:4a12::/48 } on-error={}
 :do { add list=BM address=2a05:dfc1:8c07::/48 } on-error={}
 :do { add list=BM address=2a06:9f81:6111::/48 } on-error={}
-:do { add list=BM address=2a06:a000:2::/48 } on-error={}
-:do { add list=BM address=2a06:a000:2100::/40 } on-error={}
 :do { add list=BM address=2a06:a000:2200::/39 } on-error={}
 :do { add list=BM address=2a06:a000:2400::/38 } on-error={}
 :do { add list=BM address=2a06:a000:2800::/37 } on-error={}

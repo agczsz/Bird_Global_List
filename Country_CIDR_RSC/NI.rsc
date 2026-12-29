@@ -289,7 +289,6 @@
 :do { add list=NI address=190.212.88.0/21 } on-error={}
 :do { add list=NI address=190.212.96.0/19 } on-error={}
 :do { add list=NI address=190.212.128.0/17 } on-error={}
-:do { add list=NI address=190.242.173.87/32 } on-error={}
 :do { add list=NI address=190.242.176.36/30 } on-error={}
 :do { add list=NI address=190.242.176.40/29 } on-error={}
 :do { add list=NI address=190.242.176.48/28 } on-error={}

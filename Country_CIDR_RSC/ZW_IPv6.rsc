@@ -72,7 +72,6 @@
 :do { add list=ZW address=2a01:410:1:1::1000/117 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1800/125 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1808/127 } on-error={}
-:do { add list=ZW address=2a01:410:1:1::180b/128 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::180c/126 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1810/124 } on-error={}
 :do { add list=ZW address=2a01:410:1:1::1820/123 } on-error={}
@@ -452,15 +451,8 @@
 :do { add list=ZW address=2a01:410:1:9008::/61 } on-error={}
 :do { add list=ZW address=2a01:410:1:9010::/62 } on-error={}
 :do { add list=ZW address=2a01:410:1:9014::/63 } on-error={}
-:do { add list=ZW address=2a01:410:1:9016::/64 } on-error={}
-:do { add list=ZW address=2a01:410:1:9019::/64 } on-error={}
-:do { add list=ZW address=2a01:410:1:901a::/63 } on-error={}
-:do { add list=ZW address=2a01:410:1:901c::/62 } on-error={}
-:do { add list=ZW address=2a01:410:1:9020::/60 } on-error={}
-:do { add list=ZW address=2a01:410:1:9031::/64 } on-error={}
-:do { add list=ZW address=2a01:410:1:9032::/63 } on-error={}
-:do { add list=ZW address=2a01:410:1:9034::/62 } on-error={}
-:do { add list=ZW address=2a01:410:1:9038::/61 } on-error={}
+:do { add list=ZW address=2a01:410:1:9018::/61 } on-error={}
+:do { add list=ZW address=2a01:410:1:9020::/59 } on-error={}
 :do { add list=ZW address=2a01:410:1:9040::/58 } on-error={}
 :do { add list=ZW address=2a01:410:1:9080::/57 } on-error={}
 :do { add list=ZW address=2a01:410:1:9100::/56 } on-error={}
@@ -563,7 +555,6 @@
 :do { add list=ZW address=2a12:f381:600::/40 } on-error={}
 :do { add list=ZW address=2a12:f382:600::/40 } on-error={}
 :do { add list=ZW address=2a13:a5c3:d1cc::/46 } on-error={}
-:do { add list=ZW address=2a13:a5c7:3122::/48 } on-error={}
 :do { add list=ZW address=2a13:b487:5021::/48 } on-error={}
 :do { add list=ZW address=2a14:2d45:f700::/40 } on-error={}
 :do { add list=ZW address=2a14:67c1:b6f7::/48 } on-error={}
@@ -580,7 +571,9 @@
 :do { add list=ZW address=2c0f:f758::/32 } on-error={}
 :do { add list=ZW address=2c0f:f7a0::/32 } on-error={}
 :do { add list=ZW address=2c0f:f830:100::/49 } on-error={}
-:do { add list=ZW address=2c0f:f830:120::/48 } on-error={}
+:do { add list=ZW address=2c0f:f830:101::/48 } on-error={}
+:do { add list=ZW address=2c0f:f830:110::/48 } on-error={}
+:do { add list=ZW address=2c0f:f830:120::/44 } on-error={}
 :do { add list=ZW address=2c0f:f8f0::/32 } on-error={}
 :do { add list=ZW address=2c0f:f980:a100::/64 } on-error={}
 :do { add list=ZW address=2c0f:fa98::/32 } on-error={}

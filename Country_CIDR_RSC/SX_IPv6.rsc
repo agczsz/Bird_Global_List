@@ -13,7 +13,6 @@
 :do { add list=SX address=2606:54c0:5578::/45 } on-error={}
 :do { add list=SX address=2606:54c1:1:3ad::/64 } on-error={}
 :do { add list=SX address=2606:54c3:0:2ef::/64 } on-error={}
-:do { add list=SX address=2607:f438:0:2303:67:230:100:153/128 } on-error={}
 :do { add list=SX address=2800:280::/44 } on-error={}
 :do { add list=SX address=2800:280:10::/62 } on-error={}
 :do { add list=SX address=2800:280:10:8::/61 } on-error={}
@@ -122,5 +121,6 @@
 :do { add list=SX address=2a10:24c4:ec00::/44 } on-error={}
 :do { add list=SX address=2a12:f381:ec00::/40 } on-error={}
 :do { add list=SX address=2a12:f382:ec00::/40 } on-error={}
+:do { add list=SX address=2a13:9500:1e4:404::/64 } on-error={}
 :do { add list=SX address=2a14:2d45:d100::/40 } on-error={}
 :do { add list=SX address=2a14:67c2:8b0::/48 } on-error={}

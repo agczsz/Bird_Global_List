@@ -10,14 +10,17 @@
 :do { add list=HT address=63.243.134.0/23 } on-error={}
 :do { add list=HT address=63.245.6.35/32 } on-error={}
 :do { add list=HT address=63.245.6.111/32 } on-error={}
+:do { add list=HT address=64.86.54.169/32 } on-error={}
+:do { add list=HT address=64.86.54.172/30 } on-error={}
+:do { add list=HT address=64.86.54.224/27 } on-error={}
 :do { add list=HT address=64.86.55.0/24 } on-error={}
 :do { add list=HT address=66.9.168.0/23 } on-error={}
 :do { add list=HT address=66.36.217.72/29 } on-error={}
 :do { add list=HT address=66.96.122.0/26 } on-error={}
 :do { add list=HT address=66.175.112.240/28 } on-error={}
+:do { add list=HT address=66.249.144.222/32 } on-error={}
 :do { add list=HT address=69.195.190.54/31 } on-error={}
 :do { add list=HT address=74.117.24.34/32 } on-error={}
-:do { add list=HT address=74.117.24.98/32 } on-error={}
 :do { add list=HT address=74.244.6.0/23 } on-error={}
 :do { add list=HT address=87.81.249.82/31 } on-error={}
 :do { add list=HT address=87.81.250.82/31 } on-error={}
@@ -110,7 +113,6 @@
 :do { add list=HT address=190.120.192.0/19 } on-error={}
 :do { add list=HT address=190.196.192.0/20 } on-error={}
 :do { add list=HT address=198.228.97.16/32 } on-error={}
-:do { add list=HT address=199.47.54.61/32 } on-error={}
 :do { add list=HT address=200.0.18.0/24 } on-error={}
 :do { add list=HT address=200.2.128.0/19 } on-error={}
 :do { add list=HT address=200.4.160.0/19 } on-error={}

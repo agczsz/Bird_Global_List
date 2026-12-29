@@ -38,6 +38,7 @@
 :do { add list=PM address=2a04:4e41:4a16::/48 } on-error={}
 :do { add list=PM address=2a04:4e41:6923::/48 } on-error={}
 :do { add list=PM address=2a07:d887:b200::/40 } on-error={}
+:do { add list=PM address=2a09:3f00:3c4e::/48 } on-error={}
 :do { add list=PM address=2a09:bac1:5c00::/64 } on-error={}
 :do { add list=PM address=2a09:bac1:5c20::/64 } on-error={}
 :do { add list=PM address=2a09:bac1:5c40::/64 } on-error={}
@@ -49,6 +50,8 @@
 :do { add list=PM address=2a09:bac5:5090::/45 } on-error={}
 :do { add list=PM address=2a09:bac6:5090::/45 } on-error={}
 :do { add list=PM address=2a0a:6040:f40::/48 } on-error={}
+:do { add list=PM address=2a0a:6044:665b::/48 } on-error={}
+:do { add list=PM address=2a0a:6044:665c::/46 } on-error={}
 :do { add list=PM address=2a0d:6c2:2400::/40 } on-error={}
 :do { add list=PM address=2a0d:2684:b4::/48 } on-error={}
 :do { add list=PM address=2a0e:97c0:4bb5::/48 } on-error={}

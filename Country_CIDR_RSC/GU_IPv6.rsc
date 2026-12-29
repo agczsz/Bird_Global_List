@@ -443,8 +443,7 @@
 :do { add list=GU address=2407:940:0:20::/64 } on-error={}
 :do { add list=GU address=2407:940:0:45::/64 } on-error={}
 :do { add list=GU address=2407:940:0:112::/64 } on-error={}
-:do { add list=GU address=2407:940:0:120::/64 } on-error={}
-:do { add list=GU address=2407:4800:0:c::2/128 } on-error={}
+:do { add list=GU address=2407:4800:0:c::/64 } on-error={}
 :do { add list=GU address=2407:4800:1000:f::/64 } on-error={}
 :do { add list=GU address=2407:4800:1000:11::/64 } on-error={}
 :do { add list=GU address=2602:f3f0:183::/48 } on-error={}
@@ -463,6 +462,7 @@
 :do { add list=GU address=2606:54c1:1:a8a::/64 } on-error={}
 :do { add list=GU address=2606:54c3:0:d73::/64 } on-error={}
 :do { add list=GU address=2606:54c3:0:1322::/64 } on-error={}
+:do { add list=GU address=2620:0:1cff:dead:bef1:100:1:890/128 } on-error={}
 :do { add list=GU address=2620:171:5::/48 } on-error={}
 :do { add list=GU address=2a01:bc80::/48 } on-error={}
 :do { add list=GU address=2a02:26f7:cd80:4000::/64 } on-error={}

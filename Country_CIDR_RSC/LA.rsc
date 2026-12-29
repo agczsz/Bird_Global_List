@@ -28,6 +28,7 @@
 :do { add list=LA address=69.195.182.204/31 } on-error={}
 :do { add list=LA address=72.14.203.229/32 } on-error={}
 :do { add list=LA address=72.14.214.249/32 } on-error={}
+:do { add list=LA address=72.14.218.243/32 } on-error={}
 :do { add list=LA address=87.81.249.88/31 } on-error={}
 :do { add list=LA address=87.81.250.88/31 } on-error={}
 :do { add list=LA address=87.81.251.88/31 } on-error={}
@@ -91,7 +92,6 @@
 :do { add list=LA address=104.28.246.104/29 } on-error={}
 :do { add list=LA address=104.29.203.86/31 } on-error={}
 :do { add list=LA address=104.29.203.88/31 } on-error={}
-:do { add list=LA address=109.111.197.8/29 } on-error={}
 :do { add list=LA address=110.78.94.0/23 } on-error={}
 :do { add list=LA address=113.164.21.14/32 } on-error={}
 :do { add list=LA address=114.129.24.0/21 } on-error={}

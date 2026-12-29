@@ -25,7 +25,6 @@
 :do { add list=ET address=2606:54c1:1:135d::/64 } on-error={}
 :do { add list=ET address=2606:54c3:0:33c::/64 } on-error={}
 :do { add list=ET address=2606:54c3:0:8b5::/64 } on-error={}
-:do { add list=ET address=2620:134:b0fe:249::/64 } on-error={}
 :do { add list=ET address=2620:171:92::/48 } on-error={}
 :do { add list=ET address=2a00:ca0:2003:9000::/52 } on-error={}
 :do { add list=ET address=2a02:26f7:d740:4000::/64 } on-error={}

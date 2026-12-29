@@ -19,7 +19,6 @@
 :do { add list=BN address=63.246.47.64/26 } on-error={}
 :do { add list=BN address=66.110.1.101/32 } on-error={}
 :do { add list=BN address=66.110.1.102/32 } on-error={}
-:do { add list=BN address=66.110.2.26/32 } on-error={}
 :do { add list=BN address=69.195.170.100/31 } on-error={}
 :do { add list=BN address=72.14.203.155/32 } on-error={}
 :do { add list=BN address=87.81.254.174/31 } on-error={}

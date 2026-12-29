@@ -7,11 +7,9 @@
 :do { add list=KP address=104.28.25.232/30 } on-error={}
 :do { add list=KP address=104.28.25.236/31 } on-error={}
 :do { add list=KP address=104.28.25.238/32 } on-error={}
-:do { add list=KP address=104.28.101.243/32 } on-error={}
-:do { add list=KP address=104.28.101.244/30 } on-error={}
-:do { add list=KP address=104.28.101.248/30 } on-error={}
-:do { add list=KP address=104.28.101.252/31 } on-error={}
-:do { add list=KP address=104.28.101.254/32 } on-error={}
+:do { add list=KP address=104.28.84.0/30 } on-error={}
+:do { add list=KP address=104.28.84.4/31 } on-error={}
+:do { add list=KP address=104.28.84.6/32 } on-error={}
 :do { add list=KP address=104.29.195.20/30 } on-error={}
 :do { add list=KP address=175.45.176.0/26 } on-error={}
 :do { add list=KP address=175.45.176.64/29 } on-error={}

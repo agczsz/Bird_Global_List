@@ -7,9 +7,7 @@
 :do { add list=AS address=67.218.48.0/22 } on-error={}
 :do { add list=AS address=67.218.52.0/23 } on-error={}
 :do { add list=AS address=67.218.56.0/24 } on-error={}
-:do { add list=AS address=67.218.60.96/28 } on-error={}
-:do { add list=AS address=67.218.60.112/29 } on-error={}
-:do { add list=AS address=67.218.60.128/25 } on-error={}
+:do { add list=AS address=67.218.60.64/26 } on-error={}
 :do { add list=AS address=67.218.61.0/24 } on-error={}
 :do { add list=AS address=67.218.62.0/24 } on-error={}
 :do { add list=AS address=67.218.63.0/25 } on-error={}
@@ -75,4 +73,10 @@
 :do { add list=AS address=202.4.47.0/24 } on-error={}
 :do { add list=AS address=202.70.112.0/20 } on-error={}
 :do { add list=AS address=205.161.14.0/23 } on-error={}
+:do { add list=AS address=208.136.102.0/25 } on-error={}
+:do { add list=AS address=208.136.102.128/28 } on-error={}
+:do { add list=AS address=208.136.102.148/30 } on-error={}
+:do { add list=AS address=208.136.102.152/29 } on-error={}
+:do { add list=AS address=208.136.102.160/28 } on-error={}
+:do { add list=AS address=208.136.102.192/26 } on-error={}
 :do { add list=AS address=216.10.51.184/29 } on-error={}

@@ -158,7 +158,6 @@
 :do { add list=GG address=2a04:4e41:4808::/48 } on-error={}
 :do { add list=GG address=2a04:4e41:4e08::/48 } on-error={}
 :do { add list=GG address=2a07:d887:5000::/40 } on-error={}
-:do { add list=GG address=2a09:3f00:3c9e:8000::/49 } on-error={}
 :do { add list=GG address=2a09:5d40::/29 } on-error={}
 :do { add list=GG address=2a09:bac1:2a80::/64 } on-error={}
 :do { add list=GG address=2a09:bac1:2aa0::/64 } on-error={}
@@ -186,4 +185,3 @@
 :do { add list=GG address=2a13:a5c3:d0bc::/46 } on-error={}
 :do { add list=GG address=2a14:2d45:5000::/40 } on-error={}
 :do { add list=GG address=2a14:67c2:8b6::/48 } on-error={}
-:do { add list=GG address=2a14:c380:2b:eb00::/56 } on-error={}

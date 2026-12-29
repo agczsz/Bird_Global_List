@@ -93,6 +93,7 @@
 :do { add list=LY address=2c0f:3200::/32 } on-error={}
 :do { add list=LY address=2c0f:3bc0::/32 } on-error={}
 :do { add list=LY address=2c0f:54c0::/32 } on-error={}
+:do { add list=LY address=2c0f:6120::/32 } on-error={}
 :do { add list=LY address=2c0f:6a40::/35 } on-error={}
 :do { add list=LY address=2c0f:6a40:2000::/36 } on-error={}
 :do { add list=LY address=2c0f:6a40:3000::/36 } on-error={}

@@ -21,16 +21,8 @@
 :do { add list=TG address=102.16.4.10/32 } on-error={}
 :do { add list=TG address=102.16.4.62/32 } on-error={}
 :do { add list=TG address=102.16.4.126/32 } on-error={}
+:do { add list=TG address=102.16.55.110/32 } on-error={}
 :do { add list=TG address=102.64.128.0/17 } on-error={}
-:do { add list=TG address=102.67.196.1/32 } on-error={}
-:do { add list=TG address=102.67.196.33/32 } on-error={}
-:do { add list=TG address=102.67.196.36/30 } on-error={}
-:do { add list=TG address=102.67.196.40/32 } on-error={}
-:do { add list=TG address=102.67.196.42/31 } on-error={}
-:do { add list=TG address=102.67.196.44/32 } on-error={}
-:do { add list=TG address=102.67.196.46/31 } on-error={}
-:do { add list=TG address=102.67.196.49/32 } on-error={}
-:do { add list=TG address=102.67.196.208/30 } on-error={}
 :do { add list=TG address=102.164.224.0/20 } on-error={}
 :do { add list=TG address=102.176.252.0/22 } on-error={}
 :do { add list=TG address=102.203.184.0/22 } on-error={}

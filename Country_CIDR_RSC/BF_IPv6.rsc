@@ -179,8 +179,6 @@
 :do { add list=BF address=2c0f:ee00::96:11c/126 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:120/123 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:140/124 } on-error={}
-:do { add list=BF address=2c0f:ee00::96:151/128 } on-error={}
-:do { add list=BF address=2c0f:ee00::96:152/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:155/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:156/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:158/125 } on-error={}
@@ -195,6 +193,7 @@
 :do { add list=BF address=2c0f:ee00::96:240/126 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:248/125 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:250/127 } on-error={}
+:do { add list=BF address=2c0f:ee00::96:252/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:256/127 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:258/125 } on-error={}
 :do { add list=BF address=2c0f:ee00::96:260/123 } on-error={}
@@ -281,7 +280,7 @@
 :do { add list=BF address=2c0f:ee00::97:20c/126 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:210/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:213/128 } on-error={}
-:do { add list=BF address=2c0f:ee00::97:214/127 } on-error={}
+:do { add list=BF address=2c0f:ee00::97:214/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:217/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:218/125 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:222/128 } on-error={}
@@ -293,7 +292,10 @@
 :do { add list=BF address=2c0f:ee00::97:239/128 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:23a/127 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:23c/126 } on-error={}
-:do { add list=BF address=2c0f:ee00::97:240/124 } on-error={}
+:do { add list=BF address=2c0f:ee00::97:240/126 } on-error={}
+:do { add list=BF address=2c0f:ee00::97:244/128 } on-error={}
+:do { add list=BF address=2c0f:ee00::97:247/128 } on-error={}
+:do { add list=BF address=2c0f:ee00::97:248/125 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:250/127 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:254/126 } on-error={}
 :do { add list=BF address=2c0f:ee00::97:258/125 } on-error={}

@@ -123,6 +123,8 @@
 :do { add list=GL address=2a12:f381:cc00::/40 } on-error={}
 :do { add list=GL address=2a12:f382:cc00::/40 } on-error={}
 :do { add list=GL address=2a13:241:1c00::/40 } on-error={}
+:do { add list=GL address=2a13:9500:1e4:c99::/64 } on-error={}
+:do { add list=GL address=2a13:9500:1e4:186b::/64 } on-error={}
 :do { add list=GL address=2a13:a5c7:1501::/48 } on-error={}
 :do { add list=GL address=2a13:a5c7:2004::/48 } on-error={}
 :do { add list=GL address=2a13:b487:5029::/48 } on-error={}

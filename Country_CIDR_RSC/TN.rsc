@@ -1,6 +1,5 @@
 /log info "Loading TN IPv4 Address List"
 /ip firewall address-list
-:do { add list=TN address=1.213.151.190/32 } on-error={}
 :do { add list=TN address=5.62.63.164/30 } on-error={}
 :do { add list=TN address=9.170.150.0/23 } on-error={}
 :do { add list=TN address=41.62.0.0/16 } on-error={}
@@ -147,10 +146,12 @@
 :do { add list=TN address=69.195.165.206/31 } on-error={}
 :do { add list=TN address=69.195.165.208/31 } on-error={}
 :do { add list=TN address=69.195.180.42/31 } on-error={}
+:do { add list=TN address=72.14.194.137/32 } on-error={}
 :do { add list=TN address=72.14.201.102/32 } on-error={}
-:do { add list=TN address=80.15.251.0/32 } on-error={}
+:do { add list=TN address=72.14.220.37/32 } on-error={}
 :do { add list=TN address=81.52.186.218/32 } on-error={}
 :do { add list=TN address=81.52.186.222/32 } on-error={}
+:do { add list=TN address=81.52.188.72/32 } on-error={}
 :do { add list=TN address=85.255.21.0/28 } on-error={}
 :do { add list=TN address=87.81.249.226/31 } on-error={}
 :do { add list=TN address=87.81.250.226/31 } on-error={}
@@ -193,25 +194,7 @@
 :do { add list=TN address=102.154.0.0/15 } on-error={}
 :do { add list=TN address=102.156.0.0/14 } on-error={}
 :do { add list=TN address=102.164.112.0/23 } on-error={}
-:do { add list=TN address=102.168.0.0/21 } on-error={}
-:do { add list=TN address=102.168.8.0/32 } on-error={}
-:do { add list=TN address=102.168.8.2/31 } on-error={}
-:do { add list=TN address=102.168.8.4/30 } on-error={}
-:do { add list=TN address=102.168.8.8/29 } on-error={}
-:do { add list=TN address=102.168.8.16/28 } on-error={}
-:do { add list=TN address=102.168.8.32/27 } on-error={}
-:do { add list=TN address=102.168.8.64/26 } on-error={}
-:do { add list=TN address=102.168.8.128/25 } on-error={}
-:do { add list=TN address=102.168.9.0/24 } on-error={}
-:do { add list=TN address=102.168.10.0/23 } on-error={}
-:do { add list=TN address=102.168.12.0/22 } on-error={}
-:do { add list=TN address=102.168.16.0/20 } on-error={}
-:do { add list=TN address=102.168.32.0/19 } on-error={}
-:do { add list=TN address=102.168.64.0/18 } on-error={}
-:do { add list=TN address=102.168.128.0/17 } on-error={}
-:do { add list=TN address=102.169.0.0/16 } on-error={}
-:do { add list=TN address=102.170.0.0/15 } on-error={}
-:do { add list=TN address=102.172.0.0/14 } on-error={}
+:do { add list=TN address=102.168.0.0/13 } on-error={}
 :do { add list=TN address=102.201.80.0/22 } on-error={}
 :do { add list=TN address=102.204.204.0/22 } on-error={}
 :do { add list=TN address=102.207.250.0/23 } on-error={}
@@ -328,6 +311,7 @@
 :do { add list=TN address=157.167.240.115/32 } on-error={}
 :do { add list=TN address=157.167.240.116/32 } on-error={}
 :do { add list=TN address=157.167.240.188/32 } on-error={}
+:do { add list=TN address=157.240.66.53/32 } on-error={}
 :do { add list=TN address=157.240.76.95/32 } on-error={}
 :do { add list=TN address=159.26.127.172/30 } on-error={}
 :do { add list=TN address=159.254.15.0/24 } on-error={}
@@ -342,6 +326,7 @@
 :do { add list=TN address=162.120.215.6/32 } on-error={}
 :do { add list=TN address=162.120.248.251/32 } on-error={}
 :do { add list=TN address=162.158.149.0/24 } on-error={}
+:do { add list=TN address=163.77.193.237/32 } on-error={}
 :do { add list=TN address=163.116.166.160/32 } on-error={}
 :do { add list=TN address=163.116.166.168/32 } on-error={}
 :do { add list=TN address=163.116.169.90/32 } on-error={}
@@ -376,6 +361,7 @@
 :do { add list=TN address=187.15.147.128/25 } on-error={}
 :do { add list=TN address=192.2.56.66/32 } on-error={}
 :do { add list=TN address=192.56.190.0/24 } on-error={}
+:do { add list=TN address=192.60.1.245/32 } on-error={}
 :do { add list=TN address=192.68.138.0/24 } on-error={}
 :do { add list=TN address=192.109.41.168/29 } on-error={}
 :do { add list=TN address=193.95.0.0/23 } on-error={}
@@ -728,7 +714,6 @@
 :do { add list=TN address=197.244.232.0/22 } on-error={}
 :do { add list=TN address=197.244.236.0/22 } on-error={}
 :do { add list=TN address=197.244.240.0/20 } on-error={}
-:do { add list=TN address=199.120.141.82/32 } on-error={}
 :do { add list=TN address=212.73.201.133/32 } on-error={}
 :do { add list=TN address=213.150.160.0/23 } on-error={}
 :do { add list=TN address=213.150.162.0/24 } on-error={}

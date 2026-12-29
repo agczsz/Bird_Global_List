@@ -5,16 +5,7 @@
 :do { add list=TL address=36.91.235.189/32 } on-error={}
 :do { add list=TL address=36.91.235.190/32 } on-error={}
 :do { add list=TL address=36.92.255.218/32 } on-error={}
-:do { add list=TL address=43.243.120.0/27 } on-error={}
-:do { add list=TL address=43.243.120.32/29 } on-error={}
-:do { add list=TL address=43.243.120.40/30 } on-error={}
-:do { add list=TL address=43.243.120.44/31 } on-error={}
-:do { add list=TL address=43.243.120.47/32 } on-error={}
-:do { add list=TL address=43.243.120.48/28 } on-error={}
-:do { add list=TL address=43.243.120.64/26 } on-error={}
-:do { add list=TL address=43.243.120.128/25 } on-error={}
-:do { add list=TL address=43.243.121.0/24 } on-error={}
-:do { add list=TL address=43.243.122.0/23 } on-error={}
+:do { add list=TL address=43.243.120.0/22 } on-error={}
 :do { add list=TL address=43.243.176.0/22 } on-error={}
 :do { add list=TL address=43.254.56.0/22 } on-error={}
 :do { add list=TL address=45.15.177.48/30 } on-error={}
@@ -23,7 +14,6 @@
 :do { add list=TL address=45.89.99.112/30 } on-error={}
 :do { add list=TL address=45.115.72.0/22 } on-error={}
 :do { add list=TL address=59.153.132.0/22 } on-error={}
-:do { add list=TL address=62.115.174.209/32 } on-error={}
 :do { add list=TL address=69.195.177.190/31 } on-error={}
 :do { add list=TL address=87.81.255.202/31 } on-error={}
 :do { add list=TL address=90.96.184.223/32 } on-error={}
@@ -54,6 +44,7 @@
 :do { add list=TL address=103.231.123.0/24 } on-error={}
 :do { add list=TL address=103.236.128.0/23 } on-error={}
 :do { add list=TL address=103.238.116.0/22 } on-error={}
+:do { add list=TL address=103.253.1.122/32 } on-error={}
 :do { add list=TL address=104.28.13.94/31 } on-error={}
 :do { add list=TL address=104.28.13.96/32 } on-error={}
 :do { add list=TL address=104.28.28.97/32 } on-error={}
@@ -78,6 +69,7 @@
 :do { add list=TL address=104.28.240.206/32 } on-error={}
 :do { add list=TL address=104.29.200.156/30 } on-error={}
 :do { add list=TL address=116.199.172.0/22 } on-error={}
+:do { add list=TL address=124.254.112.122/32 } on-error={}
 :do { add list=TL address=125.234.162.162/32 } on-error={}
 :do { add list=TL address=125.234.162.220/32 } on-error={}
 :do { add list=TL address=125.234.163.11/32 } on-error={}

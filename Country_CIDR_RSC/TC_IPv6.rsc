@@ -38,6 +38,9 @@
 :do { add list=TC address=2a04:4e41:408d:5000::/52 } on-error={}
 :do { add list=TC address=2a05:dfc1:8c28::/48 } on-error={}
 :do { add list=TC address=2a07:d887:d400::/40 } on-error={}
+:do { add list=TC address=2a09:3f00:3c43::/48 } on-error={}
+:do { add list=TC address=2a09:3f00:3c6f::/48 } on-error={}
+:do { add list=TC address=2a09:3f00:3c80::/47 } on-error={}
 :do { add list=TC address=2a09:bac1:6d00::/64 } on-error={}
 :do { add list=TC address=2a09:bac1:6d20::/64 } on-error={}
 :do { add list=TC address=2a09:bac1:6d40::/64 } on-error={}
@@ -49,6 +52,10 @@
 :do { add list=TC address=2a09:bac5:5698::/45 } on-error={}
 :do { add list=TC address=2a09:bac6:5698::/45 } on-error={}
 :do { add list=TC address=2a0a:6040:f41::/48 } on-error={}
+:do { add list=TC address=2a0a:6044:66c9::/48 } on-error={}
+:do { add list=TC address=2a0a:6044:66ca::/47 } on-error={}
+:do { add list=TC address=2a0a:6044:66cc::/46 } on-error={}
+:do { add list=TC address=2a0a:6044:66d0::/45 } on-error={}
 :do { add list=TC address=2a0d:2684:d6::/48 } on-error={}
 :do { add list=TC address=2a0e:4001:9ff:e5::/64 } on-error={}
 :do { add list=TC address=2a0e:b107:1790::/44 } on-error={}

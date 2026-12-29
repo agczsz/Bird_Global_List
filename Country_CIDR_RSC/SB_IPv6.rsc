@@ -82,7 +82,6 @@
 :do { add list=SB address=2a10:24c4:f5a0::/44 } on-error={}
 :do { add list=SB address=2a12:f381:1c00::/40 } on-error={}
 :do { add list=SB address=2a12:f382:1c00::/40 } on-error={}
-:do { add list=SB address=2a13:a5c7:310f::/48 } on-error={}
 :do { add list=SB address=2a13:b487:501c::/48 } on-error={}
 :do { add list=SB address=2a14:2d45:c000::/40 } on-error={}
 :do { add list=SB address=2a14:67c1:b6c0::/48 } on-error={}

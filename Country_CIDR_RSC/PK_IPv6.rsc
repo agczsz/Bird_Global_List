@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=PK address=2001:470:1d:1d3::/64 } on-error={}
 :do { add list=PK address=2001:470:1d:503::/64 } on-error={}
+:do { add list=PK address=2001:470:1d:55e::/64 } on-error={}
 :do { add list=PK address=2001:470:18f4::/48 } on-error={}
 :do { add list=PK address=2001:470:1f13:164::/64 } on-error={}
 :do { add list=PK address=2001:470:1f13:4eb::/64 } on-error={}
@@ -30,6 +31,7 @@
 :do { add list=PK address=2001:470:52fa::/48 } on-error={}
 :do { add list=PK address=2001:470:69ea::/48 } on-error={}
 :do { add list=PK address=2001:470:b113::/48 } on-error={}
+:do { add list=PK address=2001:470:b2ed::/48 } on-error={}
 :do { add list=PK address=2001:470:b34d::/48 } on-error={}
 :do { add list=PK address=2001:470:b724::/48 } on-error={}
 :do { add list=PK address=2001:470:dc7e::/48 } on-error={}
@@ -63,6 +65,7 @@
 :do { add list=PK address=2001:df0:2cb::/48 } on-error={}
 :do { add list=PK address=2001:df0:a20::/48 } on-error={}
 :do { add list=PK address=2001:df0:ca0::/48 } on-error={}
+:do { add list=PK address=2001:df0:e60::/48 } on-error={}
 :do { add list=PK address=2001:df0:16c0::/48 } on-error={}
 :do { add list=PK address=2001:df0:2c80::/48 } on-error={}
 :do { add list=PK address=2001:df0:2d40::/48 } on-error={}
@@ -1300,6 +1303,22 @@
 :do { add list=PK address=2401:8620::/32 } on-error={}
 :do { add list=PK address=2401:8ae0::/32 } on-error={}
 :do { add list=PK address=2401:8e00::/32 } on-error={}
+:do { add list=PK address=2401:9e00:0:1::/64 } on-error={}
+:do { add list=PK address=2401:9e00:0:2::/63 } on-error={}
+:do { add list=PK address=2401:9e00:0:4::/62 } on-error={}
+:do { add list=PK address=2401:9e00:0:8::/61 } on-error={}
+:do { add list=PK address=2401:9e00:0:10::/60 } on-error={}
+:do { add list=PK address=2401:9e00:0:20::/59 } on-error={}
+:do { add list=PK address=2401:9e00:0:40::/58 } on-error={}
+:do { add list=PK address=2401:9e00:0:80::/57 } on-error={}
+:do { add list=PK address=2401:9e00:0:100::/56 } on-error={}
+:do { add list=PK address=2401:9e00:0:200::/55 } on-error={}
+:do { add list=PK address=2401:9e00:0:400::/54 } on-error={}
+:do { add list=PK address=2401:9e00:0:800::/53 } on-error={}
+:do { add list=PK address=2401:9e00:0:1000::/52 } on-error={}
+:do { add list=PK address=2401:9e00:0:2000::/51 } on-error={}
+:do { add list=PK address=2401:9e00:0:4000::/50 } on-error={}
+:do { add list=PK address=2401:9e00:0:8000::/49 } on-error={}
 :do { add list=PK address=2401:9e00:2::/47 } on-error={}
 :do { add list=PK address=2401:9e00:4::/46 } on-error={}
 :do { add list=PK address=2401:9e00:8::/45 } on-error={}
@@ -1382,7 +1401,7 @@
 :do { add list=PK address=2401:db60::/32 } on-error={}
 :do { add list=PK address=2401:e420::/32 } on-error={}
 :do { add list=PK address=2401:e5c0::/32 } on-error={}
-:do { add list=PK address=2401:e640::/32 } on-error={}
+:do { add list=PK address=2401:e640::/33 } on-error={}
 :do { add list=PK address=2401:ea00::/48 } on-error={}
 :do { add list=PK address=2401:ea00:1::/48 } on-error={}
 :do { add list=PK address=2401:ea00:2::/47 } on-error={}
@@ -2175,7 +2194,7 @@
 :do { add list=PK address=2407:1b00:c000::/34 } on-error={}
 :do { add list=PK address=2407:1b40::/32 } on-error={}
 :do { add list=PK address=2407:1ec0::/32 } on-error={}
-:do { add list=PK address=2407:2440:a028::/48 } on-error={}
+:do { add list=PK address=2407:2440:a037::/48 } on-error={}
 :do { add list=PK address=2407:5b80::/32 } on-error={}
 :do { add list=PK address=2407:8580::/32 } on-error={}
 :do { add list=PK address=2407:9c00::/32 } on-error={}
@@ -2306,6 +2325,8 @@
 :do { add list=PK address=2607:740:34::/48 } on-error={}
 :do { add list=PK address=2607:6b80:33::/48 } on-error={}
 :do { add list=PK address=2607:8940:3ba0:4000::/52 } on-error={}
+:do { add list=PK address=2607:8940:3ba2:78c0::/61 } on-error={}
+:do { add list=PK address=2607:8940:3ba2:78ca::/63 } on-error={}
 :do { add list=PK address=2607:df80::/48 } on-error={}
 :do { add list=PK address=2607:df80:100::/48 } on-error={}
 :do { add list=PK address=2a01:ce9c::/36 } on-error={}

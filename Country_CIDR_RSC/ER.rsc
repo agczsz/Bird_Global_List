@@ -46,7 +46,6 @@
 :do { add list=ER address=140.248.63.66/32 } on-error={}
 :do { add list=ER address=146.75.169.76/31 } on-error={}
 :do { add list=ER address=146.75.187.4/31 } on-error={}
-:do { add list=ER address=154.73.232.17/32 } on-error={}
 :do { add list=ER address=154.73.232.25/32 } on-error={}
 :do { add list=ER address=159.26.127.40/30 } on-error={}
 :do { add list=ER address=162.120.130.30/32 } on-error={}
@@ -63,6 +62,7 @@
 :do { add list=ER address=172.225.98.224/27 } on-error={}
 :do { add list=ER address=172.225.136.64/28 } on-error={}
 :do { add list=ER address=172.225.226.144/28 } on-error={}
+:do { add list=ER address=194.50.99.67/32 } on-error={}
 :do { add list=ER address=196.1.236.153/32 } on-error={}
 :do { add list=ER address=196.1.236.245/32 } on-error={}
 :do { add list=ER address=196.200.96.0/20 } on-error={}

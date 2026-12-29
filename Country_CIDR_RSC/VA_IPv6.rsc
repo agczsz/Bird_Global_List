@@ -2,6 +2,7 @@
 /ipv6 firewall address-list
 :do { add list=VA address=2401:b60:1600::/44 } on-error={}
 :do { add list=VA address=2602:814:ffac::/46 } on-error={}
+:do { add list=VA address=2604:5c00:1c5:4000::/64 } on-error={}
 :do { add list=VA address=2605:59c7:a000:1721::/64 } on-error={}
 :do { add list=VA address=2606:40:82:3000::/54 } on-error={}
 :do { add list=VA address=2606:40:a9:fc00::/54 } on-error={}
@@ -64,7 +65,6 @@
 :do { add list=VA address=2a04:4e41:408e:b000::/52 } on-error={}
 :do { add list=VA address=2a04:4e41:5220::/48 } on-error={}
 :do { add list=VA address=2a04:4e41:580b::/48 } on-error={}
-:do { add list=VA address=2a06:9801:284::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:5130::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:5405::/48 } on-error={}
 :do { add list=VA address=2a06:9f81:6106::/48 } on-error={}

@@ -5,7 +5,7 @@
 :do { add list=SV address=2401:b60:1410::/44 } on-error={}
 :do { add list=SV address=2401:b140:6::/48 } on-error={}
 :do { add list=SV address=2602:814:ff44::/46 } on-error={}
-:do { add list=SV address=2605:59c7:9063::/64 } on-error={}
+:do { add list=SV address=2605:59c7:9063::/62 } on-error={}
 :do { add list=SV address=2605:59c7:a000:2c7::/64 } on-error={}
 :do { add list=SV address=2605:59c7:a000:347::/64 } on-error={}
 :do { add list=SV address=2605:59c7:a000:76d::/64 } on-error={}
@@ -24,7 +24,6 @@
 :do { add list=SV address=2606:54c3:0:172a::/64 } on-error={}
 :do { add list=SV address=2607:f438:0:1:69:79:100:112/128 } on-error={}
 :do { add list=SV address=2607:f438:0:1:69:79:100:114/128 } on-error={}
-:do { add list=SV address=2607:f438:0:3003::/64 } on-error={}
 :do { add list=SV address=2800:90::/32 } on-error={}
 :do { add list=SV address=2800:880::/30 } on-error={}
 :do { add list=SV address=2800:b20::/30 } on-error={}

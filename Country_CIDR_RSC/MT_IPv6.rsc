@@ -19,7 +19,6 @@
 :do { add list=MT address=2001:1a71::/32 } on-error={}
 :do { add list=MT address=2001:1a72::/31 } on-error={}
 :do { add list=MT address=2001:1a74::/30 } on-error={}
-:do { add list=MT address=2001:3786:6969:500::/56 } on-error={}
 :do { add list=MT address=2400:cb00:1182::/48 } on-error={}
 :do { add list=MT address=2401:b60:18d0::/44 } on-error={}
 :do { add list=MT address=2600:70ff:b39a::/48 } on-error={}

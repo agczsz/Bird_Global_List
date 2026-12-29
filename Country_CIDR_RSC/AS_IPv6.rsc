@@ -104,7 +104,6 @@
 :do { add list=AS address=2001:470:f3e9::/48 } on-error={}
 :do { add list=AS address=2001:470:f3f1::/48 } on-error={}
 :do { add list=AS address=2001:470:f51c::/48 } on-error={}
-:do { add list=AS address=2001:470:f6cb::/48 } on-error={}
 :do { add list=AS address=2001:470:fa9e::/48 } on-error={}
 :do { add list=AS address=2001:470:fc2f::/48 } on-error={}
 :do { add list=AS address=2001:470:fdd6::/48 } on-error={}

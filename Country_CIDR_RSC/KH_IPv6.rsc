@@ -386,7 +386,7 @@
 :do { add list=KH address=2404:b300:31:3::87/128 } on-error={}
 :do { add list=KH address=2404:b300:31:3::88/127 } on-error={}
 :do { add list=KH address=2404:b300:31:3::8b/128 } on-error={}
-:do { add list=KH address=2404:b300:31:3::8c/127 } on-error={}
+:do { add list=KH address=2404:b300:31:3::8c/128 } on-error={}
 :do { add list=KH address=2404:b300:31:3::8f/128 } on-error={}
 :do { add list=KH address=2404:b300:31:3::90/124 } on-error={}
 :do { add list=KH address=2404:b300:31:3::a0/123 } on-error={}

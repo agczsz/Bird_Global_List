@@ -81,7 +81,9 @@
 :do { add list=PG address=103.153.159.192/29 } on-error={}
 :do { add list=PG address=103.153.159.204/32 } on-error={}
 :do { add list=PG address=103.153.159.206/31 } on-error={}
-:do { add list=PG address=103.153.159.208/29 } on-error={}
+:do { add list=PG address=103.153.159.208/30 } on-error={}
+:do { add list=PG address=103.153.159.212/31 } on-error={}
+:do { add list=PG address=103.153.159.214/32 } on-error={}
 :do { add list=PG address=103.153.159.220/31 } on-error={}
 :do { add list=PG address=103.153.159.224/28 } on-error={}
 :do { add list=PG address=103.153.159.240/29 } on-error={}
@@ -240,7 +242,7 @@
 :do { add list=PG address=202.165.194.0/23 } on-error={}
 :do { add list=PG address=202.165.196.0/22 } on-error={}
 :do { add list=PG address=202.165.200.0/21 } on-error={}
-:do { add list=PG address=202.171.240.0/31 } on-error={}
+:do { add list=PG address=202.171.240.0/32 } on-error={}
 :do { add list=PG address=202.171.240.3/32 } on-error={}
 :do { add list=PG address=202.171.240.4/30 } on-error={}
 :do { add list=PG address=202.171.240.8/29 } on-error={}
@@ -293,10 +295,8 @@
 :do { add list=PG address=208.127.169.240/29 } on-error={}
 :do { add list=PG address=208.127.169.248/31 } on-error={}
 :do { add list=PG address=208.127.169.250/32 } on-error={}
+:do { add list=PG address=210.57.5.98/32 } on-error={}
 :do { add list=PG address=210.79.30.0/24 } on-error={}
-:do { add list=PG address=210.79.31.32/29 } on-error={}
-:do { add list=PG address=210.79.31.40/30 } on-error={}
-:do { add list=PG address=210.79.31.44/31 } on-error={}
 :do { add list=PG address=210.79.31.46/32 } on-error={}
 :do { add list=PG address=210.79.31.64/28 } on-error={}
 :do { add list=PG address=210.79.31.81/32 } on-error={}
@@ -306,5 +306,7 @@
 :do { add list=PG address=210.79.31.104/29 } on-error={}
 :do { add list=PG address=210.79.31.113/32 } on-error={}
 :do { add list=PG address=210.79.31.116/30 } on-error={}
-:do { add list=PG address=210.79.31.140/30 } on-error={}
+:do { add list=PG address=210.79.31.224/29 } on-error={}
+:do { add list=PG address=210.79.31.240/30 } on-error={}
 :do { add list=PG address=216.139.171.48/29 } on-error={}
+:do { add list=PG address=220.101.48.3/32 } on-error={}

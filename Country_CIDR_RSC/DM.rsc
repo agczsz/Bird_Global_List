@@ -61,15 +61,7 @@
 :do { add list=DM address=104.29.205.40/32 } on-error={}
 :do { add list=DM address=104.153.248.0/22 } on-error={}
 :do { add list=DM address=104.245.204.0/24 } on-error={}
-:do { add list=DM address=104.245.206.0/26 } on-error={}
-:do { add list=DM address=104.245.206.64/29 } on-error={}
-:do { add list=DM address=104.245.206.72/32 } on-error={}
-:do { add list=DM address=104.245.206.74/31 } on-error={}
-:do { add list=DM address=104.245.206.76/30 } on-error={}
-:do { add list=DM address=104.245.206.80/28 } on-error={}
-:do { add list=DM address=104.245.206.96/27 } on-error={}
-:do { add list=DM address=104.245.206.128/25 } on-error={}
-:do { add list=DM address=104.245.207.0/24 } on-error={}
+:do { add list=DM address=104.245.206.0/23 } on-error={}
 :do { add list=DM address=134.82.73.216/29 } on-error={}
 :do { add list=DM address=136.22.25.194/32 } on-error={}
 :do { add list=DM address=136.23.8.202/32 } on-error={}
@@ -98,7 +90,7 @@
 :do { add list=DM address=190.242.166.53/32 } on-error={}
 :do { add list=DM address=192.214.112.0/23 } on-error={}
 :do { add list=DM address=192.214.114.0/24 } on-error={}
-:do { add list=DM address=196.1.167.93/32 } on-error={}
+:do { add list=DM address=194.50.99.60/32 } on-error={}
 :do { add list=DM address=198.101.28.0/22 } on-error={}
 :do { add list=DM address=199.16.58.0/24 } on-error={}
 :do { add list=DM address=199.127.196.0/24 } on-error={}
@@ -116,8 +108,9 @@
 :do { add list=DM address=199.189.115.0/24 } on-error={}
 :do { add list=DM address=199.195.220.0/24 } on-error={}
 :do { add list=DM address=204.212.241.0/24 } on-error={}
-:do { add list=DM address=205.214.204.193/32 } on-error={}
+:do { add list=DM address=205.214.204.133/32 } on-error={}
 :do { add list=DM address=205.217.235.0/24 } on-error={}
+:do { add list=DM address=205.217.236.1/32 } on-error={}
 :do { add list=DM address=205.217.237.0/24 } on-error={}
 :do { add list=DM address=205.217.238.0/23 } on-error={}
 :do { add list=DM address=205.217.240.0/23 } on-error={}
@@ -141,8 +134,6 @@
 :do { add list=DM address=208.0.227.128/25 } on-error={}
 :do { add list=DM address=208.0.229.0/24 } on-error={}
 :do { add list=DM address=208.0.230.0/24 } on-error={}
-:do { add list=DM address=208.169.73.0/24 } on-error={}
-:do { add list=DM address=208.169.74.0/23 } on-error={}
 :do { add list=DM address=208.169.81.0/24 } on-error={}
 :do { add list=DM address=208.169.82.0/24 } on-error={}
 :do { add list=DM address=209.59.104.0/22 } on-error={}

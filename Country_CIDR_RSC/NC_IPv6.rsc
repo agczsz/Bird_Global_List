@@ -128,6 +128,10 @@
 :do { add list=NC address=2a09:bac5:4d60::/45 } on-error={}
 :do { add list=NC address=2a09:bac6:4d58::/45 } on-error={}
 :do { add list=NC address=2a09:bac6:4d60::/45 } on-error={}
+:do { add list=NC address=2a0a:6044:6601::/48 } on-error={}
+:do { add list=NC address=2a0a:6044:6602::/47 } on-error={}
+:do { add list=NC address=2a0a:6044:6604::/46 } on-error={}
+:do { add list=NC address=2a0a:6044:6608::/45 } on-error={}
 :do { add list=NC address=2a0d:2684:a1::/48 } on-error={}
 :do { add list=NC address=2a0f:1cc1:fdd0::/44 } on-error={}
 :do { add list=NC address=2a10:24c0:8e20::/47 } on-error={}

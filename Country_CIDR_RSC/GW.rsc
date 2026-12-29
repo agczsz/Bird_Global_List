@@ -72,7 +72,7 @@
 :do { add list=GW address=197.214.88.0/24 } on-error={}
 :do { add list=GW address=197.214.89.9/32 } on-error={}
 :do { add list=GW address=197.214.89.12/32 } on-error={}
-:do { add list=GW address=197.214.89.15/32 } on-error={}
+:do { add list=GW address=197.214.89.14/31 } on-error={}
 :do { add list=GW address=197.214.89.17/32 } on-error={}
 :do { add list=GW address=197.214.89.26/32 } on-error={}
 :do { add list=GW address=197.214.89.28/32 } on-error={}
@@ -90,6 +90,7 @@
 :do { add list=GW address=197.214.89.81/32 } on-error={}
 :do { add list=GW address=197.214.89.82/31 } on-error={}
 :do { add list=GW address=197.214.89.85/32 } on-error={}
+:do { add list=GW address=197.214.89.93/32 } on-error={}
 :do { add list=GW address=197.214.89.97/32 } on-error={}
 :do { add list=GW address=197.214.89.99/32 } on-error={}
 :do { add list=GW address=197.214.89.101/32 } on-error={}

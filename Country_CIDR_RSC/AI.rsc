@@ -25,7 +25,12 @@
 :do { add list=AI address=76.76.185.24/29 } on-error={}
 :do { add list=AI address=76.76.185.32/27 } on-error={}
 :do { add list=AI address=76.76.185.64/26 } on-error={}
-:do { add list=AI address=76.76.185.128/26 } on-error={}
+:do { add list=AI address=76.76.185.128/29 } on-error={}
+:do { add list=AI address=76.76.185.136/31 } on-error={}
+:do { add list=AI address=76.76.185.138/32 } on-error={}
+:do { add list=AI address=76.76.185.140/30 } on-error={}
+:do { add list=AI address=76.76.185.144/28 } on-error={}
+:do { add list=AI address=76.76.185.160/27 } on-error={}
 :do { add list=AI address=76.76.185.192/27 } on-error={}
 :do { add list=AI address=76.76.185.224/28 } on-error={}
 :do { add list=AI address=76.76.185.240/32 } on-error={}
@@ -68,7 +73,6 @@
 :do { add list=AI address=104.193.198.146/32 } on-error={}
 :do { add list=AI address=104.193.198.196/32 } on-error={}
 :do { add list=AI address=104.255.178.126/32 } on-error={}
-:do { add list=AI address=104.255.178.238/32 } on-error={}
 :do { add list=AI address=136.23.17.2/32 } on-error={}
 :do { add list=AI address=136.23.45.92/32 } on-error={}
 :do { add list=AI address=140.248.44.4/31 } on-error={}
@@ -121,7 +125,14 @@
 :do { add list=AI address=204.14.251.253/32 } on-error={}
 :do { add list=AI address=204.14.251.254/31 } on-error={}
 :do { add list=AI address=204.14.253.0/24 } on-error={}
-:do { add list=AI address=204.14.255.0/24 } on-error={}
+:do { add list=AI address=204.14.255.0/32 } on-error={}
+:do { add list=AI address=204.14.255.2/31 } on-error={}
+:do { add list=AI address=204.14.255.4/30 } on-error={}
+:do { add list=AI address=204.14.255.8/29 } on-error={}
+:do { add list=AI address=204.14.255.16/28 } on-error={}
+:do { add list=AI address=204.14.255.32/27 } on-error={}
+:do { add list=AI address=204.14.255.64/26 } on-error={}
+:do { add list=AI address=204.14.255.128/25 } on-error={}
 :do { add list=AI address=205.217.232.0/23 } on-error={}
 :do { add list=AI address=205.217.246.0/24 } on-error={}
 :do { add list=AI address=206.214.15.0/24 } on-error={}

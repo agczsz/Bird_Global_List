@@ -1,6 +1,7 @@
 /log info "Loading BO IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=BO address=2001:1378::/32 } on-error={}
+:do { add list=BO address=2001:1498:1:966:1::962/128 } on-error={}
 :do { add list=BO address=2001:4860:1:1::1efd/128 } on-error={}
 :do { add list=BO address=2001:4860:7:302::/64 } on-error={}
 :do { add list=BO address=2001:4860:7:702::/64 } on-error={}
@@ -698,7 +699,6 @@
 :do { add list=BO address=2a0f:1cc5:1f87::/48 } on-error={}
 :do { add list=BO address=2a0f:ca80:1339:c4::/64 } on-error={}
 :do { add list=BO address=2a0f:ca80:1339:e5::/64 } on-error={}
-:do { add list=BO address=2a0f:ca80:b00b:5f::/64 } on-error={}
 :do { add list=BO address=2a0f:ca81:deed:29::/64 } on-error={}
 :do { add list=BO address=2a10:500:c000::/40 } on-error={}
 :do { add list=BO address=2a10:24c0:83d0::/47 } on-error={}

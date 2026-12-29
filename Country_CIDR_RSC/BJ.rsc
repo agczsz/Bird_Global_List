@@ -2,7 +2,16 @@
 /ip firewall address-list
 :do { add list=BJ address=5.62.62.32/30 } on-error={}
 :do { add list=BJ address=41.74.0.0/20 } on-error={}
-:do { add list=BJ address=41.79.216.0/22 } on-error={}
+:do { add list=BJ address=41.79.216.0/23 } on-error={}
+:do { add list=BJ address=41.79.218.0/28 } on-error={}
+:do { add list=BJ address=41.79.218.16/29 } on-error={}
+:do { add list=BJ address=41.79.218.25/32 } on-error={}
+:do { add list=BJ address=41.79.218.26/31 } on-error={}
+:do { add list=BJ address=41.79.218.28/30 } on-error={}
+:do { add list=BJ address=41.79.218.32/27 } on-error={}
+:do { add list=BJ address=41.79.218.64/26 } on-error={}
+:do { add list=BJ address=41.79.218.128/25 } on-error={}
+:do { add list=BJ address=41.79.219.0/24 } on-error={}
 :do { add list=BJ address=41.85.160.0/23 } on-error={}
 :do { add list=BJ address=41.85.162.0/23 } on-error={}
 :do { add list=BJ address=41.85.164.0/23 } on-error={}
@@ -35,7 +44,12 @@
 :do { add list=BJ address=41.86.240.0/23 } on-error={}
 :do { add list=BJ address=41.86.242.0/24 } on-error={}
 :do { add list=BJ address=41.86.244.0/22 } on-error={}
-:do { add list=BJ address=41.86.248.0/21 } on-error={}
+:do { add list=BJ address=41.86.248.0/22 } on-error={}
+:do { add list=BJ address=41.86.252.0/23 } on-error={}
+:do { add list=BJ address=41.86.254.0/25 } on-error={}
+:do { add list=BJ address=41.86.254.128/26 } on-error={}
+:do { add list=BJ address=41.86.254.192/27 } on-error={}
+:do { add list=BJ address=41.86.255.0/24 } on-error={}
 :do { add list=BJ address=41.138.88.0/22 } on-error={}
 :do { add list=BJ address=41.191.84.0/23 } on-error={}
 :do { add list=BJ address=41.191.86.0/28 } on-error={}
@@ -65,6 +79,7 @@
 :do { add list=BJ address=45.221.224.0/19 } on-error={}
 :do { add list=BJ address=66.96.122.64/26 } on-error={}
 :do { add list=BJ address=69.195.181.64/31 } on-error={}
+:do { add list=BJ address=81.52.186.114/32 } on-error={}
 :do { add list=BJ address=81.52.186.136/32 } on-error={}
 :do { add list=BJ address=81.91.224.0/22 } on-error={}
 :do { add list=BJ address=81.91.228.0/23 } on-error={}

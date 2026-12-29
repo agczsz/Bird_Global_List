@@ -1,9 +1,11 @@
 /log info "Loading BH IPv6 Address List"
 /ipv6 firewall address-list
 :do { add list=BH address=2001:500:15:5900::/56 } on-error={}
+:do { add list=BH address=2001:978:2:14::23:2/128 } on-error={}
 :do { add list=BH address=2001:1670::129:1:1:b/128 } on-error={}
 :do { add list=BH address=2001:1670::130:0:0:6e/128 } on-error={}
 :do { add list=BH address=2001:1a00:acca:1505::2/128 } on-error={}
+:do { add list=BH address=2001:1a00:acca:1506::2/128 } on-error={}
 :do { add list=BH address=2001:1a40::/44 } on-error={}
 :do { add list=BH address=2001:1a40:10::/81 } on-error={}
 :do { add list=BH address=2001:1a40:10::8000:0:0/83 } on-error={}
@@ -165,7 +167,7 @@
 :do { add list=BH address=2620:171:af::/48 } on-error={}
 :do { add list=BH address=2a00:6600::/29 } on-error={}
 :do { add list=BH address=2a00:dde0::/32 } on-error={}
-:do { add list=BH address=2a01:3e0:3c00::/64 } on-error={}
+:do { add list=BH address=2a01:3e0:3c00::/60 } on-error={}
 :do { add list=BH address=2a01:578:0:7600::1/128 } on-error={}
 :do { add list=BH address=2a01:578:0:7601::1/128 } on-error={}
 :do { add list=BH address=2a01:578:0:7602::1/128 } on-error={}
