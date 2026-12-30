@@ -726,7 +726,7 @@
 :do { add list=MU address=105.25.176.0/20 } on-error={}
 :do { add list=MU address=105.25.224.28/30 } on-error={}
 :do { add list=MU address=105.25.224.40/31 } on-error={}
-:do { add list=MU address=105.25.224.60/30 } on-error={}
+:do { add list=MU address=105.25.224.56/29 } on-error={}
 :do { add list=MU address=105.25.224.72/30 } on-error={}
 :do { add list=MU address=105.25.224.76/31 } on-error={}
 :do { add list=MU address=105.25.224.80/30 } on-error={}

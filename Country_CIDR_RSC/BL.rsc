@@ -4,6 +4,7 @@
 :do { add list=BL address=23.136.248.0/24 } on-error={}
 :do { add list=BL address=63.246.43.192/26 } on-error={}
 :do { add list=BL address=69.195.178.212/31 } on-error={}
+:do { add list=BL address=90.82.49.217/32 } on-error={}
 :do { add list=BL address=90.96.185.106/32 } on-error={}
 :do { add list=BL address=104.28.8.125/32 } on-error={}
 :do { add list=BL address=104.28.8.126/31 } on-error={}

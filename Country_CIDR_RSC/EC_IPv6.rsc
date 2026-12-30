@@ -2365,6 +2365,9 @@
 :do { add list=EC address=2803:60d0:9120::/43 } on-error={}
 :do { add list=EC address=2803:60d0:9140::/42 } on-error={}
 :do { add list=EC address=2803:60d0:9180::/41 } on-error={}
+:do { add list=EC address=2803:60d0:9202::/47 } on-error={}
+:do { add list=EC address=2803:60d0:9204::/46 } on-error={}
+:do { add list=EC address=2803:60d0:9208::/45 } on-error={}
 :do { add list=EC address=2803:60d0:9210::/44 } on-error={}
 :do { add list=EC address=2803:60d0:9220::/43 } on-error={}
 :do { add list=EC address=2803:60d0:9240::/42 } on-error={}

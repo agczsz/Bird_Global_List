@@ -1,9 +1,9 @@
 /log info "Loading CY IPv6 Address List"
 /ipv6 firewall address-list
-:do { add list=CY address=2001:470:1f13:16f::/64 } on-error={}
 :do { add list=CY address=2001:470:1f13:196::/64 } on-error={}
 :do { add list=CY address=2001:470:1f13:41f::/64 } on-error={}
 :do { add list=CY address=2001:470:1f13:471::/64 } on-error={}
+:do { add list=CY address=2001:470:1f21:1b0::/64 } on-error={}
 :do { add list=CY address=2001:470:1f27:6f::/64 } on-error={}
 :do { add list=CY address=2001:470:1f2d:11::/64 } on-error={}
 :do { add list=CY address=2001:470:20e5::/48 } on-error={}
@@ -60,6 +60,7 @@
 :do { add list=CY address=2600:70ff:b077::/48 } on-error={}
 :do { add list=CY address=2600:70ff:c017::/48 } on-error={}
 :do { add list=CY address=2600:70ff:d834::/48 } on-error={}
+:do { add list=CY address=2600:70ff:f0ab::/48 } on-error={}
 :do { add list=CY address=2602:814:fcd8::/46 } on-error={}
 :do { add list=CY address=2604:b040:13:1100:2:0:1:0/112 } on-error={}
 :do { add list=CY address=2604:b040:13:1100:2:1:1:0/112 } on-error={}

@@ -1068,11 +1068,6 @@
 :do { add list=PE address=2803:b750::/32 } on-error={}
 :do { add list=PE address=2803:b930::/32 } on-error={}
 :do { add list=PE address=2803:b940::/32 } on-error={}
-:do { add list=PE address=2803:b9c0:7800::/48 } on-error={}
-:do { add list=PE address=2803:b9c0:7810::/56 } on-error={}
-:do { add list=PE address=2803:b9c0:7810:4000::/56 } on-error={}
-:do { add list=PE address=2803:b9c0:7810:a010::/64 } on-error={}
-:do { add list=PE address=2803:b9c0:7840::/48 } on-error={}
 :do { add list=PE address=2803:b9c0:9200::/48 } on-error={}
 :do { add list=PE address=2803:b9c0:92c0::/46 } on-error={}
 :do { add list=PE address=2803:b9c0:92c4::/47 } on-error={}

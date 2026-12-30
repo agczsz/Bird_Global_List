@@ -12,7 +12,8 @@
 :do { add list=SM address=31.193.36.128/29 } on-error={}
 :do { add list=SM address=31.193.36.140/30 } on-error={}
 :do { add list=SM address=31.193.36.144/28 } on-error={}
-:do { add list=SM address=31.193.36.160/28 } on-error={}
+:do { add list=SM address=31.193.36.164/30 } on-error={}
+:do { add list=SM address=31.193.36.168/29 } on-error={}
 :do { add list=SM address=31.193.36.180/30 } on-error={}
 :do { add list=SM address=31.193.36.184/29 } on-error={}
 :do { add list=SM address=31.193.36.192/28 } on-error={}
@@ -25,7 +26,6 @@
 :do { add list=SM address=31.193.36.232/29 } on-error={}
 :do { add list=SM address=31.193.36.240/28 } on-error={}
 :do { add list=SM address=31.193.38.14/31 } on-error={}
-:do { add list=SM address=31.193.38.47/32 } on-error={}
 :do { add list=SM address=31.193.39.64/30 } on-error={}
 :do { add list=SM address=31.193.39.68/31 } on-error={}
 :do { add list=SM address=31.193.39.128/29 } on-error={}

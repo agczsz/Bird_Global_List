@@ -215,6 +215,7 @@
 :do { add list=GT address=2803:3c50::/32 } on-error={}
 :do { add list=GT address=2803:3ed0::/32 } on-error={}
 :do { add list=GT address=2803:4290::/32 } on-error={}
+:do { add list=GT address=2803:4600:101f:4000::/56 } on-error={}
 :do { add list=GT address=2803:48c0::/32 } on-error={}
 :do { add list=GT address=2803:5100::/32 } on-error={}
 :do { add list=GT address=2803:52e0::/32 } on-error={}

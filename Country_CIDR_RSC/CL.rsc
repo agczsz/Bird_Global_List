@@ -251,6 +251,7 @@
 :do { add list=CL address=32.115.37.2/32 } on-error={}
 :do { add list=CL address=32.115.37.22/32 } on-error={}
 :do { add list=CL address=32.115.41.10/32 } on-error={}
+:do { add list=CL address=32.115.41.26/32 } on-error={}
 :do { add list=CL address=32.115.41.62/32 } on-error={}
 :do { add list=CL address=32.115.41.146/32 } on-error={}
 :do { add list=CL address=32.115.41.194/32 } on-error={}
@@ -844,7 +845,6 @@
 :do { add list=CL address=64.176.0.0/19 } on-error={}
 :do { add list=CL address=64.177.240.0/20 } on-error={}
 :do { add list=CL address=64.181.132.0/24 } on-error={}
-:do { add list=CL address=64.208.219.152/32 } on-error={}
 :do { add list=CL address=64.210.23.0/24 } on-error={}
 :do { add list=CL address=64.213.38.155/32 } on-error={}
 :do { add list=CL address=64.213.38.156/32 } on-error={}

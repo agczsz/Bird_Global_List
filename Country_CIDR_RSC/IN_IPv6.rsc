@@ -887,8 +887,7 @@
 :do { add list=IN address=2001:df2:9280::/48 } on-error={}
 :do { add list=IN address=2001:df2:94c0::/48 } on-error={}
 :do { add list=IN address=2001:df2:9580::/48 } on-error={}
-:do { add list=IN address=2001:df2:9600::/48 } on-error={}
-:do { add list=IN address=2001:df2:9601::/48 } on-error={}
+:do { add list=IN address=2001:df2:9600::/47 } on-error={}
 :do { add list=IN address=2001:df2:9640::/48 } on-error={}
 :do { add list=IN address=2001:df2:9680::/48 } on-error={}
 :do { add list=IN address=2001:df2:9840::/48 } on-error={}
@@ -34112,7 +34111,7 @@
 :do { add list=IN address=2a02:e980:260::/48 } on-error={}
 :do { add list=IN address=2a02:e9c6::/32 } on-error={}
 :do { add list=IN address=2a02:fe80:22::/48 } on-error={}
-:do { add list=IN address=2a03:2880:f015:ffff::/64 } on-error={}
+:do { add list=IN address=2a03:2880:f015::/48 } on-error={}
 :do { add list=IN address=2a03:2880:f049:ffff::/64 } on-error={}
 :do { add list=IN address=2a03:2880:f071::/48 } on-error={}
 :do { add list=IN address=2a03:2880:f09e::/48 } on-error={}

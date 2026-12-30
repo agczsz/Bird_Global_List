@@ -354,6 +354,7 @@
 :do { add list=LT address=79.142.112.0/20 } on-error={}
 :do { add list=LT address=79.176.49.0/24 } on-error={}
 :do { add list=LT address=79.183.140.0/24 } on-error={}
+:do { add list=LT address=80.77.164.0/25 } on-error={}
 :do { add list=LT address=80.77.164.128/26 } on-error={}
 :do { add list=LT address=80.77.166.0/25 } on-error={}
 :do { add list=LT address=80.77.166.128/26 } on-error={}
@@ -786,7 +787,9 @@
 :do { add list=LT address=87.83.28.0/23 } on-error={}
 :do { add list=LT address=87.83.46.0/23 } on-error={}
 :do { add list=LT address=87.83.202.0/23 } on-error={}
-:do { add list=LT address=87.83.208.0/22 } on-error={}
+:do { add list=LT address=87.83.208.0/23 } on-error={}
+:do { add list=LT address=87.83.210.0/24 } on-error={}
+:do { add list=LT address=87.83.211.128/25 } on-error={}
 :do { add list=LT address=87.83.224.0/22 } on-error={}
 :do { add list=LT address=87.83.230.0/23 } on-error={}
 :do { add list=LT address=87.83.238.0/23 } on-error={}
@@ -822,8 +825,7 @@
 :do { add list=LT address=87.245.233.214/32 } on-error={}
 :do { add list=LT address=87.245.234.20/31 } on-error={}
 :do { add list=LT address=87.245.234.25/32 } on-error={}
-:do { add list=LT address=87.245.242.128/32 } on-error={}
-:do { add list=LT address=87.245.242.130/31 } on-error={}
+:do { add list=LT address=87.245.242.128/30 } on-error={}
 :do { add list=LT address=87.245.242.132/31 } on-error={}
 :do { add list=LT address=87.245.242.136/32 } on-error={}
 :do { add list=LT address=87.245.242.138/32 } on-error={}
@@ -841,6 +843,8 @@
 :do { add list=LT address=87.245.242.168/30 } on-error={}
 :do { add list=LT address=87.245.242.172/31 } on-error={}
 :do { add list=LT address=87.245.242.177/32 } on-error={}
+:do { add list=LT address=87.245.242.178/31 } on-error={}
+:do { add list=LT address=87.245.242.180/30 } on-error={}
 :do { add list=LT address=87.245.242.208/29 } on-error={}
 :do { add list=LT address=87.245.242.224/27 } on-error={}
 :do { add list=LT address=87.245.248.96/27 } on-error={}
@@ -1061,7 +1065,8 @@
 :do { add list=LT address=89.116.250.40/29 } on-error={}
 :do { add list=LT address=89.116.250.48/29 } on-error={}
 :do { add list=LT address=89.116.250.60/30 } on-error={}
-:do { add list=LT address=89.116.250.80/28 } on-error={}
+:do { add list=LT address=89.116.250.80/30 } on-error={}
+:do { add list=LT address=89.116.250.88/29 } on-error={}
 :do { add list=LT address=89.116.250.96/29 } on-error={}
 :do { add list=LT address=89.116.250.108/31 } on-error={}
 :do { add list=LT address=89.116.250.112/29 } on-error={}
@@ -1070,11 +1075,13 @@
 :do { add list=LT address=89.116.250.144/30 } on-error={}
 :do { add list=LT address=89.116.250.148/31 } on-error={}
 :do { add list=LT address=89.116.250.152/29 } on-error={}
-:do { add list=LT address=89.116.250.160/28 } on-error={}
+:do { add list=LT address=89.116.250.160/29 } on-error={}
+:do { add list=LT address=89.116.250.172/30 } on-error={}
 :do { add list=LT address=89.116.250.176/30 } on-error={}
 :do { add list=LT address=89.116.250.182/31 } on-error={}
 :do { add list=LT address=89.116.250.184/30 } on-error={}
-:do { add list=LT address=89.116.250.192/27 } on-error={}
+:do { add list=LT address=89.116.250.192/28 } on-error={}
+:do { add list=LT address=89.116.250.216/29 } on-error={}
 :do { add list=LT address=89.116.250.224/30 } on-error={}
 :do { add list=LT address=89.116.250.232/29 } on-error={}
 :do { add list=LT address=89.116.250.240/28 } on-error={}
@@ -2242,9 +2249,6 @@
 :do { add list=LT address=213.226.142.0/23 } on-error={}
 :do { add list=LT address=213.226.144.0/20 } on-error={}
 :do { add list=LT address=213.226.160.0/19 } on-error={}
-:do { add list=LT address=213.228.194.184/32 } on-error={}
-:do { add list=LT address=213.228.194.186/31 } on-error={}
-:do { add list=LT address=213.228.194.188/30 } on-error={}
 :do { add list=LT address=213.228.203.88/29 } on-error={}
 :do { add list=LT address=213.228.205.72/29 } on-error={}
 :do { add list=LT address=213.228.206.232/32 } on-error={}

@@ -448,6 +448,7 @@
 :do { add list=AZ address=2a13:b487:502c::/48 } on-error={}
 :do { add list=AZ address=2a14:2d45:f00::/40 } on-error={}
 :do { add list=AZ address=2a14:3980::/29 } on-error={}
+:do { add list=AZ address=2a14:6782:5000::/48 } on-error={}
 :do { add list=AZ address=2a14:67c1:b610::/48 } on-error={}
 :do { add list=AZ address=2a14:67c2:82f::/48 } on-error={}
 :do { add list=AZ address=2a14:de00::/29 } on-error={}

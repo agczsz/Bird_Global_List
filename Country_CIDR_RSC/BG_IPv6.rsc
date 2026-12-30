@@ -3356,7 +3356,6 @@
 :do { add list=BG address=2a0c:7746::/31 } on-error={}
 :do { add list=BG address=2a0c:7b40::/29 } on-error={}
 :do { add list=BG address=2a0c:7cc0::/29 } on-error={}
-:do { add list=BG address=2a0c:9a40:e0ad::/48 } on-error={}
 :do { add list=BG address=2a0c:a1c0::/29 } on-error={}
 :do { add list=BG address=2a0c:a800::/29 } on-error={}
 :do { add list=BG address=2a0c:b480::/29 } on-error={}

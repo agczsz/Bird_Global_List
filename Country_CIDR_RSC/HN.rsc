@@ -423,7 +423,7 @@
 :do { add list=HN address=190.4.17.224/27 } on-error={}
 :do { add list=HN address=190.4.18.0/23 } on-error={}
 :do { add list=HN address=190.4.20.9/32 } on-error={}
-:do { add list=HN address=190.4.20.128/27 } on-error={}
+:do { add list=HN address=190.4.20.128/26 } on-error={}
 :do { add list=HN address=190.4.20.224/28 } on-error={}
 :do { add list=HN address=190.4.21.10/32 } on-error={}
 :do { add list=HN address=190.4.21.158/32 } on-error={}

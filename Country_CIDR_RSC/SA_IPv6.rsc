@@ -36,6 +36,7 @@
 :do { add list=SA address=2001:470:7919::/48 } on-error={}
 :do { add list=SA address=2001:470:883d::/48 } on-error={}
 :do { add list=SA address=2001:470:e297::/48 } on-error={}
+:do { add list=SA address=2001:470:e33a::/48 } on-error={}
 :do { add list=SA address=2001:470:f4a0::/48 } on-error={}
 :do { add list=SA address=2001:5a0:1600::/64 } on-error={}
 :do { add list=SA address=2001:678:cc::/48 } on-error={}

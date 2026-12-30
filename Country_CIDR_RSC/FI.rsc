@@ -295,7 +295,7 @@
 :do { add list=FI address=31.22.104.0/24 } on-error={}
 :do { add list=FI address=31.25.144.0/21 } on-error={}
 :do { add list=FI address=31.47.64.0/21 } on-error={}
-:do { add list=FI address=31.56.96.0/24 } on-error={}
+:do { add list=FI address=31.56.96.128/25 } on-error={}
 :do { add list=FI address=31.56.108.0/23 } on-error={}
 :do { add list=FI address=31.57.18.16/29 } on-error={}
 :do { add list=FI address=31.57.18.40/29 } on-error={}
@@ -505,8 +505,7 @@
 :do { add list=FI address=43.109.100.0/23 } on-error={}
 :do { add list=FI address=43.118.192.0/18 } on-error={}
 :do { add list=FI address=43.146.90.0/23 } on-error={}
-:do { add list=FI address=43.146.92.0/24 } on-error={}
-:do { add list=FI address=43.146.93.0/24 } on-error={}
+:do { add list=FI address=43.146.92.0/23 } on-error={}
 :do { add list=FI address=43.146.94.0/24 } on-error={}
 :do { add list=FI address=43.168.141.0/24 } on-error={}
 :do { add list=FI address=43.168.142.0/24 } on-error={}
@@ -673,7 +672,7 @@
 :do { add list=FI address=45.146.248.0/22 } on-error={}
 :do { add list=FI address=45.147.8.0/22 } on-error={}
 :do { add list=FI address=45.147.28.0/24 } on-error={}
-:do { add list=FI address=45.148.17.81/32 } on-error={}
+:do { add list=FI address=45.148.17.80/28 } on-error={}
 :do { add list=FI address=45.148.101.0/24 } on-error={}
 :do { add list=FI address=45.148.116.0/24 } on-error={}
 :do { add list=FI address=45.148.127.0/24 } on-error={}
@@ -728,7 +727,6 @@
 :do { add list=FI address=46.225.196.178/32 } on-error={}
 :do { add list=FI address=46.226.160.0/23 } on-error={}
 :do { add list=FI address=46.226.164.0/23 } on-error={}
-:do { add list=FI address=46.227.64.202/32 } on-error={}
 :do { add list=FI address=46.228.128.0/22 } on-error={}
 :do { add list=FI address=46.228.132.0/23 } on-error={}
 :do { add list=FI address=46.228.134.0/24 } on-error={}
@@ -1575,9 +1573,7 @@
 :do { add list=FI address=77.72.56.0/21 } on-error={}
 :do { add list=FI address=77.77.138.8/30 } on-error={}
 :do { add list=FI address=77.77.141.16/29 } on-error={}
-:do { add list=FI address=77.77.162.184/32 } on-error={}
-:do { add list=FI address=77.77.162.186/31 } on-error={}
-:do { add list=FI address=77.77.162.188/30 } on-error={}
+:do { add list=FI address=77.77.162.184/29 } on-error={}
 :do { add list=FI address=77.77.162.192/29 } on-error={}
 :do { add list=FI address=77.77.168.104/32 } on-error={}
 :do { add list=FI address=77.77.168.106/31 } on-error={}
@@ -2091,6 +2087,7 @@
 :do { add list=FI address=83.145.2.94/32 } on-error={}
 :do { add list=FI address=83.145.2.191/32 } on-error={}
 :do { add list=FI address=83.145.3.250/31 } on-error={}
+:do { add list=FI address=83.145.4.232/31 } on-error={}
 :do { add list=FI address=83.145.4.234/32 } on-error={}
 :do { add list=FI address=83.145.5.78/31 } on-error={}
 :do { add list=FI address=83.145.8.113/32 } on-error={}
@@ -6672,6 +6669,7 @@
 :do { add list=FI address=195.222.26.6/31 } on-error={}
 :do { add list=FI address=195.222.26.8/31 } on-error={}
 :do { add list=FI address=195.222.26.16/29 } on-error={}
+:do { add list=FI address=195.222.26.24/31 } on-error={}
 :do { add list=FI address=195.225.176.0/22 } on-error={}
 :do { add list=FI address=195.226.92.0/24 } on-error={}
 :do { add list=FI address=195.226.202.0/24 } on-error={}
@@ -6847,7 +6845,6 @@
 :do { add list=FI address=212.16.170.112/31 } on-error={}
 :do { add list=FI address=212.16.175.128/27 } on-error={}
 :do { add list=FI address=212.16.175.184/29 } on-error={}
-:do { add list=FI address=212.16.177.225/32 } on-error={}
 :do { add list=FI address=212.16.179.120/29 } on-error={}
 :do { add list=FI address=212.17.168.0/24 } on-error={}
 :do { add list=FI address=212.17.180.0/22 } on-error={}
@@ -7384,9 +7381,7 @@
 :do { add list=FI address=213.192.176.0/21 } on-error={}
 :do { add list=FI address=213.192.184.0/26 } on-error={}
 :do { add list=FI address=213.192.184.64/28 } on-error={}
-:do { add list=FI address=213.192.184.80/30 } on-error={}
-:do { add list=FI address=213.192.184.84/32 } on-error={}
-:do { add list=FI address=213.192.184.86/31 } on-error={}
+:do { add list=FI address=213.192.184.80/29 } on-error={}
 :do { add list=FI address=213.192.184.88/32 } on-error={}
 :do { add list=FI address=213.192.184.92/31 } on-error={}
 :do { add list=FI address=213.192.184.98/32 } on-error={}
@@ -7493,7 +7488,7 @@
 :do { add list=FI address=213.209.148.0/24 } on-error={}
 :do { add list=FI address=213.212.10.128/30 } on-error={}
 :do { add list=FI address=213.212.20.0/25 } on-error={}
-:do { add list=FI address=213.212.21.0/28 } on-error={}
+:do { add list=FI address=213.212.21.1/32 } on-error={}
 :do { add list=FI address=213.212.21.52/32 } on-error={}
 :do { add list=FI address=213.212.21.86/32 } on-error={}
 :do { add list=FI address=213.212.21.88/29 } on-error={}

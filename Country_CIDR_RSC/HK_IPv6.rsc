@@ -18760,7 +18760,6 @@
 :do { add list=HK address=240e:0:a::ca:6f44/128 } on-error={}
 :do { add list=HK address=240e:0:a::ca:7400/128 } on-error={}
 :do { add list=HK address=240e:0:a::ca:7404/128 } on-error={}
-:do { add list=HK address=2431:2000:ffa0:200::/64 } on-error={}
 :do { add list=HK address=2600:140e:2::/61 } on-error={}
 :do { add list=HK address=2600:140e:2:8::/63 } on-error={}
 :do { add list=HK address=2600:140e:2:a::/64 } on-error={}
@@ -27493,6 +27492,7 @@
 :do { add list=HK address=2a09:a702:44::/47 } on-error={}
 :do { add list=HK address=2a09:a702:60::/48 } on-error={}
 :do { add list=HK address=2a09:a702:62::/48 } on-error={}
+:do { add list=HK address=2a09:a702:74::/64 } on-error={}
 :do { add list=HK address=2a09:a702:7c::/64 } on-error={}
 :do { add list=HK address=2a09:a702:7e::/64 } on-error={}
 :do { add list=HK address=2a09:a702:86::/64 } on-error={}
@@ -29153,7 +29153,6 @@
 :do { add list=HK address=2a0f:9403:d40::/42 } on-error={}
 :do { add list=HK address=2a0f:9403:d80::/41 } on-error={}
 :do { add list=HK address=2a0f:9403:e00::/39 } on-error={}
-:do { add list=HK address=2a0f:9a00::/29 } on-error={}
 :do { add list=HK address=2a0f:9e00::/29 } on-error={}
 :do { add list=HK address=2a0f:aec0::/29 } on-error={}
 :do { add list=HK address=2a0f:b240:1405::/48 } on-error={}
@@ -29195,7 +29194,15 @@
 :do { add list=HK address=2a10:cc42:150::/44 } on-error={}
 :do { add list=HK address=2a10:ccc0:c000::/43 } on-error={}
 :do { add list=HK address=2a10:ccc6:6662::/48 } on-error={}
-:do { add list=HK address=2a10:ce40::/39 } on-error={}
+:do { add list=HK address=2a10:ce40::/40 } on-error={}
+:do { add list=HK address=2a10:ce40:100::/47 } on-error={}
+:do { add list=HK address=2a10:ce40:102::/47 } on-error={}
+:do { add list=HK address=2a10:ce40:104::/46 } on-error={}
+:do { add list=HK address=2a10:ce40:108::/45 } on-error={}
+:do { add list=HK address=2a10:ce40:110::/44 } on-error={}
+:do { add list=HK address=2a10:ce40:120::/43 } on-error={}
+:do { add list=HK address=2a10:ce40:140::/42 } on-error={}
+:do { add list=HK address=2a10:ce40:180::/41 } on-error={}
 :do { add list=HK address=2a10:ce40:200::/47 } on-error={}
 :do { add list=HK address=2a10:ce40:202::/47 } on-error={}
 :do { add list=HK address=2a10:ce40:204::/46 } on-error={}

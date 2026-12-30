@@ -30,7 +30,7 @@
 :do { add list=BZ address=45.131.4.124/30 } on-error={}
 :do { add list=BZ address=45.131.4.128/30 } on-error={}
 :do { add list=BZ address=45.131.4.134/31 } on-error={}
-:do { add list=BZ address=45.131.4.136/29 } on-error={}
+:do { add list=BZ address=45.131.4.136/30 } on-error={}
 :do { add list=BZ address=45.131.4.144/28 } on-error={}
 :do { add list=BZ address=45.131.4.160/30 } on-error={}
 :do { add list=BZ address=45.131.4.164/31 } on-error={}

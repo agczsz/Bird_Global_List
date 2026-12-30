@@ -25,7 +25,8 @@
 :do { add list=XK address=84.22.32.158/32 } on-error={}
 :do { add list=XK address=84.22.32.221/32 } on-error={}
 :do { add list=XK address=84.22.32.222/32 } on-error={}
-:do { add list=XK address=84.22.34.112/29 } on-error={}
+:do { add list=XK address=84.22.34.0/25 } on-error={}
+:do { add list=XK address=84.22.34.128/26 } on-error={}
 :do { add list=XK address=84.22.35.0/24 } on-error={}
 :do { add list=XK address=84.22.36.21/32 } on-error={}
 :do { add list=XK address=84.22.36.22/32 } on-error={}
@@ -160,8 +161,7 @@
 :do { add list=XK address=178.132.220.64/27 } on-error={}
 :do { add list=XK address=178.132.220.96/28 } on-error={}
 :do { add list=XK address=178.132.220.112/30 } on-error={}
-:do { add list=XK address=178.132.220.117/32 } on-error={}
-:do { add list=XK address=178.132.220.119/32 } on-error={}
+:do { add list=XK address=178.132.220.116/31 } on-error={}
 :do { add list=XK address=178.132.220.124/30 } on-error={}
 :do { add list=XK address=178.132.220.128/25 } on-error={}
 :do { add list=XK address=178.132.221.0/24 } on-error={}
@@ -211,8 +211,7 @@
 :do { add list=XK address=185.186.82.99/32 } on-error={}
 :do { add list=XK address=185.186.82.100/32 } on-error={}
 :do { add list=XK address=185.186.82.102/31 } on-error={}
-:do { add list=XK address=185.186.82.104/31 } on-error={}
-:do { add list=XK address=185.186.82.110/31 } on-error={}
+:do { add list=XK address=185.186.82.104/29 } on-error={}
 :do { add list=XK address=185.186.82.112/29 } on-error={}
 :do { add list=XK address=185.186.82.120/32 } on-error={}
 :do { add list=XK address=185.186.82.124/30 } on-error={}
@@ -368,8 +367,7 @@
 :do { add list=XK address=194.150.78.41/32 } on-error={}
 :do { add list=XK address=194.150.78.42/32 } on-error={}
 :do { add list=XK address=194.150.78.46/31 } on-error={}
-:do { add list=XK address=194.150.78.48/29 } on-error={}
-:do { add list=XK address=194.150.78.56/32 } on-error={}
+:do { add list=XK address=194.150.78.52/32 } on-error={}
 :do { add list=XK address=194.150.78.101/32 } on-error={}
 :do { add list=XK address=194.150.78.104/31 } on-error={}
 :do { add list=XK address=194.150.78.109/32 } on-error={}

@@ -227,15 +227,7 @@
 :do { add list=LV address=2a00:808:102:bc00::/54 } on-error={}
 :do { add list=LV address=2a00:808:102:c000::/50 } on-error={}
 :do { add list=LV address=2a00:808:103::/48 } on-error={}
-:do { add list=LV address=2a00:808:104::/49 } on-error={}
-:do { add list=LV address=2a00:808:104:8000::/51 } on-error={}
-:do { add list=LV address=2a00:808:104:a000::/54 } on-error={}
-:do { add list=LV address=2a00:808:104:a400::/55 } on-error={}
-:do { add list=LV address=2a00:808:104:a600::/56 } on-error={}
-:do { add list=LV address=2a00:808:104:a800::/53 } on-error={}
-:do { add list=LV address=2a00:808:104:b000::/52 } on-error={}
-:do { add list=LV address=2a00:808:104:c000::/50 } on-error={}
-:do { add list=LV address=2a00:808:105::/48 } on-error={}
+:do { add list=LV address=2a00:808:104::/47 } on-error={}
 :do { add list=LV address=2a00:808:106::/49 } on-error={}
 :do { add list=LV address=2a00:808:106:8000::/50 } on-error={}
 :do { add list=LV address=2a00:808:106:c000::/52 } on-error={}

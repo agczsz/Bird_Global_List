@@ -267,7 +267,6 @@
 :do { add list=MQ address=90.96.176.52/32 } on-error={}
 :do { add list=MQ address=92.49.64.0/23 } on-error={}
 :do { add list=MQ address=92.49.66.0/24 } on-error={}
-:do { add list=MQ address=92.49.69.0/25 } on-error={}
 :do { add list=MQ address=92.49.70.0/23 } on-error={}
 :do { add list=MQ address=92.49.72.0/24 } on-error={}
 :do { add list=MQ address=92.49.73.128/25 } on-error={}
@@ -285,19 +284,14 @@
 :do { add list=MQ address=92.49.110.0/24 } on-error={}
 :do { add list=MQ address=92.49.112.0/20 } on-error={}
 :do { add list=MQ address=92.144.0.0/19 } on-error={}
-:do { add list=MQ address=92.144.32.0/24 } on-error={}
-:do { add list=MQ address=92.144.35.0/24 } on-error={}
-:do { add list=MQ address=92.144.36.0/24 } on-error={}
-:do { add list=MQ address=92.144.40.0/21 } on-error={}
+:do { add list=MQ address=92.144.32.0/20 } on-error={}
 :do { add list=MQ address=92.144.48.0/24 } on-error={}
-:do { add list=MQ address=92.144.49.0/25 } on-error={}
 :do { add list=MQ address=92.144.50.0/23 } on-error={}
 :do { add list=MQ address=92.144.52.0/23 } on-error={}
 :do { add list=MQ address=92.144.57.0/25 } on-error={}
 :do { add list=MQ address=92.144.62.0/24 } on-error={}
 :do { add list=MQ address=92.144.64.0/21 } on-error={}
-:do { add list=MQ address=92.144.72.0/24 } on-error={}
-:do { add list=MQ address=92.144.73.128/25 } on-error={}
+:do { add list=MQ address=92.144.72.0/23 } on-error={}
 :do { add list=MQ address=92.144.76.0/24 } on-error={}
 :do { add list=MQ address=92.144.80.0/24 } on-error={}
 :do { add list=MQ address=92.144.85.0/25 } on-error={}
@@ -313,7 +307,7 @@
 :do { add list=MQ address=92.144.106.128/25 } on-error={}
 :do { add list=MQ address=92.144.108.0/24 } on-error={}
 :do { add list=MQ address=92.144.114.128/25 } on-error={}
-:do { add list=MQ address=92.144.115.0/24 } on-error={}
+:do { add list=MQ address=92.144.115.128/25 } on-error={}
 :do { add list=MQ address=92.144.116.0/24 } on-error={}
 :do { add list=MQ address=92.144.120.0/21 } on-error={}
 :do { add list=MQ address=92.144.128.0/19 } on-error={}
@@ -374,7 +368,6 @@
 :do { add list=MQ address=94.124.216.0/21 } on-error={}
 :do { add list=MQ address=94.198.176.0/22 } on-error={}
 :do { add list=MQ address=94.198.180.0/24 } on-error={}
-:do { add list=MQ address=94.198.181.144/31 } on-error={}
 :do { add list=MQ address=94.198.181.152/31 } on-error={}
 :do { add list=MQ address=94.198.181.155/32 } on-error={}
 :do { add list=MQ address=94.198.181.156/30 } on-error={}
@@ -421,7 +414,7 @@
 :do { add list=MQ address=95.138.80.0/24 } on-error={}
 :do { add list=MQ address=95.138.82.0/23 } on-error={}
 :do { add list=MQ address=95.138.88.0/24 } on-error={}
-:do { add list=MQ address=95.138.90.0/24 } on-error={}
+:do { add list=MQ address=95.138.90.0/23 } on-error={}
 :do { add list=MQ address=95.138.93.144/28 } on-error={}
 :do { add list=MQ address=95.138.98.0/23 } on-error={}
 :do { add list=MQ address=95.138.100.0/24 } on-error={}
@@ -691,8 +684,7 @@
 :do { add list=MQ address=188.115.90.192/26 } on-error={}
 :do { add list=MQ address=188.115.91.0/24 } on-error={}
 :do { add list=MQ address=188.115.93.0/24 } on-error={}
-:do { add list=MQ address=188.115.94.0/24 } on-error={}
-:do { add list=MQ address=188.115.95.0/25 } on-error={}
+:do { add list=MQ address=188.115.94.0/23 } on-error={}
 :do { add list=MQ address=188.115.96.0/20 } on-error={}
 :do { add list=MQ address=188.115.112.0/22 } on-error={}
 :do { add list=MQ address=188.115.118.0/23 } on-error={}
@@ -711,7 +703,7 @@
 :do { add list=MQ address=193.251.163.128/27 } on-error={}
 :do { add list=MQ address=193.251.163.160/31 } on-error={}
 :do { add list=MQ address=193.251.163.174/31 } on-error={}
-:do { add list=MQ address=193.251.163.190/31 } on-error={}
+:do { add list=MQ address=193.251.163.180/31 } on-error={}
 :do { add list=MQ address=193.251.163.202/31 } on-error={}
 :do { add list=MQ address=193.251.163.204/30 } on-error={}
 :do { add list=MQ address=193.251.163.222/31 } on-error={}

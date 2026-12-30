@@ -17,6 +17,7 @@
 :do { add list=VI address=24.41.151.64/27 } on-error={}
 :do { add list=VI address=24.41.151.128/27 } on-error={}
 :do { add list=VI address=24.41.151.192/26 } on-error={}
+:do { add list=VI address=24.41.213.16/29 } on-error={}
 :do { add list=VI address=24.41.213.32/29 } on-error={}
 :do { add list=VI address=24.41.242.0/24 } on-error={}
 :do { add list=VI address=24.42.3.24/29 } on-error={}
@@ -266,7 +267,7 @@
 :do { add list=VI address=199.77.135.128/27 } on-error={}
 :do { add list=VI address=199.77.135.176/29 } on-error={}
 :do { add list=VI address=199.77.135.192/26 } on-error={}
-:do { add list=VI address=199.77.204.32/27 } on-error={}
+:do { add list=VI address=199.77.204.0/26 } on-error={}
 :do { add list=VI address=199.77.204.72/29 } on-error={}
 :do { add list=VI address=199.77.206.128/25 } on-error={}
 :do { add list=VI address=199.77.207.128/26 } on-error={}

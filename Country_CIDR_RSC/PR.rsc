@@ -147,7 +147,8 @@
 :do { add list=PR address=24.41.192.0/20 } on-error={}
 :do { add list=PR address=24.41.208.0/22 } on-error={}
 :do { add list=PR address=24.41.212.0/24 } on-error={}
-:do { add list=PR address=24.41.213.0/27 } on-error={}
+:do { add list=PR address=24.41.213.0/28 } on-error={}
+:do { add list=PR address=24.41.213.24/29 } on-error={}
 :do { add list=PR address=24.41.213.40/29 } on-error={}
 :do { add list=PR address=24.41.213.48/28 } on-error={}
 :do { add list=PR address=24.41.213.64/26 } on-error={}
@@ -237,9 +238,10 @@
 :do { add list=PR address=38.2.160.0/19 } on-error={}
 :do { add list=PR address=38.10.64.0/22 } on-error={}
 :do { add list=PR address=38.27.96.0/21 } on-error={}
-:do { add list=PR address=38.50.64.0/20 } on-error={}
+:do { add list=PR address=38.50.64.0/21 } on-error={}
+:do { add list=PR address=38.50.72.0/23 } on-error={}
 :do { add list=PR address=38.50.84.0/22 } on-error={}
-:do { add list=PR address=38.50.88.0/23 } on-error={}
+:do { add list=PR address=38.50.88.0/24 } on-error={}
 :do { add list=PR address=38.50.92.0/22 } on-error={}
 :do { add list=PR address=38.51.148.0/22 } on-error={}
 :do { add list=PR address=38.66.24.0/21 } on-error={}
@@ -395,7 +397,6 @@
 :do { add list=PR address=65.54.123.32/27 } on-error={}
 :do { add list=PR address=65.87.200.0/21 } on-error={}
 :do { add list=PR address=65.175.21.160/30 } on-error={}
-:do { add list=PR address=65.206.241.240/29 } on-error={}
 :do { add list=PR address=65.218.144.0/21 } on-error={}
 :do { add list=PR address=66.7.147.192/28 } on-error={}
 :do { add list=PR address=66.9.164.0/23 } on-error={}
@@ -857,10 +858,7 @@
 :do { add list=PR address=154.64.216.0/24 } on-error={}
 :do { add list=PR address=154.64.217.0/24 } on-error={}
 :do { add list=PR address=154.64.218.0/23 } on-error={}
-:do { add list=PR address=154.64.220.0/25 } on-error={}
-:do { add list=PR address=154.64.220.128/27 } on-error={}
-:do { add list=PR address=154.64.220.192/26 } on-error={}
-:do { add list=PR address=154.64.221.0/24 } on-error={}
+:do { add list=PR address=154.64.220.0/23 } on-error={}
 :do { add list=PR address=154.64.222.0/25 } on-error={}
 :do { add list=PR address=154.64.222.128/27 } on-error={}
 :do { add list=PR address=154.64.222.163/32 } on-error={}

@@ -286,7 +286,14 @@
 :do { add list=LT address=2a00:800:1010:10::/64 } on-error={}
 :do { add list=LT address=2a00:809::/47 } on-error={}
 :do { add list=LT address=2a00:809:10::/48 } on-error={}
-:do { add list=LT address=2a00:809:200::/40 } on-error={}
+:do { add list=LT address=2a00:809:200::/41 } on-error={}
+:do { add list=LT address=2a00:809:280::/43 } on-error={}
+:do { add list=LT address=2a00:809:2a0::/44 } on-error={}
+:do { add list=LT address=2a00:809:2b0::/46 } on-error={}
+:do { add list=LT address=2a00:809:2b4::/48 } on-error={}
+:do { add list=LT address=2a00:809:2b6::/47 } on-error={}
+:do { add list=LT address=2a00:809:2b8::/45 } on-error={}
+:do { add list=LT address=2a00:809:2c0::/42 } on-error={}
 :do { add list=LT address=2a00:809:300::/41 } on-error={}
 :do { add list=LT address=2a00:809:380::/43 } on-error={}
 :do { add list=LT address=2a00:809:3a0::/45 } on-error={}

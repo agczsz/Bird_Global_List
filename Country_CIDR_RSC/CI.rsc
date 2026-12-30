@@ -464,4 +464,3 @@
 :do { add list=CI address=212.133.84.20/32 } on-error={}
 :do { add list=CI address=213.136.96.0/19 } on-error={}
 :do { add list=CI address=213.156.254.6/32 } on-error={}
-:do { add list=CI address=213.254.205.0/25 } on-error={}

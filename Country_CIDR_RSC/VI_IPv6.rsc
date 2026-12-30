@@ -170,9 +170,7 @@
 :do { add list=VI address=2a0d:d904:2000::/35 } on-error={}
 :do { add list=VI address=2a0d:d904:4000::/34 } on-error={}
 :do { add list=VI address=2a0d:d904:8000::/34 } on-error={}
-:do { add list=VI address=2a0d:d904:c110::/44 } on-error={}
-:do { add list=VI address=2a0d:d904:c120::/43 } on-error={}
-:do { add list=VI address=2a0d:d904:c140::/42 } on-error={}
+:do { add list=VI address=2a0d:d904:c100::/41 } on-error={}
 :do { add list=VI address=2a0d:d904:c180::/42 } on-error={}
 :do { add list=VI address=2a0d:d904:c1c0::/43 } on-error={}
 :do { add list=VI address=2a0d:d904:c1e0::/44 } on-error={}

@@ -929,7 +929,8 @@
 :do { add list=KZ address=93.191.231.0/24 } on-error={}
 :do { add list=KZ address=94.25.20.106/32 } on-error={}
 :do { add list=KZ address=94.25.20.108/32 } on-error={}
-:do { add list=KZ address=94.101.12.0/23 } on-error={}
+:do { add list=KZ address=94.101.12.0/24 } on-error={}
+:do { add list=KZ address=94.101.13.0/24 } on-error={}
 :do { add list=KZ address=94.103.184.0/24 } on-error={}
 :do { add list=KZ address=94.125.98.0/24 } on-error={}
 :do { add list=KZ address=94.125.99.0/24 } on-error={}
@@ -1916,8 +1917,7 @@
 :do { add list=KZ address=193.254.250.0/23 } on-error={}
 :do { add list=KZ address=194.0.60.0/24 } on-error={}
 :do { add list=KZ address=194.0.108.0/24 } on-error={}
-:do { add list=KZ address=194.0.110.0/24 } on-error={}
-:do { add list=KZ address=194.0.111.0/24 } on-error={}
+:do { add list=KZ address=194.0.110.0/23 } on-error={}
 :do { add list=KZ address=194.0.124.0/22 } on-error={}
 :do { add list=KZ address=194.0.188.0/23 } on-error={}
 :do { add list=KZ address=194.0.244.0/23 } on-error={}
@@ -1938,6 +1938,7 @@
 :do { add list=KZ address=194.35.124.0/24 } on-error={}
 :do { add list=KZ address=194.39.64.0/22 } on-error={}
 :do { add list=KZ address=194.39.108.0/24 } on-error={}
+:do { add list=KZ address=194.53.188.0/23 } on-error={}
 :do { add list=KZ address=194.58.42.0/24 } on-error={}
 :do { add list=KZ address=194.59.5.0/24 } on-error={}
 :do { add list=KZ address=194.60.232.0/22 } on-error={}

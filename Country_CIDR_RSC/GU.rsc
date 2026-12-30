@@ -9,7 +9,6 @@
 :do { add list=GU address=43.247.60.0/22 } on-error={}
 :do { add list=GU address=45.117.196.0/22 } on-error={}
 :do { add list=GU address=49.128.104.0/22 } on-error={}
-:do { add list=GU address=63.70.143.0/24 } on-error={}
 :do { add list=GU address=63.103.50.0/24 } on-error={}
 :do { add list=GU address=64.7.114.0/30 } on-error={}
 :do { add list=GU address=64.71.131.185/32 } on-error={}

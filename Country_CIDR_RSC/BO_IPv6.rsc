@@ -606,7 +606,6 @@
 :do { add list=BO address=2803:c6e0::/32 } on-error={}
 :do { add list=BO address=2803:dc90::/32 } on-error={}
 :do { add list=BO address=2803:fa00::/32 } on-error={}
-:do { add list=BO address=2804:4f24:70::/48 } on-error={}
 :do { add list=BO address=2a02:26f7:e580::/50 } on-error={}
 :do { add list=BO address=2a02:26f7:e580:4000::/63 } on-error={}
 :do { add list=BO address=2a02:26f7:e580:4040::/58 } on-error={}

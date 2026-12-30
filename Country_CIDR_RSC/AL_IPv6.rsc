@@ -1569,6 +1569,14 @@
 :do { add list=AL address=2a12:4045:cc00::/38 } on-error={}
 :do { add list=AL address=2a12:4045:d000::/37 } on-error={}
 :do { add list=AL address=2a12:4045:d800::/38 } on-error={}
+:do { add list=AL address=2a12:4045:dc00::/41 } on-error={}
+:do { add list=AL address=2a12:4045:dc80::/45 } on-error={}
+:do { add list=AL address=2a12:4045:dc88::/46 } on-error={}
+:do { add list=AL address=2a12:4045:dc8c::/48 } on-error={}
+:do { add list=AL address=2a12:4045:dc8e::/47 } on-error={}
+:do { add list=AL address=2a12:4045:dc90::/44 } on-error={}
+:do { add list=AL address=2a12:4045:dca0::/43 } on-error={}
+:do { add list=AL address=2a12:4045:dcc0::/42 } on-error={}
 :do { add list=AL address=2a12:4045:dd00::/42 } on-error={}
 :do { add list=AL address=2a12:4045:dd40::/43 } on-error={}
 :do { add list=AL address=2a12:4045:dd60::/45 } on-error={}

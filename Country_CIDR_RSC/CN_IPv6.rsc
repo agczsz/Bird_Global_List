@@ -2792,6 +2792,7 @@
 :do { add list=CN address=2001:470:4a06:4000::/50 } on-error={}
 :do { add list=CN address=2001:470:4a06:8000::/49 } on-error={}
 :do { add list=CN address=2001:470:4a0a::/48 } on-error={}
+:do { add list=CN address=2001:470:4a12::/48 } on-error={}
 :do { add list=CN address=2001:470:4a56::/48 } on-error={}
 :do { add list=CN address=2001:470:4a92::/48 } on-error={}
 :do { add list=CN address=2001:470:4ac0::/48 } on-error={}
@@ -3038,6 +3039,7 @@
 :do { add list=CN address=2001:470:84db::/48 } on-error={}
 :do { add list=CN address=2001:470:84de::/47 } on-error={}
 :do { add list=CN address=2001:470:84e0::/47 } on-error={}
+:do { add list=CN address=2001:470:84e2::/48 } on-error={}
 :do { add list=CN address=2001:470:84fb::/48 } on-error={}
 :do { add list=CN address=2001:470:84fc::/48 } on-error={}
 :do { add list=CN address=2001:470:8804::/48 } on-error={}
@@ -12722,12 +12724,10 @@
 :do { add list=CN address=2406:840:ff02::/47 } on-error={}
 :do { add list=CN address=2406:840:ff04::/46 } on-error={}
 :do { add list=CN address=2406:840:ff08::/45 } on-error={}
-:do { add list=CN address=2406:840:ff10::/48 } on-error={}
-:do { add list=CN address=2406:840:ff14::/46 } on-error={}
-:do { add list=CN address=2406:840:ff18::/45 } on-error={}
+:do { add list=CN address=2406:840:ff10::/44 } on-error={}
 :do { add list=CN address=2406:840:ff20::/43 } on-error={}
 :do { add list=CN address=2406:840:ff40::/42 } on-error={}
-:do { add list=CN address=2406:840:ff80::/44 } on-error={}
+:do { add list=CN address=2406:840:ff80::/43 } on-error={}
 :do { add list=CN address=2406:840:ffa0::/43 } on-error={}
 :do { add list=CN address=2406:840:ffc0::/42 } on-error={}
 :do { add list=CN address=2406:880::/32 } on-error={}
@@ -45629,6 +45629,7 @@
 :do { add list=CN address=2600:70ff:a841::/48 } on-error={}
 :do { add list=CN address=2600:70ff:a843::/48 } on-error={}
 :do { add list=CN address=2600:70ff:a845::/48 } on-error={}
+:do { add list=CN address=2600:70ff:a84a::/48 } on-error={}
 :do { add list=CN address=2600:70ff:a861::/48 } on-error={}
 :do { add list=CN address=2600:70ff:a87d::/48 } on-error={}
 :do { add list=CN address=2600:70ff:a8a0::/48 } on-error={}
@@ -45789,6 +45790,7 @@
 :do { add list=CN address=2600:70ff:f089::/48 } on-error={}
 :do { add list=CN address=2600:70ff:f201::/48 } on-error={}
 :do { add list=CN address=2600:70ff:f807::/48 } on-error={}
+:do { add list=CN address=2600:70ff:f809::/48 } on-error={}
 :do { add list=CN address=2600:70ff:f80c::/47 } on-error={}
 :do { add list=CN address=2600:70ff:f81e::/48 } on-error={}
 :do { add list=CN address=2600:70ff:f825::/48 } on-error={}

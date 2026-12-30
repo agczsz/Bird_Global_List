@@ -921,7 +921,6 @@
 :do { add list=QA address=151.186.132.89/32 } on-error={}
 :do { add list=QA address=151.186.134.74/32 } on-error={}
 :do { add list=QA address=151.186.134.77/32 } on-error={}
-:do { add list=QA address=152.65.218.0/24 } on-error={}
 :do { add list=QA address=153.72.38.64/26 } on-error={}
 :do { add list=QA address=153.72.38.128/26 } on-error={}
 :do { add list=QA address=153.72.140.0/25 } on-error={}
@@ -1202,7 +1201,6 @@
 :do { add list=QA address=204.3.166.0/24 } on-error={}
 :do { add list=QA address=204.97.87.136/32 } on-error={}
 :do { add list=QA address=206.82.133.0/24 } on-error={}
-:do { add list=QA address=206.214.230.100/30 } on-error={}
 :do { add list=QA address=206.224.70.148/32 } on-error={}
 :do { add list=QA address=206.224.70.150/32 } on-error={}
 :do { add list=QA address=206.224.70.154/32 } on-error={}

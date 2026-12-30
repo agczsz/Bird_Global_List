@@ -30,6 +30,7 @@
 :do { add list=GD address=69.80.48.0/23 } on-error={}
 :do { add list=GD address=69.80.50.0/24 } on-error={}
 :do { add list=GD address=69.195.188.178/31 } on-error={}
+:do { add list=GD address=72.14.99.128/27 } on-error={}
 :do { add list=GD address=72.22.146.0/23 } on-error={}
 :do { add list=GD address=72.22.154.0/23 } on-error={}
 :do { add list=GD address=72.51.70.0/23 } on-error={}

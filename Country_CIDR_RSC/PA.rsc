@@ -60,8 +60,6 @@
 :do { add list=PA address=8.243.245.127/32 } on-error={}
 :do { add list=PA address=8.243.245.128/25 } on-error={}
 :do { add list=PA address=31.24.84.0/24 } on-error={}
-:do { add list=PA address=31.187.66.0/24 } on-error={}
-:do { add list=PA address=31.187.69.0/24 } on-error={}
 :do { add list=PA address=32.59.12.224/28 } on-error={}
 :do { add list=PA address=32.59.84.16/28 } on-error={}
 :do { add list=PA address=32.59.84.80/29 } on-error={}
