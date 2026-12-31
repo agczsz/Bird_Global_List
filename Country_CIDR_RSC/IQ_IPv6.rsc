@@ -158,7 +158,11 @@
 :do { add list=IQ address=2a01:3e0:3e00::82/128 } on-error={}
 :do { add list=IQ address=2a01:43c0::/32 } on-error={}
 :do { add list=IQ address=2a01:58a0::/32 } on-error={}
-:do { add list=IQ address=2a01:6720::/32 } on-error={}
+:do { add list=IQ address=2a01:6720::/36 } on-error={}
+:do { add list=IQ address=2a01:6720:1000::/36 } on-error={}
+:do { add list=IQ address=2a01:6720:2000::/35 } on-error={}
+:do { add list=IQ address=2a01:6720:4000::/34 } on-error={}
+:do { add list=IQ address=2a01:6720:8000::/33 } on-error={}
 :do { add list=IQ address=2a01:73e0:e020::/48 } on-error={}
 :do { add list=IQ address=2a01:aa20::/32 } on-error={}
 :do { add list=IQ address=2a02:b60::/64 } on-error={}
@@ -874,7 +878,6 @@
 :do { add list=IQ address=2a0c:58c0::/29 } on-error={}
 :do { add list=IQ address=2a0c:64c0::/29 } on-error={}
 :do { add list=IQ address=2a0c:d600::/29 } on-error={}
-:do { add list=IQ address=2a0c:df00::/29 } on-error={}
 :do { add list=IQ address=2a0d:1040::/29 } on-error={}
 :do { add list=IQ address=2a0d:2684:6b::/48 } on-error={}
 :do { add list=IQ address=2a0d:3341:cb00::/40 } on-error={}

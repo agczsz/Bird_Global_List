@@ -50,11 +50,7 @@
 :do { add list=TC address=172.225.239.80/28 } on-error={}
 :do { add list=TC address=172.225.250.160/27 } on-error={}
 :do { add list=TC address=172.226.78.96/28 } on-error={}
-:do { add list=TC address=173.225.252.216/30 } on-error={}
-:do { add list=TC address=173.225.252.221/32 } on-error={}
-:do { add list=TC address=173.225.252.222/32 } on-error={}
-:do { add list=TC address=173.225.252.229/32 } on-error={}
-:do { add list=TC address=173.225.252.253/32 } on-error={}
+:do { add list=TC address=173.225.252.128/25 } on-error={}
 :do { add list=TC address=173.225.254.0/24 } on-error={}
 :do { add list=TC address=192.203.37.0/24 } on-error={}
 :do { add list=TC address=199.103.28.0/22 } on-error={}

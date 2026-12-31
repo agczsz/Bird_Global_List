@@ -5750,6 +5750,7 @@
 :do { add list=CZ address=2a0f:6284:6a8::/45 } on-error={}
 :do { add list=CZ address=2a0f:6284:6b0::/44 } on-error={}
 :do { add list=CZ address=2a0f:6284:6c0::/42 } on-error={}
+:do { add list=CZ address=2a0f:6284:d00::/44 } on-error={}
 :do { add list=CZ address=2a0f:6284:d14::/46 } on-error={}
 :do { add list=CZ address=2a0f:6284:d18::/45 } on-error={}
 :do { add list=CZ address=2a0f:6284:d20::/43 } on-error={}

@@ -6430,7 +6430,6 @@
 :do { add list=IE address=2a01:b747:c3:4000::/50 } on-error={}
 :do { add list=IE address=2a01:b747:c3:8000::/49 } on-error={}
 :do { add list=IE address=2a01:b747:c5::/48 } on-error={}
-:do { add list=IE address=2a01:b747:c6::/47 } on-error={}
 :do { add list=IE address=2a01:b747:cc::/46 } on-error={}
 :do { add list=IE address=2a01:b747:e1::/48 } on-error={}
 :do { add list=IE address=2a01:b747:118::/48 } on-error={}
@@ -6491,6 +6490,7 @@
 :do { add list=IE address=2a01:b747:1c4::/47 } on-error={}
 :do { add list=IE address=2a01:b747:1c6::/48 } on-error={}
 :do { add list=IE address=2a01:b747:200::/39 } on-error={}
+:do { add list=IE address=2a01:b747:414::/47 } on-error={}
 :do { add list=IE address=2a01:b747:421::/48 } on-error={}
 :do { add list=IE address=2a01:b747:428::/47 } on-error={}
 :do { add list=IE address=2a01:b747:512::/48 } on-error={}
@@ -6537,6 +6537,7 @@
 :do { add list=IE address=2a01:b747:854::/46 } on-error={}
 :do { add list=IE address=2a01:b747:85c::/48 } on-error={}
 :do { add list=IE address=2a01:b747:860::/47 } on-error={}
+:do { add list=IE address=2a01:b747:863::/48 } on-error={}
 :do { add list=IE address=2a01:b747:864::/48 } on-error={}
 :do { add list=IE address=2a01:b747:866::/48 } on-error={}
 :do { add list=IE address=2a01:b747:868::/47 } on-error={}

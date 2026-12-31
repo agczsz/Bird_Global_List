@@ -39,10 +39,10 @@
 :do { add list=CL address=2001:470:1f2b:455::/64 } on-error={}
 :do { add list=CL address=2001:470:1f2b:459::/64 } on-error={}
 :do { add list=CL address=2001:470:1f2f:e5::/64 } on-error={}
+:do { add list=CL address=2001:470:29be::/48 } on-error={}
 :do { add list=CL address=2001:470:52b2::/48 } on-error={}
 :do { add list=CL address=2001:470:79a4::/48 } on-error={}
 :do { add list=CL address=2001:470:817d::/48 } on-error={}
-:do { add list=CL address=2001:470:84cd::/48 } on-error={}
 :do { add list=CL address=2001:470:8980::/48 } on-error={}
 :do { add list=CL address=2001:470:b139::/48 } on-error={}
 :do { add list=CL address=2001:470:b294::/48 } on-error={}

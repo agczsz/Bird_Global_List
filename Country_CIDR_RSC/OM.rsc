@@ -104,7 +104,7 @@
 :do { add list=OM address=62.216.130.90/32 } on-error={}
 :do { add list=OM address=62.216.130.93/32 } on-error={}
 :do { add list=OM address=62.231.192.0/18 } on-error={}
-:do { add list=OM address=64.110.168.0/25 } on-error={}
+:do { add list=OM address=64.110.168.80/28 } on-error={}
 :do { add list=OM address=65.8.95.0/24 } on-error={}
 :do { add list=OM address=66.54.136.42/31 } on-error={}
 :do { add list=OM address=69.48.238.126/32 } on-error={}

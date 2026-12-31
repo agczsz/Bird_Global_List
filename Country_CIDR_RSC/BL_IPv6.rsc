@@ -31,7 +31,6 @@
 :do { add list=BL address=2a01:cb20:c01c::/48 } on-error={}
 :do { add list=BL address=2a01:cde0:108:3b00::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:108:4900::/56 } on-error={}
-:do { add list=BL address=2a01:cde0:109:3100::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:109:5d00::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:109:b200::/56 } on-error={}
 :do { add list=BL address=2a01:cde0:109:e700::/56 } on-error={}

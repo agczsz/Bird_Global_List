@@ -558,6 +558,7 @@
 :do { add list=MO address=2600:70ff:a829::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a82a::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a83a::/48 } on-error={}
+:do { add list=MO address=2600:70ff:a842::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a865::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a90f::/48 } on-error={}
 :do { add list=MO address=2600:70ff:a931::/48 } on-error={}

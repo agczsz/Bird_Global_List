@@ -930,7 +930,7 @@
 :do { add list=GR address=104.28.149.184/32 } on-error={}
 :do { add list=GR address=104.28.150.5/32 } on-error={}
 :do { add list=GR address=104.28.151.223/32 } on-error={}
-:do { add list=GR address=104.28.154.224/31 } on-error={}
+:do { add list=GR address=104.28.154.225/32 } on-error={}
 :do { add list=GR address=104.28.154.229/32 } on-error={}
 :do { add list=GR address=104.28.157.184/32 } on-error={}
 :do { add list=GR address=104.28.158.5/32 } on-error={}

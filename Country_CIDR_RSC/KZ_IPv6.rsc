@@ -47,6 +47,7 @@
 :do { add list=KZ address=2001:470:211e::/48 } on-error={}
 :do { add list=KZ address=2001:470:21e5::/48 } on-error={}
 :do { add list=KZ address=2001:470:2237::/48 } on-error={}
+:do { add list=KZ address=2001:470:2266::/48 } on-error={}
 :do { add list=KZ address=2001:470:4096::/48 } on-error={}
 :do { add list=KZ address=2001:470:40fb::/48 } on-error={}
 :do { add list=KZ address=2001:470:5052::/48 } on-error={}
@@ -119,6 +120,7 @@
 :do { add list=KZ address=2001:470:7690::/48 } on-error={}
 :do { add list=KZ address=2001:470:76a4::/48 } on-error={}
 :do { add list=KZ address=2001:470:76c2::/47 } on-error={}
+:do { add list=KZ address=2001:470:76d8::/48 } on-error={}
 :do { add list=KZ address=2001:470:7889::/48 } on-error={}
 :do { add list=KZ address=2001:470:78db::/48 } on-error={}
 :do { add list=KZ address=2001:470:78fd::/48 } on-error={}
@@ -2387,7 +2389,6 @@
 :do { add list=KZ address=2a12:2ac0::/29 } on-error={}
 :do { add list=KZ address=2a12:3240::/29 } on-error={}
 :do { add list=KZ address=2a12:85c0::/29 } on-error={}
-:do { add list=KZ address=2a12:9780::/48 } on-error={}
 :do { add list=KZ address=2a12:bec4:1571:fa12::/64 } on-error={}
 :do { add list=KZ address=2a12:ce40::/29 } on-error={}
 :do { add list=KZ address=2a12:f381:5f00::/40 } on-error={}

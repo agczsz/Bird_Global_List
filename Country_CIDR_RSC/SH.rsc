@@ -9,7 +9,6 @@
 :do { add list=SH address=91.232.208.128/25 } on-error={}
 :do { add list=SH address=91.232.235.0/25 } on-error={}
 :do { add list=SH address=91.232.235.128/26 } on-error={}
-:do { add list=SH address=91.232.235.192/27 } on-error={}
 :do { add list=SH address=104.28.13.16/31 } on-error={}
 :do { add list=SH address=104.28.13.18/32 } on-error={}
 :do { add list=SH address=136.22.16.189/32 } on-error={}

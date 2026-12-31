@@ -3610,9 +3610,7 @@
 :do { add list=CO address=2801:1b1:2::/47 } on-error={}
 :do { add list=CO address=2801:1b1:4::/46 } on-error={}
 :do { add list=CO address=2801:1b1:8::/45 } on-error={}
-:do { add list=CO address=2801:1b4::/48 } on-error={}
-:do { add list=CO address=2801:1b4:1::/48 } on-error={}
-:do { add list=CO address=2801:1b4:2::/47 } on-error={}
+:do { add list=CO address=2801:1b4::/46 } on-error={}
 :do { add list=CO address=2801:1b4:4::/46 } on-error={}
 :do { add list=CO address=2801:1b4:8::/45 } on-error={}
 :do { add list=CO address=2801:1b6::/44 } on-error={}

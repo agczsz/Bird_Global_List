@@ -45,7 +45,7 @@
 :do { add list=AX address=2a00:5500:2001::/48 } on-error={}
 :do { add list=AX address=2a00:5500:6000::/48 } on-error={}
 :do { add list=AX address=2a00:5500:80ed:5500::/56 } on-error={}
-:do { add list=AX address=2a00:5500:9000::/40 } on-error={}
+:do { add list=AX address=2a00:5500:90c0::/42 } on-error={}
 :do { add list=AX address=2a00:eca0::/32 } on-error={}
 :do { add list=AX address=2a02:26f7:d100:4000::/64 } on-error={}
 :do { add list=AX address=2a02:26f7:d101:4000::/64 } on-error={}

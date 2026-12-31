@@ -150,7 +150,9 @@
 :do { add list=VE address=38.76.136.0/22 } on-error={}
 :do { add list=VE address=38.77.40.0/22 } on-error={}
 :do { add list=VE address=38.82.21.0/24 } on-error={}
-:do { add list=VE address=38.83.91.17/32 } on-error={}
+:do { add list=VE address=38.83.88.0/23 } on-error={}
+:do { add list=VE address=38.83.90.0/24 } on-error={}
+:do { add list=VE address=38.83.91.0/24 } on-error={}
 :do { add list=VE address=38.84.58.0/24 } on-error={}
 :do { add list=VE address=38.85.192.0/18 } on-error={}
 :do { add list=VE address=38.86.16.0/23 } on-error={}
@@ -382,6 +384,8 @@
 :do { add list=VE address=45.192.130.0/23 } on-error={}
 :do { add list=VE address=45.195.12.0/23 } on-error={}
 :do { add list=VE address=45.195.94.0/24 } on-error={}
+:do { add list=VE address=45.197.194.0/24 } on-error={}
+:do { add list=VE address=45.197.198.0/24 } on-error={}
 :do { add list=VE address=45.198.56.0/23 } on-error={}
 :do { add list=VE address=45.200.134.0/23 } on-error={}
 :do { add list=VE address=45.226.190.0/23 } on-error={}
@@ -1035,7 +1039,9 @@
 :do { add list=VE address=177.28.10.0/24 } on-error={}
 :do { add list=VE address=177.29.224.0/24 } on-error={}
 :do { add list=VE address=177.29.226.0/23 } on-error={}
-:do { add list=VE address=177.29.232.0/21 } on-error={}
+:do { add list=VE address=177.29.232.0/22 } on-error={}
+:do { add list=VE address=177.29.236.0/23 } on-error={}
+:do { add list=VE address=177.29.239.0/24 } on-error={}
 :do { add list=VE address=178.19.41.0/24 } on-error={}
 :do { add list=VE address=179.0.104.0/22 } on-error={}
 :do { add list=VE address=179.20.0.0/14 } on-error={}
@@ -1071,6 +1077,7 @@
 :do { add list=VE address=185.226.194.0/24 } on-error={}
 :do { add list=VE address=185.229.219.0/24 } on-error={}
 :do { add list=VE address=185.240.164.0/23 } on-error={}
+:do { add list=VE address=185.255.20.0/22 } on-error={}
 :do { add list=VE address=186.1.248.0/21 } on-error={}
 :do { add list=VE address=186.14.0.0/16 } on-error={}
 :do { add list=VE address=186.24.0.0/16 } on-error={}

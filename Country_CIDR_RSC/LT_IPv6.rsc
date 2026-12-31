@@ -1429,6 +1429,7 @@
 :do { add list=LT address=2a06:9801:2fd::/48 } on-error={}
 :do { add list=LT address=2a06:9801:300::/40 } on-error={}
 :do { add list=LT address=2a06:9801:7c7::/48 } on-error={}
+:do { add list=LT address=2a06:9801:3b2c::/48 } on-error={}
 :do { add list=LT address=2a06:da80::/29 } on-error={}
 :do { add list=LT address=2a06:e881:108::/48 } on-error={}
 :do { add list=LT address=2a06:f900:1000::/36 } on-error={}
@@ -1651,9 +1652,10 @@
 :do { add list=LT address=2a0b:1d44:1000::/36 } on-error={}
 :do { add list=LT address=2a0b:1d44:2000::/35 } on-error={}
 :do { add list=LT address=2a0b:1d44:4000::/34 } on-error={}
-:do { add list=LT address=2a0b:1d44:8000::/34 } on-error={}
-:do { add list=LT address=2a0b:1d44:c000::/35 } on-error={}
-:do { add list=LT address=2a0b:1d44:e000::/35 } on-error={}
+:do { add list=LT address=2a0b:1d44:8000::/35 } on-error={}
+:do { add list=LT address=2a0b:1d44:a000::/36 } on-error={}
+:do { add list=LT address=2a0b:1d44:b000::/36 } on-error={}
+:do { add list=LT address=2a0b:1d44:c000::/34 } on-error={}
 :do { add list=LT address=2a0b:1d45::/32 } on-error={}
 :do { add list=LT address=2a0b:1d46::/31 } on-error={}
 :do { add list=LT address=2a0b:4343:1891::/48 } on-error={}

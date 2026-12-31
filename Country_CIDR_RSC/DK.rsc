@@ -1014,7 +1014,6 @@
 :do { add list=DK address=77.67.109.64/27 } on-error={}
 :do { add list=DK address=77.67.109.128/27 } on-error={}
 :do { add list=DK address=77.67.118.56/30 } on-error={}
-:do { add list=DK address=77.67.122.169/32 } on-error={}
 :do { add list=DK address=77.68.128.0/17 } on-error={}
 :do { add list=DK address=77.72.48.0/21 } on-error={}
 :do { add list=DK address=77.75.80.0/21 } on-error={}
@@ -1884,7 +1883,6 @@
 :do { add list=DK address=84.16.181.224/29 } on-error={}
 :do { add list=DK address=84.16.181.248/29 } on-error={}
 :do { add list=DK address=84.16.184.8/29 } on-error={}
-:do { add list=DK address=84.16.184.16/29 } on-error={}
 :do { add list=DK address=84.16.184.34/31 } on-error={}
 :do { add list=DK address=84.16.184.48/29 } on-error={}
 :do { add list=DK address=84.16.184.68/30 } on-error={}
@@ -2629,7 +2627,7 @@
 :do { add list=DK address=104.135.212.80/30 } on-error={}
 :do { add list=DK address=104.135.212.224/30 } on-error={}
 :do { add list=DK address=104.135.223.176/29 } on-error={}
-:do { add list=DK address=104.135.223.212/30 } on-error={}
+:do { add list=DK address=104.135.223.208/29 } on-error={}
 :do { add list=DK address=104.212.67.148/32 } on-error={}
 :do { add list=DK address=104.212.67.161/32 } on-error={}
 :do { add list=DK address=104.212.67.231/32 } on-error={}
@@ -2649,7 +2647,15 @@
 :do { add list=DK address=109.56.2.0/23 } on-error={}
 :do { add list=DK address=109.56.4.0/22 } on-error={}
 :do { add list=DK address=109.56.8.0/21 } on-error={}
-:do { add list=DK address=109.56.16.0/20 } on-error={}
+:do { add list=DK address=109.56.16.0/21 } on-error={}
+:do { add list=DK address=109.56.24.0/22 } on-error={}
+:do { add list=DK address=109.56.28.0/24 } on-error={}
+:do { add list=DK address=109.56.29.0/27 } on-error={}
+:do { add list=DK address=109.56.29.32/29 } on-error={}
+:do { add list=DK address=109.56.29.48/28 } on-error={}
+:do { add list=DK address=109.56.29.64/26 } on-error={}
+:do { add list=DK address=109.56.29.128/25 } on-error={}
+:do { add list=DK address=109.56.30.0/23 } on-error={}
 :do { add list=DK address=109.56.32.0/19 } on-error={}
 :do { add list=DK address=109.56.64.0/19 } on-error={}
 :do { add list=DK address=109.56.96.0/22 } on-error={}
@@ -2737,7 +2743,6 @@
 :do { add list=DK address=109.58.64.0/18 } on-error={}
 :do { add list=DK address=109.58.128.0/17 } on-error={}
 :do { add list=DK address=109.59.2.0/27 } on-error={}
-:do { add list=DK address=109.59.2.96/28 } on-error={}
 :do { add list=DK address=109.59.4.32/27 } on-error={}
 :do { add list=DK address=109.59.5.64/26 } on-error={}
 :do { add list=DK address=109.59.6.64/26 } on-error={}
@@ -2747,11 +2752,9 @@
 :do { add list=DK address=109.59.10.192/28 } on-error={}
 :do { add list=DK address=109.59.14.192/28 } on-error={}
 :do { add list=DK address=109.59.15.128/25 } on-error={}
-:do { add list=DK address=109.59.16.80/28 } on-error={}
-:do { add list=DK address=109.59.18.48/28 } on-error={}
 :do { add list=DK address=109.59.19.64/26 } on-error={}
 :do { add list=DK address=109.59.20.64/27 } on-error={}
-:do { add list=DK address=109.59.22.128/29 } on-error={}
+:do { add list=DK address=109.59.22.128/27 } on-error={}
 :do { add list=DK address=109.59.24.4/32 } on-error={}
 :do { add list=DK address=109.59.24.64/27 } on-error={}
 :do { add list=DK address=109.59.25.83/32 } on-error={}
@@ -2759,8 +2762,7 @@
 :do { add list=DK address=109.59.32.224/27 } on-error={}
 :do { add list=DK address=109.59.33.32/27 } on-error={}
 :do { add list=DK address=109.59.34.64/26 } on-error={}
-:do { add list=DK address=109.59.37.64/27 } on-error={}
-:do { add list=DK address=109.59.37.184/29 } on-error={}
+:do { add list=DK address=109.59.37.64/26 } on-error={}
 :do { add list=DK address=109.59.38.172/31 } on-error={}
 :do { add list=DK address=109.59.39.244/31 } on-error={}
 :do { add list=DK address=109.59.40.80/28 } on-error={}
@@ -2779,10 +2781,9 @@
 :do { add list=DK address=109.59.56.0/30 } on-error={}
 :do { add list=DK address=109.59.57.24/29 } on-error={}
 :do { add list=DK address=109.59.58.112/28 } on-error={}
-:do { add list=DK address=109.59.61.48/29 } on-error={}
+:do { add list=DK address=109.59.60.160/27 } on-error={}
 :do { add list=DK address=109.59.61.64/26 } on-error={}
 :do { add list=DK address=109.59.61.192/28 } on-error={}
-:do { add list=DK address=109.59.62.96/27 } on-error={}
 :do { add list=DK address=109.59.63.64/27 } on-error={}
 :do { add list=DK address=109.59.64.0/18 } on-error={}
 :do { add list=DK address=109.59.128.0/20 } on-error={}
@@ -2791,6 +2792,11 @@
 :do { add list=DK address=109.59.150.0/25 } on-error={}
 :do { add list=DK address=109.59.150.128/26 } on-error={}
 :do { add list=DK address=109.59.150.192/27 } on-error={}
+:do { add list=DK address=109.59.150.224/32 } on-error={}
+:do { add list=DK address=109.59.150.226/31 } on-error={}
+:do { add list=DK address=109.59.150.228/30 } on-error={}
+:do { add list=DK address=109.59.150.232/29 } on-error={}
+:do { add list=DK address=109.59.150.240/28 } on-error={}
 :do { add list=DK address=109.59.151.0/24 } on-error={}
 :do { add list=DK address=109.59.152.0/21 } on-error={}
 :do { add list=DK address=109.59.160.0/19 } on-error={}
@@ -4255,10 +4261,10 @@
 :do { add list=DK address=185.17.216.0/22 } on-error={}
 :do { add list=DK address=185.18.0.0/22 } on-error={}
 :do { add list=DK address=185.19.67.0/24 } on-error={}
+:do { add list=DK address=185.19.101.243/32 } on-error={}
 :do { add list=DK address=185.19.132.0/22 } on-error={}
 :do { add list=DK address=185.19.234.233/32 } on-error={}
 :do { add list=DK address=185.19.235.17/32 } on-error={}
-:do { add list=DK address=185.19.235.193/32 } on-error={}
 :do { add list=DK address=185.20.140.0/22 } on-error={}
 :do { add list=DK address=185.20.204.0/22 } on-error={}
 :do { add list=DK address=185.20.240.0/25 } on-error={}
@@ -6476,6 +6482,7 @@
 :do { add list=DK address=212.98.127.128/25 } on-error={}
 :do { add list=DK address=212.99.224.0/19 } on-error={}
 :do { add list=DK address=212.105.134.0/23 } on-error={}
+:do { add list=DK address=212.110.72.0/23 } on-error={}
 :do { add list=DK address=212.112.19.32/27 } on-error={}
 :do { add list=DK address=212.112.19.176/28 } on-error={}
 :do { add list=DK address=212.112.23.0/24 } on-error={}

@@ -760,10 +760,7 @@
 :do { add list=AL address=194.150.78.40/32 } on-error={}
 :do { add list=AL address=194.150.78.43/32 } on-error={}
 :do { add list=AL address=194.150.78.44/31 } on-error={}
-:do { add list=AL address=194.150.78.48/30 } on-error={}
-:do { add list=AL address=194.150.78.53/32 } on-error={}
-:do { add list=AL address=194.150.78.54/31 } on-error={}
-:do { add list=AL address=194.150.78.56/29 } on-error={}
+:do { add list=AL address=194.150.78.48/28 } on-error={}
 :do { add list=AL address=194.150.78.64/27 } on-error={}
 :do { add list=AL address=194.150.78.96/30 } on-error={}
 :do { add list=AL address=194.150.78.100/32 } on-error={}

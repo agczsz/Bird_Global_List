@@ -87,6 +87,10 @@
 :do { add list=VI address=2a04:4e41:701d::/48 } on-error={}
 :do { add list=VI address=2a04:4e41:721d::/48 } on-error={}
 :do { add list=VI address=2a05:dfc1:8c2e::/48 } on-error={}
+:do { add list=VI address=2a06:4700:400::/41 } on-error={}
+:do { add list=VI address=2a06:4700:480::/41 } on-error={}
+:do { add list=VI address=2a06:4700:500::/40 } on-error={}
+:do { add list=VI address=2a06:4700:600::/39 } on-error={}
 :do { add list=VI address=2a07:d887:ee00::/40 } on-error={}
 :do { add list=VI address=2a09:3f00:3c00::/46 } on-error={}
 :do { add list=VI address=2a09:3f00:3c04::/48 } on-error={}

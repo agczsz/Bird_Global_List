@@ -129,6 +129,7 @@
 :do { add list=LI address=80.248.199.42/32 } on-error={}
 :do { add list=LI address=80.248.199.53/32 } on-error={}
 :do { add list=LI address=80.248.199.77/32 } on-error={}
+:do { add list=LI address=80.248.199.78/32 } on-error={}
 :do { add list=LI address=80.248.199.169/32 } on-error={}
 :do { add list=LI address=80.248.199.170/32 } on-error={}
 :do { add list=LI address=80.248.199.189/32 } on-error={}

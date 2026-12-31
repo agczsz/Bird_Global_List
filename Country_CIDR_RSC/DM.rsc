@@ -80,7 +80,6 @@
 :do { add list=DM address=162.120.202.207/32 } on-error={}
 :do { add list=DM address=162.213.168.0/22 } on-error={}
 :do { add list=DM address=162.220.139.0/24 } on-error={}
-:do { add list=DM address=162.220.140.0/26 } on-error={}
 :do { add list=DM address=162.253.100.0/22 } on-error={}
 :do { add list=DM address=163.116.250.96/31 } on-error={}
 :do { add list=DM address=172.225.32.64/27 } on-error={}

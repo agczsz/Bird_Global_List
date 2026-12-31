@@ -214,6 +214,8 @@
 :do { add list=GH address=63.220.194.41/32 } on-error={}
 :do { add list=GH address=63.220.196.64/31 } on-error={}
 :do { add list=GH address=63.220.196.166/31 } on-error={}
+:do { add list=GH address=63.220.197.110/31 } on-error={}
+:do { add list=GH address=63.220.197.112/28 } on-error={}
 :do { add list=GH address=63.220.197.240/30 } on-error={}
 :do { add list=GH address=63.220.199.244/31 } on-error={}
 :do { add list=GH address=63.220.200.44/31 } on-error={}

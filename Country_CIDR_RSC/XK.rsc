@@ -367,7 +367,6 @@
 :do { add list=XK address=194.150.78.41/32 } on-error={}
 :do { add list=XK address=194.150.78.42/32 } on-error={}
 :do { add list=XK address=194.150.78.46/31 } on-error={}
-:do { add list=XK address=194.150.78.52/32 } on-error={}
 :do { add list=XK address=194.150.78.101/32 } on-error={}
 :do { add list=XK address=194.150.78.104/31 } on-error={}
 :do { add list=XK address=194.150.78.109/32 } on-error={}

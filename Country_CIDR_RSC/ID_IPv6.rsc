@@ -369,6 +369,8 @@
 :do { add list=ID address=2001:df0:de0::/48 } on-error={}
 :do { add list=ID address=2001:df0:e00::/48 } on-error={}
 :do { add list=ID address=2001:df0:e80::/48 } on-error={}
+:do { add list=ID address=2001:df0:f20::/48 } on-error={}
+:do { add list=ID address=2001:df0:f60::/48 } on-error={}
 :do { add list=ID address=2001:df0:1080::/48 } on-error={}
 :do { add list=ID address=2001:df0:10c0::/48 } on-error={}
 :do { add list=ID address=2001:df0:1340::/48 } on-error={}

@@ -9,6 +9,7 @@
 :do { add list=MP address=69.44.202.16/28 } on-error={}
 :do { add list=MP address=69.44.202.32/27 } on-error={}
 :do { add list=MP address=69.44.202.64/26 } on-error={}
+:do { add list=MP address=69.44.202.128/25 } on-error={}
 :do { add list=MP address=69.195.191.108/31 } on-error={}
 :do { add list=MP address=101.99.248.0/24 } on-error={}
 :do { add list=MP address=101.99.251.253/32 } on-error={}

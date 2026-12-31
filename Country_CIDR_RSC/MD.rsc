@@ -324,7 +324,6 @@
 :do { add list=MD address=92.181.128.0/19 } on-error={}
 :do { add list=MD address=92.243.67.0/24 } on-error={}
 :do { add list=MD address=93.113.82.0/24 } on-error={}
-:do { add list=MD address=93.113.83.0/24 } on-error={}
 :do { add list=MD address=93.113.84.0/22 } on-error={}
 :do { add list=MD address=93.113.112.0/21 } on-error={}
 :do { add list=MD address=93.113.159.0/24 } on-error={}
@@ -624,7 +623,6 @@
 :do { add list=MD address=185.70.188.0/22 } on-error={}
 :do { add list=MD address=185.79.41.0/24 } on-error={}
 :do { add list=MD address=185.79.42.0/23 } on-error={}
-:do { add list=MD address=185.83.68.0/24 } on-error={}
 :do { add list=MD address=185.93.172.0/24 } on-error={}
 :do { add list=MD address=185.96.176.0/22 } on-error={}
 :do { add list=MD address=185.103.167.0/24 } on-error={}

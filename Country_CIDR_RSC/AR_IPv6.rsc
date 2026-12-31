@@ -4736,6 +4736,7 @@
 :do { add list=AR address=2803:afe0::/32 } on-error={}
 :do { add list=AR address=2803:b010::/32 } on-error={}
 :do { add list=AR address=2803:b020::/32 } on-error={}
+:do { add list=AR address=2803:b040::/32 } on-error={}
 :do { add list=AR address=2803:b0a0::/32 } on-error={}
 :do { add list=AR address=2803:b0e0:b400::/40 } on-error={}
 :do { add list=AR address=2803:b130::/32 } on-error={}

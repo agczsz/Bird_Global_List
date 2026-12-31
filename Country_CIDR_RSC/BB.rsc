@@ -220,8 +220,7 @@
 :do { add list=BB address=162.212.13.224/27 } on-error={}
 :do { add list=BB address=162.220.136.0/24 } on-error={}
 :do { add list=BB address=162.220.138.0/24 } on-error={}
-:do { add list=BB address=162.220.140.64/26 } on-error={}
-:do { add list=BB address=162.220.140.128/25 } on-error={}
+:do { add list=BB address=162.220.140.0/24 } on-error={}
 :do { add list=BB address=162.220.141.0/24 } on-error={}
 :do { add list=BB address=162.220.142.0/23 } on-error={}
 :do { add list=BB address=162.246.104.0/21 } on-error={}

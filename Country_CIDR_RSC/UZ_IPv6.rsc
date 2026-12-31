@@ -221,7 +221,6 @@
 :do { add list=UZ address=2a0e:9f00::/29 } on-error={}
 :do { add list=UZ address=2a0e:fd87:8050::/48 } on-error={}
 :do { add list=UZ address=2a0e:fd87:a080::/48 } on-error={}
-:do { add list=UZ address=2a0e:fd87:a081::/56 } on-error={}
 :do { add list=UZ address=2a0f:f00:4001::/48 } on-error={}
 :do { add list=UZ address=2a0f:f00:4008::/48 } on-error={}
 :do { add list=UZ address=2a0f:f00:4015::/48 } on-error={}
@@ -258,6 +257,7 @@
 :do { add list=UZ address=2a10:fa81:18ea::/48 } on-error={}
 :do { add list=UZ address=2a12:5080::/29 } on-error={}
 :do { add list=UZ address=2a12:6b40::/29 } on-error={}
+:do { add list=UZ address=2a12:dec0:421::/48 } on-error={}
 :do { add list=UZ address=2a12:f381:f400::/40 } on-error={}
 :do { add list=UZ address=2a12:f382:f400::/40 } on-error={}
 :do { add list=UZ address=2a13:241:5700::/40 } on-error={}

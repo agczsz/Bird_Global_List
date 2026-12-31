@@ -41,6 +41,7 @@
 :do { add list=DJ address=41.189.248.0/21 } on-error={}
 :do { add list=DJ address=43.168.189.0/24 } on-error={}
 :do { add list=DJ address=46.33.67.170/32 } on-error={}
+:do { add list=DJ address=63.220.197.58/31 } on-error={}
 :do { add list=DJ address=63.246.41.192/26 } on-error={}
 :do { add list=DJ address=69.195.167.178/31 } on-error={}
 :do { add list=DJ address=74.245.21.0/24 } on-error={}

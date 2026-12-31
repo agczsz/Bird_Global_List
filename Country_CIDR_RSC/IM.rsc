@@ -527,8 +527,7 @@
 :do { add list=IM address=185.162.229.112/29 } on-error={}
 :do { add list=IM address=185.162.229.122/31 } on-error={}
 :do { add list=IM address=185.162.229.124/30 } on-error={}
-:do { add list=IM address=185.162.229.130/31 } on-error={}
-:do { add list=IM address=185.162.229.132/30 } on-error={}
+:do { add list=IM address=185.162.229.128/29 } on-error={}
 :do { add list=IM address=185.162.229.136/30 } on-error={}
 :do { add list=IM address=185.162.229.148/30 } on-error={}
 :do { add list=IM address=185.162.229.154/31 } on-error={}

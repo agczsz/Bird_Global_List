@@ -280,7 +280,6 @@
 :do { add list=HU address=2001:470:20d2::/48 } on-error={}
 :do { add list=HU address=2001:470:20d4::/47 } on-error={}
 :do { add list=HU address=2001:470:20da::/48 } on-error={}
-:do { add list=HU address=2001:470:20db:16::/64 } on-error={}
 :do { add list=HU address=2001:470:20df::/48 } on-error={}
 :do { add list=HU address=2001:470:20e4::/48 } on-error={}
 :do { add list=HU address=2001:470:20e6::/48 } on-error={}
@@ -329,6 +328,7 @@
 :do { add list=HU address=2001:470:2251::/48 } on-error={}
 :do { add list=HU address=2001:470:2254::/48 } on-error={}
 :do { add list=HU address=2001:470:2259::/48 } on-error={}
+:do { add list=HU address=2001:470:2267::/48 } on-error={}
 :do { add list=HU address=2001:470:22aa::/48 } on-error={}
 :do { add list=HU address=2001:470:22c5::/48 } on-error={}
 :do { add list=HU address=2001:470:22c7::/48 } on-error={}

@@ -135,7 +135,6 @@
 :do { add list=GF address=2a01:cb20:8080::/43 } on-error={}
 :do { add list=GF address=2a01:cb20:80a3:6600::/64 } on-error={}
 :do { add list=GF address=2a01:cb20:80a5::/48 } on-error={}
-:do { add list=GF address=2a01:cb20:80a8::/48 } on-error={}
 :do { add list=GF address=2a01:cb20:80ae::/48 } on-error={}
 :do { add list=GF address=2a01:cb20:80b4::/48 } on-error={}
 :do { add list=GF address=2a01:cb20:80c0::/47 } on-error={}
@@ -420,12 +419,13 @@
 :do { add list=GF address=2a01:cde0:109:3a00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:4900::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:5400::/56 } on-error={}
+:do { add list=GF address=2a01:cde0:109:5f00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:7a00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:8700::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:8e00::/56 } on-error={}
-:do { add list=GF address=2a01:cde0:109:b700::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:cc00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:109:ea00::/56 } on-error={}
+:do { add list=GF address=2a01:cde0:10a:1100::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:10a:5800::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:10a:6100::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:10a:6500::/56 } on-error={}
@@ -453,7 +453,7 @@
 :do { add list=GF address=2a01:cde0:8108:2200::/55 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:2600::/55 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:2800::/56 } on-error={}
-:do { add list=GF address=2a01:cde0:8108:2e00::/56 } on-error={}
+:do { add list=GF address=2a01:cde0:8108:2e00::/55 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:3200::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:3800::/55 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:3b00::/56 } on-error={}
@@ -472,7 +472,7 @@
 :do { add list=GF address=2a01:cde0:8108:9100::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:9300::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:9500::/56 } on-error={}
-:do { add list=GF address=2a01:cde0:8108:9600::/56 } on-error={}
+:do { add list=GF address=2a01:cde0:8108:9600::/55 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:9b00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:9f00::/56 } on-error={}
 :do { add list=GF address=2a01:cde0:8108:a000::/55 } on-error={}

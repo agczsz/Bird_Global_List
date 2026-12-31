@@ -903,6 +903,7 @@
 :do { add list=QA address=2001:1a12::/31 } on-error={}
 :do { add list=QA address=2001:1a14::/30 } on-error={}
 :do { add list=QA address=2001:1a40:10::a500:8075:2/128 } on-error={}
+:do { add list=QA address=2001:3680::/32 } on-error={}
 :do { add list=QA address=2001:3786:5005:400::/56 } on-error={}
 :do { add list=QA address=2001:4860::9:4004:c30/126 } on-error={}
 :do { add list=QA address=2001:4860:0:1::1504/127 } on-error={}

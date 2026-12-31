@@ -271,9 +271,9 @@
 :do { add list=IS address=109.105.102.6/32 } on-error={}
 :do { add list=IS address=109.105.102.180/30 } on-error={}
 :do { add list=IS address=128.140.232.0/21 } on-error={}
-:do { add list=IS address=130.78.182.0/24 } on-error={}
 :do { add list=IS address=130.208.0.0/16 } on-error={}
 :do { add list=IS address=134.82.75.184/29 } on-error={}
+:do { add list=IS address=135.126.100.0/24 } on-error={}
 :do { add list=IS address=136.23.5.104/32 } on-error={}
 :do { add list=IS address=136.23.6.79/32 } on-error={}
 :do { add list=IS address=136.23.7.184/32 } on-error={}

@@ -679,7 +679,8 @@
 :do { add list=KW address=168.187.141.0/24 } on-error={}
 :do { add list=KW address=168.187.142.0/23 } on-error={}
 :do { add list=KW address=168.187.144.0/22 } on-error={}
-:do { add list=KW address=168.187.148.0/23 } on-error={}
+:do { add list=KW address=168.187.148.0/24 } on-error={}
+:do { add list=KW address=168.187.149.0/24 } on-error={}
 :do { add list=KW address=168.187.150.0/24 } on-error={}
 :do { add list=KW address=168.187.151.0/24 } on-error={}
 :do { add list=KW address=168.187.152.0/22 } on-error={}

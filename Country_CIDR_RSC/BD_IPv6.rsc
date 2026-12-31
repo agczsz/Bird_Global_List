@@ -2618,6 +2618,7 @@
 :do { add list=BD address=2402:87a0::/32 } on-error={}
 :do { add list=BD address=2402:88c0::/32 } on-error={}
 :do { add list=BD address=2402:8aa0::/32 } on-error={}
+:do { add list=BD address=2402:8b60::/32 } on-error={}
 :do { add list=BD address=2402:9040::/32 } on-error={}
 :do { add list=BD address=2402:9140::/32 } on-error={}
 :do { add list=BD address=2402:9780::/32 } on-error={}

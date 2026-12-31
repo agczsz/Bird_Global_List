@@ -265,6 +265,7 @@
 :do { add list=BW address=102.165.135.254/31 } on-error={}
 :do { add list=BW address=102.165.136.0/21 } on-error={}
 :do { add list=BW address=102.165.144.0/20 } on-error={}
+:do { add list=BW address=102.200.44.0/22 } on-error={}
 :do { add list=BW address=102.200.144.0/22 } on-error={}
 :do { add list=BW address=102.201.232.0/22 } on-error={}
 :do { add list=BW address=102.202.66.0/23 } on-error={}

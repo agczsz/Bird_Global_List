@@ -3107,7 +3107,6 @@
 :do { add list=KR address=51.194.220.0/24 } on-error={}
 :do { add list=KR address=51.194.222.0/24 } on-error={}
 :do { add list=KR address=51.241.10.0/23 } on-error={}
-:do { add list=KR address=51.241.138.0/23 } on-error={}
 :do { add list=KR address=51.241.162.0/24 } on-error={}
 :do { add list=KR address=51.241.199.0/24 } on-error={}
 :do { add list=KR address=52.46.48.0/24 } on-error={}
@@ -6090,6 +6089,7 @@
 :do { add list=KR address=82.29.102.0/24 } on-error={}
 :do { add list=KR address=82.39.187.0/24 } on-error={}
 :do { add list=KR address=82.41.176.0/24 } on-error={}
+:do { add list=KR address=82.41.178.0/24 } on-error={}
 :do { add list=KR address=82.47.181.0/24 } on-error={}
 :do { add list=KR address=82.108.123.0/24 } on-error={}
 :do { add list=KR address=82.117.226.0/24 } on-error={}
@@ -12505,6 +12505,8 @@
 :do { add list=KR address=148.253.35.0/24 } on-error={}
 :do { add list=KR address=149.19.39.0/24 } on-error={}
 :do { add list=KR address=149.87.155.0/24 } on-error={}
+:do { add list=KR address=149.88.165.0/24 } on-error={}
+:do { add list=KR address=149.88.169.0/24 } on-error={}
 :do { add list=KR address=149.88.213.0/24 } on-error={}
 :do { add list=KR address=149.88.217.0/24 } on-error={}
 :do { add list=KR address=149.88.221.0/24 } on-error={}
@@ -14823,7 +14825,6 @@
 :do { add list=KR address=202.31.216.0/22 } on-error={}
 :do { add list=KR address=202.31.224.0/19 } on-error={}
 :do { add list=KR address=202.37.82.0/26 } on-error={}
-:do { add list=KR address=202.37.82.96/27 } on-error={}
 :do { add list=KR address=202.43.48.0/20 } on-error={}
 :do { add list=KR address=202.53.136.0/22 } on-error={}
 :do { add list=KR address=202.59.216.0/21 } on-error={}
@@ -16458,6 +16459,7 @@
 :do { add list=KR address=205.252.121.64/28 } on-error={}
 :do { add list=KR address=206.54.52.0/24 } on-error={}
 :do { add list=KR address=206.123.141.0/24 } on-error={}
+:do { add list=KR address=206.123.142.0/24 } on-error={}
 :do { add list=KR address=206.123.145.0/24 } on-error={}
 :do { add list=KR address=206.123.147.0/24 } on-error={}
 :do { add list=KR address=206.127.144.0/22 } on-error={}
@@ -18970,7 +18972,8 @@
 :do { add list=KR address=211.35.60.0/22 } on-error={}
 :do { add list=KR address=211.35.64.0/20 } on-error={}
 :do { add list=KR address=211.35.96.0/23 } on-error={}
-:do { add list=KR address=211.35.98.0/23 } on-error={}
+:do { add list=KR address=211.35.98.0/24 } on-error={}
+:do { add list=KR address=211.35.99.0/24 } on-error={}
 :do { add list=KR address=211.35.128.0/17 } on-error={}
 :do { add list=KR address=211.36.0.0/18 } on-error={}
 :do { add list=KR address=211.36.64.0/21 } on-error={}
@@ -19346,7 +19349,11 @@
 :do { add list=KR address=211.47.41.0/24 } on-error={}
 :do { add list=KR address=211.47.42.0/23 } on-error={}
 :do { add list=KR address=211.47.44.0/22 } on-error={}
-:do { add list=KR address=211.47.48.0/20 } on-error={}
+:do { add list=KR address=211.47.48.0/21 } on-error={}
+:do { add list=KR address=211.47.56.0/23 } on-error={}
+:do { add list=KR address=211.47.58.0/24 } on-error={}
+:do { add list=KR address=211.47.59.0/24 } on-error={}
+:do { add list=KR address=211.47.60.0/22 } on-error={}
 :do { add list=KR address=211.47.64.0/24 } on-error={}
 :do { add list=KR address=211.47.65.0/24 } on-error={}
 :do { add list=KR address=211.47.66.0/24 } on-error={}
@@ -23333,11 +23340,7 @@
 :do { add list=KR address=221.140.12.0/23 } on-error={}
 :do { add list=KR address=221.140.14.0/24 } on-error={}
 :do { add list=KR address=221.140.15.0/24 } on-error={}
-:do { add list=KR address=221.140.16.0/21 } on-error={}
-:do { add list=KR address=221.140.24.0/22 } on-error={}
-:do { add list=KR address=221.140.28.0/23 } on-error={}
-:do { add list=KR address=221.140.30.0/24 } on-error={}
-:do { add list=KR address=221.140.31.0/24 } on-error={}
+:do { add list=KR address=221.140.16.0/20 } on-error={}
 :do { add list=KR address=221.140.32.0/19 } on-error={}
 :do { add list=KR address=221.140.64.0/18 } on-error={}
 :do { add list=KR address=221.140.128.0/22 } on-error={}

@@ -380,13 +380,7 @@
 :do { add list=CD address=41.243.48.0/21 } on-error={}
 :do { add list=CD address=41.243.56.0/22 } on-error={}
 :do { add list=CD address=41.243.60.0/24 } on-error={}
-:do { add list=CD address=41.243.61.0/32 } on-error={}
-:do { add list=CD address=41.243.61.7/32 } on-error={}
-:do { add list=CD address=41.243.61.8/29 } on-error={}
-:do { add list=CD address=41.243.61.16/28 } on-error={}
-:do { add list=CD address=41.243.61.32/27 } on-error={}
-:do { add list=CD address=41.243.61.64/26 } on-error={}
-:do { add list=CD address=41.243.61.128/25 } on-error={}
+:do { add list=CD address=41.243.61.18/32 } on-error={}
 :do { add list=CD address=41.243.62.0/24 } on-error={}
 :do { add list=CD address=41.243.63.0/32 } on-error={}
 :do { add list=CD address=41.243.63.2/31 } on-error={}

@@ -316,9 +316,10 @@
 :do { add list=PH address=38.102.242.134/31 } on-error={}
 :do { add list=PH address=38.105.19.0/24 } on-error={}
 :do { add list=PH address=38.105.20.0/23 } on-error={}
-:do { add list=PH address=38.107.171.0/26 } on-error={}
-:do { add list=PH address=38.107.171.96/28 } on-error={}
-:do { add list=PH address=38.107.171.128/25 } on-error={}
+:do { add list=PH address=38.107.171.0/27 } on-error={}
+:do { add list=PH address=38.107.171.32/28 } on-error={}
+:do { add list=PH address=38.107.171.48/31 } on-error={}
+:do { add list=PH address=38.107.171.128/26 } on-error={}
 :do { add list=PH address=38.107.176.0/24 } on-error={}
 :do { add list=PH address=38.107.183.0/24 } on-error={}
 :do { add list=PH address=38.135.151.0/24 } on-error={}
@@ -469,6 +470,7 @@
 :do { add list=PH address=45.196.138.0/24 } on-error={}
 :do { add list=PH address=45.196.153.0/24 } on-error={}
 :do { add list=PH address=45.196.168.0/24 } on-error={}
+:do { add list=PH address=45.196.192.0/24 } on-error={}
 :do { add list=PH address=45.197.74.0/23 } on-error={}
 :do { add list=PH address=45.197.117.0/24 } on-error={}
 :do { add list=PH address=45.197.118.0/24 } on-error={}
@@ -5070,6 +5072,7 @@
 :do { add list=PH address=192.82.52.0/22 } on-error={}
 :do { add list=PH address=192.91.108.0/25 } on-error={}
 :do { add list=PH address=192.91.108.128/26 } on-error={}
+:do { add list=PH address=192.91.108.224/28 } on-error={}
 :do { add list=PH address=192.112.243.0/24 } on-error={}
 :do { add list=PH address=192.133.66.0/24 } on-error={}
 :do { add list=PH address=192.140.238.0/23 } on-error={}
@@ -5147,7 +5150,7 @@
 :do { add list=PH address=198.200.6.0/23 } on-error={}
 :do { add list=PH address=198.200.8.0/23 } on-error={}
 :do { add list=PH address=198.208.31.253/32 } on-error={}
-:do { add list=PH address=198.208.38.241/32 } on-error={}
+:do { add list=PH address=198.208.38.128/25 } on-error={}
 :do { add list=PH address=199.27.73.74/32 } on-error={}
 :do { add list=PH address=199.184.181.162/32 } on-error={}
 :do { add list=PH address=199.229.210.0/24 } on-error={}
