@@ -8399,9 +8399,7 @@
 :do { add list=UA address=195.178.144.0/22 } on-error={}
 :do { add list=UA address=195.178.148.0/23 } on-error={}
 :do { add list=UA address=195.178.150.0/24 } on-error={}
-:do { add list=UA address=195.178.152.0/23 } on-error={}
-:do { add list=UA address=195.178.154.0/24 } on-error={}
-:do { add list=UA address=195.178.155.0/24 } on-error={}
+:do { add list=UA address=195.178.152.0/22 } on-error={}
 :do { add list=UA address=195.178.156.0/24 } on-error={}
 :do { add list=UA address=195.178.157.0/24 } on-error={}
 :do { add list=UA address=195.178.158.0/24 } on-error={}
@@ -8717,8 +8715,7 @@
 :do { add list=UA address=212.8.52.0/22 } on-error={}
 :do { add list=UA address=212.8.56.0/23 } on-error={}
 :do { add list=UA address=212.8.58.0/23 } on-error={}
-:do { add list=UA address=212.8.60.0/24 } on-error={}
-:do { add list=UA address=212.8.61.0/24 } on-error={}
+:do { add list=UA address=212.8.60.0/23 } on-error={}
 :do { add list=UA address=212.8.62.0/24 } on-error={}
 :do { add list=UA address=212.8.63.0/24 } on-error={}
 :do { add list=UA address=212.9.224.0/19 } on-error={}
@@ -8859,9 +8856,7 @@
 :do { add list=UA address=212.111.192.0/23 } on-error={}
 :do { add list=UA address=212.111.194.0/24 } on-error={}
 :do { add list=UA address=212.111.195.0/24 } on-error={}
-:do { add list=UA address=212.111.196.0/23 } on-error={}
-:do { add list=UA address=212.111.198.0/24 } on-error={}
-:do { add list=UA address=212.111.199.0/24 } on-error={}
+:do { add list=UA address=212.111.196.0/22 } on-error={}
 :do { add list=UA address=212.111.200.0/24 } on-error={}
 :do { add list=UA address=212.111.201.0/24 } on-error={}
 :do { add list=UA address=212.111.202.0/23 } on-error={}

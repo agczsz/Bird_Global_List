@@ -16987,7 +16987,9 @@
 :do { add list=BR address=2804:421c::/32 } on-error={}
 :do { add list=BR address=2804:4220::/32 } on-error={}
 :do { add list=BR address=2804:4224::/32 } on-error={}
-:do { add list=BR address=2804:4228::/32 } on-error={}
+:do { add list=BR address=2804:4228::/33 } on-error={}
+:do { add list=BR address=2804:4228:8000::/34 } on-error={}
+:do { add list=BR address=2804:4228:c000::/34 } on-error={}
 :do { add list=BR address=2804:422c::/32 } on-error={}
 :do { add list=BR address=2804:4230::/32 } on-error={}
 :do { add list=BR address=2804:4234::/33 } on-error={}

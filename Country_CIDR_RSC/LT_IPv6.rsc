@@ -1653,8 +1653,7 @@
 :do { add list=LT address=2a0b:1d44:2000::/35 } on-error={}
 :do { add list=LT address=2a0b:1d44:4000::/34 } on-error={}
 :do { add list=LT address=2a0b:1d44:8000::/35 } on-error={}
-:do { add list=LT address=2a0b:1d44:a000::/36 } on-error={}
-:do { add list=LT address=2a0b:1d44:b000::/36 } on-error={}
+:do { add list=LT address=2a0b:1d44:a000::/35 } on-error={}
 :do { add list=LT address=2a0b:1d44:c000::/34 } on-error={}
 :do { add list=LT address=2a0b:1d45::/32 } on-error={}
 :do { add list=LT address=2a0b:1d46::/31 } on-error={}

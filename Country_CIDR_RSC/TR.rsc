@@ -8070,7 +8070,8 @@
 :do { add list=TR address=185.152.124.0/22 } on-error={}
 :do { add list=TR address=185.153.220.0/22 } on-error={}
 :do { add list=TR address=185.153.228.0/23 } on-error={}
-:do { add list=TR address=185.153.230.0/23 } on-error={}
+:do { add list=TR address=185.153.230.0/24 } on-error={}
+:do { add list=TR address=185.153.231.0/24 } on-error={}
 :do { add list=TR address=185.153.248.0/22 } on-error={}
 :do { add list=TR address=185.154.128.0/24 } on-error={}
 :do { add list=TR address=185.154.129.0/24 } on-error={}

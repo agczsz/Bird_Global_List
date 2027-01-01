@@ -1379,8 +1379,7 @@
 :do { add list=PE address=154.201.53.0/24 } on-error={}
 :do { add list=PE address=154.201.54.0/23 } on-error={}
 :do { add list=PE address=154.201.56.0/21 } on-error={}
-:do { add list=PE address=154.201.96.0/23 } on-error={}
-:do { add list=PE address=154.201.98.0/23 } on-error={}
+:do { add list=PE address=154.201.96.0/22 } on-error={}
 :do { add list=PE address=154.201.100.0/22 } on-error={}
 :do { add list=PE address=154.201.104.0/21 } on-error={}
 :do { add list=PE address=154.201.112.0/21 } on-error={}

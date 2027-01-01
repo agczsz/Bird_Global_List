@@ -5630,7 +5630,9 @@
 :do { add list=RO address=2a10:fa80:9000::/36 } on-error={}
 :do { add list=RO address=2a10:fa80:e000::/36 } on-error={}
 :do { add list=RO address=2a10:fa80:f000::/38 } on-error={}
-:do { add list=RO address=2a10:fa80:f400::/38 } on-error={}
+:do { add list=RO address=2a10:fa80:f400::/40 } on-error={}
+:do { add list=RO address=2a10:fa80:f500::/40 } on-error={}
+:do { add list=RO address=2a10:fa80:f600::/39 } on-error={}
 :do { add list=RO address=2a10:fa80:f800::/37 } on-error={}
 :do { add list=RO address=2a10:fa81::/48 } on-error={}
 :do { add list=RO address=2a10:fa81:1::/48 } on-error={}

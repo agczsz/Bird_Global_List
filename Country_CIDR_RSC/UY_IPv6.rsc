@@ -29292,7 +29292,9 @@
 :do { add list=UY address=2804:2705::/32 } on-error={}
 :do { add list=UY address=2804:2706::/31 } on-error={}
 :do { add list=UY address=2804:2708::/29 } on-error={}
-:do { add list=UY address=2804:2710::/30 } on-error={}
+:do { add list=UY address=2804:2710::/32 } on-error={}
+:do { add list=UY address=2804:2711::/32 } on-error={}
+:do { add list=UY address=2804:2712::/31 } on-error={}
 :do { add list=UY address=2804:2715::/32 } on-error={}
 :do { add list=UY address=2804:2716::/31 } on-error={}
 :do { add list=UY address=2804:2718::/30 } on-error={}
@@ -41291,7 +41293,9 @@
 :do { add list=UY address=2804:8a6c::/30 } on-error={}
 :do { add list=UY address=2804:8a71::/32 } on-error={}
 :do { add list=UY address=2804:8a72::/31 } on-error={}
-:do { add list=UY address=2804:8a74::/30 } on-error={}
+:do { add list=UY address=2804:8a74::/32 } on-error={}
+:do { add list=UY address=2804:8a75::/32 } on-error={}
+:do { add list=UY address=2804:8a76::/31 } on-error={}
 :do { add list=UY address=2804:8a79::/32 } on-error={}
 :do { add list=UY address=2804:8a7a::/31 } on-error={}
 :do { add list=UY address=2804:8a7d::/32 } on-error={}

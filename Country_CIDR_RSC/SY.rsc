@@ -230,7 +230,8 @@
 :do { add list=SY address=178.52.0.0/16 } on-error={}
 :do { add list=SY address=178.169.0.0/23 } on-error={}
 :do { add list=SY address=178.169.2.0/23 } on-error={}
-:do { add list=SY address=178.169.4.0/22 } on-error={}
+:do { add list=SY address=178.169.4.0/23 } on-error={}
+:do { add list=SY address=178.169.6.0/23 } on-error={}
 :do { add list=SY address=178.169.8.0/21 } on-error={}
 :do { add list=SY address=178.169.16.0/20 } on-error={}
 :do { add list=SY address=178.171.128.0/17 } on-error={}

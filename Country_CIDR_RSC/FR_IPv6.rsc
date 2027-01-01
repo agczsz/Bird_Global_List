@@ -42230,7 +42230,9 @@
 :do { add list=FR address=2a03:5840:168::/48 } on-error={}
 :do { add list=FR address=2a03:5840:16b::/48 } on-error={}
 :do { add list=FR address=2a03:5840:16e::/47 } on-error={}
-:do { add list=FR address=2a03:5840:170::/46 } on-error={}
+:do { add list=FR address=2a03:5840:170::/48 } on-error={}
+:do { add list=FR address=2a03:5840:171::/48 } on-error={}
+:do { add list=FR address=2a03:5840:172::/47 } on-error={}
 :do { add list=FR address=2a03:5840:176::/48 } on-error={}
 :do { add list=FR address=2a03:5840:178::/48 } on-error={}
 :do { add list=FR address=2a03:5840:17c::/47 } on-error={}

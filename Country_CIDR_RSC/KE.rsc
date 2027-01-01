@@ -3550,9 +3550,7 @@
 :do { add list=KE address=197.159.109.0/24 } on-error={}
 :do { add list=KE address=197.159.110.0/23 } on-error={}
 :do { add list=KE address=197.176.0.0/13 } on-error={}
-:do { add list=KE address=197.211.0.0/24 } on-error={}
-:do { add list=KE address=197.211.1.0/24 } on-error={}
-:do { add list=KE address=197.211.2.0/23 } on-error={}
+:do { add list=KE address=197.211.0.0/22 } on-error={}
 :do { add list=KE address=197.211.4.0/24 } on-error={}
 :do { add list=KE address=197.211.5.0/24 } on-error={}
 :do { add list=KE address=197.211.6.0/23 } on-error={}

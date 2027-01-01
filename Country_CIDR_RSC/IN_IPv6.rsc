@@ -3609,7 +3609,12 @@
 :do { add list=IN address=2400:5200:d92::/47 } on-error={}
 :do { add list=IN address=2400:5200:d94::/46 } on-error={}
 :do { add list=IN address=2400:5200:d98::/45 } on-error={}
-:do { add list=IN address=2400:5200:da0::/43 } on-error={}
+:do { add list=IN address=2400:5200:da0::/48 } on-error={}
+:do { add list=IN address=2400:5200:da1::/48 } on-error={}
+:do { add list=IN address=2400:5200:da2::/47 } on-error={}
+:do { add list=IN address=2400:5200:da4::/46 } on-error={}
+:do { add list=IN address=2400:5200:da8::/45 } on-error={}
+:do { add list=IN address=2400:5200:db0::/44 } on-error={}
 :do { add list=IN address=2400:5200:dc0::/48 } on-error={}
 :do { add list=IN address=2400:5200:dc1::/48 } on-error={}
 :do { add list=IN address=2400:5200:dc2::/47 } on-error={}

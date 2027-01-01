@@ -2128,9 +2128,7 @@
 :do { add list=UA address=2a01:4a60::/32 } on-error={}
 :do { add list=UA address=2a01:53c0:ff0b::/63 } on-error={}
 :do { add list=UA address=2a01:5800::/32 } on-error={}
-:do { add list=UA address=2a01:5c40::/47 } on-error={}
-:do { add list=UA address=2a01:5c40:2::/48 } on-error={}
-:do { add list=UA address=2a01:5c40:3::/48 } on-error={}
+:do { add list=UA address=2a01:5c40::/46 } on-error={}
 :do { add list=UA address=2a01:5c40:4::/47 } on-error={}
 :do { add list=UA address=2a01:5c40:6::/48 } on-error={}
 :do { add list=UA address=2a01:5c40:7::/48 } on-error={}

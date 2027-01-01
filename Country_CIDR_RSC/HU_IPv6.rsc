@@ -1714,7 +1714,8 @@
 :do { add list=HU address=2a0e:4300::/30 } on-error={}
 :do { add list=HU address=2a0e:8f02:10f3:17::/64 } on-error={}
 :do { add list=HU address=2a0e:8f02:20b0::/47 } on-error={}
-:do { add list=HU address=2a0e:8f02:20b2::/47 } on-error={}
+:do { add list=HU address=2a0e:8f02:20b2::/48 } on-error={}
+:do { add list=HU address=2a0e:8f02:20b3::/48 } on-error={}
 :do { add list=HU address=2a0e:8f02:20b4::/46 } on-error={}
 :do { add list=HU address=2a0e:8f02:20b8::/47 } on-error={}
 :do { add list=HU address=2a0e:8f02:20ba::/48 } on-error={}

@@ -196,8 +196,7 @@
 :do { add list=PK address=43.246.224.0/22 } on-error={}
 :do { add list=PK address=43.247.120.0/24 } on-error={}
 :do { add list=PK address=43.247.121.0/24 } on-error={}
-:do { add list=PK address=43.247.122.0/24 } on-error={}
-:do { add list=PK address=43.247.123.0/24 } on-error={}
+:do { add list=PK address=43.247.122.0/23 } on-error={}
 :do { add list=PK address=43.248.12.0/23 } on-error={}
 :do { add list=PK address=43.248.14.0/24 } on-error={}
 :do { add list=PK address=43.248.15.0/24 } on-error={}
@@ -3181,9 +3180,7 @@
 :do { add list=PK address=221.120.208.0/24 } on-error={}
 :do { add list=PK address=221.120.209.0/24 } on-error={}
 :do { add list=PK address=221.120.210.0/23 } on-error={}
-:do { add list=PK address=221.120.212.0/24 } on-error={}
-:do { add list=PK address=221.120.213.0/24 } on-error={}
-:do { add list=PK address=221.120.214.0/23 } on-error={}
+:do { add list=PK address=221.120.212.0/22 } on-error={}
 :do { add list=PK address=221.120.216.0/22 } on-error={}
 :do { add list=PK address=221.120.220.0/24 } on-error={}
 :do { add list=PK address=221.120.221.0/24 } on-error={}

@@ -3402,8 +3402,7 @@
 :do { add list=AR address=179.62.146.0/23 } on-error={}
 :do { add list=AR address=179.62.148.0/22 } on-error={}
 :do { add list=AR address=179.62.152.0/23 } on-error={}
-:do { add list=AR address=179.62.154.0/24 } on-error={}
-:do { add list=AR address=179.62.155.0/24 } on-error={}
+:do { add list=AR address=179.62.154.0/23 } on-error={}
 :do { add list=AR address=179.62.156.0/24 } on-error={}
 :do { add list=AR address=179.62.157.0/24 } on-error={}
 :do { add list=AR address=179.62.158.0/24 } on-error={}
