@@ -1,7 +1,6 @@
 /log info "Loading PA IPv4 Address List"
 /ip firewall address-list
 :do { add list=PA address=2.57.225.36/31 } on-error={}
-:do { add list=PA address=2.59.157.0/24 } on-error={}
 :do { add list=PA address=2.152.252.0/22 } on-error={}
 :do { add list=PA address=4.68.59.109/32 } on-error={}
 :do { add list=PA address=4.68.59.110/32 } on-error={}
@@ -60,8 +59,6 @@
 :do { add list=PA address=8.243.245.127/32 } on-error={}
 :do { add list=PA address=8.243.245.128/25 } on-error={}
 :do { add list=PA address=31.24.84.0/24 } on-error={}
-:do { add list=PA address=31.187.66.0/24 } on-error={}
-:do { add list=PA address=31.187.69.0/24 } on-error={}
 :do { add list=PA address=32.59.12.224/28 } on-error={}
 :do { add list=PA address=32.59.84.16/28 } on-error={}
 :do { add list=PA address=32.59.84.80/29 } on-error={}
@@ -113,7 +110,6 @@
 :do { add list=PA address=38.250.10.0/23 } on-error={}
 :do { add list=PA address=38.252.0.0/22 } on-error={}
 :do { add list=PA address=41.180.161.0/24 } on-error={}
-:do { add list=PA address=45.10.157.0/24 } on-error={}
 :do { add list=PA address=45.14.195.0/24 } on-error={}
 :do { add list=PA address=45.65.254.0/23 } on-error={}
 :do { add list=PA address=45.68.104.0/24 } on-error={}
@@ -247,7 +243,6 @@
 :do { add list=PA address=72.252.0.0/23 } on-error={}
 :do { add list=PA address=77.78.72.0/23 } on-error={}
 :do { add list=PA address=77.237.229.0/24 } on-error={}
-:do { add list=PA address=81.22.37.0/24 } on-error={}
 :do { add list=PA address=81.173.108.137/32 } on-error={}
 :do { add list=PA address=81.173.108.142/32 } on-error={}
 :do { add list=PA address=81.173.108.162/32 } on-error={}
@@ -270,7 +265,6 @@
 :do { add list=PA address=84.16.13.157/32 } on-error={}
 :do { add list=PA address=84.16.15.33/32 } on-error={}
 :do { add list=PA address=84.16.15.34/32 } on-error={}
-:do { add list=PA address=85.202.81.0/24 } on-error={}
 :do { add list=PA address=85.208.49.0/24 } on-error={}
 :do { add list=PA address=86.48.4.0/24 } on-error={}
 :do { add list=PA address=87.81.249.114/31 } on-error={}
@@ -532,7 +526,14 @@
 :do { add list=PA address=163.116.250.139/32 } on-error={}
 :do { add list=PA address=163.116.250.140/32 } on-error={}
 :do { add list=PA address=163.116.252.170/31 } on-error={}
-:do { add list=PA address=163.154.0.0/16 } on-error={}
+:do { add list=PA address=163.154.0.0/23 } on-error={}
+:do { add list=PA address=163.154.2.0/24 } on-error={}
+:do { add list=PA address=163.154.10.0/23 } on-error={}
+:do { add list=PA address=163.154.12.0/22 } on-error={}
+:do { add list=PA address=163.154.16.0/20 } on-error={}
+:do { add list=PA address=163.154.32.0/19 } on-error={}
+:do { add list=PA address=163.154.64.0/18 } on-error={}
+:do { add list=PA address=163.154.128.0/17 } on-error={}
 :do { add list=PA address=164.137.17.0/24 } on-error={}
 :do { add list=PA address=164.137.42.0/24 } on-error={}
 :do { add list=PA address=164.163.244.0/24 } on-error={}
@@ -678,7 +679,6 @@
 :do { add list=PA address=185.205.245.0/24 } on-error={}
 :do { add list=PA address=185.213.221.0/24 } on-error={}
 :do { add list=PA address=185.214.97.0/24 } on-error={}
-:do { add list=PA address=185.214.98.0/24 } on-error={}
 :do { add list=PA address=185.216.74.0/24 } on-error={}
 :do { add list=PA address=185.216.230.0/24 } on-error={}
 :do { add list=PA address=185.217.170.0/24 } on-error={}
@@ -910,7 +910,6 @@
 :do { add list=PA address=194.50.196.0/24 } on-error={}
 :do { add list=PA address=194.50.198.0/24 } on-error={}
 :do { add list=PA address=194.61.29.0/24 } on-error={}
-:do { add list=PA address=194.110.85.0/24 } on-error={}
 :do { add list=PA address=194.146.14.0/24 } on-error={}
 :do { add list=PA address=194.156.136.0/23 } on-error={}
 :do { add list=PA address=194.180.178.0/24 } on-error={}
@@ -999,7 +998,6 @@
 :do { add list=PA address=200.62.2.249/32 } on-error={}
 :do { add list=PA address=200.62.5.0/24 } on-error={}
 :do { add list=PA address=200.62.6.45/32 } on-error={}
-:do { add list=PA address=200.62.8.5/32 } on-error={}
 :do { add list=PA address=200.62.8.24/30 } on-error={}
 :do { add list=PA address=200.62.8.66/31 } on-error={}
 :do { add list=PA address=200.62.9.9/32 } on-error={}

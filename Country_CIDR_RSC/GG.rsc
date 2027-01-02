@@ -239,10 +239,7 @@
 :do { add list=GG address=195.226.142.73/32 } on-error={}
 :do { add list=GG address=195.226.142.76/32 } on-error={}
 :do { add list=GG address=195.226.142.191/32 } on-error={}
-:do { add list=GG address=195.226.144.47/32 } on-error={}
-:do { add list=GG address=195.226.144.112/29 } on-error={}
-:do { add list=GG address=195.226.144.140/31 } on-error={}
-:do { add list=GG address=195.226.144.212/32 } on-error={}
+:do { add list=GG address=195.226.144.0/24 } on-error={}
 :do { add list=GG address=195.226.145.32/27 } on-error={}
 :do { add list=GG address=195.226.145.64/26 } on-error={}
 :do { add list=GG address=195.226.145.128/25 } on-error={}
@@ -279,14 +276,6 @@
 :do { add list=GG address=195.226.155.210/32 } on-error={}
 :do { add list=GG address=195.226.155.212/30 } on-error={}
 :do { add list=GG address=195.226.156.239/32 } on-error={}
-:do { add list=GG address=195.226.159.140/30 } on-error={}
-:do { add list=GG address=195.226.159.144/28 } on-error={}
-:do { add list=GG address=195.226.159.160/27 } on-error={}
-:do { add list=GG address=195.226.159.192/28 } on-error={}
-:do { add list=GG address=195.226.159.216/29 } on-error={}
-:do { add list=GG address=195.226.159.242/31 } on-error={}
-:do { add list=GG address=195.226.159.244/30 } on-error={}
-:do { add list=GG address=195.226.159.248/29 } on-error={}
 :do { add list=GG address=212.30.0.0/24 } on-error={}
 :do { add list=GG address=212.30.1.0/27 } on-error={}
 :do { add list=GG address=212.30.1.32/28 } on-error={}

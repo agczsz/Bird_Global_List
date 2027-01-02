@@ -147,6 +147,7 @@
 :do { add list=CD address=2c0f:e08::/29 } on-error={}
 :do { add list=CD address=2c0f:fc0::/32 } on-error={}
 :do { add list=CD address=2c0f:19c0::/32 } on-error={}
+:do { add list=CD address=2c0f:21a0::/32 } on-error={}
 :do { add list=CD address=2c0f:4400::/32 } on-error={}
 :do { add list=CD address=2c0f:5bc0::/32 } on-error={}
 :do { add list=CD address=2c0f:60c0::/32 } on-error={}

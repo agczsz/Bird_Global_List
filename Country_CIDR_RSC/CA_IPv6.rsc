@@ -1731,6 +1731,7 @@
 :do { add list=CA address=2001:470:1f17:ee::/63 } on-error={}
 :do { add list=CA address=2001:470:1f17:f0::/64 } on-error={}
 :do { add list=CA address=2001:470:1f17:f2::/64 } on-error={}
+:do { add list=CA address=2001:470:1f17:f8::/64 } on-error={}
 :do { add list=CA address=2001:470:1f17:113::/64 } on-error={}
 :do { add list=CA address=2001:470:1f17:132::/64 } on-error={}
 :do { add list=CA address=2001:470:1f17:134::/64 } on-error={}
@@ -2547,7 +2548,7 @@
 :do { add list=CA address=2001:470:b2e8::/47 } on-error={}
 :do { add list=CA address=2001:470:b2ea::/48 } on-error={}
 :do { add list=CA address=2001:470:b2ec::/48 } on-error={}
-:do { add list=CA address=2001:470:b2ee::/48 } on-error={}
+:do { add list=CA address=2001:470:b2ee::/47 } on-error={}
 :do { add list=CA address=2001:470:b2f8::/48 } on-error={}
 :do { add list=CA address=2001:470:b2fb::/48 } on-error={}
 :do { add list=CA address=2001:470:b2fe::/48 } on-error={}
@@ -7242,11 +7243,15 @@
 :do { add list=CA address=2003:0:f00::cbc/128 } on-error={}
 :do { add list=CA address=2003:3c3::/36 } on-error={}
 :do { add list=CA address=2003:5a0:3100:200::4/127 } on-error={}
+:do { add list=CA address=2003:5a0:3700:100::4/127 } on-error={}
 :do { add list=CA address=2005:5a0:3100:200::/64 } on-error={}
 :do { add list=CA address=2005:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=2007:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=2009:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=200b:5a0:3700:100::/64 } on-error={}
+:do { add list=CA address=200d:5a0:3700:100::/64 } on-error={}
+:do { add list=CA address=200f:5a0:3700:100::/64 } on-error={}
+:do { add list=CA address=2011:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=2013:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=2015:5a0:3700:100::/64 } on-error={}
 :do { add list=CA address=2017:5a0:3700:100::/64 } on-error={}
@@ -8745,6 +8750,7 @@
 :do { add list=CA address=2602:f34c:f102::/48 } on-error={}
 :do { add list=CA address=2602:f34c:f13c::/47 } on-error={}
 :do { add list=CA address=2602:f34c:f13e::/48 } on-error={}
+:do { add list=CA address=2602:f34c:f16c::/46 } on-error={}
 :do { add list=CA address=2602:f350:1::/48 } on-error={}
 :do { add list=CA address=2602:f350:2::/47 } on-error={}
 :do { add list=CA address=2602:f350:4::/46 } on-error={}
@@ -14780,6 +14786,7 @@
 :do { add list=CA address=2606:7880::/32 } on-error={}
 :do { add list=CA address=2606:7980::/32 } on-error={}
 :do { add list=CA address=2606:7b40:1a4e::/60 } on-error={}
+:do { add list=CA address=2606:7b40:1a4e:320::/60 } on-error={}
 :do { add list=CA address=2606:7b40:1a4e:340::/60 } on-error={}
 :do { add list=CA address=2606:7b40:1a4e:4000::/60 } on-error={}
 :do { add list=CA address=2606:7b40:1b0e::/55 } on-error={}
@@ -22897,8 +22904,8 @@
 :do { add list=CA address=2a01:b747:c2:300::/56 } on-error={}
 :do { add list=CA address=2a01:b747:c3:300::/56 } on-error={}
 :do { add list=CA address=2a01:b747:c4::/48 } on-error={}
-:do { add list=CA address=2a01:b747:c6::/47 } on-error={}
 :do { add list=CA address=2a01:b747:c8::/46 } on-error={}
+:do { add list=CA address=2a01:b747:cf::/48 } on-error={}
 :do { add list=CA address=2a01:b747:d0::/44 } on-error={}
 :do { add list=CA address=2a01:b747:1c2::/48 } on-error={}
 :do { add list=CA address=2a01:b747:1c7::/48 } on-error={}
@@ -23867,6 +23874,8 @@
 :do { add list=CA address=2a09:bac0:1000:1d96::/63 } on-error={}
 :do { add list=CA address=2a09:bac0:1000:1d98::/63 } on-error={}
 :do { add list=CA address=2a09:bac0:1000:1d9a::/64 } on-error={}
+:do { add list=CA address=2a09:bac0:1000:1e10::/64 } on-error={}
+:do { add list=CA address=2a09:bac0:1000:1e12::/63 } on-error={}
 :do { add list=CA address=2a09:bac0:1001:a::/63 } on-error={}
 :do { add list=CA address=2a09:bac0:1001:13::/64 } on-error={}
 :do { add list=CA address=2a09:bac0:1001:14::/64 } on-error={}
@@ -25716,6 +25725,7 @@
 :do { add list=CA address=2a0a:6040:b1f8::/48 } on-error={}
 :do { add list=CA address=2a0a:6040:bade::/48 } on-error={}
 :do { add list=CA address=2a0a:6040:bf04::/48 } on-error={}
+:do { add list=CA address=2a0a:6040:c31a::/48 } on-error={}
 :do { add list=CA address=2a0a:6040:c31b::/48 } on-error={}
 :do { add list=CA address=2a0a:6040:c31c::/47 } on-error={}
 :do { add list=CA address=2a0a:6040:c500::/48 } on-error={}
@@ -26267,8 +26277,8 @@
 :do { add list=CA address=2a0f:9400:6b00::/42 } on-error={}
 :do { add list=CA address=2a0f:9400:6e00::/40 } on-error={}
 :do { add list=CA address=2a0f:9400:7340::/47 } on-error={}
-:do { add list=CA address=2a0f:9400:7344::/47 } on-error={}
-:do { add list=CA address=2a0f:9400:7346::/47 } on-error={}
+:do { add list=CA address=2a0f:9400:7344::/48 } on-error={}
+:do { add list=CA address=2a0f:9400:7345::/48 } on-error={}
 :do { add list=CA address=2a0f:9400:7348::/45 } on-error={}
 :do { add list=CA address=2a0f:9400:738f::/48 } on-error={}
 :do { add list=CA address=2a0f:9400:73a0::/44 } on-error={}
@@ -26308,7 +26318,6 @@
 :do { add list=CA address=2a0f:a784::/30 } on-error={}
 :do { add list=CA address=2a0f:b240:1::/48 } on-error={}
 :do { add list=CA address=2a0f:b240:2::/48 } on-error={}
-:do { add list=CA address=2a0f:b240:3::/48 } on-error={}
 :do { add list=CA address=2a0f:b240:c::/48 } on-error={}
 :do { add list=CA address=2a0f:b240:1b::/48 } on-error={}
 :do { add list=CA address=2a0f:b240:20::/64 } on-error={}
@@ -26431,7 +26440,10 @@
 :do { add list=CA address=2a0f:b240:7b00::/40 } on-error={}
 :do { add list=CA address=2a0f:b240:7f00::/40 } on-error={}
 :do { add list=CA address=2a0f:b240:8000::/40 } on-error={}
-:do { add list=CA address=2a0f:b240:8200::/40 } on-error={}
+:do { add list=CA address=2a0f:b240:8200::/44 } on-error={}
+:do { add list=CA address=2a0f:b240:8220::/43 } on-error={}
+:do { add list=CA address=2a0f:b240:8240::/42 } on-error={}
+:do { add list=CA address=2a0f:b240:8280::/41 } on-error={}
 :do { add list=CA address=2a0f:b240:8300:1::/64 } on-error={}
 :do { add list=CA address=2a0f:b240:8300:2::/63 } on-error={}
 :do { add list=CA address=2a0f:b240:8300:4::/62 } on-error={}
@@ -27480,6 +27492,7 @@
 :do { add list=CA address=2a14:7583:f46c::/48 } on-error={}
 :do { add list=CA address=2a14:7583:f4f1::/48 } on-error={}
 :do { add list=CA address=2a14:7583:f500::/48 } on-error={}
+:do { add list=CA address=2a14:7583:fc1a::/48 } on-error={}
 :do { add list=CA address=2a14:7583:fc1b::/48 } on-error={}
 :do { add list=CA address=2a14:7583:fc1c::/47 } on-error={}
 :do { add list=CA address=2a14:7586:2000::/36 } on-error={}

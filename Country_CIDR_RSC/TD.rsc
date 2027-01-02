@@ -10,6 +10,7 @@
 :do { add list=TD address=41.218.6.0/23 } on-error={}
 :do { add list=TD address=41.221.219.0/24 } on-error={}
 :do { add list=TD address=41.242.152.0/21 } on-error={}
+:do { add list=TD address=45.159.111.243/32 } on-error={}
 :do { add list=TD address=57.82.58.0/23 } on-error={}
 :do { add list=TD address=63.246.45.0/26 } on-error={}
 :do { add list=TD address=69.195.181.170/31 } on-error={}

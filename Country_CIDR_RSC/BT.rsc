@@ -219,6 +219,7 @@
 :do { add list=BT address=172.226.156.96/27 } on-error={}
 :do { add list=BT address=179.65.114.0/23 } on-error={}
 :do { add list=BT address=185.112.134.4/32 } on-error={}
+:do { add list=BT address=185.159.89.222/32 } on-error={}
 :do { add list=BT address=194.50.99.33/32 } on-error={}
 :do { add list=BT address=202.89.24.0/21 } on-error={}
 :do { add list=BT address=202.144.128.0/19 } on-error={}

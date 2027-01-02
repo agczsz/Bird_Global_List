@@ -109,6 +109,7 @@
 :do { add list=TL address=180.240.195.74/32 } on-error={}
 :do { add list=TL address=185.112.134.25/32 } on-error={}
 :do { add list=TL address=185.126.46.0/23 } on-error={}
+:do { add list=TL address=185.159.89.228/32 } on-error={}
 :do { add list=TL address=185.242.38.0/23 } on-error={}
 :do { add list=TL address=192.52.185.0/24 } on-error={}
 :do { add list=TL address=223.29.230.0/23 } on-error={}

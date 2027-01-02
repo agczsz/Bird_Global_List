@@ -106,6 +106,7 @@
 :do { add list=MA address=43.146.213.0/24 } on-error={}
 :do { add list=MA address=43.175.195.0/24 } on-error={}
 :do { add list=MA address=45.95.130.0/23 } on-error={}
+:do { add list=MA address=45.159.111.207/32 } on-error={}
 :do { add list=MA address=45.216.0.0/14 } on-error={}
 :do { add list=MA address=46.235.158.32/27 } on-error={}
 :do { add list=MA address=51.170.128.0/20 } on-error={}
@@ -138,10 +139,10 @@
 :do { add list=MA address=77.90.139.244/30 } on-error={}
 :do { add list=MA address=80.15.243.0/24 } on-error={}
 :do { add list=MA address=80.84.28.72/29 } on-error={}
-:do { add list=MA address=80.84.28.80/30 } on-error={}
-:do { add list=MA address=80.84.28.104/31 } on-error={}
-:do { add list=MA address=80.84.28.122/31 } on-error={}
-:do { add list=MA address=80.84.28.124/30 } on-error={}
+:do { add list=MA address=80.84.28.83/32 } on-error={}
+:do { add list=MA address=80.84.28.100/31 } on-error={}
+:do { add list=MA address=80.84.28.112/31 } on-error={}
+:do { add list=MA address=80.84.28.127/32 } on-error={}
 :do { add list=MA address=80.225.128.0/21 } on-error={}
 :do { add list=MA address=80.225.136.0/22 } on-error={}
 :do { add list=MA address=80.225.142.0/23 } on-error={}
@@ -651,8 +652,7 @@
 :do { add list=MA address=172.225.162.128/28 } on-error={}
 :do { add list=MA address=172.225.163.72/29 } on-error={}
 :do { add list=MA address=185.4.194.0/24 } on-error={}
-:do { add list=MA address=185.70.229.0/25 } on-error={}
-:do { add list=MA address=185.70.229.128/27 } on-error={}
+:do { add list=MA address=185.70.230.0/24 } on-error={}
 :do { add list=MA address=185.112.132.74/32 } on-error={}
 :do { add list=MA address=188.214.157.0/24 } on-error={}
 :do { add list=MA address=192.12.117.0/24 } on-error={}

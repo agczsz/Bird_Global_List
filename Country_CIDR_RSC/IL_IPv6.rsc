@@ -2836,6 +2836,9 @@
 :do { add list=IL address=2a09:bac0:1000:1d61::/64 } on-error={}
 :do { add list=IL address=2a09:bac0:1000:1db7::/64 } on-error={}
 :do { add list=IL address=2a09:bac0:1000:1dd7::/64 } on-error={}
+:do { add list=IL address=2a09:bac0:1000:1e0b::/64 } on-error={}
+:do { add list=IL address=2a09:bac0:1000:1e28::/64 } on-error={}
+:do { add list=IL address=2a09:bac0:1000:1e35::/64 } on-error={}
 :do { add list=IL address=2a09:bac0:1000:200e::/64 } on-error={}
 :do { add list=IL address=2a09:bac0:1001:156::/64 } on-error={}
 :do { add list=IL address=2a09:bac0:1001:204::/64 } on-error={}

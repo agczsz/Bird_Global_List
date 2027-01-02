@@ -8,7 +8,7 @@
 :do { add list=ET address=41.79.199.133/32 } on-error={}
 :do { add list=ET address=41.79.199.164/32 } on-error={}
 :do { add list=ET address=45.112.182.128/26 } on-error={}
-:do { add list=ET address=45.159.111.208/29 } on-error={}
+:do { add list=ET address=45.159.111.209/32 } on-error={}
 :do { add list=ET address=67.54.238.16/29 } on-error={}
 :do { add list=ET address=69.195.188.176/31 } on-error={}
 :do { add list=ET address=70.41.52.176/28 } on-error={}
@@ -131,7 +131,9 @@
 :do { add list=ET address=194.50.99.70/32 } on-error={}
 :do { add list=ET address=196.49.98.0/24 } on-error={}
 :do { add list=ET address=196.60.116.0/24 } on-error={}
-:do { add list=ET address=196.97.16.0/22 } on-error={}
+:do { add list=ET address=196.97.16.0/24 } on-error={}
+:do { add list=ET address=196.97.17.0/24 } on-error={}
+:do { add list=ET address=196.97.18.0/23 } on-error={}
 :do { add list=ET address=196.188.0.0/14 } on-error={}
 :do { add list=ET address=196.202.139.5/32 } on-error={}
 :do { add list=ET address=196.202.139.7/32 } on-error={}

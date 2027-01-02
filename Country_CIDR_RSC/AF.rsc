@@ -304,8 +304,7 @@
 :do { add list=AF address=152.36.216.0/21 } on-error={}
 :do { add list=AF address=154.57.200.0/24 } on-error={}
 :do { add list=AF address=154.57.203.0/24 } on-error={}
-:do { add list=AF address=154.57.204.0/24 } on-error={}
-:do { add list=AF address=154.57.205.0/24 } on-error={}
+:do { add list=AF address=154.57.204.0/23 } on-error={}
 :do { add list=AF address=154.57.207.0/24 } on-error={}
 :do { add list=AF address=154.59.44.0/24 } on-error={}
 :do { add list=AF address=156.229.32.0/24 } on-error={}
@@ -367,6 +366,7 @@
 :do { add list=AF address=182.188.30.0/24 } on-error={}
 :do { add list=AF address=185.27.248.96/28 } on-error={}
 :do { add list=AF address=185.112.134.1/32 } on-error={}
+:do { add list=AF address=185.159.89.230/32 } on-error={}
 :do { add list=AF address=185.178.144.0/22 } on-error={}
 :do { add list=AF address=185.193.212.0/22 } on-error={}
 :do { add list=AF address=188.164.65.0/26 } on-error={}

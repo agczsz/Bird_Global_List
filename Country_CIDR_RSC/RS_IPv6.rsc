@@ -12,6 +12,7 @@
 :do { add list=RS address=2001:470:1f13:374::/64 } on-error={}
 :do { add list=RS address=2001:470:1f13:53f::/64 } on-error={}
 :do { add list=RS address=2001:470:1f13:59c::/64 } on-error={}
+:do { add list=RS address=2001:470:1f13:62c::/63 } on-error={}
 :do { add list=RS address=2001:470:1f29:ea::/64 } on-error={}
 :do { add list=RS address=2001:470:1f29:260::/64 } on-error={}
 :do { add list=RS address=2001:470:2005::/48 } on-error={}

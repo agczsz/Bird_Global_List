@@ -1,6 +1,5 @@
 /log info "Loading MP IPv4 Address List"
 /ip firewall address-list
-:do { add list=MP address=64.86.75.64/26 } on-error={}
 :do { add list=MP address=64.86.75.128/25 } on-error={}
 :do { add list=MP address=69.44.202.0/32 } on-error={}
 :do { add list=MP address=69.44.202.2/31 } on-error={}
@@ -105,6 +104,14 @@
 :do { add list=MP address=210.23.88.240/31 } on-error={}
 :do { add list=MP address=210.23.88.244/30 } on-error={}
 :do { add list=MP address=210.23.88.248/29 } on-error={}
+:do { add list=MP address=210.23.91.0/25 } on-error={}
+:do { add list=MP address=210.23.91.128/27 } on-error={}
+:do { add list=MP address=210.23.91.160/32 } on-error={}
+:do { add list=MP address=210.23.91.162/31 } on-error={}
+:do { add list=MP address=210.23.91.164/30 } on-error={}
+:do { add list=MP address=210.23.91.168/29 } on-error={}
+:do { add list=MP address=210.23.91.176/28 } on-error={}
+:do { add list=MP address=210.23.91.192/26 } on-error={}
 :do { add list=MP address=210.23.94.0/32 } on-error={}
 :do { add list=MP address=210.23.94.2/31 } on-error={}
 :do { add list=MP address=210.23.94.4/30 } on-error={}

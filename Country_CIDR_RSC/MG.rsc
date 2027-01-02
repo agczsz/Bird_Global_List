@@ -78,6 +78,7 @@
 :do { add list=MG address=41.207.40.0/21 } on-error={}
 :do { add list=MG address=41.207.48.0/20 } on-error={}
 :do { add list=MG address=41.242.96.0/20 } on-error={}
+:do { add list=MG address=45.159.111.248/32 } on-error={}
 :do { add list=MG address=57.82.98.0/23 } on-error={}
 :do { add list=MG address=57.83.208.0/20 } on-error={}
 :do { add list=MG address=66.96.126.0/26 } on-error={}

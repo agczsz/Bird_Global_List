@@ -4,6 +4,7 @@
 :do { add list=TG address=41.78.136.0/22 } on-error={}
 :do { add list=TG address=41.181.245.196/32 } on-error={}
 :do { add list=TG address=41.207.160.0/19 } on-error={}
+:do { add list=TG address=45.159.111.245/32 } on-error={}
 :do { add list=TG address=57.85.16.0/20 } on-error={}
 :do { add list=TG address=66.102.36.0/26 } on-error={}
 :do { add list=TG address=69.195.161.184/31 } on-error={}

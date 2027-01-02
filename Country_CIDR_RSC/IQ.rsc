@@ -255,6 +255,7 @@
 :do { add list=IQ address=45.153.175.0/24 } on-error={}
 :do { add list=IQ address=45.157.52.0/22 } on-error={}
 :do { add list=IQ address=45.157.148.0/22 } on-error={}
+:do { add list=IQ address=45.159.111.197/32 } on-error={}
 :do { add list=IQ address=45.197.64.0/24 } on-error={}
 :do { add list=IQ address=45.197.103.0/24 } on-error={}
 :do { add list=IQ address=45.197.104.0/23 } on-error={}
@@ -268,11 +269,11 @@
 :do { add list=IQ address=46.149.96.42/31 } on-error={}
 :do { add list=IQ address=46.149.96.44/30 } on-error={}
 :do { add list=IQ address=46.149.96.50/31 } on-error={}
-:do { add list=IQ address=46.149.96.52/30 } on-error={}
+:do { add list=IQ address=46.149.96.52/31 } on-error={}
 :do { add list=IQ address=46.149.96.56/29 } on-error={}
-:do { add list=IQ address=46.149.96.66/31 } on-error={}
-:do { add list=IQ address=46.149.96.68/30 } on-error={}
-:do { add list=IQ address=46.149.96.72/29 } on-error={}
+:do { add list=IQ address=46.149.96.64/29 } on-error={}
+:do { add list=IQ address=46.149.96.74/31 } on-error={}
+:do { add list=IQ address=46.149.96.76/30 } on-error={}
 :do { add list=IQ address=46.149.96.82/31 } on-error={}
 :do { add list=IQ address=46.149.96.88/29 } on-error={}
 :do { add list=IQ address=46.149.96.96/27 } on-error={}
@@ -801,9 +802,11 @@
 :do { add list=IQ address=151.236.188.0/22 } on-error={}
 :do { add list=IQ address=151.244.144.0/20 } on-error={}
 :do { add list=IQ address=151.246.138.0/24 } on-error={}
+:do { add list=IQ address=152.89.40.0/22 } on-error={}
 :do { add list=IQ address=153.43.43.0/24 } on-error={}
 :do { add list=IQ address=153.43.72.0/24 } on-error={}
 :do { add list=IQ address=153.43.105.0/24 } on-error={}
+:do { add list=IQ address=154.38.20.0/24 } on-error={}
 :do { add list=IQ address=154.43.166.0/24 } on-error={}
 :do { add list=IQ address=154.43.176.0/23 } on-error={}
 :do { add list=IQ address=154.43.178.0/24 } on-error={}
@@ -1252,7 +1255,6 @@
 :do { add list=IQ address=188.72.58.0/23 } on-error={}
 :do { add list=IQ address=188.72.60.0/22 } on-error={}
 :do { add list=IQ address=188.164.64.128/25 } on-error={}
-:do { add list=IQ address=188.164.65.128/25 } on-error={}
 :do { add list=IQ address=188.164.66.96/27 } on-error={}
 :do { add list=IQ address=188.164.66.160/27 } on-error={}
 :do { add list=IQ address=188.164.66.192/28 } on-error={}

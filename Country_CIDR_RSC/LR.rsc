@@ -7,6 +7,7 @@
 :do { add list=LR address=41.189.62.69/32 } on-error={}
 :do { add list=LR address=41.191.104.0/22 } on-error={}
 :do { add list=LR address=41.194.36.160/27 } on-error={}
+:do { add list=LR address=45.159.111.226/32 } on-error={}
 :do { add list=LR address=63.103.136.0/24 } on-error={}
 :do { add list=LR address=66.96.124.64/26 } on-error={}
 :do { add list=LR address=66.178.127.0/24 } on-error={}

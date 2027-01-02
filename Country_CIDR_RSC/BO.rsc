@@ -79,11 +79,7 @@
 :do { add list=BO address=90.96.184.255/32 } on-error={}
 :do { add list=BO address=90.96.189.40/32 } on-error={}
 :do { add list=BO address=90.96.189.177/32 } on-error={}
-:do { add list=BO address=91.202.214.8/29 } on-error={}
-:do { add list=BO address=91.202.214.16/28 } on-error={}
-:do { add list=BO address=91.202.214.32/27 } on-error={}
-:do { add list=BO address=91.202.214.64/26 } on-error={}
-:do { add list=BO address=91.202.214.128/25 } on-error={}
+:do { add list=BO address=91.202.214.0/24 } on-error={}
 :do { add list=BO address=91.244.144.0/23 } on-error={}
 :do { add list=BO address=94.142.118.20/32 } on-error={}
 :do { add list=BO address=94.192.64.166/31 } on-error={}
@@ -343,6 +339,7 @@
 :do { add list=BO address=181.191.68.0/22 } on-error={}
 :do { add list=BO address=181.227.0.0/16 } on-error={}
 :do { add list=BO address=185.93.173.0/24 } on-error={}
+:do { add list=BO address=185.159.89.91/32 } on-error={}
 :do { add list=BO address=186.0.156.0/24 } on-error={}
 :do { add list=BO address=186.0.157.0/24 } on-error={}
 :do { add list=BO address=186.0.158.0/24 } on-error={}

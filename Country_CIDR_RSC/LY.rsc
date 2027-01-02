@@ -26,6 +26,7 @@
 :do { add list=LY address=41.242.16.0/20 } on-error={}
 :do { add list=LY address=41.252.0.0/14 } on-error={}
 :do { add list=LY address=43.175.143.0/24 } on-error={}
+:do { add list=LY address=45.159.111.204/32 } on-error={}
 :do { add list=LY address=62.68.32.0/19 } on-error={}
 :do { add list=LY address=62.240.32.0/19 } on-error={}
 :do { add list=LY address=64.86.24.0/24 } on-error={}

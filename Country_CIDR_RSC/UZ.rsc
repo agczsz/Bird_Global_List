@@ -40,6 +40,7 @@
 :do { add list=UZ address=45.153.60.0/23 } on-error={}
 :do { add list=UZ address=45.153.62.0/23 } on-error={}
 :do { add list=UZ address=45.153.64.0/22 } on-error={}
+:do { add list=UZ address=45.159.111.251/32 } on-error={}
 :do { add list=UZ address=45.255.124.0/24 } on-error={}
 :do { add list=UZ address=46.8.35.0/24 } on-error={}
 :do { add list=UZ address=46.8.72.0/22 } on-error={}

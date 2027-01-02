@@ -78,7 +78,7 @@
 :do { add list=OM address=45.148.200.0/22 } on-error={}
 :do { add list=OM address=45.152.45.0/24 } on-error={}
 :do { add list=OM address=45.155.44.0/22 } on-error={}
-:do { add list=OM address=45.159.111.124/30 } on-error={}
+:do { add list=OM address=45.159.111.125/32 } on-error={}
 :do { add list=OM address=46.40.192.0/21 } on-error={}
 :do { add list=OM address=46.40.200.0/23 } on-error={}
 :do { add list=OM address=46.40.202.0/24 } on-error={}
@@ -104,7 +104,7 @@
 :do { add list=OM address=62.216.130.90/32 } on-error={}
 :do { add list=OM address=62.216.130.93/32 } on-error={}
 :do { add list=OM address=62.231.192.0/18 } on-error={}
-:do { add list=OM address=64.110.168.80/28 } on-error={}
+:do { add list=OM address=64.110.168.0/25 } on-error={}
 :do { add list=OM address=65.8.95.0/24 } on-error={}
 :do { add list=OM address=66.54.136.42/31 } on-error={}
 :do { add list=OM address=69.48.238.126/32 } on-error={}

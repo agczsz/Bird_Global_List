@@ -35,6 +35,7 @@
 :do { add list=BY address=45.135.234.0/24 } on-error={}
 :do { add list=BY address=45.151.96.0/23 } on-error={}
 :do { add list=BY address=45.155.60.0/24 } on-error={}
+:do { add list=BY address=45.159.111.188/32 } on-error={}
 :do { add list=BY address=46.8.188.0/23 } on-error={}
 :do { add list=BY address=46.16.35.0/24 } on-error={}
 :do { add list=BY address=46.28.96.0/21 } on-error={}

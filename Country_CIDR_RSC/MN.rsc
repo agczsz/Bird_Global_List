@@ -375,6 +375,7 @@
 :do { add list=MN address=183.177.110.0/24 } on-error={}
 :do { add list=MN address=183.177.111.0/24 } on-error={}
 :do { add list=MN address=185.112.134.13/32 } on-error={}
+:do { add list=MN address=185.159.89.207/32 } on-error={}
 :do { add list=MN address=192.82.64.0/22 } on-error={}
 :do { add list=MN address=192.82.68.0/22 } on-error={}
 :do { add list=MN address=192.82.72.0/22 } on-error={}

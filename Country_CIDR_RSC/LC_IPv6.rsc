@@ -91,7 +91,15 @@
 :do { add list=LC address=2606:3c80:1600:7ce0::/59 } on-error={}
 :do { add list=LC address=2606:3c80:1600:7d00::/56 } on-error={}
 :do { add list=LC address=2606:3c80:1600:7e00::/55 } on-error={}
-:do { add list=LC address=2606:3c80:1600:8000::/55 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8000::/56 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8100::/58 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8140::/59 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8160::/60 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8171::/64 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8172::/63 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8174::/62 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8178::/61 } on-error={}
+:do { add list=LC address=2606:3c80:1600:8180::/57 } on-error={}
 :do { add list=LC address=2606:3c80:1600:8200::/56 } on-error={}
 :do { add list=LC address=2606:3c80:1600:8300::/57 } on-error={}
 :do { add list=LC address=2606:3c80:1600:8380::/58 } on-error={}

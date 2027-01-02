@@ -1,9 +1,6 @@
 /log info "Loading JO IPv4 Address List"
 /ip firewall address-list
-:do { add list=JO address=1.179.88.0/23 } on-error={}
-:do { add list=JO address=1.179.90.0/24 } on-error={}
-:do { add list=JO address=1.179.92.0/23 } on-error={}
-:do { add list=JO address=1.179.94.0/24 } on-error={}
+:do { add list=JO address=1.179.88.0/21 } on-error={}
 :do { add list=JO address=2.17.24.0/22 } on-error={}
 :do { add list=JO address=2.27.102.0/24 } on-error={}
 :do { add list=JO address=2.59.53.0/24 } on-error={}
@@ -54,6 +51,7 @@
 :do { add list=JO address=43.168.191.0/24 } on-error={}
 :do { add list=JO address=43.175.96.0/24 } on-error={}
 :do { add list=JO address=45.142.196.0/22 } on-error={}
+:do { add list=JO address=45.159.111.198/32 } on-error={}
 :do { add list=JO address=46.23.112.0/20 } on-error={}
 :do { add list=JO address=46.32.96.0/19 } on-error={}
 :do { add list=JO address=46.185.128.0/17 } on-error={}

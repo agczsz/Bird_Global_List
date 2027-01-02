@@ -80,6 +80,16 @@
 :do { add list=ML address=2c0f:4cc0::/32 } on-error={}
 :do { add list=ML address=2c0f:e870::/32 } on-error={}
 :do { add list=ML address=2c0f:f900::/47 } on-error={}
+:do { add list=ML address=2c0f:f900:2:6::/63 } on-error={}
+:do { add list=ML address=2c0f:f900:2:8::/61 } on-error={}
+:do { add list=ML address=2c0f:f900:2:10::/60 } on-error={}
+:do { add list=ML address=2c0f:f900:2:20::/59 } on-error={}
+:do { add list=ML address=2c0f:f900:2:40::/58 } on-error={}
+:do { add list=ML address=2c0f:f900:2:80::/57 } on-error={}
+:do { add list=ML address=2c0f:f900:2:100::/56 } on-error={}
+:do { add list=ML address=2c0f:f900:2:200::/55 } on-error={}
+:do { add list=ML address=2c0f:f900:2:400::/54 } on-error={}
+:do { add list=ML address=2c0f:f900:2:800::/53 } on-error={}
 :do { add list=ML address=2c0f:f900:2:1002::/63 } on-error={}
 :do { add list=ML address=2c0f:f900:2:1004::/62 } on-error={}
 :do { add list=ML address=2c0f:f900:2:1008::/61 } on-error={}

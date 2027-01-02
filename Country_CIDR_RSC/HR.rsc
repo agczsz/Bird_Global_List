@@ -131,6 +131,7 @@
 :do { add list=HR address=45.139.48.0/24 } on-error={}
 :do { add list=HR address=45.142.8.0/22 } on-error={}
 :do { add list=HR address=45.143.216.0/22 } on-error={}
+:do { add list=HR address=45.159.111.1/32 } on-error={}
 :do { add list=HR address=45.196.232.0/24 } on-error={}
 :do { add list=HR address=45.196.241.0/24 } on-error={}
 :do { add list=HR address=46.31.136.0/21 } on-error={}

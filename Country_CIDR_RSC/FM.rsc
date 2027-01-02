@@ -119,5 +119,6 @@
 :do { add list=FM address=172.225.58.128/27 } on-error={}
 :do { add list=FM address=172.225.126.64/26 } on-error={}
 :do { add list=FM address=172.225.230.96/28 } on-error={}
+:do { add list=FM address=185.159.89.240/32 } on-error={}
 :do { add list=FM address=203.21.143.0/24 } on-error={}
 :do { add list=FM address=203.24.106.0/24 } on-error={}

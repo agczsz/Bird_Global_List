@@ -4,6 +4,7 @@
 :do { add list=GM address=41.76.8.0/21 } on-error={}
 :do { add list=GM address=41.138.246.0/24 } on-error={}
 :do { add list=GM address=41.223.212.0/22 } on-error={}
+:do { add list=GM address=45.159.111.222/32 } on-error={}
 :do { add list=GM address=66.96.121.0/26 } on-error={}
 :do { add list=GM address=69.195.189.66/31 } on-error={}
 :do { add list=GM address=84.254.157.0/24 } on-error={}

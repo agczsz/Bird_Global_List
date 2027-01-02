@@ -141,6 +141,7 @@
 :do { add list=MO address=184.104.177.124/32 } on-error={}
 :do { add list=MO address=184.104.177.127/32 } on-error={}
 :do { add list=MO address=184.104.216.96/27 } on-error={}
+:do { add list=MO address=185.159.89.220/32 } on-error={}
 :do { add list=MO address=185.164.59.0/24 } on-error={}
 :do { add list=MO address=188.93.236.0/24 } on-error={}
 :do { add list=MO address=192.203.232.0/24 } on-error={}

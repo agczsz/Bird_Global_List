@@ -77,6 +77,7 @@
 :do { add list=BJ address=41.216.56.0/21 } on-error={}
 :do { add list=BJ address=41.222.192.0/22 } on-error={}
 :do { add list=BJ address=41.223.248.0/22 } on-error={}
+:do { add list=BJ address=45.159.111.212/32 } on-error={}
 :do { add list=BJ address=45.221.224.0/19 } on-error={}
 :do { add list=BJ address=66.96.122.64/26 } on-error={}
 :do { add list=BJ address=69.195.181.64/31 } on-error={}

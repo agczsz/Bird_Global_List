@@ -5,6 +5,7 @@
 :do { add list=GA address=41.158.0.0/15 } on-error={}
 :do { add list=GA address=41.191.86.16/30 } on-error={}
 :do { add list=GA address=41.211.128.0/18 } on-error={}
+:do { add list=GA address=45.159.111.220/32 } on-error={}
 :do { add list=GA address=57.82.62.0/23 } on-error={}
 :do { add list=GA address=66.102.36.64/26 } on-error={}
 :do { add list=GA address=69.195.171.122/31 } on-error={}

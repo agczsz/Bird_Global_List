@@ -248,6 +248,7 @@
 :do { add list=ZM address=41.218.104.0/24 } on-error={}
 :do { add list=ZM address=41.222.16.0/21 } on-error={}
 :do { add list=ZM address=41.223.116.0/22 } on-error={}
+:do { add list=ZM address=45.159.111.246/32 } on-error={}
 :do { add list=ZM address=45.212.0.0/15 } on-error={}
 :do { add list=ZM address=45.214.0.0/16 } on-error={}
 :do { add list=ZM address=45.215.0.0/17 } on-error={}

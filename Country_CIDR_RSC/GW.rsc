@@ -1,6 +1,7 @@
 /log info "Loading GW IPv4 Address List"
 /ip firewall address-list
 :do { add list=GW address=5.62.62.160/30 } on-error={}
+:do { add list=GW address=45.159.111.225/32 } on-error={}
 :do { add list=GW address=69.195.183.28/31 } on-error={}
 :do { add list=GW address=84.254.160.0/24 } on-error={}
 :do { add list=GW address=87.81.255.6/31 } on-error={}

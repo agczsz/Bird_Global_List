@@ -13,6 +13,7 @@
 :do { add list=SZ address=41.204.16.0/20 } on-error={}
 :do { add list=SZ address=41.211.32.0/19 } on-error={}
 :do { add list=SZ address=41.215.144.0/20 } on-error={}
+:do { add list=SZ address=45.159.111.242/32 } on-error={}
 :do { add list=SZ address=57.82.86.0/23 } on-error={}
 :do { add list=SZ address=69.63.64.0/25 } on-error={}
 :do { add list=SZ address=69.63.64.128/28 } on-error={}

@@ -31,7 +31,6 @@
 :do { add list=GR address=2001:470:58ff::/48 } on-error={}
 :do { add list=GR address=2001:470:60b7::/48 } on-error={}
 :do { add list=GR address=2001:470:628c::/48 } on-error={}
-:do { add list=GR address=2001:470:684a::/48 } on-error={}
 :do { add list=GR address=2001:470:6b82::/48 } on-error={}
 :do { add list=GR address=2001:470:7274::/48 } on-error={}
 :do { add list=GR address=2001:470:7397::/48 } on-error={}

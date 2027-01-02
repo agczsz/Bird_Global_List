@@ -55,6 +55,7 @@
 :do { add list=BH address=45.11.72.0/23 } on-error={}
 :do { add list=BH address=45.11.74.0/23 } on-error={}
 :do { add list=BH address=45.112.181.128/26 } on-error={}
+:do { add list=BH address=45.159.111.196/32 } on-error={}
 :do { add list=BH address=45.197.116.0/24 } on-error={}
 :do { add list=BH address=46.42.64.0/18 } on-error={}
 :do { add list=BH address=46.184.128.0/17 } on-error={}

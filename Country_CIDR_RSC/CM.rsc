@@ -59,6 +59,7 @@
 :do { add list=CM address=41.216.232.0/22 } on-error={}
 :do { add list=CM address=41.217.148.0/22 } on-error={}
 :do { add list=CM address=41.223.28.0/22 } on-error={}
+:do { add list=CM address=45.159.111.218/32 } on-error={}
 :do { add list=CM address=63.220.64.98/32 } on-error={}
 :do { add list=CM address=63.220.64.100/32 } on-error={}
 :do { add list=CM address=63.220.64.112/32 } on-error={}
@@ -92,6 +93,7 @@
 :do { add list=CM address=102.132.22.0/23 } on-error={}
 :do { add list=CM address=102.132.24.0/21 } on-error={}
 :do { add list=CM address=102.135.189.0/24 } on-error={}
+:do { add list=CM address=102.200.62.0/23 } on-error={}
 :do { add list=CM address=102.201.29.0/24 } on-error={}
 :do { add list=CM address=102.203.180.0/22 } on-error={}
 :do { add list=CM address=102.204.240.0/23 } on-error={}

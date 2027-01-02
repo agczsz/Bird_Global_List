@@ -292,6 +292,7 @@
 :do { add list=AZ address=2a07:9500::/29 } on-error={}
 :do { add list=AZ address=2a07:d887:f00::/40 } on-error={}
 :do { add list=AZ address=2a07:f140::/29 } on-error={}
+:do { add list=AZ address=2a09:54c4::/40 } on-error={}
 :do { add list=AZ address=2a09:9d00:baba::/48 } on-error={}
 :do { add list=AZ address=2a09:a702:59::/48 } on-error={}
 :do { add list=AZ address=2a09:bac0:1000:435::/64 } on-error={}

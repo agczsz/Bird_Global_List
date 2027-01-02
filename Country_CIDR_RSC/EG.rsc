@@ -271,8 +271,7 @@
 :do { add list=EG address=43.175.50.0/24 } on-error={}
 :do { add list=EG address=45.85.188.0/24 } on-error={}
 :do { add list=EG address=45.96.0.0/12 } on-error={}
-:do { add list=EG address=45.159.111.180/30 } on-error={}
-:do { add list=EG address=45.159.111.184/30 } on-error={}
+:do { add list=EG address=45.159.111.185/32 } on-error={}
 :do { add list=EG address=45.197.71.0/24 } on-error={}
 :do { add list=EG address=45.197.72.0/23 } on-error={}
 :do { add list=EG address=45.240.0.0/13 } on-error={}
@@ -431,7 +430,8 @@
 :do { add list=EG address=66.103.29.190/32 } on-error={}
 :do { add list=EG address=66.103.29.194/32 } on-error={}
 :do { add list=EG address=66.103.30.131/32 } on-error={}
-:do { add list=EG address=66.103.30.156/32 } on-error={}
+:do { add list=EG address=66.103.30.156/31 } on-error={}
+:do { add list=EG address=66.103.30.158/32 } on-error={}
 :do { add list=EG address=66.103.31.1/32 } on-error={}
 :do { add list=EG address=66.103.31.101/32 } on-error={}
 :do { add list=EG address=66.103.31.102/32 } on-error={}
@@ -819,6 +819,7 @@
 :do { add list=EG address=96.45.42.57/32 } on-error={}
 :do { add list=EG address=96.45.42.102/32 } on-error={}
 :do { add list=EG address=96.45.42.171/32 } on-error={}
+:do { add list=EG address=96.45.42.188/32 } on-error={}
 :do { add list=EG address=96.45.42.202/32 } on-error={}
 :do { add list=EG address=101.46.64.0/20 } on-error={}
 :do { add list=EG address=101.46.192.0/21 } on-error={}
@@ -1219,6 +1220,7 @@
 :do { add list=EG address=140.248.61.64/32 } on-error={}
 :do { add list=EG address=140.248.62.64/32 } on-error={}
 :do { add list=EG address=140.248.63.64/32 } on-error={}
+:do { add list=EG address=141.140.6.0/24 } on-error={}
 :do { add list=EG address=144.125.12.64/26 } on-error={}
 :do { add list=EG address=144.125.12.128/26 } on-error={}
 :do { add list=EG address=144.125.128.160/27 } on-error={}
@@ -1904,8 +1906,8 @@
 :do { add list=EG address=204.155.251.155/32 } on-error={}
 :do { add list=EG address=204.155.251.188/32 } on-error={}
 :do { add list=EG address=204.155.251.199/32 } on-error={}
+:do { add list=EG address=204.155.251.207/32 } on-error={}
 :do { add list=EG address=206.1.42.0/24 } on-error={}
-:do { add list=EG address=206.237.79.0/24 } on-error={}
 :do { add list=EG address=207.46.219.90/31 } on-error={}
 :do { add list=EG address=208.29.92.52/32 } on-error={}
 :do { add list=EG address=208.127.0.0/25 } on-error={}

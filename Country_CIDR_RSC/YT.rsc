@@ -4,6 +4,9 @@
 :do { add list=YT address=5.102.72.0/24 } on-error={}
 :do { add list=YT address=41.194.19.0/28 } on-error={}
 :do { add list=YT address=41.242.116.0/22 } on-error={}
+:do { add list=YT address=62.61.200.130/31 } on-error={}
+:do { add list=YT address=62.61.200.132/30 } on-error={}
+:do { add list=YT address=62.61.200.164/30 } on-error={}
 :do { add list=YT address=62.61.230.1/32 } on-error={}
 :do { add list=YT address=62.61.231.129/32 } on-error={}
 :do { add list=YT address=62.61.231.193/32 } on-error={}
@@ -34,8 +37,9 @@
 :do { add list=YT address=80.15.226.93/32 } on-error={}
 :do { add list=YT address=90.96.180.2/32 } on-error={}
 :do { add list=YT address=92.142.128.0/20 } on-error={}
-:do { add list=YT address=92.142.144.0/21 } on-error={}
-:do { add list=YT address=92.142.160.0/20 } on-error={}
+:do { add list=YT address=92.142.147.67/32 } on-error={}
+:do { add list=YT address=92.142.169.128/25 } on-error={}
+:do { add list=YT address=92.142.171.238/32 } on-error={}
 :do { add list=YT address=92.142.184.0/21 } on-error={}
 :do { add list=YT address=92.142.192.0/19 } on-error={}
 :do { add list=YT address=94.124.154.0/24 } on-error={}
@@ -74,7 +78,7 @@
 :do { add list=YT address=109.122.178.86/32 } on-error={}
 :do { add list=YT address=109.122.178.109/32 } on-error={}
 :do { add list=YT address=109.122.178.110/32 } on-error={}
-:do { add list=YT address=109.122.178.178/31 } on-error={}
+:do { add list=YT address=109.122.178.128/25 } on-error={}
 :do { add list=YT address=109.122.179.10/32 } on-error={}
 :do { add list=YT address=109.122.179.21/32 } on-error={}
 :do { add list=YT address=109.122.179.26/32 } on-error={}
@@ -172,7 +176,8 @@
 :do { add list=YT address=213.55.50.217/32 } on-error={}
 :do { add list=YT address=213.55.50.218/32 } on-error={}
 :do { add list=YT address=213.55.61.42/32 } on-error={}
-:do { add list=YT address=213.55.61.165/32 } on-error={}
+:do { add list=YT address=213.55.61.163/32 } on-error={}
+:do { add list=YT address=213.55.61.164/31 } on-error={}
 :do { add list=YT address=213.55.61.167/32 } on-error={}
 :do { add list=YT address=213.222.66.105/32 } on-error={}
 :do { add list=YT address=213.222.66.106/32 } on-error={}

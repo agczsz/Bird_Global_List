@@ -11,6 +11,7 @@
 :do { add list=YE address=9.246.148.0/22 } on-error={}
 :do { add list=YE address=9.246.208.0/23 } on-error={}
 :do { add list=YE address=31.31.176.0/20 } on-error={}
+:do { add list=YE address=45.159.111.203/32 } on-error={}
 :do { add list=YE address=46.35.64.0/19 } on-error={}
 :do { add list=YE address=46.161.224.0/19 } on-error={}
 :do { add list=YE address=62.115.148.119/32 } on-error={}

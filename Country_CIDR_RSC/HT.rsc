@@ -103,6 +103,7 @@
 :do { add list=HT address=172.226.79.16/28 } on-error={}
 :do { add list=HT address=179.51.206.0/24 } on-error={}
 :do { add list=HT address=185.112.133.16/32 } on-error={}
+:do { add list=HT address=185.159.89.119/32 } on-error={}
 :do { add list=HT address=186.1.192.0/20 } on-error={}
 :do { add list=HT address=186.190.0.0/17 } on-error={}
 :do { add list=HT address=190.102.64.0/19 } on-error={}

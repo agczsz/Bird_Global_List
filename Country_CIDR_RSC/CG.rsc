@@ -9,6 +9,7 @@
 :do { add list=CG address=41.194.23.60/31 } on-error={}
 :do { add list=CG address=41.194.23.62/32 } on-error={}
 :do { add list=CG address=41.194.71.0/24 } on-error={}
+:do { add list=CG address=45.159.111.215/32 } on-error={}
 :do { add list=CG address=57.82.50.0/23 } on-error={}
 :do { add list=CG address=62.115.168.47/32 } on-error={}
 :do { add list=CG address=63.246.41.0/26 } on-error={}

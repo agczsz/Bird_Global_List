@@ -11,7 +11,9 @@
 :do { add list=CF address=41.194.3.64/26 } on-error={}
 :do { add list=CF address=41.194.3.128/25 } on-error={}
 :do { add list=CF address=41.223.184.0/22 } on-error={}
+:do { add list=CF address=45.159.111.214/32 } on-error={}
 :do { add list=CF address=57.82.56.0/23 } on-error={}
+:do { add list=CF address=64.110.154.188/32 } on-error={}
 :do { add list=CF address=69.195.187.52/31 } on-error={}
 :do { add list=CF address=77.70.135.104/29 } on-error={}
 :do { add list=CF address=87.81.254.188/31 } on-error={}

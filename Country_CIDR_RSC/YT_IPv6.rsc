@@ -9,6 +9,7 @@
 :do { add list=YT address=2606:54c0:d3a8::/45 } on-error={}
 :do { add list=YT address=2606:54c1:1:fd::/64 } on-error={}
 :do { add list=YT address=2606:54c3:0:1455::/64 } on-error={}
+:do { add list=YT address=2a01:cb22:4201:5d00::/56 } on-error={}
 :do { add list=YT address=2a01:cb22:8000::/41 } on-error={}
 :do { add list=YT address=2a01:cb22:8812:7c00::/64 } on-error={}
 :do { add list=YT address=2a01:cb22:8840:5f00::/64 } on-error={}

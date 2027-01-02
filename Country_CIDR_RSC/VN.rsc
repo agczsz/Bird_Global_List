@@ -1,6 +1,7 @@
 /log info "Loading VN IPv4 Address List"
 /ip firewall address-list
 :do { add list=VN address=1.52.0.0/14 } on-error={}
+:do { add list=VN address=2.152.112.0/20 } on-error={}
 :do { add list=VN address=3.2.41.168/29 } on-error={}
 :do { add list=VN address=3.161.67.0/24 } on-error={}
 :do { add list=VN address=3.162.48.0/21 } on-error={}
@@ -575,8 +576,6 @@
 :do { add list=VN address=45.126.92.0/22 } on-error={}
 :do { add list=VN address=45.126.96.0/22 } on-error={}
 :do { add list=VN address=45.127.252.0/22 } on-error={}
-:do { add list=VN address=45.159.111.164/30 } on-error={}
-:do { add list=VN address=45.159.111.168/30 } on-error={}
 :do { add list=VN address=45.192.231.0/24 } on-error={}
 :do { add list=VN address=45.192.234.0/24 } on-error={}
 :do { add list=VN address=45.194.12.0/23 } on-error={}
@@ -3905,6 +3904,7 @@
 :do { add list=VN address=160.187.146.0/23 } on-error={}
 :do { add list=VN address=160.187.148.0/23 } on-error={}
 :do { add list=VN address=160.187.152.0/23 } on-error={}
+:do { add list=VN address=160.187.156.0/23 } on-error={}
 :do { add list=VN address=160.187.170.0/23 } on-error={}
 :do { add list=VN address=160.187.226.0/23 } on-error={}
 :do { add list=VN address=160.187.228.0/23 } on-error={}
@@ -4395,6 +4395,7 @@
 :do { add list=VN address=185.24.235.144/29 } on-error={}
 :do { add list=VN address=185.112.134.27/32 } on-error={}
 :do { add list=VN address=185.126.134.0/23 } on-error={}
+:do { add list=VN address=185.159.89.183/32 } on-error={}
 :do { add list=VN address=185.203.37.0/24 } on-error={}
 :do { add list=VN address=188.214.152.20/32 } on-error={}
 :do { add list=VN address=188.214.152.67/32 } on-error={}

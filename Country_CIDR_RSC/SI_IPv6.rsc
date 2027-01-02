@@ -18,6 +18,7 @@
 :do { add list=SI address=2001:470:6a64::/48 } on-error={}
 :do { add list=SI address=2001:470:75c0::/48 } on-error={}
 :do { add list=SI address=2001:470:7a8a::/48 } on-error={}
+:do { add list=SI address=2001:470:7b39::/48 } on-error={}
 :do { add list=SI address=2001:470:988b::/48 } on-error={}
 :do { add list=SI address=2001:470:99f7::/48 } on-error={}
 :do { add list=SI address=2001:470:b4a2::/48 } on-error={}

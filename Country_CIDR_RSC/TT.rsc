@@ -159,6 +159,7 @@
 :do { add list=TT address=181.118.48.0/20 } on-error={}
 :do { add list=TT address=181.188.0.0/17 } on-error={}
 :do { add list=TT address=185.112.133.26/32 } on-error={}
+:do { add list=TT address=185.159.89.127/32 } on-error={}
 :do { add list=TT address=186.44.0.0/15 } on-error={}
 :do { add list=TT address=186.96.208.0/21 } on-error={}
 :do { add list=TT address=186.96.216.0/22 } on-error={}
@@ -217,5 +218,4 @@
 :do { add list=TT address=201.238.112.0/21 } on-error={}
 :do { add list=TT address=201.238.120.0/22 } on-error={}
 :do { add list=TT address=201.238.124.0/22 } on-error={}
-:do { add list=TT address=204.14.95.24/29 } on-error={}
 :do { add list=TT address=209.94.192.0/19 } on-error={}

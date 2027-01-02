@@ -34,11 +34,9 @@
 :do { add list=MW address=41.221.99.0/24 } on-error={}
 :do { add list=MW address=41.221.100.0/22 } on-error={}
 :do { add list=MW address=41.221.104.0/21 } on-error={}
-:do { add list=MW address=41.222.184.0/22 } on-error={}
-:do { add list=MW address=41.222.188.0/23 } on-error={}
-:do { add list=MW address=41.222.190.0/24 } on-error={}
-:do { add list=MW address=41.222.191.0/24 } on-error={}
+:do { add list=MW address=41.222.184.0/21 } on-error={}
 :do { add list=MW address=45.112.182.192/26 } on-error={}
+:do { add list=MW address=45.159.111.230/32 } on-error={}
 :do { add list=MW address=45.221.25.0/24 } on-error={}
 :do { add list=MW address=57.82.90.0/23 } on-error={}
 :do { add list=MW address=62.12.35.0/25 } on-error={}

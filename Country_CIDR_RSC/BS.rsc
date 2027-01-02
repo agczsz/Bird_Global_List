@@ -231,6 +231,7 @@
 :do { add list=BS address=172.226.143.0/27 } on-error={}
 :do { add list=BS address=179.61.79.56/30 } on-error={}
 :do { add list=BS address=184.62.108.238/31 } on-error={}
+:do { add list=BS address=185.159.89.164/32 } on-error={}
 :do { add list=BS address=190.15.68.0/22 } on-error={}
 :do { add list=BS address=194.50.99.32/32 } on-error={}
 :do { add list=BS address=199.38.198.0/23 } on-error={}
@@ -248,7 +249,6 @@
 :do { add list=BS address=206.138.17.0/24 } on-error={}
 :do { add list=BS address=206.138.18.0/23 } on-error={}
 :do { add list=BS address=206.138.20.0/25 } on-error={}
-:do { add list=BS address=206.138.20.128/26 } on-error={}
 :do { add list=BS address=206.138.21.0/24 } on-error={}
 :do { add list=BS address=206.138.23.0/24 } on-error={}
 :do { add list=BS address=206.138.26.0/23 } on-error={}

@@ -22,6 +22,7 @@
 :do { add list=BF address=41.203.224.0/20 } on-error={}
 :do { add list=BF address=41.216.144.0/20 } on-error={}
 :do { add list=BF address=41.223.232.0/22 } on-error={}
+:do { add list=BF address=45.159.111.210/32 } on-error={}
 :do { add list=BF address=63.246.45.192/26 } on-error={}
 :do { add list=BF address=66.102.42.0/26 } on-error={}
 :do { add list=BF address=69.195.187.144/31 } on-error={}

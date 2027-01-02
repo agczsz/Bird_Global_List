@@ -47,6 +47,7 @@
 :do { add list=IS address=45.151.214.0/24 } on-error={}
 :do { add list=IS address=45.153.82.8/31 } on-error={}
 :do { add list=IS address=45.155.42.0/24 } on-error={}
+:do { add list=IS address=45.159.111.190/32 } on-error={}
 :do { add list=IS address=46.22.96.0/20 } on-error={}
 :do { add list=IS address=46.28.152.0/21 } on-error={}
 :do { add list=IS address=46.182.184.0/21 } on-error={}

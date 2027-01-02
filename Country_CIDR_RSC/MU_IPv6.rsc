@@ -3566,7 +3566,11 @@
 :do { add list=MU address=2c0f:2184::/30 } on-error={}
 :do { add list=MU address=2c0f:2188::/29 } on-error={}
 :do { add list=MU address=2c0f:2190::/28 } on-error={}
-:do { add list=MU address=2c0f:21a0::/27 } on-error={}
+:do { add list=MU address=2c0f:21a1::/32 } on-error={}
+:do { add list=MU address=2c0f:21a2::/31 } on-error={}
+:do { add list=MU address=2c0f:21a4::/30 } on-error={}
+:do { add list=MU address=2c0f:21a8::/29 } on-error={}
+:do { add list=MU address=2c0f:21b0::/28 } on-error={}
 :do { add list=MU address=2c0f:21c1::/32 } on-error={}
 :do { add list=MU address=2c0f:21c2::/31 } on-error={}
 :do { add list=MU address=2c0f:21c4::/30 } on-error={}

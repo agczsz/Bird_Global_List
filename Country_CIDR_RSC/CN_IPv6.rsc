@@ -2370,6 +2370,7 @@
 :do { add list=CN address=2001:470:1f27:5f::/64 } on-error={}
 :do { add list=CN address=2001:470:1f27:62::/64 } on-error={}
 :do { add list=CN address=2001:470:1f27:80::/63 } on-error={}
+:do { add list=CN address=2001:470:1f27:a7::/64 } on-error={}
 :do { add list=CN address=2001:470:1f27:136::/64 } on-error={}
 :do { add list=CN address=2001:470:1f27:148::/63 } on-error={}
 :do { add list=CN address=2001:470:1f27:159::/64 } on-error={}
@@ -3040,6 +3041,7 @@
 :do { add list=CN address=2001:470:84de::/47 } on-error={}
 :do { add list=CN address=2001:470:84e0::/47 } on-error={}
 :do { add list=CN address=2001:470:84e2::/48 } on-error={}
+:do { add list=CN address=2001:470:84e4::/48 } on-error={}
 :do { add list=CN address=2001:470:84fb::/48 } on-error={}
 :do { add list=CN address=2001:470:84fc::/48 } on-error={}
 :do { add list=CN address=2001:470:8804::/48 } on-error={}
@@ -3106,6 +3108,7 @@
 :do { add list=CN address=2001:470:b5b4::/48 } on-error={}
 :do { add list=CN address=2001:470:b623::/48 } on-error={}
 :do { add list=CN address=2001:470:b628::/48 } on-error={}
+:do { add list=CN address=2001:470:b6a0::/48 } on-error={}
 :do { add list=CN address=2001:470:b6c0::/48 } on-error={}
 :do { add list=CN address=2001:470:b6cd::/48 } on-error={}
 :do { add list=CN address=2001:470:b6f0::/48 } on-error={}
@@ -3181,6 +3184,7 @@
 :do { add list=CN address=2001:470:da74::/48 } on-error={}
 :do { add list=CN address=2001:470:da77::/48 } on-error={}
 :do { add list=CN address=2001:470:da78::/48 } on-error={}
+:do { add list=CN address=2001:470:dacd::/48 } on-error={}
 :do { add list=CN address=2001:470:dc73::/48 } on-error={}
 :do { add list=CN address=2001:470:de3b::/48 } on-error={}
 :do { add list=CN address=2001:470:de3f::/48 } on-error={}
@@ -3397,7 +3401,6 @@
 :do { add list=CN address=2001:470:f23a::/48 } on-error={}
 :do { add list=CN address=2001:470:f23c::/48 } on-error={}
 :do { add list=CN address=2001:470:f23f::/48 } on-error={}
-:do { add list=CN address=2001:470:f244::/48 } on-error={}
 :do { add list=CN address=2001:470:f24a::/48 } on-error={}
 :do { add list=CN address=2001:470:f24c::/48 } on-error={}
 :do { add list=CN address=2001:470:f253::/48 } on-error={}
@@ -3676,6 +3679,7 @@
 :do { add list=CN address=2001:470:f94e::/48 } on-error={}
 :do { add list=CN address=2001:470:f953::/48 } on-error={}
 :do { add list=CN address=2001:470:f95d::/48 } on-error={}
+:do { add list=CN address=2001:470:f961::/48 } on-error={}
 :do { add list=CN address=2001:470:f969::/48 } on-error={}
 :do { add list=CN address=2001:470:f96a::/48 } on-error={}
 :do { add list=CN address=2001:470:f974::/48 } on-error={}
@@ -47121,7 +47125,6 @@
 :do { add list=CN address=2a05:dfc1:8c11::/48 } on-error={}
 :do { add list=CN address=2a05:dfc1:8c98::/47 } on-error={}
 :do { add list=CN address=2a05:dfc1:c42a:1001::/64 } on-error={}
-:do { add list=CN address=2a06:4700:10::/44 } on-error={}
 :do { add list=CN address=2a06:9801:13::/48 } on-error={}
 :do { add list=CN address=2a06:9801:20::/48 } on-error={}
 :do { add list=CN address=2a06:9801:f47::/48 } on-error={}
@@ -50132,15 +50135,7 @@
 :do { add list=CN address=2a14:7586:6240::/42 } on-error={}
 :do { add list=CN address=2a14:7586:6280::/41 } on-error={}
 :do { add list=CN address=2a14:7586:6300::/40 } on-error={}
-:do { add list=CN address=2a14:7586:6400::/40 } on-error={}
-:do { add list=CN address=2a14:7586:6502::/47 } on-error={}
-:do { add list=CN address=2a14:7586:6504::/46 } on-error={}
-:do { add list=CN address=2a14:7586:6508::/45 } on-error={}
-:do { add list=CN address=2a14:7586:6510::/44 } on-error={}
-:do { add list=CN address=2a14:7586:6520::/43 } on-error={}
-:do { add list=CN address=2a14:7586:6540::/42 } on-error={}
-:do { add list=CN address=2a14:7586:6580::/41 } on-error={}
-:do { add list=CN address=2a14:7586:6600::/39 } on-error={}
+:do { add list=CN address=2a14:7586:6400::/38 } on-error={}
 :do { add list=CN address=2a14:7586:6800::/37 } on-error={}
 :do { add list=CN address=2a14:7587::/32 } on-error={}
 :do { add list=CN address=2a14:7dc0:512::/48 } on-error={}

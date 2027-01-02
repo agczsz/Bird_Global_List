@@ -2842,7 +2842,6 @@
 :do { add list=CZ address=2a01:b380::/32 } on-error={}
 :do { add list=CZ address=2a01:bda0::/32 } on-error={}
 :do { add list=CZ address=2a01:ce8c:9000::/36 } on-error={}
-:do { add list=CZ address=2a01:ecc0:bc0::/42 } on-error={}
 :do { add list=CZ address=2a02:38::/32 } on-error={}
 :do { add list=CZ address=2a02:39::/32 } on-error={}
 :do { add list=CZ address=2a02:3a::/31 } on-error={}
